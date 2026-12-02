@@ -357,13 +357,17 @@ export default function Console() {
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       <div style={{ maxWidth: 760, margin: '0 auto', padding: '18px 16px 80px' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 14 }}>
-          <div style={{ fontWeight: 700, letterSpacing: '0.02em' }}>
+        {/* brand, then the pages as one row that scrolls sideways on a phone (44 px targets) */}
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center',
+                      columnGap: 14, marginBottom: 10 }}>
+          <div style={{ fontWeight: 700, letterSpacing: '0.02em', whiteSpace: 'nowrap' }}>
             <span style={{ color: live ? C.ok : C.warn }}>●</span> Agent Smith
           </div>
-          <div style={{ display: 'flex', gap: 14, fontSize: 13 }}>
-            {[['forms', '/desk/forms'], ['repos', '/desk/forges'], ['runtime', '/desk/runtime'], ['brief', '/desk/brief'], ['plan', '/desk/plan'], ['inbox', '/desk/inbox'], ['keys', '/desk/keys']].map(([l, h]) => (
-              <Link key={h} href={h} style={{ color: C.faint, textDecoration: 'none' }}>{l}</Link>
+          <div style={{ display: 'flex', gap: 2, fontSize: 14, overflowX: 'auto', maxWidth: '100%',
+                        WebkitOverflowScrolling: 'touch', scrollbarWidth: 'none' }}>
+            {[['today', '/desk/brief'], ['plan', '/desk/plan'], ['inbox', '/desk/inbox'], ['work', '/desk/work'], ['forms', '/desk/forms'], ['repos', '/desk/forges'], ['runtime', '/desk/runtime'], ['keys', '/desk/keys']].map(([l, h]) => (
+              <Link key={h} href={h} style={{ color: C.faint, textDecoration: 'none', display: 'inline-flex', alignItems: 'center',
+                                              minHeight: 44, padding: '0 8px', whiteSpace: 'nowrap' }}>{l}</Link>
             ))}
           </div>
         </div>

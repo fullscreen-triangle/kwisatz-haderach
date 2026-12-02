@@ -7,6 +7,7 @@ import 'swiper/css/pagination';
 import "splitting/dist/splitting.css";
 import "splitting/dist/splitting-cells.css";
 import '../styles/style.scss';
+import '../styles/desk-phone.css';
 
 
 import {Back, gsap} from 'gsap';
@@ -24,6 +25,8 @@ import {checkMobile, parallaxIt} from "../hooks/helper";
 import LoadingPage from "../layout/LoadingPage";
 import {tdEnd} from "../hooks/transition/transitionDefalut";
 import CustomCursor from "../layout/CustomCursor";
+import {useRouter} from "next/router";
+import DeskNav from "../components/desk/DeskNav";
 
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
@@ -45,6 +48,9 @@ function MyApp({Component, pageProps}) {
     const [creativeLine, setCreativeLine] = useState(true);
     //--> v-dark , v-light
     const [colorPage, setColorPage] = useState("v-dark");
+    // Desk pages on a phone: styles/desk-phone.css hides the portfolio chrome (wrapped in
+    // .desk-chrome) and shows DeskNav's bottom bar instead. Above 640 px nothing changes.
+    const isDesk = useRouter().pathname.startsWith('/desk');
 
 
     useEffect(() => {
@@ -136,19 +142,22 @@ function MyApp({Component, pageProps}) {
         </Head>
         <Provider store={store}>
 
-            <div id="__dsn_content" className={colorPage}>
+            <div id="__dsn_content" className={isDesk ? `${colorPage} desk-route` : colorPage}>
                 <LoadingPage/>
-                <EremiaMenu hamburger/>
+                <div className="desk-chrome"><EremiaMenu hamburger/></div>
                 <Component  {...pageProps} />
-                <OptionTheme lineTheme={[creativeLine, setCreativeLine]} pageColor={[colorPage, setColorPage]}/>
-                <RightScrollTop options={{duration: 1.5, ease: "power4.inOut"}}/>
-                <CustomCursor
-                    duration={0.5}
-                    durationChangeSize={0.3}
-                    size={30}
-                    scale={75}
-                    ease="power2.out"
-                />
+                <div className="desk-chrome">
+                    <OptionTheme lineTheme={[creativeLine, setCreativeLine]} pageColor={[colorPage, setColorPage]}/>
+                    <RightScrollTop options={{duration: 1.5, ease: "power4.inOut"}}/>
+                    <CustomCursor
+                        duration={0.5}
+                        durationChangeSize={0.3}
+                        size={30}
+                        scale={75}
+                        ease="power2.out"
+                    />
+                </div>
+                {isDesk && <DeskNav/>}
             </div>
         </Provider>
     </>)

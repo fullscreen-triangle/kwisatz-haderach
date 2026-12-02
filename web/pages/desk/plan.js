@@ -6,6 +6,7 @@ import Layout from '../../layout/Layout';
 import HeaderNormal from '../../components/header/HeaderNormal';
 import Footer from '../../components/footer/Footer';
 import s from '../../styles/desk.module.css';
+import useNarrow from '../../components/desk/useNarrow';
 
 // The plan: every minute from now to the horizon is a block (backend/planner). Drag a block
 // to move it — it becomes a pin the re-plan works around; everything unpinned re-flows.
@@ -28,13 +29,13 @@ const dayKey = d => d.toLocaleDateString('en-CA');                 // YYYY-MM-DD
 const hm = d => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
 const muted = { fontSize: 12, color: 'var(--font-color)', opacity: 0.5 };
 
-function NowStrip({ snap, now }) {
+function NowStrip({ snap, now, narrow }) {
   const cur = snap?.now;
   const next = snap?.next;
   if (!cur && !next) return null;
   const pct = cur ? Math.min(100, Math.max(0, (now - new Date(cur.start)) / (new Date(cur.end) - new Date(cur.start)) * 100)) : 0;
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: 16, marginBottom: 24 }}>
+    <div style={{ display: 'grid', gridTemplateColumns: narrow ? 'minmax(0, 1fr)' : '2fr 1fr', gap: narrow ? 10 : 16, marginBottom: narrow ? 16 : 24 }}>
       {cur && (
         <div style={{ background: 'var(--assistant-color,#101010)', borderRadius: 10, padding: 18, borderLeft: `4px solid ${KIND[cur.kind]?.color}` }}>
           <div style={muted}>now · until {hm(new Date(cur.end))}</div>
@@ -149,6 +150,54 @@ function Timeline({ day, blocks, now, onSelect, onMove }) {
   );
 }
 
+// The day on a phone: one row per block, time on the left, stacked in order, with a line
+// where "now" falls. Tap a row to open it (the block sheet moves, pins and marks it done);
+// dragging is the wide timeline's, since on a touch screen a drag would fight the scroll.
+function Agenda({ day, blocks, now, selectedId, onSelect }) {
+  const isToday = dayKey(now) === day;
+  const rows = [...blocks].sort((a, b) => new Date(a.start) - new Date(b.start));
+  const nowAt = isToday ? rows.findIndex(b => new Date(b.start) > now) : -1;
+  const nowLine = (
+    <div key="now" style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#f87171', fontSize: 11,
+                            fontFamily: 'var(--font-code, monospace)', margin: '2px 0' }}>
+      <span style={{ width: 44, textAlign: 'right' }}>{hm(now)}</span>
+      <span style={{ flex: 1, borderTop: '2px solid #f87171' }} />
+    </div>
+  );
+  if (!rows.length) return <div style={muted}>Nothing planned this day.</div>;
+  const out = [];
+  rows.forEach((b, i) => {
+    if (i === nowAt) out.push(nowLine);
+    const st = new Date(b.start), en = new Date(b.end);
+    const k = KIND[b.kind] || KIND.buffer;
+    const current = isToday && st <= now && now < en;
+    const quiet = b.kind === 'sleep' || b.kind === 'buffer' || b.kind === 'break';
+    out.push(
+      <button key={`${b.id}-${b.start}`} type="button" onClick={() => onSelect(b)}
+              style={{ display: 'flex', alignItems: 'stretch', gap: 10, width: '100%', minHeight: 48, textAlign: 'left',
+                       background: selectedId === b.id ? 'rgba(255,255,255,0.06)' : current ? 'rgba(16,185,129,0.08)' : 'transparent',
+                       border: 0, borderRadius: 8, padding: '8px 4px', color: 'var(--font-color)', cursor: 'pointer',
+                       opacity: b.done ? 0.45 : quiet ? 0.7 : 1 }}>
+        <span style={{ width: 44, flex: 'none', textAlign: 'right', fontFamily: 'var(--font-code, monospace)', fontSize: 12, lineHeight: 1.35 }}>
+          <span style={{ color: 'var(--heading-color)' }}>{hm(st)}</span><br /><span style={{ opacity: 0.55 }}>{hm(en)}</span>
+        </span>
+        <span style={{ width: 4, flex: 'none', borderRadius: 2, background: k.color }} />
+        <span style={{ flex: 1, minWidth: 0 }}>
+          <span style={{ display: 'block', fontSize: quiet ? 14 : 15, fontWeight: quiet ? 500 : 600, color: 'var(--heading-color)',
+                         lineHeight: 1.35, overflowWrap: 'anywhere' }}>
+            {b.done ? '✓ ' : ''}{b.pinned ? '📌 ' : ''}{b.title}
+          </span>
+          <span style={{ display: 'block', fontSize: 11, opacity: 0.55, marginTop: 2 }}>
+            {k.label}{b.tentative ? ' · tentative' : ''}{b.source?.location ? ` · ${b.source.location}` : ''}
+          </span>
+        </span>
+      </button>
+    );
+  });
+  if (isToday && nowAt === -1) out.push(nowLine);
+  return <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>{out}</div>;
+}
+
 function BlockPanel({ b, onClose, act }) {
   if (!b) return null;
   const st = new Date(b.start), en = new Date(b.end);
@@ -197,7 +246,7 @@ function Settings({ onSaved }) {
         per day is shown below the timeline.
       </div>
       {cfg.pools.map((p, i) => (
-        <div key={i} style={{ display: 'flex', gap: 8, alignItems: 'center', marginBottom: 6 }}>
+        <div key={i} style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center', marginBottom: 6 }}>
           <input style={{ ...input, width: 200 }} value={p.title} onChange={e => setPool(i, 'title', e.target.value)} />
           <span style={muted}>w</span><input style={input} type="number" step="0.5" value={p.weight} onChange={e => setPool(i, 'weight', Number(e.target.value))} />
           <span style={muted}>τ</span><input style={input} type="number" step="5" value={p.tau} onChange={e => setPool(i, 'tau', Number(e.target.value))} />
@@ -227,6 +276,8 @@ export default function PlanPage() {
   const [selectedDay, setSelectedDay] = useState(() => dayKey(new Date()));
   const [selected, setSelected] = useState(null);
   const [showSettings, setShowSettings] = useState(false);
+  const narrow = useNarrow();
+  const [showAllRisk, setShowAllRisk] = useState(false);
 
   useEffect(() => { const t = setInterval(() => setNow(new Date()), 30_000); return () => clearInterval(t); }, []);
   useEffect(() => { if (router.query.at) setSelectedDay(dayKey(new Date(router.query.at))); }, [router.query.at]);
@@ -296,23 +347,39 @@ export default function PlanPage() {
 
       <section className="container section-margin" data-dsn-title="Plan">
         {snap?.error && <div style={{ color: '#f87171', fontSize: 13, marginBottom: 12 }}>{snap.error}</div>}
-        <NowStrip snap={snap} now={now} />
+        <NowStrip snap={snap} now={now} narrow={narrow} />
 
         {!!snap?.at_risk?.length && (
           <div style={{ padding: '12px 16px', borderRadius: 8, marginBottom: 18, background: 'rgba(239,68,68,0.08)',
                         border: '1px solid rgba(239,68,68,0.25)', color: '#fca5a5', fontSize: 13 }}>
-            {snap.at_risk.map(r => (
+            {/* on a phone the day comes first: three risks, the rest behind a tap */}
+            {(narrow && !showAllRisk ? snap.at_risk.slice(0, 3) : snap.at_risk).map(r => (
               <div key={r.task}>⚠ {r.title} — {r.late ? 'can only finish after' : 'not enough time before'} {r.due ? new Date(r.due).toLocaleString('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit' }) : 'its deadline'}{r.unplaced_minutes ? ` (${r.unplaced_minutes} min unplaced)` : ''}</div>
             ))}
+            {narrow && snap.at_risk.length > 3 && (
+              <button type="button" onClick={() => setShowAllRisk(v => !v)}
+                      style={{ background: 'none', border: 0, color: '#fca5a5', padding: '8px 0 0', fontSize: 13, fontWeight: 600, cursor: 'pointer' }}>
+                {showAllRisk ? 'show fewer' : `${snap.at_risk.length - 3} more at risk`}
+              </button>
+            )}
           </div>
         )}
 
         <WeekStrip days={days} selected={selectedDay} setSelected={setSelectedDay} blocksByDay={blocksByDay} />
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 2fr) minmax(260px, 1fr)', gap: 20 }}>
-          <Timeline day={selectedDay} blocks={blocksByDay[selectedDay] || []} now={now} onSelect={setSelected} onMove={onMove} />
+        <div style={{ display: 'grid', gridTemplateColumns: narrow ? 'minmax(0, 1fr)' : 'minmax(0, 2fr) minmax(260px, 1fr)', gap: 20 }}>
+          {narrow
+            ? <Agenda day={selectedDay} blocks={blocksByDay[selectedDay] || []} now={now} selectedId={selected?.id} onSelect={setSelected} />
+            : <Timeline day={selectedDay} blocks={blocksByDay[selectedDay] || []} now={now} onSelect={setSelected} onMove={onMove} />}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            <BlockPanel b={selected} onClose={() => setSelected(null)} act={act} />
+            {narrow
+              ? selected && (   // a sheet above the bottom bar, so the tapped block opens where the thumb is
+                  <div style={{ position: 'fixed', left: 8, right: 8, bottom: 'calc(64px + env(safe-area-inset-bottom))', zIndex: 950,
+                                maxHeight: '60vh', overflowY: 'auto', borderRadius: 12, boxShadow: '0 -8px 32px rgba(0,0,0,0.6)' }}>
+                    <BlockPanel b={selected} onClose={() => setSelected(null)} act={act} />
+                  </div>
+                )
+              : <BlockPanel b={selected} onClose={() => setSelected(null)} act={act} />}
             {dayReport && (
               <div style={{ background: 'var(--assistant-color,#101010)', borderRadius: 10, padding: 18, fontSize: 13 }}>
                 <div style={{ fontWeight: 700, color: 'var(--heading-color)', marginBottom: 8 }}>Free time this day</div>

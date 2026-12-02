@@ -846,7 +846,7 @@ const st = {
   nowDot: { width: 7, height: 7, borderRadius: 4, background: C.signal, marginTop: -6 },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 },
   brand: { fontFamily: mono, fontSize: 13, letterSpacing: '.12em', color: C.signal, fontWeight: 700 },
-  nav: { color: C.soft, textDecoration: 'none', fontSize: 14 },
+  nav: { color: C.soft, textDecoration: 'none', fontSize: 18, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minWidth: 44, minHeight: 44 },
   section: { background: C.panel, border: `1px solid ${C.line}`, borderRadius: 14, padding: 14, marginBottom: 14 },
   sectionHead: { display: 'flex', justifyContent: 'space-between', fontSize: 12, letterSpacing: '.1em',
                  textTransform: 'uppercase', color: C.faint, marginBottom: 10, fontFamily: mono },
@@ -875,3 +875,5 @@ const st = {
   btn: { background: C.signal, color: C.ground, border: 0, borderRadius: 10, padding: '11px 14px', fontWeight: 700, fontSize: 15, cursor: 'pointer' },
   btnSmall: { background: C.panel2, color: C.ink, border: `1px solid ${C.line}`, borderRadius: 8, padding: '7px 12px', fontSize: 14, cursor: 'pointer' },
 };
+
+Brief.bare = true;   // its own phone layout and tab bar; no portfolio chrome over it (see pages/_app.js)

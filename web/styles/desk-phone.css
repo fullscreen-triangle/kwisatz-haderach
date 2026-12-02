@@ -1,0 +1,97 @@
+/*
+ * desk-phone.css — the desk on a phone (≤ 640 px; components/desk/useNarrow.js uses the same).
+ *
+ * pages/_app.js puts `desk-route` on #__dsn_content for every non-bare /desk page and wraps
+ * the portfolio chrome (menu, cursor, theme switcher, scroll-to-top) in `.desk-chrome`.
+ * Above 640 px nothing here applies, except `.desk-chrome { display: contents }` (a no-op box).
+ *
+ * Most desk pages are styled inline, so the grid rules below match the inline
+ * `grid-template-columns` values. React writes the value verbatim, and the browser keeps
+ * "repeat(5, 1fr)" / "minmax(340px, 1fr)" as written, so matching the value text is stable.
+ * A new inline grid that is too wide for a phone: add its value here, or use useNarrow().
+ */
+
+.desk-chrome { display: contents; }
+.desk-nav, .desk-nav-sheet { display: none; }
+
+@media (max-width: 640px) {
+  /* portfolio chrome: the logo/Menu overlay, custom cursor, theme switcher, side decorations */
+  .desk-route .desk-chrome,
+  .desk-route .line-border-style,
+  .desk-route .dsn-paginate-right-page,
+  .desk-route #main_layout > .social-side,
+  .desk-route footer { display: none !important; }
+
+  /* the template header: 160 px above and below, a 60 px title */
+  .desk-route .header-normal { padding: 20px 0 8px !important; }
+  .desk-route .header-normal .title { font-size: 28px !important; line-height: 1.2 !important; }
+  .desk-route .header-normal .subtitle { margin-bottom: 10px !important; }
+  .desk-route .header-normal canvas,
+  .desk-route .header-normal .bg-circle-dotted { display: none !important; }
+
+  /* 16 px gutters, room for the bottom bar */
+  .desk-route .container,
+  .desk-route .dsn-container { padding-left: 16px !important; padding-right: 16px !important;
+                               max-width: 100% !important; width: 100% !important; }
+  .desk-route .section-margin { margin-top: 12px !important; margin-bottom: 24px !important; }
+  .desk-route #main_layout { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+
+  /* nothing wider than the screen: tables scroll inside themselves */
+  .desk-route img, .desk-route svg, .desk-route video, .desk-route pre { max-width: 100%; }
+  .desk-route pre { overflow-x: auto; }
+  .desk-route table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .desk-route input, .desk-route textarea, .desk-route select { max-width: 100%; font-size: 16px; }
+
+  /* touch targets */
+  .desk-route button, .desk-route select,
+  .desk-route input[type="text"], .desk-route input[type="search"], .desk-route input[type="email"],
+  .desk-route input[type="number"], .desk-route input[type="date"], .desk-route input[type="url"],
+  .desk-route input:not([type]) { min-height: 44px; }
+
+  /* inline grids that cannot fit 328 px: one column */
+  .desk-route [style*="grid-template-columns"][style*="1fr 1fr"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(0, 2fr)"],
+  .desk-route [style*="grid-template-columns"][style*="auto-fit"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(220px"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(280px"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(340px"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(360px"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(380px"],
+  .desk-route [style*="grid-template-columns"][style*="minmax(420px"],
+  .desk-route [style*="grid-template-columns"][style*="140px 100px"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  /* rows of five stat tiles: two per row */
+  .desk-route [style*="grid-template-columns"][style*="repeat(5, 1fr)"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* the bottom bar (components/desk/DeskNav.js) */
+  .desk-route .desk-nav {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+    background: #0d1117; border-top: 1px solid rgba(255,255,255,0.09);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .desk-nav a, .desk-nav button {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-height: 56px; background: none; border: 0; color: #8b949e; font: 600 12px/1.2 system-ui, sans-serif;
+    text-decoration: none; cursor: pointer;
+  }
+  .desk-nav a span, .desk-nav button span { font-size: 18px; line-height: 1; }
+  .desk-nav .on { color: #3fd0c9; }
+
+  .desk-route .desk-nav-sheet {
+    display: block; position: fixed; inset: 0; z-index: 899; background: rgba(0,0,0,0.55);
+  }
+  .desk-nav-sheet-body {
+    position: absolute; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom));
+    background: #0d1117; border-top: 1px solid rgba(255,255,255,0.09); border-radius: 14px 14px 0 0;
+    padding: 12px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px;
+    max-height: 70vh; overflow-y: auto;
+  }
+  .desk-nav-sheet-body a {
+    display: flex; align-items: center; min-height: 48px; padding: 0 12px; border-radius: 10px;
+    background: #161b22; color: #e6edf3; text-decoration: none; font: 500 15px/1.2 system-ui, sans-serif;
+  }
+  .desk-nav-sheet-body a.on { color: #3fd0c9; }
+}

@@ -596,3 +596,13 @@
   margin-right: 4px;
   margin-bottom: 2px;
 }
+
+/* ── Phone (≤ 640 px, as styles/desk-phone.css) ──────────────────────────── */
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .panel { min-height: 0; border-right: none; border-bottom: 1px solid var(--border-color); }
+  .panelBody { padding: 14px 16px; }
+  .alertBanner { padding: 0 16px; }
+  .btn { min-height: 44px; padding: 0 14px; font-size: 14px; }
+}
