@@ -60,7 +60,8 @@ def save(key: str, raw: bytes) -> List[dict]:
     meta = []
     for i, (name, ctype, data) in enumerate(found):
         (d / f"{i}.bin").write_bytes(data)
-        text = text_of(data, ctype, name)
+        from backend.mail import whatsapp
+        text = whatsapp.chat_text(data, name) if whatsapp.is_export(name, data) else text_of(data, ctype, name)
         (d / f"{i}.txt").write_text(text, encoding="utf-8")
         meta.append({"n": i, "name": name, "type": ctype, "size": len(data), "chars": len(text)})
     (d / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
