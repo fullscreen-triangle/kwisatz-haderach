@@ -8,7 +8,7 @@ UTC = dt.timezone.utc
 
 def proj(name, *days, subjects=True):
     p = build.Project(name=name, domain="x", summary="s <b>", url="https://github.com/o/" + name,
-                      homepage="", last=None, subjects=subjects)
+                      sites=[], last=None, subjects=subjects)
     p.commits = [build.Commit(dt.datetime(2026, 12, d, h, tzinfo=UTC), f"{name} {d}/{h}") for d, h in days]
     return p
 
@@ -42,3 +42,11 @@ def test_git_reads_no_config_and_never_prompts():
 def test_spark_has_one_bar_per_active_week():
     svg = build.spark([0] * 24 + [3, 1])
     assert svg.count("<rect") == 2 and "4 commits" in svg
+
+
+def test_declared_sites_prefer_toml_and_need_https():
+    o = {"sites": [{"name": "Demo", "url": "https://a.example"}, {"name": "Bad", "url": "http://b.example"}]}
+    assert build.declared_sites(o, {"homepage": "https://gh.example"}) == [("Demo", "https://a.example")]
+    assert build.declared_sites({}, {"homepage": "https://gh.example"}) == [("Live", "https://gh.example")]
+    assert build.declared_sites({}, {"homepage": ""}) == []
+    assert build.declared_sites({"sites": []}, {"homepage": "https://gh.example"}) == []

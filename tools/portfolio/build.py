@@ -105,6 +105,28 @@ def sync(owner: str, name: str, clones: Path) -> Path:
     return d
 
 
+def declared_sites(o: dict, meta: dict) -> list[tuple[str, str]]:
+    """Live sites for a repo: site.toml's `sites`, else GitHub's homepage field."""
+    sites = [(s["name"], s["url"]) for s in o.get("sites", [])]
+    if "sites" not in o and meta.get("homepage"):  # `sites = []` means none
+        sites = [("Live", meta["homepage"])]
+    return [(n, u) for n, u in sites if u.startswith("https://")]
+
+
+def site_answers(url: str) -> bool:
+    """True if the site loads publicly: 2xx after redirects, not landing on a login page."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "portfolio-builder"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            final = r.geturl().lower()
+            ok = 200 <= r.status < 300 and not any(w in final for w in ("login", "signin", "sso", "vercel.com/"))
+    except Exception:
+        ok = False
+    if not ok:
+        log(f"site not shown (not publicly reachable): {url}")
+    return ok
+
+
 @dataclass
 class Commit:
     when: dt.datetime
@@ -143,7 +165,7 @@ class Project:
     domain: str
     summary: str
     url: str
-    homepage: str
+    sites: list[tuple[str, str]]
     last: dt.datetime | None
     subjects: bool = True
     commits: list[Commit] = field(default_factory=list)
@@ -235,10 +257,11 @@ def update_line(u: Update, depth: int = 0, with_project: bool = True) -> str:
 
 
 def project_row(p: Project, now: dt.datetime) -> str:
+    sites = "".join(f' · <a href="{e(url)}">{e(label)}</a>' for label, url in p.sites)
     link = f'work/{e(p.name)}.html' if p.page else e(p.url)
     last = f'<time datetime="{p.last.date().isoformat()}">{day(p.last)}</time>' if p.last else ""
     return (f'<li class="proj"><div class="head"><a href="{link}">{e(p.name)}</a>{spark(p.weekly(now))}</div>'
-            f'<p>{e(p.summary)}</p><div class="meta">{"last change " + last if last else ""}</div></li>')
+            f'<p>{e(p.summary)}</p><div class="meta">{"last change " + last if last else ""}{sites}</div></li>')
 
 
 def paper_item(pp: dict) -> str:
@@ -310,8 +333,7 @@ def render_updates(cfg: dict, ups: list[Update]) -> str:
 
 def render_project(cfg: dict, p: Project, domain: dict, ups: list[Update], now: dt.datetime) -> str:
     links = [f'<a href="{e(p.url)}">Repository</a>']
-    if p.homepage:
-        links.append(f'<a href="{e(p.homepage)}">Live</a>')
+    links += [f'<a href="{e(url)}">{e(label)}</a>' for label, url in p.sites]
     mine = [u for u in ups if u.project is p]
     body = [f'<p class="crumb"><a href="../index.html#{e(domain["id"])}">{e(domain["title"])}</a></p>',
             f'<h1>{e(p.name)}</h1><p class="lede">{e(p.summary)}</p>',
@@ -386,10 +408,8 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
         if o.get("hide"):
             continue
         p = Project(name=name, domain=placed.get(name, ""), summary=o.get("summary") or meta["description"],
-                    url=f"https://github.com/{owner}/{name}", homepage=o.get("homepage") or meta["homepage"],
+                    url=f"https://github.com/{owner}/{name}", sites=declared_sites(o, meta),
                     last=meta["pushed"], subjects=o.get("subjects", True))
-        if not p.homepage.startswith(("https://", "http://")):
-            p.homepage = ""
         if not p.domain and (not p.last or p.last < year_ago):
             p.page = False
             earlier.append(p)
@@ -402,6 +422,10 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
             except Exception as ex:
                 log(f"{name}: {ex}")
         projects.append(p)
+
+    if not offline:
+        for p in projects:
+            p.sites = [(label, url) for label, url in p.sites if site_answers(url)]
 
     domains = list(cfg.get("domain", [])) + [{"id": "other", "title": "Other work", "blurb": "Recent public repositories not yet sorted into a domain."}]
     groups = []
