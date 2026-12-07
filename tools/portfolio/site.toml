@@ -1,0 +1,145 @@
+# The public portfolio. build.py reads this file and nothing private: repositories come
+# from GitHub's public API and anonymous `git fetch`, so a private repo named here is
+# skipped, not shown. Edit freely; the next hourly build picks it up.
+
+base_url = "https://portfolio-91-98-157-147.sslip.io"
+owner = "fullscreen-triangle"        # GitHub account whose public repos are listed
+window_days = 182                    # how far back commits count as updates
+
+[person]
+name = "Kundai Farai Sachikonye"
+role = "Computational biologist · Institut für Biochemie, Universität Greifswald"
+email = "kundai.sachikonye@uni-greifswald.de"
+intro = """
+I work across genomics and transcriptomics, proteomics and metabolomics, and systems-biology
+modelling, and build the software that carries each method from a derivation to a tool.
+Since September 2026 I work on research data for catalysis (NFDI4Cat) at the Universität
+Greifswald. This page updates itself from my public repositories every hour."""
+
+[[person.links]]
+name = "GitHub"
+url = "https://github.com/fullscreen-triangle"
+
+[[person.links]]
+name = "ORCID"
+url = "https://orcid.org/0009-0009-5698-9595"
+
+[[person.links]]
+name = "GitLab"
+url = "https://gitlab.com/k.sachikonye"
+
+# Domains in display order. A public repo not listed in any domain appears under
+# "Other work" if it was pushed in the last year, otherwise under "Earlier work".
+[[domain]]
+id = "bioinformatics"
+title = "Bioinformatics"
+blurb = "Mass spectrometry, genomics, proteins and molecules."
+repos = ["borgia", "lavoisier", "gospel", "levinthal", "honjo-masamune"]
+
+[[domain]]
+id = "systems"
+title = "Systems biology and pharmacology"
+blurb = "Metabolic networks, drug action and biological circuits."
+repos = ["hegel", "nebuchadnezzar", "mekaneck", "faraday", "fourth-stomach"]
+
+[[domain]]
+id = "health"
+title = "Health"
+blurb = "Disease trajectories, physiology and sensors."
+repos = ["syndrome", "brut", "hippodrome", "huygens"]
+
+[[domain]]
+id = "physics"
+title = "Physics"
+blurb = "Timing, positioning, astronomy, weather and gases."
+repos = ["stella-lorraine", "maxwell", "lagrangian", "sighthound", "buhera-west", "hehahe"]
+
+[[domain]]
+id = "semantics"
+title = "Languages and search"
+blurb = "Domain-specific languages, search and knowledge representation."
+repos = ["musande", "purpose", "four-sided-triangle", "graffiti", "kwasa-kwasa"]
+
+[[domain]]
+id = "distributed"
+title = "Distributed systems"
+blurb = "Networks, coordination and decentralised data."
+repos = ["pylon", "bloodhound", "verum"]
+
+[[domain]]
+id = "architecture"
+title = "Runtimes and bioprocesses"
+blurb = "Runtimes, orchestration and bioreactor control."
+repos = ["buhera", "mutapa", "mogadishu", "bene-gesserit", "zangalewa"]
+
+[[domain]]
+id = "vision"
+title = "Vision and visualisation"
+blurb = "Computer vision and views of scientific data."
+repos = ["helicopter", "spectacular"]
+
+[[domain]]
+id = "audio"
+title = "Audio"
+blurb = "Analysis of electronic music."
+repos = ["heihachi", "yokozuna"]
+
+[[domain]]
+id = "tools"
+title = "Applications and tools"
+blurb = "Applications, developer tools and this site."
+repos = ["kwisatz-haderach", "wind-tunnel", "olduvai-exchange", "closure", "moriarty-sese-seko", "pugachev-cobra"]
+
+# Per-repo overrides. summary replaces the GitHub description; homepage adds a demo link;
+# subjects = false shows commit counts without commit messages; hide = true removes it.
+[repo.kwisatz-haderach]
+summary = "A personal research desk: mail, plans, documents and tools on a home server. It also builds this page."
+subjects = false
+
+[repo.hegel]
+summary = "Causal graphs derived from the kinetics of metabolic networks, read as resistive circuits."
+
+[repo.gospel]
+summary = "Genotype, transcriptomics and metagenomics integrated; validated against 1000 Genomes, gnomAD and UK Biobank."
+
+[repo.syndrome]
+homepage = "https://syndrome-seven.vercel.app/tools"
+
+# Papers, newest first. doi is optional; a paper without one is listed without a link.
+[[paper]]
+title = "Therapeutic effect as loop-closure restoration: a first-principles framework using GPU ray tracing for real-time prediction of drug outcomes from volumetric partition states"
+venue = "International Journal of Annals of Medical and Health Science"
+year = 2026
+date = 2026-05-29
+doi = "10.35242/ijamhs.00046"
+
+[[paper]]
+title = "Rambling and trembling as distinct components of the closed postural control circuit"
+venue = "PriMera Scientific Engineering 9.1, 34–50"
+year = 2026
+
+[[paper]]
+title = "On the thermodynamic consequences of categorical completion mechanics in membrane dynamics: framework for human-machine singularity membrane interfaces"
+venue = "Journal of Architectural Engineering and Built Environments"
+year = 2025
+
+[[paper]]
+title = "The origins of economic processes: a mathematical framework for information-seeking behaviour as the foundation of all commerce"
+venue = "Journal of Economic Development and Global Markets"
+year = 2025
+
+[[paper]]
+title = "On the thermodynamic consequences of oscillatory mechanics on geolocation: high precision positioning through temporal-orbital triangulation and universal signal database integration"
+venue = "Journal of Artificial Intelligence, Virtual Reality, and Human-Centered Computing"
+
+[[paper]]
+title = "Dynamic flux theory: a reformulation of fluid dynamics through emergent pattern alignment and oscillatory entropy coordinates"
+venue = "Journal of Advanced Robotics, Autonomous Systems and Human-Machine Interaction"
+
+[[paper]]
+title = "Tri-dimensional information processing systems: a theoretical investigation of the S-entropy framework for universal problem navigation"
+venue = "Journal of Theoretical Mathematics and Information Sciences"
+
+[roles]
+editorial = ["Journal of Architectural Engineering and Built Environments", "PriMera Scientific Engineering"]
+reviewer = ["MedInformatics", "Biosensors", "International Journal of Topology"]
