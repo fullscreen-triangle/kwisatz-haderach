@@ -5,7 +5,7 @@
 #
 # From the laptop:
 #     scp tools/portfolio/{build.py,site.toml,style.css} olduvai:/root/portfolio-upload/
-#     ssh olduvai 'PORTFOLIO_HOST=example.org bash -s' < deploy/server2-portfolio.sh
+#     ssh olduvai 'bash -s' < deploy/server2-portfolio.sh
 #
 # Isolation, deliberately:
 #   - the builder runs as its own user `portfolio` (not smith); systemd also makes the desk's
@@ -16,7 +16,9 @@
 
 set -euo pipefail
 
-HOST=${PORTFOLIO_HOST:-portfolio-91-98-157-147.sslip.io}
+HOST=${PORTFOLIO_HOST:-groupbench.com}
+# Other names that redirect to HOST (each needs a DNS record pointing at this server).
+ALIASES=${PORTFOLIO_ALIASES:-www.groupbench.com portfolio-91-98-157-147.sslip.io}
 UP=/root/portfolio-upload
 APP=/opt/portfolio
 WWW=/srv/portfolio
@@ -93,6 +95,14 @@ $HOST {
 	file_server
 }
 CADDY
+if [ -n "$ALIASES" ]; then
+  cat >> /etc/caddy/portfolio.caddy <<CADDY
+
+$(echo $ALIASES | sed 's/ /, /g') {
+	redir https://$HOST{uri} permanent
+}
+CADDY
+fi
 chmod 644 /etc/caddy/portfolio.caddy
 cp -a /etc/caddy/Caddyfile "/etc/caddy/Caddyfile.bak-portfolio-$(date +%Y%m%d%H%M%S)"
 grep -qx 'import portfolio.caddy' /etc/caddy/Caddyfile || printf '\nimport portfolio.caddy\n' >> /etc/caddy/Caddyfile

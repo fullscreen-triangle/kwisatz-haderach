@@ -2,7 +2,7 @@
 # from GitHub's public API and anonymous `git fetch`, so a private repo named here is
 # skipped, not shown. Edit freely; the next hourly build picks it up.
 
-base_url = "https://portfolio-91-98-157-147.sslip.io"
+base_url = "https://groupbench.com"
 owner = "fullscreen-triangle"        # GitHub account whose public repos are listed
 window_days = 182                    # how far back commits count as updates
 
@@ -106,6 +106,13 @@ summary = "Genotype, transcriptomics and metagenomics integrated; validated agai
 homepage = "https://syndrome-seven.vercel.app/tools"
 
 # Papers, newest first. doi is optional; a paper without one is listed without a link.
+[[paper]]
+title = "The irreducible boundary of a bounded resolvable space: individuation, boundary thickness, and the resolution floor"
+venue = "International Journal of Topology 3(4), 28"
+year = 2026
+date = 2026-11-27
+doi = "10.3390/ijt3040028"
+
 [[paper]]
 title = "Therapeutic effect as loop-closure restoration: a first-principles framework using GPU ray tracing for real-time prediction of drug outcomes from volumetric partition states"
 venue = "International Journal of Annals of Medical and Health Science"
