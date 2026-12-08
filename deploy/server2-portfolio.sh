@@ -10,8 +10,8 @@
 # Isolation, deliberately:
 #   - the builder runs as its own user `portfolio` (not smith); systemd also makes the desk's
 #     state and code, /root and /etc/caddy inaccessible to it.
-#   - it reads GitHub anonymously (build.py ignores every git config and credential helper),
-#     so it can only ever see what is already public.
+#   - it reads only GitHub's public API, anonymously, so it can only ever see what is already
+#     public. It clones nothing.
 #   - Caddy serves /srv/portfolio/www as files; the site block has no proxy of any kind.
 
 set -euo pipefail
@@ -33,6 +33,7 @@ install -d -m 755 -o root -g root "$APP"
 install -m 644 -o root -g root "$UP/build.py" "$UP/site.toml" "$UP/style.css" "$APP/"
 install -d -m 755 -o $U -g $U "$WWW"
 install -d -m 700 -o $U -g $U "$STATE"
+rm -rf "$STATE/clones"   # mirrors from the commit-feed version, no longer read
 
 say "systemd units (hourly build)"
 cat > /etc/systemd/system/portfolio-build.service <<UNIT
@@ -71,7 +72,7 @@ WantedBy=timers.target
 UNIT
 systemctl daemon-reload
 systemctl enable portfolio-build.timer >/dev/null 2>&1
-say "first build (the first clone takes a minute or two)"
+say "first build"
 systemctl start portfolio-build.service
 systemctl start portfolio-build.timer
 journalctl -u portfolio-build.service -n 3 --no-pager -o cat | tail -3
@@ -89,8 +90,6 @@ $HOST {
 		Referrer-Policy no-referrer
 		-Server
 	}
-	@feed path /feed.xml
-	header @feed Content-Type "application/atom+xml; charset=utf-8"
 	try_files {path} {path}.html {path}/index.html
 	file_server
 }

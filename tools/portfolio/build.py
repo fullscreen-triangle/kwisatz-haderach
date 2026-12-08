@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build the public portfolio: static HTML and an Atom feed from public data only.
+"""Build the public portfolio: one static page from site.toml and GitHub's public API.
 
-Repositories come from GitHub's public API and from anonymous `git fetch` with every
-git config file and credential helper switched off, so a private repository cannot reach
-the site even if site.toml names it. The desk's backend is never asked for anything.
+The page shows where the work came from (trajectory), where it is going (goals), what a
+stranger can open and try, the papers, and every public project with the span of time it
+was worked on. Nothing private is read: repositories come from GitHub's public API only,
+so a private repository cannot reach the site even if site.toml names it.
 
     python build.py --out DIR [--state DIR] [--config site.toml]
 
@@ -16,21 +17,18 @@ import argparse
 import datetime as dt
 import html
 import json
-import math
 import os
 import re
 import shutil
-import subprocess
 import sys
 import tomllib
 import urllib.request
-from collections import defaultdict
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-WEEKS = 26
 NAME_RE = re.compile(r"^[A-Za-z0-9._-]+$")
+UTC = dt.timezone.utc
 
 
 def log(msg: str) -> None:
@@ -68,41 +66,10 @@ def public_repos(owner: str, state: Path, offline: bool = False) -> dict[str, di
         out[r["name"]] = {
             "description": " ".join((r.get("description") or "").split()),
             "homepage": r.get("homepage") or "",
+            "created": parse_time(r.get("created_at")),
             "pushed": parse_time(r.get("pushed_at")),
-            "archived": bool(r.get("archived")),
         }
     return out
-
-
-def git_env() -> dict[str, str]:
-    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
-    env.update(GIT_TERMINAL_PROMPT="0", GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull,
-               GIT_ASKPASS="", SSH_ASKPASS="")
-    return env
-
-
-def git(*args: str, timeout: int = 300) -> str:
-    # credential.helper= empties the helper list; no config file is read (git_env).
-    cmd = ["git", "-c", "credential.helper=", "-c", "protocol.allow=never",
-           "-c", "protocol.https.allow=always", *args]
-    p = subprocess.run(cmd, env=git_env(), capture_output=True, text=True,
-                       encoding="utf-8", errors="replace", timeout=timeout)
-    if p.returncode != 0:
-        raise RuntimeError(p.stderr.strip().splitlines()[-1] if p.stderr.strip() else f"git exit {p.returncode}")
-    return p.stdout
-
-
-def sync(owner: str, name: str, clones: Path) -> Path:
-    """Anonymous treeless mirror of the repo's branches (commits only, no file contents)."""
-    d = clones / f"{name}.git"
-    url = f"https://github.com/{owner}/{name}.git"
-    if not (d / "HEAD").exists():
-        shutil.rmtree(d, ignore_errors=True)
-        git("clone", "--bare", "--filter=blob:none", "--quiet", url, str(d))
-    else:
-        git("-C", str(d), "fetch", "--quiet", "--prune", "--filter=blob:none", url,
-            "+refs/heads/*:refs/heads/*")
-    return d
 
 
 def declared_sites(o: dict, meta: dict) -> list[tuple[str, str]]:
@@ -127,26 +94,6 @@ def site_answers(url: str) -> bool:
     return ok
 
 
-@dataclass
-class Commit:
-    when: dt.datetime
-    subject: str
-
-
-def commits(repo: Path, since: dt.datetime) -> tuple[list[Commit], dt.datetime | None]:
-    out = git("-C", str(repo), "log", "HEAD", "--no-merges", f"--since={since.isoformat()}",
-              "--format=%cI%x1f%s", timeout=120)
-    cs = []
-    for line in out.splitlines():
-        when, _, subject = line.partition("\x1f")
-        t = parse_time(when)
-        if t:
-            cs.append(Commit(t, subject.strip()))
-    last = cs[0].when if cs else parse_time(
-        git("-C", str(repo), "log", "-1", "--format=%cI", "HEAD", timeout=60).strip())
-    return cs, last
-
-
 def parse_time(s: str | None) -> dt.datetime | None:
     if not s:
         return None
@@ -154,7 +101,7 @@ def parse_time(s: str | None) -> dt.datetime | None:
         t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
     except ValueError:
         return None
-    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+    return t if t.tzinfo else t.replace(tzinfo=UTC)
 
 
 # ── model ─────────────────────────────────────────────────────────────────────
@@ -166,38 +113,29 @@ class Project:
     summary: str
     url: str
     sites: list[tuple[str, str]]
+    created: dt.datetime | None
     last: dt.datetime | None
-    subjects: bool = True
-    commits: list[Commit] = field(default_factory=list)
-    page: bool = True
-
-    def weekly(self, now: dt.datetime) -> list[int]:
-        w = [0] * WEEKS
-        for c in self.commits:
-            i = (now - c.when).days // 7
-            if 0 <= i < WEEKS:
-                w[WEEKS - 1 - i] += 1
-        return w
 
 
 @dataclass
-class Update:
-    day: dt.date
-    when: dt.datetime
-    project: Project
-    subjects: list[str]
+class Axis:
+    """A shared time axis for the project span bars, 0–100 across."""
+    start: dt.datetime
+    end: dt.datetime
+
+    def x(self, t: dt.datetime | None) -> float:
+        if t is None:
+            return 0.0
+        whole = (self.end - self.start).total_seconds() or 1
+        return min(100.0, max(0.0, 100 * (t - self.start).total_seconds() / whole))
+
+    def years(self) -> list[int]:
+        return list(range(self.start.year, self.end.year + 1))
 
 
-def updates(projects: list[Project]) -> list[Update]:
-    by: dict[tuple[str, dt.date], list[Commit]] = defaultdict(list)
-    index = {p.name: p for p in projects}
-    for p in projects:
-        for c in p.commits:
-            by[(p.name, c.when.date())].append(c)
-    ups = [Update(day, max(c.when for c in cs), index[name], [c.subject for c in sorted(cs, key=lambda c: c.when)])
-           for (name, day), cs in by.items()]
-    ups.sort(key=lambda u: u.when, reverse=True)
-    return ups
+def axis_for(projects: list[Project], now: dt.datetime) -> Axis:
+    first = min((p.created for p in projects if p.created), default=now - dt.timedelta(days=365))
+    return Axis(dt.datetime(first.year, 1, 1, tzinfo=UTC), now)
 
 
 # ── rendering ─────────────────────────────────────────────────────────────────
@@ -205,203 +143,173 @@ def updates(projects: list[Project]) -> list[Update]:
 e = html.escape
 
 
-def day(d: dt.date | dt.datetime | None) -> str:
-    return f"{d.day} {d:%b %Y}" if d else ""
+def prose(s: str) -> str:
+    return e(" ".join((s or "").split()))
 
 
-def spark(counts: list[int]) -> str:
-    top = max(counts) or 1
-    bars = []
-    for i, n in enumerate(counts):
-        if n:
-            h = max(2, round(16 * math.sqrt(n / top)))
-            bars.append(f'<rect x="{i * 4}" y="{18 - h}" width="3" height="{h}"/>')
-    title = f"{sum(counts)} commits in the last {WEEKS} weeks"
-    return (f'<svg class="spark" viewBox="0 0 {WEEKS * 4} 18" width="{WEEKS * 4}" height="18" '
-            f'role="img" aria-label="{title}"><title>{title}</title>'
-            f'<line x1="0" y1="17.5" x2="{WEEKS * 4}" y2="17.5"/>{"".join(bars)}</svg>')
+def span_svg(p: Project, ax: Axis) -> str:
+    """The time the project was worked on, from its first to its latest push, on the shared axis."""
+    x0 = ax.x(p.created)
+    x1 = max(ax.x(p.last), x0)
+    w = max(x1 - x0, 1.2)
+    ticks = "".join(f'<line x1="{ax.x(dt.datetime(y, 1, 1, tzinfo=UTC)):.2f}" y1="0" '
+                    f'x2="{ax.x(dt.datetime(y, 1, 1, tzinfo=UTC)):.2f}" y2="8"/>' for y in ax.years()[1:])
+    label = (f"{p.created:%b %Y} to {p.last:%b %Y}" if p.created and p.last else "")
+    return (f'<svg class="span" viewBox="0 0 100 8" preserveAspectRatio="none" role="img" aria-label="{e(label)}">'
+            f'<title>{e(label)}</title><rect class="track" x="0" y="3.5" width="100" height="1"/>{ticks}'
+            f'<rect class="bar" x="{x0:.2f}" y="2" width="{w:.2f}" height="4" rx="1"/></svg>')
 
 
-def page(title: str, body: str, cfg: dict, depth: int = 0) -> str:
-    up = "../" * depth
+def axis_svg(ax: Axis) -> str:
+    # Proportional viewBox (150 x 14, about the 9rem column) so the year labels are not stretched.
+    labels = []
+    for y in ax.years():
+        x = 1.5 * ax.x(dt.datetime(y, 1, 1, tzinfo=UTC))
+        if x < 138:
+            labels.append(f'<line x1="{x:.1f}" y1="6" x2="{x:.1f}" y2="18"/><text x="{x + 3:.1f}" y="13">{y}</text>')
+    return f'<svg class="axis" viewBox="0 0 150 18" aria-hidden="true">{"".join(labels)}</svg>'
+
+
+def page(title: str, body: str, cfg: dict) -> str:
     person = cfg["person"]
+    now = dt.datetime.now(UTC)
+    desc = f'{person["name"]}: {person.get("headline", "")}. {" ".join(person.get("intro", "").split())}'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
-<meta name="description" content="{e(person['role'])}">
-<link rel="stylesheet" href="{up}style.css">
-<link rel="alternate" type="application/atom+xml" title="{e(person['name'])}: updates" href="{up}feed.xml">
+<meta name="description" content="{e(desc[:300])}">
+<link rel="canonical" href="{e(cfg['base_url'].rstrip('/'))}/">
+<link rel="stylesheet" href="style.css">
 </head><body>
-<header><a class="me" href="{up}index.html">{e(person['name'])}</a>
-<nav><a href="{up}index.html#work">Work</a><a href="{up}updates.html">Updates</a><a href="{up}index.html#papers">Papers</a><a href="{up}feed.xml">Feed</a></nav></header>
-<main>
+<nav class="top"><div class="wrap">
+<a class="me" href="#top">{e(person['name'])}</a>
+<span><a href="#path">Path</a><a href="#next">Next</a><a href="#try">Try</a><a href="#papers">Papers</a><a href="#projects">Projects</a></span>
+</div></nav>
 {body}
-</main>
-<footer>Built from public repositories on {day(dt.datetime.now(dt.timezone.utc))}. <a href="{up}feed.xml">Atom feed</a></footer>
+<footer><div class="wrap">Built {now.day} {now:%B %Y} from public repositories and published papers.</div></footer>
 </body></html>
 """
 
 
-def update_line(u: Update, depth: int = 0, with_project: bool = True) -> str:
-    p = u.project
-    n = len(u.subjects)
-    what = f"{n} commit{'s' if n != 1 else ''}"
-    detail = ""
-    if p.subjects:
-        shown = u.subjects[-3:][::-1]
-        more = f" <span class=\"more\">+{n - 3} more</span>" if n > 3 else ""
-        detail = f"<span class=\"subj\">{'; '.join(e(s) for s in shown)}{more}</span>"
-    proj = f'<a href="{"../" * depth}work/{e(p.name)}.html">{e(p.name)}</a> · ' if with_project else ""
-    return f'<li><time datetime="{u.day.isoformat()}">{day(u.day)}</time><div>{proj}{what} {detail}</div></li>'
+def render_hero(cfg: dict) -> str:
+    person = cfg["person"]
+    links = [f'<a href="{e(l["url"])}">{e(l["name"])}</a>' for l in person.get("links", [])]
+    if person.get("email"):
+        links.append(f'<a href="mailto:{e(person["email"])}">{e(person["email"])}</a>')
+    aside = []
+    now = next((s for s in cfg.get("stage", []) if s.get("now")), None)
+    if now:
+        aside.append(f'<div><p class="k">Now</p><p class="v">{e(now["title"])}</p><p class="s">{e(now.get("place", ""))}</p></div>')
+    paper = (cfg.get("paper") or [None])[0]
+    if paper:
+        t = e(paper["title"])
+        if paper.get("doi"):
+            t = f'<a href="https://doi.org/{e(paper["doi"])}">{t}</a>'
+        aside.append(f'<div><p class="k">Latest paper</p><p class="v">{t}</p><p class="s">{e(paper.get("venue", ""))}</p></div>')
+    side = f'<aside class="glance">{"".join(aside)}</aside>' if aside else ""
+    return (f'<header class="hero" id="top"><div class="wrap"><div class="who">'
+            f'<h1>{e(person["name"])}</h1>'
+            f'<p class="headline">{e(person.get("headline", ""))}</p>'
+            f'<p class="role">{e(person.get("role", ""))}</p>'
+            f'<p class="intro">{prose(person.get("intro", ""))}</p>'
+            f'<p class="links">{"".join(links)}</p></div>{side}</div></header>')
 
 
-def project_row(p: Project, now: dt.datetime) -> str:
-    sites = "".join(f' · <a href="{e(url)}">{e(label)}</a>' for label, url in p.sites)
-    link = f'work/{e(p.name)}.html' if p.page else e(p.url)
-    last = f'<time datetime="{p.last.date().isoformat()}">{day(p.last)}</time>' if p.last else ""
-    return (f'<li class="proj"><div class="head"><a href="{link}">{e(p.name)}</a>{spark(p.weekly(now))}</div>'
-            f'<p>{e(p.summary)}</p><div class="meta">{"last change " + last if last else ""}{sites}</div></li>')
+def render_path(stages: list[dict]) -> str:
+    items = []
+    for s in stages:
+        cls = ' class="now"' if s.get("now") else ""
+        items.append(f'<li{cls}><div class="years">{e(s["years"])}</div><div class="stage">'
+                     f'<h3>{e(s["title"])}</h3><p class="place">{e(s.get("place", ""))}</p>'
+                     f'<p>{prose(s.get("text", ""))}</p></div></li>')
+    return ('<section id="path"><div class="wrap"><h2>Path</h2>'
+            '<p class="lead">From the bench to the data infrastructure, oldest first.</p>'
+            f'<ol class="timeline">{"".join(items)}</ol></div></section>')
+
+
+def render_goals(goals: list[dict]) -> str:
+    cards = []
+    for g in goals:
+        title = e(g["title"])
+        if g.get("url"):
+            title = f'<a href="{e(g["url"])}">{title}</a>'
+        ask = f'<p class="ask"><span>I want to hear from</span> {prose(g["ask"])}</p>' if g.get("ask") else ""
+        cards.append(f'<article class="goal"><h3>{title}</h3><p>{prose(g.get("text", ""))}</p>{ask}</article>')
+    return ('<section id="next" class="tinted"><div class="wrap"><h2>Where it is going</h2>'
+            f'<div class="goals">{"".join(cards)}</div></div></section>')
+
+
+def render_try(items: list[dict]) -> str:
+    cards = []
+    for t in items:
+        code = f'<a class="code" href="{e(t["code"])}">Code</a>' if t.get("code") else ""
+        cards.append(f'<article class="try"><p class="field">{e(t.get("field", ""))}</p>'
+                     f'<h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3><p>{prose(t.get("text", ""))}</p>'
+                     f'<p class="go"><a class="open" href="{e(t["url"])}">Open</a>{code}</p></article>')
+    return ('<section id="try"><div class="wrap"><h2>Things to try</h2>'
+            '<p class="lead">Each of these runs in a browser. Open one and try to break it.</p>'
+            f'<div class="tries">{"".join(cards)}</div></div></section>')
 
 
 def paper_item(pp: dict) -> str:
     title = e(pp["title"])
     if pp.get("doi"):
         title = f'<a href="https://doi.org/{e(pp["doi"])}">{title}</a>'
-    year = f" ({pp['year']})" if pp.get("year") else ""
-    return f'<li>{title}<div class="meta">{e(pp.get("venue", ""))}{year}</div></li>'
+    return (f'<li><span class="year">{e(str(pp.get("year", "")))}</span><div>{title}'
+            f'<div class="venue">{e(pp.get("venue", ""))}</div></div></li>')
 
 
-def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: list[Project],
-                 ups: list[Update], now: dt.datetime) -> str:
-    person = cfg["person"]
-    links = " · ".join(f'<a href="{e(l["url"])}">{e(l["name"])}</a>' for l in person.get("links", []))
-    if person.get("email"):
-        links += f' · <a href="mailto:{e(person["email"])}">{e(person["email"])}</a>'
-    parts = [f'<section class="intro"><h1>{e(person["name"])}</h1><p class="role">{e(person["role"])}</p>'
-             f'<p>{e(" ".join(person.get("intro", "").split()))}</p><p class="links">{links}</p></section>']
-    latest, seen = [], set()
-    for u in ups:  # one row per project: its most recent day
-        if u.project.name not in seen:
-            seen.add(u.project.name)
-            latest.append(u)
-    if latest:
-        parts.append('<section><h2>Latest</h2><ol class="updates">'
-                     + "".join(update_line(u) for u in latest[:12])
-                     + '</ol><p><a href="updates.html">All updates</a> · <a href="feed.xml">subscribe (Atom)</a></p></section>')
-    parts.append('<section id="work"><h2>Work</h2>')
+def render_papers(cfg: dict) -> str:
+    papers = cfg.get("paper", [])
+    if not papers:
+        return ""
+    roles = cfg.get("roles", {})
+    rev = (f'<p class="note">Reviewer for {e(", ".join(roles["reviewer"]))}.</p>' if roles.get("reviewer") else "")
+    return ('<section id="papers" class="tinted"><div class="wrap"><h2>Papers</h2>'
+            f'<ol class="papers">{"".join(paper_item(pp) for pp in papers)}</ol>{rev}</div></section>')
+
+
+def project_row(p: Project, ax: Axis) -> str:
+    sites = "".join(f'<a class="site" href="{e(url)}">{e(label)}</a>' for label, url in p.sites)
+    return (f'<li><a class="name" href="{e(p.url)}">{e(p.name)}</a>{span_svg(p, ax)}'
+            f'<div class="what">{e(p.summary)}{(" " + sites) if sites else ""}</div></li>')
+
+
+def render_projects(groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
+    parts = ['<section id="projects"><div class="wrap"><h2>Projects</h2>'
+             '<p class="lead">Every public repository, by field. The bar runs from the first to the latest '
+             'change; the name opens the code.</p>'
+             f'<div class="axisrow"><span></span>{axis_svg(ax)}<span></span></div>']
     for d, ps in groups:
         parts.append(f'<div class="domain" id="{e(d["id"])}"><h3>{e(d["title"])}</h3>'
-                     f'<p class="blurb">{e(d.get("blurb", ""))}</p><ul class="projects">'
-                     + "".join(project_row(p, now) for p in ps) + "</ul></div>")
-    parts.append("</section>")
-    papers = cfg.get("paper", [])
-    if papers:
-        parts.append('<section id="papers"><h2>Papers</h2><ul class="papers">'
-                     + "".join(paper_item(pp) for pp in papers) + "</ul></section>")
-    roles = cfg.get("roles", {})
-    if roles:
-        rows = []
-        if roles.get("editorial"):
-            rows.append(f'<li>Editorial board: {e(", ".join(roles["editorial"]))}</li>')
-        if roles.get("reviewer"):
-            rows.append(f'<li>Reviewer: {e(", ".join(roles["reviewer"]))}</li>')
-        parts.append('<section><h2>Journals</h2><ul class="plain">' + "".join(rows) + "</ul></section>")
+                     f'<p class="blurb">{e(d.get("blurb", ""))}</p><ul class="rows">'
+                     + "".join(project_row(p, ax) for p in ps) + "</ul></div>")
     if earlier:
-        parts.append('<section id="earlier"><h2>Earlier work</h2><p class="earlier">'
-                     + " · ".join(f'<a href="{e(p.url)}" title="{e(p.summary)}">{e(p.name)}</a>' for p in earlier)
-                     + "</p></section>")
-    return page(person["name"], "\n".join(parts), cfg)
+        parts.append(f'<details class="earlier"><summary>{len(earlier)} earlier experiments</summary><ul class="rows">'
+                     + "".join(project_row(p, ax) for p in earlier) + "</ul></details>")
+    parts.append("</div></section>")
+    return "".join(parts)
 
 
-def render_updates(cfg: dict, ups: list[Update]) -> str:
-    body = [f'<h1>Updates</h1><p>Every change to a public repository in the last {cfg.get("window_days", 182)} days, '
-            'newest first. <a href="feed.xml">Atom feed</a>.</p>']
-    month = None
-    for u in ups:
-        m = f"{u.day:%B %Y}"
-        if m != month:
-            if month:
-                body.append("</ol>")
-            body.append(f'<h2>{m}</h2><ol class="updates">')
-            month = m
-        body.append(update_line(u))
-    if month:
-        body.append("</ol>")
-    return page(f'Updates · {cfg["person"]["name"]}', "\n".join(body), cfg)
-
-
-def render_project(cfg: dict, p: Project, domain: dict, ups: list[Update], now: dt.datetime) -> str:
-    links = [f'<a href="{e(p.url)}">Repository</a>']
-    links += [f'<a href="{e(url)}">{e(label)}</a>' for label, url in p.sites]
-    mine = [u for u in ups if u.project is p]
-    body = [f'<p class="crumb"><a href="../index.html#{e(domain["id"])}">{e(domain["title"])}</a></p>',
-            f'<h1>{e(p.name)}</h1><p class="lede">{e(p.summary)}</p>',
-            f'<p class="links">{" · ".join(links)}</p>',
-            f'<div class="activity">{spark(p.weekly(now))}<span>{sum(len(u.subjects) for u in mine)} commits '
-            f'in the last {cfg.get("window_days", 182)} days'
-            + (f'; last change {day(p.last)}' if p.last else "") + "</span></div>"]
-    if mine:
-        body.append('<h2>Recent changes</h2><ol class="updates">'
-                    + "".join(update_line(u, 1, with_project=False) for u in mine[:40]) + "</ol>")
-    return page(f'{p.name} · {cfg["person"]["name"]}', "\n".join(body), cfg, depth=1)
-
-
-def render_atom(cfg: dict, ups: list[Update], now: dt.datetime) -> str:
-    base = cfg["base_url"].rstrip("/")
-    host = re.sub(r"^https?://", "", base).split("/")[0]
+def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
     person = cfg["person"]
-    entries = []
-    for u in ups[:60]:
-        p = u.project
-        n = len(u.subjects)
-        title = f"{p.name}: {n} commit{'s' if n != 1 else ''}"
-        content = ("<ul>" + "".join(f"<li>{e(s)}</li>" for s in u.subjects[::-1]) + "</ul>") if p.subjects else ""
-        entries.append(f"""<entry><id>tag:{host},{u.day.isoformat()}:{e(p.name)}</id>
-<title>{e(title)}</title><updated>{u.when.isoformat()}</updated>
-<link href="{base}/work/{e(p.name)}.html"/>
-<summary>{e(p.summary)}</summary>{f'<content type="html">{e(content)}</content>' if content else ''}</entry>""")
-    for pp in cfg.get("paper", []):
-        if isinstance(pp.get("date"), dt.date):
-            t = dt.datetime.combine(pp["date"], dt.time(12), dt.timezone.utc)
-            link = f'https://doi.org/{pp["doi"]}' if pp.get("doi") else f"{base}/index.html#papers"
-            entries.append(f"""<entry><id>tag:{host},{pp['date'].isoformat()}:paper</id>
-<title>Paper: {e(pp['title'])}</title><updated>{t.isoformat()}</updated>
-<link href="{e(link)}"/><summary>{e(pp.get('venue', ''))}</summary></entry>""")
-    updated = ups[0].when.isoformat() if ups else now.isoformat()
-    return f"""<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<title>{e(person['name'])}: updates</title>
-<id>{base}/</id><updated>{updated}</updated>
-<link href="{base}/"/><link rel="self" href="{base}/feed.xml"/>
-<author><name>{e(person['name'])}</name></author>
-{chr(10).join(entries)}
-</feed>
-"""
+    body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_goals(cfg.get("goal", [])),
+            render_try(cfg.get("try", [])), render_papers(cfg), render_projects(groups, earlier, ax)]
+    return page(f'{person["name"]} · {person.get("headline", "")}', "\n".join(b for b in body if b), cfg)
 
 
 # ── assembly ──────────────────────────────────────────────────────────────────
 
-def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
+def collect(cfg: dict, public: dict[str, dict], now: dt.datetime) -> tuple[list[tuple[dict, list[Project]]], list[Project], list[Project]]:
+    """Projects grouped by domain, plus unplaced repos not pushed for a year ("earlier")."""
     owner = cfg["owner"]
-    now = dt.datetime.now(dt.timezone.utc)
-    since = now - dt.timedelta(days=int(cfg.get("window_days", 182)))
-    clones = state / "clones"
-    clones.mkdir(parents=True, exist_ok=True)
-
-    public = public_repos(owner, state, offline)
-    if not public:
-        log("no public repositories could be read; keeping the existing site")
-        return 1
-
     overrides = cfg.get("repo", {})
     placed: dict[str, str] = {}
     for d in cfg.get("domain", []):
         for name in d.get("repos", []):
             placed.setdefault(name, d["id"])
-
-    projects: list[Project] = []
-    earlier: list[Project] = []
+    projects, earlier = [], []
     year_ago = now - dt.timedelta(days=365)
     for name, meta in sorted(public.items()):
         o = overrides.get(name, {})
@@ -409,45 +317,42 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
             continue
         p = Project(name=name, domain=placed.get(name, ""), summary=o.get("summary") or meta["description"],
                     url=f"https://github.com/{owner}/{name}", sites=declared_sites(o, meta),
-                    last=meta["pushed"], subjects=o.get("subjects", True))
+                    created=meta.get("created"), last=meta.get("pushed"))
         if not p.domain and (not p.last or p.last < year_ago):
-            p.page = False
             earlier.append(p)
             continue
         p.domain = p.domain or "other"
-        if not offline:
-            try:
-                p.commits, last = commits(sync(owner, name, clones), since)
-                p.last = last or p.last
-            except Exception as ex:
-                log(f"{name}: {ex}")
         projects.append(p)
-
-    if not offline:
-        for p in projects:
-            p.sites = [(label, url) for label, url in p.sites if site_answers(url)]
-
-    domains = list(cfg.get("domain", [])) + [{"id": "other", "title": "Other work", "blurb": "Recent public repositories not yet sorted into a domain."}]
+    domains = list(cfg.get("domain", [])) + [{"id": "other", "title": "Other work",
+                                               "blurb": "Recent public repositories not yet sorted into a field."}]
+    key = lambda p: p.created or now
     groups = []
     for d in domains:
-        ps = [p for p in projects if p.domain == d["id"]]
-        ps.sort(key=lambda p: p.last or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+        ps = sorted((p for p in projects if p.domain == d["id"]), key=key)
         if ps:
             groups.append((d, ps))
-    domain_of = {d["id"]: d for d in domains}
-    earlier.sort(key=lambda p: p.last or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
-    ups = updates(projects)
+    earlier.sort(key=key)
+    return groups, earlier, projects + earlier
+
+
+def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
+    now = dt.datetime.now(UTC)
+    public = public_repos(cfg["owner"], state, offline)
+    if not public:
+        log("no public repositories could be read; keeping the existing site")
+        return 1
+    groups, earlier, every = collect(cfg, public, now)
+    if not offline:
+        for p in every:
+            p.sites = [(label, url) for label, url in p.sites if site_answers(url)]
+        cfg = {**cfg, "try": [t for t in cfg.get("try", []) if site_answers(t["url"])]}
+    ax = axis_for(every, now)
 
     tmp = out.with_name(out.name + ".new")
     shutil.rmtree(tmp, ignore_errors=True)
-    (tmp / "work").mkdir(parents=True)
-    write = lambda rel, text: (tmp / rel).write_text(text, encoding="utf-8", newline="\n")
-    write("index.html", render_index(cfg, groups, earlier, ups, now))
-    write("updates.html", render_updates(cfg, ups))
-    write("feed.xml", render_atom(cfg, ups, now))
+    tmp.mkdir(parents=True)
+    (tmp / "index.html").write_text(render_index(cfg, groups, earlier, ax), encoding="utf-8", newline="\n")
     shutil.copyfile(HERE / "style.css", tmp / "style.css")
-    for p in projects:
-        write(f"work/{p.name}.html", render_project(cfg, p, domain_of[p.domain], ups, now))
 
     old = out.with_name(out.name + ".old")
     shutil.rmtree(old, ignore_errors=True)
@@ -455,7 +360,7 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
         out.rename(old)
     tmp.rename(out)
     shutil.rmtree(old, ignore_errors=True)
-    log(f"{len(projects)} projects, {len(earlier)} earlier, {len(ups)} updates -> {out}")
+    log(f"{sum(len(ps) for _, ps in groups)} projects, {len(earlier)} earlier -> {out}")
     return 0
 
 

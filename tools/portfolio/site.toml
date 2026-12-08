@@ -1,20 +1,23 @@
-# The public portfolio. build.py reads this file and nothing private: repositories come
-# from GitHub's public API and anonymous `git fetch`, so a private repo named here is
-# skipped, not shown. Edit freely; the next hourly build picks it up.
+# The public portfolio. build.py reads this file and GitHub's public API, nothing else:
+# a private repository named here is skipped, not shown. Edit freely; the next hourly build
+# picks it up. The page shows where the work came from (trajectory), where it is going
+# (goals), what a stranger can try, the papers, and every public project with the span of
+# time it was worked on. It shows no commit messages and no activity feed.
 
 base_url = "https://groupbench.com"
 owner = "fullscreen-triangle"        # GitHub account whose public repos are listed
-window_days = 182                    # how far back commits count as updates
 
 [person]
 name = "Kundai Farai Sachikonye"
-role = "Computational biologist · Institut für Biochemie, Universität Greifswald"
+headline = "Computational scientist and research software engineer"
+role = "Research associate, NFDI4Cat · Institute of Biochemistry, University of Greifswald"
 email = "kundai.sachikonye@uni-greifswald.de"
 intro = """
-I work across genomics and transcriptomics, proteomics and metabolomics, and systems-biology
-modelling, and build the software that carries each method from a derivation to a tool.
-Since September 2026 I work on research data for catalysis (NFDI4Cat) at the Universität
-Greifswald. This page updates itself from my public repositories every hour."""
+I build software that carries a scientific method from its derivation to a tool someone else can
+run. I trained in biochemistry and biotechnology, worked on omics data and lipidomics, and spent
+five years as an independent researcher writing languages, runtimes and models from first
+principles. Since September 2026 I work on research data for catalysis at the University of
+Greifswald."""
 
 [[person.links]]
 name = "GitHub"
@@ -28,8 +31,129 @@ url = "https://orcid.org/0009-0009-5698-9595"
 name = "GitLab"
 url = "https://gitlab.com/k.sachikonye"
 
-# Domains in display order. A public repo not listed in any domain appears under
-# "Other work" if it was pushed in the last year, otherwise under "Earlier work".
+# ── Trajectory, oldest first. `now = true` marks the current stage. ────────────────────────
+[[stage]]
+years = "2011–2014"
+title = "Biochemistry"
+place = "Jacobs University Bremen; University Medical Center Groningen"
+text = """BSc in Biochemistry and Cell Biology in Bremen. A research internship in cancer biomarker
+discovery at UMCG Groningen in 2013."""
+
+[[stage]]
+years = "2014–2018"
+title = "Biotechnology and the first data pipelines"
+place = "HAW Hamburg; University Medical Center Hamburg-Eppendorf"
+text = """MSc in Pharmaceutical Biotechnology, taught and examined in German. At UKE, automated and
+reproducible high-throughput pipelines and storage for glycomics and proteomics data."""
+
+[[stage]]
+years = "2018–2019"
+title = "Computational biology"
+place = "University of Tübingen; Fraunhofer IGB, Stuttgart"
+text = """Computational biology in Tübingen, alongside work as a research assistant at the Fraunhofer
+Institute for Interfacial Engineering and Biotechnology."""
+
+[[stage]]
+years = "2019–2021"
+title = "Computational lipidomics"
+place = "Technical University of Munich"
+text = """Research in computational lipidomics: deep-learning pipelines and database-backed analysis of
+datasets over 100 GB on HPC clusters, relational lipidomics databases, and teaching at
+master's level."""
+
+[[stage]]
+years = "2021–2026"
+title = "Independent research and engineering"
+place = "Bitspark GmbH"
+text = """Backend services, data systems and AI tooling, and a long run of my own research: compilers and
+domain-specific languages with a language server, Rust services, GPU pipelines, and models of
+molecules, proteins, physiology and networks built from first principles. Every public project
+below comes from this period."""
+
+[[stage]]
+years = "2026–"
+title = "Research data for catalysis"
+place = "University of Greifswald, Institute of Biochemistry (NFDI4Cat)"
+now = true
+text = """Semantic data for biocatalysis in Germany's national research-data infrastructure for catalysis:
+extensions of the DCAT-AP-PLUS and Chem-DCAT-AP metadata profiles that compute their own
+values, a converter from vendor HPLC and GC files to Parquet and DCAT, and a knowledge graph of
+transaminase reactions whose constants are computed with their provenance. In November 2026 I
+showed a consortium dataset read cell by cell with Buhera OS at the NFDI4Cat meeting."""
+
+# ── Where it is going. `ask` says whose judgement I want. ──────────────────────────────────
+[[goal]]
+title = "Knowledge graphs completed by computation"
+text = """Every value in a research knowledge graph should be computed by a named step from stated
+records, with its provenance, or the step should decline and say what is missing. I am building
+this for enzyme reactions, kinetics and chromatography."""
+ask = "People who hold reaction or kinetics data and want to see it run through."
+
+[[goal]]
+title = "Metadata standards that compute their own values"
+text = """Metadata profiles where a slot such as a retention factor, an exact mass or a reaction
+direction is derived from the data it describes, and a value is published only when the
+evidence for it is strong enough."""
+ask = "People working on DCAT-AP, Chem-DCAT-AP and the NFDI metadata profiles."
+
+[[goal]]
+title = "Foundations that others have checked"
+text = """The mathematics under this work is going out in pieces, each judged in its own field. The two
+papers in the International Journal of Topology are the first; the next step is to formalise
+the core in Lean so the proofs are machine-checked."""
+ask = "Mathematicians and Lean users willing to attack the proofs."
+
+[[goal]]
+title = "A precise Shona dictionary"
+text = """Duramazwi is a Shona dictionary built from an open ledger: a definition is admitted only when it
+settles, and anyone can read every entry and its status. Contributors apply for an account."""
+ask = "Shona speakers and linguists who will review the grammar tables."
+url = "https://duramazwi.groupbench.com"
+
+# ── Things a stranger can open and try. ───────────────────────────────────────────────────
+[[try]]
+title = "Duramazwi"
+field = "Lexicography"
+url = "https://duramazwi.groupbench.com"
+text = "Look up a Shona word and see each definition with its status: settled, open or declined."
+
+[[try]]
+title = "Buhera OS"
+field = "Research data"
+url = "https://buhera.groupbench.com"
+code = "https://github.com/fullscreen-triangle/buhera"
+text = "A research desktop with one evidence memory: a value is published only when its evidence beats the alternatives by a stated margin."
+
+[[try]]
+title = "Olduvai Exchange"
+field = "Agricultural markets"
+url = "https://exchange.groupbench.com"
+code = "https://github.com/fullscreen-triangle/olduvai-exchange"
+text = "A produce exchange where participants declare what they can do and their address in a trie is derived from it; matching is a walk down the trie."
+
+[[try]]
+title = "Zürich common closure"
+field = "Social deliberation"
+url = "https://zuerich-common-closure.vercel.app"
+code = "https://github.com/fullscreen-triangle/closure"
+text = "Talk to the agents of a city that has every reason to build river transport and never decides to."
+
+[[try]]
+title = "Cytochrome P450"
+field = "Enzymology"
+url = "https://cytochrome-p450.vercel.app"
+code = "https://github.com/fullscreen-triangle/levinthal"
+text = "One enzyme family followed through its catalytic cycle, with spectroscopy and kinetics you can check against the literature."
+
+[[try]]
+title = "Lavoisier"
+field = "Mass spectrometry"
+url = "https://lavoisier.vercel.app"
+code = "https://github.com/fullscreen-triangle/lavoisier"
+text = "A metabolomics pipeline for mass-spectrometry data, from raw spectra to annotated features."
+
+# ── All public projects, grouped by field. ────────────────────────────────────────────────
+# A public repo not listed in any domain appears under "Other work".
 [[domain]]
 id = "bioinformatics"
 title = "Bioinformatics"
@@ -92,112 +216,178 @@ repos = ["kwisatz-haderach", "wind-tunnel", "olduvai-exchange", "closure", "mori
 
 # Per-repo overrides. summary replaces the GitHub description; sites lists live sites (else
 # GitHub's homepage field is used); each build drops a site that does not load publicly or
-# lands on a login page. subjects = false shows commit counts without commit messages;
-# hide = true removes the repo.
+# lands on a login page; hide = true removes the repo.
 [repo.kwisatz-haderach]
 sites = []
-summary = "A personal research desk: mail, plans, documents and tools on a home server. It also builds this page."
-subjects = false
+summary = "A personal research desk on a home server: mail, plans, documents and tools. It also builds this page."
 
-[repo.hegel]
-sites = [{ name = "Systems-biology shaders", url = "https://systems-biology-shaders.vercel.app" }]
-summary = "Causal graphs derived from the kinetics of metabolic networks, read as resistive circuits."
+[repo.borgia]
+summary = "Atomic and molecular structure computed from first principles, with spectra rendered on the GPU and checked against NIST reference data."
+sites = [{ name = "Honjo Masamune", url = "https://honjo-masamune.vercel.app" }]
+
+[repo.honjo-masamune]
+summary = "The browser front end to Borgia: molecular spectra computed and drawn on the GPU."
+
+[repo.lavoisier]
+summary = "Mass-spectrometry metabolomics: a high-throughput pipeline from raw spectra to annotated features, in Python and Rust."
+sites = [{ name = "Lavoisier", url = "https://lavoisier.vercel.app" }, { name = "Contact catalogue", url = "https://contact-catalogue.vercel.app" }]
 
 [repo.gospel]
 summary = "Genotype, transcriptomics and metagenomics integrated; validated against 1000 Genomes, gnomAD and UK Biobank."
 
-
-[repo.helicopter]
-sites = [{ name = "Turbine", url = "https://helicopter-turbine.vercel.app" }]
-
-[repo.borgia]
-sites = [{ name = "Honjo Masamune", url = "https://honjo-masamune.vercel.app" }]
-
-[repo.nebuchadnezzar]
-sites = [{ name = "Crown Prince", url = "https://crown-prince-four-courners.vercel.app" }]
-
-[repo.maxwell]
-sites = [{ name = "Gas Giant", url = "https://gas-giant.vercel.app" }]
-
-[repo.syndrome]
-sites = [{ name = "Cause for Concern", url = "https://cause-for-concern.vercel.app" }]
-
 [repo.levinthal]
+summary = "Protein research: a monograph following cytochrome P450 from structure to kinetics, and a federated catalytic ladder."
 sites = [{ name = "Cytochrome P450", url = "https://cytochrome-p450.vercel.app" }, { name = "Catalytic ladder", url = "https://federated-catalytic-ladder.vercel.app" }, { name = "NFDI4Cat catalytic ladder", url = "https://nfdi4cat-federated-catalytic-ladder.vercel.app" }]
 
+[repo.hegel]
+summary = "Causal graphs derived from the kinetics of metabolic networks, read as resistive circuits."
+sites = [{ name = "Systems-biology shaders", url = "https://systems-biology-shaders.vercel.app" }]
+
+[repo.nebuchadnezzar]
+summary = "Biological systems simulated as hierarchical electric circuits; its Crown Prince site models drug action and pharmacokinetics."
+sites = [{ name = "Crown Prince", url = "https://crown-prince-four-courners.vercel.app" }]
+
+[repo.mekaneck]
+summary = "Virtual testing of drugs acting on the nervous system, run as a graph of interacting processes."
+sites = [{ name = "Blindhorse", url = "https://mekaneck-blindhorse.vercel.app" }]
+
+[repo.faraday]
+summary = "Molecular representation and validation by partitioning, with instrument-level checks."
+
+[repo.fourth-stomach]
+summary = "Finance from first principles: price as a fixed point, and portfolios built with Kirchhoff's circuit laws."
+sites = [{ name = "Fourth Stomach", url = "https://fourth-stomach.vercel.app" }]
+
+[repo.syndrome]
+summary = "Immunopeptidomics and disease state: MHC binding, neoantigens and immune escape, and a vector of disease state over time."
+sites = [{ name = "Cause for Concern", url = "https://cause-for-concern.vercel.app" }]
+
+[repo.brut]
+summary = "Pulse from a camera: a layered skin-optics model inverted to recover melanin, haemoglobin and skin temperature from RGB video."
+sites = [{ name = "BRUT", url = "https://brut-eight.vercel.app" }, { name = "Remote photoplethysmography", url = "https://remote-photoplethysmography.vercel.app" }]
+
+[repo.hippodrome]
+summary = "Microbiome dynamics modelled as coupled oscillators."
+
+[repo.huygens]
+summary = "A solver for oscillatory dynamics."
+
+[repo.stella-lorraine]
+summary = "Precision timing: a temporal coordinate system and the tools to measure against it."
+sites = [{ name = "St. Stella-Lorraine", url = "https://st-stella-lorraine.vercel.app" }]
+
+[repo.maxwell]
+summary = "Fluid properties from first principles: viscosity of twelve liquids within 2.9% mean error, and Poiseuille flow."
+sites = [{ name = "Gas Giant", url = "https://gas-giant.vercel.app" }]
+
+[repo.lagrangian]
+summary = "Astronomy computed in GPU shaders and run in the browser."
+sites = [{ name = "Space Observatory", url = "https://space-observatory-xi.vercel.app" }]
+
+[repo.sighthound]
+summary = "Geolocation from line of sight; its Silk site plans rail itineraries across the German network."
+sites = [{ name = "Moriarty", url = "https://moriarty-complete.vercel.app" }, { name = "Silk", url = "https://sighthound-moriarty-silk.vercel.app" }]
+
+[repo.buhera-west]
+summary = "Agricultural weather analysis."
+sites = [{ name = "Buhera West", url = "https://buhera-west.vercel.app" }]
+
+[repo.hehahe]
+summary = "Human biomechanics as closed circuits: posture, gait, and Vitruvius, a language for musculoskeletal models."
+sites = [{ name = "Olduvai Gorge", url = "https://olduvai-gorge.vercel.app" }, { name = "Vitruvius", url = "https://vitruvius-pollio.vercel.app" }]
+
+[repo.musande]
+summary = "Languages for agents declared by their purpose, including the Agent Smith compiler and runtime."
+
+[repo.purpose]
+summary = "An index that answers where a symbol is defined, which passage argues a point, and which modules a goal touches."
+
+[repo.four-sided-triangle]
+summary = "Retrieval with witnessed answers: a multi-stage pipeline that grades each answer by the sources behind it."
+
 [repo.graffiti]
+summary = "Search as recognition: a query language with a mandatory exclusion clause, and the Spraypaint passage retriever."
 sites = [{ name = "Spraypaint", url = "https://acrylic-spray-paint-inky.vercel.app" }]
 
-[repo.buhera]
-sites = [{ name = "Buhera OS", url = "https://long-grass-91-98-157-147.sslip.io" }]
-
 [repo.kwasa-kwasa]
+summary = "A language for processing text, with a language server and five VSCode extensions."
 sites = [{ name = "Kwasa-Kwasa", url = "https://kwasa-kwasa.vercel.app" }]
 
 [repo.pylon]
+summary = "Network coordination by precision-by-difference timing."
 sites = [{ name = "Sango Rine Shumba", url = "https://sango-rine-shumba.vercel.app" }]
 
-[repo.closure]
-sites = [{ name = "Zürich common closure", url = "https://zuerich-common-closure.vercel.app" }]
-
-[repo.lavoisier]
-sites = [{ name = "Lavoisier", url = "https://lavoisier.vercel.app" }, { name = "Contact catalogue", url = "https://contact-catalogue.vercel.app" }]
-
-[repo.olduvai-exchange]
-sites = [{ name = "Olduvai Exchange", url = "https://91-98-157-147.sslip.io" }]
-
-[repo.zangalewa]
-sites = [{ name = "Zoom Climb", url = "https://zangalewa-zoom-climb.vercel.app" }]
-
-[repo.bene-gesserit]
-sites = [{ name = "Bene Gesserit", url = "https://bene-gesserit-lime.vercel.app" }]
-
-[repo.hehahe]
-sites = [{ name = "Olduvai Gorge", url = "https://olduvai-gorge.vercel.app" }, { name = "Vitruvius", url = "https://vitruvius-pollio.vercel.app" }]
-
-[repo.mekaneck]
-sites = [{ name = "Blindhorse", url = "https://mekaneck-blindhorse.vercel.app" }]
+[repo.bloodhound]
+summary = "A distributed virtual machine for scientific data, with its own query language."
 
 [repo.verum]
+summary = "Control of autonomous vehicles from partial observation."
 sites = [{ name = "Philharmonic laboratory", url = "https://philharmonic-laboratory.vercel.app" }, { name = "Vesicle", url = "https://vesicle.vercel.app" }]
 
+[repo.buhera]
+summary = "Buhera OS: a research desktop with one evidence memory; Rust kernel, desktop and web app."
+sites = [{ name = "Buhera OS", url = "https://buhera.groupbench.com" }]
+
+[repo.mutapa]
+summary = "A control system for stirred-tank bioreactors."
+
+[repo.mogadishu]
+summary = "Bioreactor processes: modelling, simulation, automation and control."
+
+[repo.bene-gesserit]
+summary = "Membrane biophysics translated into circuit parameters."
+sites = [{ name = "Bene Gesserit", url = "https://bene-gesserit-lime.vercel.app" }]
+
+[repo.zangalewa]
+summary = "A command-line assistant for analysing codebases and running workflows."
+sites = [{ name = "Zoom Climb", url = "https://zangalewa-zoom-climb.vercel.app" }]
+
+[repo.helicopter]
+summary = "Computer vision under hardware constraints."
+sites = [{ name = "Turbine", url = "https://helicopter-turbine.vercel.app" }]
+
+[repo.spectacular]
+summary = "Linked views of one data table: describe a chart in words and get crossfiltered views; Rust and WASM core, with a Python package."
+
+[repo.heihachi]
+summary = "Analysis of electronic music at scale."
+
 [repo.wind-tunnel]
+summary = "Tests whether the parts of a codebase coordinate, which unit tests cannot see."
 sites = [{ name = "Wind Tunnel", url = "https://repo-wind-tunnel.vercel.app" }]
 
-[repo.sighthound]
-sites = [{ name = "Moriarty", url = "https://moriarty-complete.vercel.app" }, { name = "Silk", url = "https://sighthound-moriarty-silk.vercel.app" }]
+[repo.olduvai-exchange]
+summary = "An agricultural produce exchange built on intrinsic addressing: a participant's address is derived from what it declares."
+sites = [{ name = "Olduvai Exchange", url = "https://exchange.groupbench.com" }]
+
+[repo.closure]
+summary = "A runtime for social deliberation that need not converge, and a game played inside it, set in Zürich."
+sites = [{ name = "Zürich common closure", url = "https://zuerich-common-closure.vercel.app" }]
 
 [repo.moriarty-sese-seko]
+summary = "Sprint running analysed from video."
 sites = [{ name = "Moriarty Sese Seko", url = "https://moriarty-sese-seko.vercel.app" }]
 
-[repo.brut]
-sites = [{ name = "BRUT", url = "https://brut-eight.vercel.app" }, { name = "Remote photoplethysmography", url = "https://remote-photoplethysmography.vercel.app" }]
+[repo.pugachev-cobra]
+summary = "A video production tool."
 
-[repo.fourth-stomach]
-sites = [{ name = "Fourth Stomach", url = "https://fourth-stomach.vercel.app" }]
-
-[repo.buhera-west]
-sites = [{ name = "Buhera West", url = "https://buhera-west.vercel.app" }]
-
-[repo.stella-lorraine]
-sites = [{ name = "St. Stella-Lorraine", url = "https://st-stella-lorraine.vercel.app" }]
-
-[repo.lagrangian]
-sites = [{ name = "Space Observatory", url = "https://space-observatory-xi.vercel.app" }]
-
-# Papers, newest first. doi is optional; a paper without one is listed without a link.
+# ── Papers, newest first. doi is optional. ────────────────────────────────────────────────
 [[paper]]
 title = "The irreducible boundary of a bounded resolvable space: individuation, boundary thickness, and the resolution floor"
 venue = "International Journal of Topology 3(4), 28"
 year = 2026
-date = 2026-11-27
 doi = "10.3390/ijt3040028"
+
+[[paper]]
+title = "Coordination regimes of synchronised agents: a self-contained variational calculus on the S-entropy manifold"
+venue = "International Journal of Topology 3(3), 21"
+year = 2026
+doi = "10.3390/ijt3030021"
 
 [[paper]]
 title = "Therapeutic effect as loop-closure restoration: a first-principles framework using GPU ray tracing for real-time prediction of drug outcomes from volumetric partition states"
 venue = "International Journal of Annals of Medical and Health Science"
 year = 2026
-date = 2026-05-29
 doi = "10.35242/ijamhs.00046"
 
 [[paper]]
@@ -228,5 +418,4 @@ title = "Tri-dimensional information processing systems: a theoretical investiga
 venue = "Journal of Theoretical Mathematics and Information Sciences"
 
 [roles]
-editorial = ["Journal of Architectural Engineering and Built Environments", "PriMera Scientific Engineering"]
-reviewer = ["MedInformatics", "Biosensors", "International Journal of Topology"]
+reviewer = ["International Journal of Topology", "MedInformatics", "Biosensors"]
