@@ -144,7 +144,7 @@ sites = [{ name = "Zürich common closure", url = "https://zuerich-common-closur
 sites = [{ name = "Lavoisier", url = "https://lavoisier.vercel.app" }, { name = "Contact catalogue", url = "https://contact-catalogue.vercel.app" }]
 
 [repo.olduvai-exchange]
-sites = [{ name = "Marketplace", url = "https://91-98-157-147.sslip.io" }]
+sites = [{ name = "Olduvai Exchange", url = "https://91-98-157-147.sslip.io" }]
 
 [repo.zangalewa]
 sites = [{ name = "Zoom Climb", url = "https://zangalewa-zoom-climb.vercel.app" }]
