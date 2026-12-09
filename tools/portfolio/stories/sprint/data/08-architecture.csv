@@ -1,0 +1,25 @@
+source,target,layer
+13 clips (third-party footage),"MediaPipe landmarks, 33 per frame",data
+"MediaPipe landmarks, 33 per frame","ingestion: named joints, CoM, speed",data
+13 clips (third-party footage),YOLOv8-pose / RTMPose (2D),vision
+YOLOv8-pose / RTMPose (2D),"MotionBERT-Lite (2D→3D, 27 frames)",vision
+"MotionBERT-Lite (2D→3D, 27 frames)","segments (Dempster, de Leva)",biomechanics
+"ingestion: named joints, CoM, speed","segments (Dempster, de Leva)",biomechanics
+"segments (Dempster, de Leva)",kinematics (Butterworth 6 Hz),biomechanics
+kinematics (Butterworth 6 Hz),kinetics (Newton–Euler),biomechanics
+kinetics (Newton–Euler),muscle (Hill model),biomechanics
+kinematics (Butterworth 6 Hz),"stability (sway, ApEn, DFA)",biomechanics
+kinetics (Newton–Euler),optimisation (minimum jerk),biomechanics
+muscle (Hill model),retrieval + query processor,language
+"stability (sway, ApEn, DFA)",retrieval + query processor,language
+optimisation (minimum jerk),retrieval + query processor,language
+13 clips (third-party footage),"BLIP-2 captions, Video Swin features",vision
+"BLIP-2 captions, Video Swin features",retrieval + query processor,language
+"MediaPipe landmarks, 33 per frame",stick figure rendered,verification
+stick figure rendered,Stable Diffusion image of its description,verification
+Stable Diffusion image of its description,CLIP similarity ≥ 0.7,verification
+CLIP similarity ≥ 0.7,Llama-3-8B / Mistral-7B,language
+retrieval + query processor,Llama-3-8B / Mistral-7B,language
+Llama-3-8B / Mistral-7B,chat and voice (XTTS-v2),language
+13 clips (third-party footage),"S-entropy gas field (Rust, Aug 2025)",s-entropy
+"S-entropy gas field (Rust, Aug 2025)",gas subtraction: the missing molecules,s-entropy

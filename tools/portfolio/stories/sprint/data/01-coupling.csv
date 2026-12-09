@@ -1,0 +1,13 @@
+pair,level,value,low,high
+Molecular–cellular,elite (± SD),0.82,0.78,0.86
+Molecular–cellular,sub-elite (± SD),0.67,0.59,0.75
+Molecular–cellular,theoretical maximum,0.95,0.947,0.953
+Cellular–tissue,elite (± SD),0.78,0.72,0.84
+Cellular–tissue,sub-elite (± SD),0.61,0.49,0.73
+Cellular–tissue,theoretical maximum,0.92,0.917,0.923
+Tissue–organ,elite (± SD),0.85,0.82,0.88
+Tissue–organ,sub-elite (± SD),0.73,0.64,0.82
+Tissue–organ,theoretical maximum,0.96,0.957,0.963
+Organ–system,elite (± SD),0.91,0.89,0.93
+Organ–system,sub-elite (± SD),0.81,0.74,0.88
+Organ–system,theoretical maximum,0.98,0.977,0.983

@@ -1,0 +1,12 @@
+repository,event,start_day,end_day,kind
+geodcat-ap-plus-consumer,span,20,68,active span
+geodcat-ap-plus-consumer,geocoding schema,62,62.9,event
+geodcat-ap-plus-consumer,geocoding engine and imprints,66,66.9,event
+geodcat-ap-plus-consumer,Earth rotation from stars,67,67.9,event
+geodcat-ap-plus-consumer,"zonal tides, manuscript",68,68.9,event
+mobility-dcat-ap-plus-road,span,21,68,active span
+mobility-dcat-ap-plus-road,placement takes the rule,68,68.9,event
+dcat-ap-plus-finance,span,40,69,active span
+dcat-ap-plus-finance,places and shadows,68,68.9,event
+kage,span,66,68,active span
+tsuchi,span,66,66.9,active span

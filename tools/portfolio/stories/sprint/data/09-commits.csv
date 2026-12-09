@@ -1,0 +1,87 @@
+repository,date,year,commit_no,phase
+purpose,2025-05-07,2025.3452,1,"sprint model, 2025"
+purpose,2025-05-21,2025.3836,2,"sprint model, 2025"
+purpose,2025-05-27,2025.4,3,"sprint model, 2025"
+purpose,2025-05-31,2025.411,4,"sprint model, 2025"
+purpose,2025-08-29,2025.6575,5,host for theory manuscripts
+purpose,2025-09-20,2025.7178,6,host for theory manuscripts
+purpose,2025-09-20,2025.7178,7,host for theory manuscripts
+purpose,2025-09-20,2025.7178,8,host for theory manuscripts
+purpose,2026-04-20,2026.2986,9,backward training and model factory
+purpose,2026-04-21,2026.3014,10,backward training and model factory
+purpose,2026-04-21,2026.3014,11,backward training and model factory
+purpose,2026-04-22,2026.3041,12,backward training and model factory
+purpose,2026-04-28,2026.3205,13,backward training and model factory
+purpose,2026-05-19,2026.3781,14,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,15,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,16,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,17,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,18,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,19,"cascades, Rust binary, code navigation"
+purpose,2026-05-19,2026.3781,20,"cascades, Rust binary, code navigation"
+purpose,2026-05-20,2026.3808,21,"cascades, Rust binary, code navigation"
+purpose,2026-05-22,2026.3863,22,"cascades, Rust binary, code navigation"
+purpose,2026-05-22,2026.3863,23,"cascades, Rust binary, code navigation"
+purpose,2026-06-11,2026.4411,24,"cascades, Rust binary, code navigation"
+purpose,2026-06-11,2026.4411,25,"cascades, Rust binary, code navigation"
+purpose,2026-06-14,2026.4493,26,"cascades, Rust binary, code navigation"
+purpose,2026-06-14,2026.4493,27,"cascades, Rust binary, code navigation"
+purpose,2026-07-04,2026.5041,28,"cascades, Rust binary, code navigation"
+purpose,2026-07-05,2026.5068,29,"cascades, Rust binary, code navigation"
+purpose,2026-07-05,2026.5068,30,"cascades, Rust binary, code navigation"
+purpose,2026-07-05,2026.5068,31,"cascades, Rust binary, code navigation"
+purpose,2026-07-06,2026.5096,32,"cascades, Rust binary, code navigation"
+purpose,2026-07-06,2026.5096,33,"cascades, Rust binary, code navigation"
+purpose,2026-07-14,2026.5315,34,"cascades, Rust binary, code navigation"
+purpose,2026-07-18,2026.5425,35,"cascades, Rust binary, code navigation"
+purpose,2026-08-13,2026.6137,36,"cascades, Rust binary, code navigation"
+purpose,2026-08-14,2026.6164,37,"cascades, Rust binary, code navigation"
+purpose,2026-08-16,2026.6219,38,"cascades, Rust binary, code navigation"
+purpose,2026-08-16,2026.6219,39,"cascades, Rust binary, code navigation"
+purpose,2026-08-16,2026.6219,40,"cascades, Rust binary, code navigation"
+purpose,2026-08-16,2026.6219,41,"cascades, Rust binary, code navigation"
+purpose,2026-09-15,2026.7041,42,accountable compilation and platform
+purpose,2026-09-15,2026.7041,43,accountable compilation and platform
+purpose,2026-09-17,2026.7096,44,accountable compilation and platform
+purpose,2026-09-17,2026.7096,45,accountable compilation and platform
+purpose,2026-09-18,2026.7123,46,accountable compilation and platform
+purpose,2026-09-20,2026.7178,47,accountable compilation and platform
+purpose,2026-09-20,2026.7178,48,accountable compilation and platform
+purpose,2026-09-22,2026.7233,49,accountable compilation and platform
+purpose,2026-09-22,2026.7233,50,accountable compilation and platform
+purpose,2026-09-26,2026.7342,51,accountable compilation and platform
+purpose,2026-09-26,2026.7342,52,accountable compilation and platform
+purpose,2026-09-30,2026.7452,53,accountable compilation and platform
+purpose,2026-10-02,2026.7507,54,accountable compilation and platform
+purpose,2026-11-16,2026.874,55,accountable compilation and platform
+purpose,2026-11-16,2026.874,56,accountable compilation and platform
+purpose,2026-11-17,2026.8767,57,accountable compilation and platform
+purpose,2026-11-17,2026.8767,58,accountable compilation and platform
+four-sided-triangle,2025-04-30,2025.326,1,"pipeline design, 2025"
+four-sided-triangle,2025-04-30,2025.326,2,"pipeline design, 2025"
+four-sided-triangle,2025-04-30,2025.326,3,"pipeline design, 2025"
+four-sided-triangle,2025-05-29,2025.4055,4,sprint experts wired in
+four-sided-triangle,2025-06-06,2025.4274,5,sprint experts wired in
+four-sided-triangle,2025-06-12,2025.4438,6,sprint experts wired in
+four-sided-triangle,2025-06-12,2025.4438,7,sprint experts wired in
+four-sided-triangle,2025-06-20,2025.4658,8,Rust core and Turbulance
+four-sided-triangle,2025-06-20,2025.4658,9,Rust core and Turbulance
+four-sided-triangle,2025-06-20,2025.4658,10,Rust core and Turbulance
+four-sided-triangle,2025-06-20,2025.4658,11,Rust core and Turbulance
+four-sided-triangle,2025-06-20,2025.4658,12,Rust core and Turbulance
+four-sided-triangle,2025-06-21,2025.4685,13,Rust core and Turbulance
+four-sided-triangle,2025-06-21,2025.4685,14,Rust core and Turbulance
+four-sided-triangle,2025-06-21,2025.4685,15,Rust core and Turbulance
+four-sided-triangle,2025-07-04,2025.5041,16,Rust core and Turbulance
+four-sided-triangle,2025-07-04,2025.5041,17,Rust core and Turbulance
+four-sided-triangle,2025-07-05,2025.5068,18,Rust core and Turbulance
+four-sided-triangle,2025-07-05,2025.5068,19,Rust core and Turbulance
+four-sided-triangle,2025-07-06,2025.5096,20,Rust core and Turbulance
+four-sided-triangle,2025-07-11,2025.5233,21,Rust core and Turbulance
+four-sided-triangle,2025-07-11,2025.5233,22,Rust core and Turbulance
+four-sided-triangle,2025-07-11,2025.5233,23,Rust core and Turbulance
+four-sided-triangle,2025-07-14,2025.5315,24,Rust core and Turbulance
+four-sided-triangle,2026-09-15,2026.7041,25,"retrieval as individuation, 2026"
+four-sided-triangle,2026-09-15,2026.7041,26,"retrieval as individuation, 2026"
+four-sided-triangle,2026-09-18,2026.7123,27,"retrieval as individuation, 2026"
+four-sided-triangle,2026-11-21,2026.8877,28,"retrieval as individuation, 2026"

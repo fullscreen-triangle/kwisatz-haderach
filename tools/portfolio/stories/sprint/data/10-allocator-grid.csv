@@ -1,0 +1,541 @@
+query_chars,keyword,domain,gain,resources,roi,shares_the_budget
+20,no keyword,biomechanics,12.48,7.367,1.6941,yes
+20,no keyword,physiology,11.44,6.8,1.6824,yes
+20,no keyword,other,10.4,5.667,1.8353,yes
+20,explain,biomechanics,18.48,7.367,2.5086,yes
+20,explain,physiology,16.94,6.8,2.4912,yes
+20,explain,other,15.4,5.667,2.7176,yes
+20,compare,biomechanics,20.88,7.367,2.8344,yes
+20,compare,physiology,19.14,6.8,2.8147,yes
+20,compare,other,17.4,5.667,3.0706,yes
+20,calculate,biomechanics,22.08,26.867,0.8218,yes
+20,calculate,physiology,20.24,24.8,0.8161,yes
+20,calculate,other,18.4,20.667,0.8903,yes
+20,optimize or simulate,biomechanics,12.48,33.367,0.374,yes
+20,optimize or simulate,physiology,11.44,30.8,0.3714,yes
+20,optimize or simulate,other,10.4,25.667,0.4052,yes
+20,detailed,biomechanics,12.48,20.367,0.6128,yes
+20,detailed,physiology,11.44,18.8,0.6085,yes
+20,detailed,other,10.4,15.667,0.6638,yes
+40,no keyword,biomechanics,12.96,8.233,1.5741,yes
+40,no keyword,physiology,11.88,7.6,1.5632,yes
+40,no keyword,other,10.8,6.333,1.7053,yes
+40,explain,biomechanics,18.96,8.233,2.3028,yes
+40,explain,physiology,17.38,7.6,2.2868,yes
+40,explain,other,15.8,6.333,2.4947,yes
+40,compare,biomechanics,21.36,8.233,2.5943,yes
+40,compare,physiology,19.58,7.6,2.5763,yes
+40,compare,other,17.8,6.333,2.8105,yes
+40,calculate,biomechanics,22.56,27.733,0.8135,yes
+40,calculate,physiology,20.68,25.6,0.8078,yes
+40,calculate,other,18.8,21.333,0.8813,yes
+40,optimize or simulate,biomechanics,12.96,34.233,0.3786,yes
+40,optimize or simulate,physiology,11.88,31.6,0.3759,yes
+40,optimize or simulate,other,10.8,26.333,0.4101,yes
+40,detailed,biomechanics,12.96,21.233,0.6104,yes
+40,detailed,physiology,11.88,19.6,0.6061,yes
+40,detailed,other,10.8,16.333,0.6612,yes
+60,no keyword,biomechanics,13.44,9.1,1.4769,yes
+60,no keyword,physiology,12.32,8.4,1.4667,yes
+60,no keyword,other,11.2,7.0,1.6,yes
+60,explain,biomechanics,19.44,9.1,2.1363,yes
+60,explain,physiology,17.82,8.4,2.1214,yes
+60,explain,other,16.2,7.0,2.3143,yes
+60,compare,biomechanics,21.84,9.1,2.4,yes
+60,compare,physiology,20.02,8.4,2.3833,yes
+60,compare,other,18.2,7.0,2.6,yes
+60,calculate,biomechanics,23.04,28.6,0.8056,yes
+60,calculate,physiology,21.12,26.4,0.8,yes
+60,calculate,other,19.2,22.0,0.8727,yes
+60,optimize or simulate,biomechanics,13.44,35.1,0.3829,yes
+60,optimize or simulate,physiology,12.32,32.4,0.3802,yes
+60,optimize or simulate,other,11.2,27.0,0.4148,yes
+60,detailed,biomechanics,13.44,22.1,0.6081,yes
+60,detailed,physiology,12.32,20.4,0.6039,yes
+60,detailed,other,11.2,17.0,0.6588,yes
+80,no keyword,biomechanics,13.92,9.967,1.3967,yes
+80,no keyword,physiology,12.76,9.2,1.387,yes
+80,no keyword,other,11.6,7.667,1.513,yes
+80,explain,biomechanics,19.92,9.967,1.9987,yes
+80,explain,physiology,18.26,9.2,1.9848,yes
+80,explain,other,16.6,7.667,2.1652,yes
+80,compare,biomechanics,22.32,9.967,2.2395,yes
+80,compare,physiology,20.46,9.2,2.2239,yes
+80,compare,other,18.6,7.667,2.4261,yes
+80,calculate,biomechanics,23.52,29.467,0.7982,yes
+80,calculate,physiology,21.56,27.2,0.7926,yes
+80,calculate,other,19.6,22.667,0.8647,yes
+80,optimize or simulate,biomechanics,13.92,35.967,0.387,yes
+80,optimize or simulate,physiology,12.76,33.2,0.3843,yes
+80,optimize or simulate,other,11.6,27.667,0.4193,yes
+80,detailed,biomechanics,13.92,22.967,0.6061,yes
+80,detailed,physiology,12.76,21.2,0.6019,yes
+80,detailed,other,11.6,17.667,0.6566,yes
+100,no keyword,biomechanics,14.4,10.833,1.3292,yes
+100,no keyword,physiology,13.2,10.0,1.32,yes
+100,no keyword,other,12.0,8.333,1.44,yes
+100,explain,biomechanics,20.4,10.833,1.8831,yes
+100,explain,physiology,18.7,10.0,1.87,yes
+100,explain,other,17.0,8.333,2.04,yes
+100,compare,biomechanics,22.8,10.833,2.1046,yes
+100,compare,physiology,20.9,10.0,2.09,yes
+100,compare,other,19.0,8.333,2.28,yes
+100,calculate,biomechanics,24.0,30.333,0.7912,yes
+100,calculate,physiology,22.0,28.0,0.7857,yes
+100,calculate,other,20.0,23.333,0.8571,yes
+100,optimize or simulate,biomechanics,14.4,36.833,0.391,yes
+100,optimize or simulate,physiology,13.2,34.0,0.3882,yes
+100,optimize or simulate,other,12.0,28.333,0.4235,yes
+100,detailed,biomechanics,14.4,23.833,0.6042,yes
+100,detailed,physiology,13.2,22.0,0.6,yes
+100,detailed,other,12.0,18.333,0.6545,yes
+120,no keyword,biomechanics,14.88,11.7,1.2718,yes
+120,no keyword,physiology,13.64,10.8,1.263,yes
+120,no keyword,other,12.4,9.0,1.3778,yes
+120,explain,biomechanics,20.88,11.7,1.7846,yes
+120,explain,physiology,19.14,10.8,1.7722,yes
+120,explain,other,17.4,9.0,1.9333,yes
+120,compare,biomechanics,23.28,11.7,1.9897,yes
+120,compare,physiology,21.34,10.8,1.9759,yes
+120,compare,other,19.4,9.0,2.1556,yes
+120,calculate,biomechanics,24.48,31.2,0.7846,yes
+120,calculate,physiology,22.44,28.8,0.7792,yes
+120,calculate,other,20.4,24.0,0.85,yes
+120,optimize or simulate,biomechanics,14.88,37.7,0.3947,yes
+120,optimize or simulate,physiology,13.64,34.8,0.392,yes
+120,optimize or simulate,other,12.4,29.0,0.4276,yes
+120,detailed,biomechanics,14.88,24.7,0.6024,yes
+120,detailed,physiology,13.64,22.8,0.5982,yes
+120,detailed,other,12.4,19.0,0.6526,yes
+140,no keyword,biomechanics,15.36,12.567,1.2223,yes
+140,no keyword,physiology,14.08,11.6,1.2138,yes
+140,no keyword,other,12.8,9.667,1.3241,yes
+140,explain,biomechanics,21.36,12.567,1.6997,yes
+140,explain,physiology,19.58,11.6,1.6879,yes
+140,explain,other,17.8,9.667,1.8414,yes
+140,compare,biomechanics,23.76,12.567,1.8907,yes
+140,compare,physiology,21.78,11.6,1.8776,yes
+140,compare,other,19.8,9.667,2.0483,yes
+140,calculate,biomechanics,24.96,32.067,0.7784,yes
+140,calculate,physiology,22.88,29.6,0.773,yes
+140,calculate,other,20.8,24.667,0.8432,yes
+140,optimize or simulate,biomechanics,15.36,38.567,0.3983,yes
+140,optimize or simulate,physiology,14.08,35.6,0.3955,yes
+140,optimize or simulate,other,12.8,29.667,0.4315,yes
+140,detailed,biomechanics,15.36,25.567,0.6008,yes
+140,detailed,physiology,14.08,23.6,0.5966,yes
+140,detailed,other,12.8,19.667,0.6508,yes
+160,no keyword,biomechanics,15.84,13.433,1.1792,yes
+160,no keyword,physiology,14.52,12.4,1.171,yes
+160,no keyword,other,13.2,10.333,1.2774,yes
+160,explain,biomechanics,21.84,13.433,1.6258,yes
+160,explain,physiology,20.02,12.4,1.6145,yes
+160,explain,other,18.2,10.333,1.7613,yes
+160,compare,biomechanics,24.24,13.433,1.8045,yes
+160,compare,physiology,22.22,12.4,1.7919,yes
+160,compare,other,20.2,10.333,1.9548,yes
+160,calculate,biomechanics,25.44,32.933,0.7725,yes
+160,calculate,physiology,23.32,30.4,0.7671,yes
+160,calculate,other,21.2,25.333,0.8368,yes
+160,optimize or simulate,biomechanics,15.84,39.433,0.4017,yes
+160,optimize or simulate,physiology,14.52,36.4,0.3989,yes
+160,optimize or simulate,other,13.2,30.333,0.4352,yes
+160,detailed,biomechanics,15.84,26.433,0.5992,yes
+160,detailed,physiology,14.52,24.4,0.5951,yes
+160,detailed,other,13.2,20.333,0.6492,yes
+180,no keyword,biomechanics,16.32,14.3,1.1413,yes
+180,no keyword,physiology,14.96,13.2,1.1333,yes
+180,no keyword,other,13.6,11.0,1.2364,yes
+180,explain,biomechanics,22.32,14.3,1.5608,yes
+180,explain,physiology,20.46,13.2,1.55,yes
+180,explain,other,18.6,11.0,1.6909,yes
+180,compare,biomechanics,24.72,14.3,1.7287,yes
+180,compare,physiology,22.66,13.2,1.7167,yes
+180,compare,other,20.6,11.0,1.8727,yes
+180,calculate,biomechanics,25.92,33.8,0.7669,yes
+180,calculate,physiology,23.76,31.2,0.7615,yes
+180,calculate,other,21.6,26.0,0.8308,yes
+180,optimize or simulate,biomechanics,16.32,40.3,0.405,yes
+180,optimize or simulate,physiology,14.96,37.2,0.4022,yes
+180,optimize or simulate,other,13.6,31.0,0.4387,yes
+180,detailed,biomechanics,16.32,27.3,0.5978,yes
+180,detailed,physiology,14.96,25.2,0.5937,yes
+180,detailed,other,13.6,21.0,0.6476,yes
+200,no keyword,biomechanics,16.8,15.167,1.1077,yes
+200,no keyword,physiology,15.4,14.0,1.1,yes
+200,no keyword,other,14.0,11.667,1.2,yes
+200,explain,biomechanics,22.8,15.167,1.5033,yes
+200,explain,physiology,20.9,14.0,1.4929,yes
+200,explain,other,19.0,11.667,1.6286,yes
+200,compare,biomechanics,25.2,15.167,1.6615,yes
+200,compare,physiology,23.1,14.0,1.65,yes
+200,compare,other,21.0,11.667,1.8,yes
+200,calculate,biomechanics,26.4,34.667,0.7615,yes
+200,calculate,physiology,24.2,32.0,0.7563,yes
+200,calculate,other,22.0,26.667,0.825,yes
+200,optimize or simulate,biomechanics,16.8,41.167,0.4081,yes
+200,optimize or simulate,physiology,15.4,38.0,0.4053,yes
+200,optimize or simulate,other,14.0,31.667,0.4421,yes
+200,detailed,biomechanics,16.8,28.167,0.5964,yes
+200,detailed,physiology,15.4,26.0,0.5923,yes
+200,detailed,other,14.0,21.667,0.6462,yes
+220,no keyword,biomechanics,17.28,16.033,1.0778,yes
+220,no keyword,physiology,15.84,14.8,1.0703,yes
+220,no keyword,other,14.4,12.333,1.1676,yes
+220,explain,biomechanics,23.28,16.033,1.452,yes
+220,explain,physiology,21.34,14.8,1.4419,yes
+220,explain,other,19.4,12.333,1.573,yes
+220,compare,biomechanics,25.68,16.033,1.6017,yes
+220,compare,physiology,23.54,14.8,1.5905,yes
+220,compare,other,21.4,12.333,1.7351,yes
+220,calculate,biomechanics,26.88,35.533,0.7565,yes
+220,calculate,physiology,24.64,32.8,0.7512,yes
+220,calculate,other,22.4,27.333,0.8195,yes
+220,optimize or simulate,biomechanics,17.28,42.033,0.4111,yes
+220,optimize or simulate,physiology,15.84,38.8,0.4082,yes
+220,optimize or simulate,other,14.4,32.333,0.4454,yes
+220,detailed,biomechanics,17.28,29.033,0.5952,yes
+220,detailed,physiology,15.84,26.8,0.591,yes
+220,detailed,other,14.4,22.333,0.6448,yes
+240,no keyword,biomechanics,17.76,16.9,1.0509,yes
+240,no keyword,physiology,16.28,15.6,1.0436,yes
+240,no keyword,other,14.8,13.0,1.1385,yes
+240,explain,biomechanics,23.76,16.9,1.4059,yes
+240,explain,physiology,21.78,15.6,1.3962,yes
+240,explain,other,19.8,13.0,1.5231,yes
+240,compare,biomechanics,26.16,16.9,1.5479,yes
+240,compare,physiology,23.98,15.6,1.5372,yes
+240,compare,other,21.8,13.0,1.6769,yes
+240,calculate,biomechanics,27.36,36.4,0.7516,yes
+240,calculate,physiology,25.08,33.6,0.7464,yes
+240,calculate,other,22.8,28.0,0.8143,yes
+240,optimize or simulate,biomechanics,17.76,42.9,0.414,yes
+240,optimize or simulate,physiology,16.28,39.6,0.4111,yes
+240,optimize or simulate,other,14.8,33.0,0.4485,yes
+240,detailed,biomechanics,17.76,29.9,0.594,yes
+240,detailed,physiology,16.28,27.6,0.5899,yes
+240,detailed,other,14.8,23.0,0.6435,yes
+260,no keyword,biomechanics,18.24,17.767,1.0266,yes
+260,no keyword,physiology,16.72,16.4,1.0195,yes
+260,no keyword,other,15.2,13.667,1.1122,yes
+260,explain,biomechanics,24.24,17.767,1.3644,yes
+260,explain,physiology,22.22,16.4,1.3549,yes
+260,explain,other,20.2,13.667,1.478,yes
+260,compare,biomechanics,26.64,17.767,1.4994,yes
+260,compare,physiology,24.42,16.4,1.489,yes
+260,compare,other,22.2,13.667,1.6244,yes
+260,calculate,biomechanics,27.84,37.267,0.747,yes
+260,calculate,physiology,25.52,34.4,0.7419,yes
+260,calculate,other,23.2,28.667,0.8093,yes
+260,optimize or simulate,biomechanics,18.24,43.767,0.4168,yes
+260,optimize or simulate,physiology,16.72,40.4,0.4139,yes
+260,optimize or simulate,other,15.2,33.667,0.4515,yes
+260,detailed,biomechanics,18.24,30.767,0.5928,yes
+260,detailed,physiology,16.72,28.4,0.5887,yes
+260,detailed,other,15.2,23.667,0.6423,yes
+280,no keyword,biomechanics,18.72,18.633,1.0047,yes
+280,no keyword,physiology,17.16,17.2,0.9977,yes
+280,no keyword,other,15.6,14.333,1.0884,yes
+280,explain,biomechanics,24.72,18.633,1.3267,yes
+280,explain,physiology,22.66,17.2,1.3174,yes
+280,explain,other,20.6,14.333,1.4372,yes
+280,compare,biomechanics,27.12,18.633,1.4555,yes
+280,compare,physiology,24.86,17.2,1.4453,yes
+280,compare,other,22.6,14.333,1.5767,yes
+280,calculate,biomechanics,28.32,38.133,0.7427,yes
+280,calculate,physiology,25.96,35.2,0.7375,yes
+280,calculate,other,23.6,29.333,0.8045,yes
+280,optimize or simulate,biomechanics,18.72,44.633,0.4194,yes
+280,optimize or simulate,physiology,17.16,41.2,0.4165,yes
+280,optimize or simulate,other,15.6,34.333,0.4544,yes
+280,detailed,biomechanics,18.72,31.633,0.5918,yes
+280,detailed,physiology,17.16,29.2,0.5877,yes
+280,detailed,other,15.6,24.333,0.6411,yes
+300,no keyword,biomechanics,19.2,19.5,0.9846,yes
+300,no keyword,physiology,17.6,18.0,0.9778,yes
+300,no keyword,other,16.0,15.0,1.0667,yes
+300,explain,biomechanics,25.2,19.5,1.2923,yes
+300,explain,physiology,23.1,18.0,1.2833,yes
+300,explain,other,21.0,15.0,1.4,yes
+300,compare,biomechanics,27.6,19.5,1.4154,yes
+300,compare,physiology,25.3,18.0,1.4056,yes
+300,compare,other,23.0,15.0,1.5333,yes
+300,calculate,biomechanics,28.8,39.0,0.7385,yes
+300,calculate,physiology,26.4,36.0,0.7333,yes
+300,calculate,other,24.0,30.0,0.8,yes
+300,optimize or simulate,biomechanics,19.2,45.5,0.422,yes
+300,optimize or simulate,physiology,17.6,42.0,0.419,yes
+300,optimize or simulate,other,16.0,35.0,0.4571,yes
+300,detailed,biomechanics,19.2,32.5,0.5908,yes
+300,detailed,physiology,17.6,30.0,0.5867,yes
+300,detailed,other,16.0,25.0,0.64,yes
+320,no keyword,biomechanics,19.68,20.367,0.9663,yes
+320,no keyword,physiology,18.04,18.8,0.9596,yes
+320,no keyword,other,16.4,15.667,1.0468,yes
+320,explain,biomechanics,25.68,20.367,1.2609,yes
+320,explain,physiology,23.54,18.8,1.2521,yes
+320,explain,other,21.4,15.667,1.366,yes
+320,compare,biomechanics,28.08,20.367,1.3787,yes
+320,compare,physiology,25.74,18.8,1.3691,yes
+320,compare,other,23.4,15.667,1.4936,yes
+320,calculate,biomechanics,29.28,39.867,0.7344,yes
+320,calculate,physiology,26.84,36.8,0.7293,yes
+320,calculate,other,24.4,30.667,0.7957,yes
+320,optimize or simulate,biomechanics,19.68,46.367,0.4244,yes
+320,optimize or simulate,physiology,18.04,42.8,0.4215,yes
+320,optimize or simulate,other,16.4,35.667,0.4598,yes
+320,detailed,biomechanics,19.68,33.367,0.5898,yes
+320,detailed,physiology,18.04,30.8,0.5857,yes
+320,detailed,other,16.4,25.667,0.639,yes
+340,no keyword,biomechanics,20.16,21.233,0.9495,yes
+340,no keyword,physiology,18.48,19.6,0.9429,yes
+340,no keyword,other,16.8,16.333,1.0286,yes
+340,explain,biomechanics,26.16,21.233,1.232,yes
+340,explain,physiology,23.98,19.6,1.2235,yes
+340,explain,other,21.8,16.333,1.3347,yes
+340,compare,biomechanics,28.56,21.233,1.3451,yes
+340,compare,physiology,26.18,19.6,1.3357,yes
+340,compare,other,23.8,16.333,1.4571,yes
+340,calculate,biomechanics,29.76,40.733,0.7306,yes
+340,calculate,physiology,27.28,37.6,0.7255,yes
+340,calculate,other,24.8,31.333,0.7915,yes
+340,optimize or simulate,biomechanics,20.16,47.233,0.4268,yes
+340,optimize or simulate,physiology,18.48,43.6,0.4239,yes
+340,optimize or simulate,other,16.8,36.333,0.4624,yes
+340,detailed,biomechanics,20.16,34.233,0.5889,yes
+340,detailed,physiology,18.48,31.6,0.5848,yes
+340,detailed,other,16.8,26.333,0.638,yes
+360,no keyword,biomechanics,20.64,22.1,0.9339,yes
+360,no keyword,physiology,18.92,20.4,0.9275,yes
+360,no keyword,other,17.2,17.0,1.0118,yes
+360,explain,biomechanics,26.64,22.1,1.2054,yes
+360,explain,physiology,24.42,20.4,1.1971,yes
+360,explain,other,22.2,17.0,1.3059,yes
+360,compare,biomechanics,29.04,22.1,1.314,yes
+360,compare,physiology,26.62,20.4,1.3049,yes
+360,compare,other,24.2,17.0,1.4235,yes
+360,calculate,biomechanics,30.24,41.6,0.7269,yes
+360,calculate,physiology,27.72,38.4,0.7219,yes
+360,calculate,other,25.2,32.0,0.7875,yes
+360,optimize or simulate,biomechanics,20.64,48.1,0.4291,yes
+360,optimize or simulate,physiology,18.92,44.4,0.4261,yes
+360,optimize or simulate,other,17.2,37.0,0.4649,yes
+360,detailed,biomechanics,20.64,35.1,0.588,yes
+360,detailed,physiology,18.92,32.4,0.584,yes
+360,detailed,other,17.2,27.0,0.637,yes
+380,no keyword,biomechanics,21.12,22.967,0.9196,yes
+380,no keyword,physiology,19.36,21.2,0.9132,yes
+380,no keyword,other,17.6,17.667,0.9962,yes
+380,explain,biomechanics,27.12,22.967,1.1808,yes
+380,explain,physiology,24.86,21.2,1.1726,yes
+380,explain,other,22.6,17.667,1.2792,yes
+380,compare,biomechanics,29.52,22.967,1.2853,yes
+380,compare,physiology,27.06,21.2,1.2764,yes
+380,compare,other,24.6,17.667,1.3925,yes
+380,calculate,biomechanics,30.72,42.467,0.7234,yes
+380,calculate,physiology,28.16,39.2,0.7184,yes
+380,calculate,other,25.6,32.667,0.7837,yes
+380,optimize or simulate,biomechanics,21.12,48.967,0.4313,yes
+380,optimize or simulate,physiology,19.36,45.2,0.4283,yes
+380,optimize or simulate,other,17.6,37.667,0.4673,yes
+380,detailed,biomechanics,21.12,35.967,0.5872,yes
+380,detailed,physiology,19.36,33.2,0.5831,yes
+380,detailed,other,17.6,27.667,0.6361,yes
+400,no keyword,biomechanics,21.6,23.833,0.9063,yes
+400,no keyword,physiology,19.8,22.0,0.9,yes
+400,no keyword,other,18.0,18.333,0.9818,yes
+400,explain,biomechanics,27.6,23.833,1.158,yes
+400,explain,physiology,25.3,22.0,1.15,yes
+400,explain,other,23.0,18.333,1.2545,yes
+400,compare,biomechanics,30.0,23.833,1.2587,yes
+400,compare,physiology,27.5,22.0,1.25,yes
+400,compare,other,25.0,18.333,1.3636,yes
+400,calculate,biomechanics,31.2,43.333,0.72,yes
+400,calculate,physiology,28.6,40.0,0.715,yes
+400,calculate,other,26.0,33.333,0.78,yes
+400,optimize or simulate,biomechanics,21.6,49.833,0.4334,yes
+400,optimize or simulate,physiology,19.8,46.0,0.4304,yes
+400,optimize or simulate,other,18.0,38.333,0.4696,yes
+400,detailed,biomechanics,21.6,36.833,0.5864,yes
+400,detailed,physiology,19.8,34.0,0.5824,yes
+400,detailed,other,18.0,28.333,0.6353,yes
+420,no keyword,biomechanics,22.08,24.7,0.8939,yes
+420,no keyword,physiology,20.24,22.8,0.8877,yes
+420,no keyword,other,18.4,19.0,0.9684,yes
+420,explain,biomechanics,28.08,24.7,1.1368,yes
+420,explain,physiology,25.74,22.8,1.1289,yes
+420,explain,other,23.4,19.0,1.2316,yes
+420,compare,biomechanics,30.48,24.7,1.234,yes
+420,compare,physiology,27.94,22.8,1.2254,yes
+420,compare,other,25.4,19.0,1.3368,yes
+420,calculate,biomechanics,31.68,44.2,0.7167,yes
+420,calculate,physiology,29.04,40.8,0.7118,yes
+420,calculate,other,26.4,34.0,0.7765,yes
+420,optimize or simulate,biomechanics,22.08,50.7,0.4355,yes
+420,optimize or simulate,physiology,20.24,46.8,0.4325,yes
+420,optimize or simulate,other,18.4,39.0,0.4718,yes
+420,detailed,biomechanics,22.08,37.7,0.5857,yes
+420,detailed,physiology,20.24,34.8,0.5816,yes
+420,detailed,other,18.4,29.0,0.6345,yes
+440,no keyword,biomechanics,22.56,25.567,0.8824,yes
+440,no keyword,physiology,20.68,23.6,0.8763,yes
+440,no keyword,other,18.8,19.667,0.9559,yes
+440,explain,biomechanics,28.56,25.567,1.1171,yes
+440,explain,physiology,26.18,23.6,1.1093,yes
+440,explain,other,23.8,19.667,1.2102,yes
+440,compare,biomechanics,30.96,25.567,1.211,yes
+440,compare,physiology,28.38,23.6,1.2025,yes
+440,compare,other,25.8,19.667,1.3119,yes
+440,calculate,biomechanics,32.16,45.067,0.7136,yes
+440,calculate,physiology,29.48,41.6,0.7087,yes
+440,calculate,other,26.8,34.667,0.7731,yes
+440,optimize or simulate,biomechanics,22.56,51.567,0.4375,yes
+440,optimize or simulate,physiology,20.68,47.6,0.4345,yes
+440,optimize or simulate,other,18.8,39.667,0.4739,yes
+440,detailed,biomechanics,22.56,38.567,0.585,yes
+440,detailed,physiology,20.68,35.6,0.5809,yes
+440,detailed,other,18.8,29.667,0.6337,yes
+460,no keyword,biomechanics,23.04,26.0,0.8862,yes
+460,no keyword,physiology,21.12,24.0,0.88,yes
+460,no keyword,other,19.2,20.0,0.96,yes
+460,explain,biomechanics,29.04,26.0,1.1169,yes
+460,explain,physiology,26.62,24.0,1.1092,yes
+460,explain,other,24.2,20.0,1.21,yes
+460,compare,biomechanics,31.44,26.0,1.2092,yes
+460,compare,physiology,28.82,24.0,1.2008,yes
+460,compare,other,26.2,20.0,1.31,yes
+460,calculate,biomechanics,32.64,45.5,0.7174,yes
+460,calculate,physiology,29.92,42.0,0.7124,yes
+460,calculate,other,27.2,35.0,0.7771,yes
+460,optimize or simulate,biomechanics,23.04,52.0,0.4431,yes
+460,optimize or simulate,physiology,21.12,48.0,0.44,yes
+460,optimize or simulate,other,19.2,40.0,0.48,yes
+460,detailed,biomechanics,23.04,39.0,0.5908,yes
+460,detailed,physiology,21.12,36.0,0.5867,yes
+460,detailed,other,19.2,30.0,0.64,yes
+480,no keyword,biomechanics,23.52,26.0,0.9046,yes
+480,no keyword,physiology,21.56,24.0,0.8983,yes
+480,no keyword,other,19.6,20.0,0.98,yes
+480,explain,biomechanics,29.52,26.0,1.1354,yes
+480,explain,physiology,27.06,24.0,1.1275,yes
+480,explain,other,24.6,20.0,1.23,yes
+480,compare,biomechanics,31.92,26.0,1.2277,yes
+480,compare,physiology,29.26,24.0,1.2192,yes
+480,compare,other,26.6,20.0,1.33,yes
+480,calculate,biomechanics,33.12,45.5,0.7279,yes
+480,calculate,physiology,30.36,42.0,0.7229,yes
+480,calculate,other,27.6,35.0,0.7886,yes
+480,optimize or simulate,biomechanics,23.52,52.0,0.4523,yes
+480,optimize or simulate,physiology,21.56,48.0,0.4492,yes
+480,optimize or simulate,other,19.6,40.0,0.49,yes
+480,detailed,biomechanics,23.52,39.0,0.6031,yes
+480,detailed,physiology,21.56,36.0,0.5989,yes
+480,detailed,other,19.6,30.0,0.6533,yes
+500,no keyword,biomechanics,24.0,26.0,0.9231,yes
+500,no keyword,physiology,22.0,24.0,0.9167,yes
+500,no keyword,other,20.0,20.0,1.0,yes
+500,explain,biomechanics,30.0,26.0,1.1538,yes
+500,explain,physiology,27.5,24.0,1.1458,yes
+500,explain,other,25.0,20.0,1.25,yes
+500,compare,biomechanics,32.4,26.0,1.2462,yes
+500,compare,physiology,29.7,24.0,1.2375,yes
+500,compare,other,27.0,20.0,1.35,yes
+500,calculate,biomechanics,33.6,45.5,0.7385,yes
+500,calculate,physiology,30.8,42.0,0.7333,yes
+500,calculate,other,28.0,35.0,0.8,yes
+500,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+500,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+500,optimize or simulate,other,20.0,40.0,0.5,yes
+500,detailed,biomechanics,24.0,39.0,0.6154,yes
+500,detailed,physiology,22.0,36.0,0.6111,yes
+500,detailed,other,20.0,30.0,0.6667,yes
+520,no keyword,biomechanics,24.0,26.0,0.9231,yes
+520,no keyword,physiology,22.0,24.0,0.9167,yes
+520,no keyword,other,20.0,20.0,1.0,yes
+520,explain,biomechanics,30.0,26.0,1.1538,yes
+520,explain,physiology,27.5,24.0,1.1458,yes
+520,explain,other,25.0,20.0,1.25,yes
+520,compare,biomechanics,32.4,26.0,1.2462,yes
+520,compare,physiology,29.7,24.0,1.2375,yes
+520,compare,other,27.0,20.0,1.35,yes
+520,calculate,biomechanics,33.6,45.5,0.7385,yes
+520,calculate,physiology,30.8,42.0,0.7333,yes
+520,calculate,other,28.0,35.0,0.8,yes
+520,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+520,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+520,optimize or simulate,other,20.0,40.0,0.5,yes
+520,detailed,biomechanics,24.0,39.0,0.6154,yes
+520,detailed,physiology,22.0,36.0,0.6111,yes
+520,detailed,other,20.0,30.0,0.6667,yes
+540,no keyword,biomechanics,24.0,26.0,0.9231,yes
+540,no keyword,physiology,22.0,24.0,0.9167,yes
+540,no keyword,other,20.0,20.0,1.0,yes
+540,explain,biomechanics,30.0,26.0,1.1538,yes
+540,explain,physiology,27.5,24.0,1.1458,yes
+540,explain,other,25.0,20.0,1.25,yes
+540,compare,biomechanics,32.4,26.0,1.2462,yes
+540,compare,physiology,29.7,24.0,1.2375,yes
+540,compare,other,27.0,20.0,1.35,yes
+540,calculate,biomechanics,33.6,45.5,0.7385,yes
+540,calculate,physiology,30.8,42.0,0.7333,yes
+540,calculate,other,28.0,35.0,0.8,yes
+540,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+540,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+540,optimize or simulate,other,20.0,40.0,0.5,yes
+540,detailed,biomechanics,24.0,39.0,0.6154,yes
+540,detailed,physiology,22.0,36.0,0.6111,yes
+540,detailed,other,20.0,30.0,0.6667,yes
+560,no keyword,biomechanics,24.0,26.0,0.9231,yes
+560,no keyword,physiology,22.0,24.0,0.9167,yes
+560,no keyword,other,20.0,20.0,1.0,yes
+560,explain,biomechanics,30.0,26.0,1.1538,yes
+560,explain,physiology,27.5,24.0,1.1458,yes
+560,explain,other,25.0,20.0,1.25,yes
+560,compare,biomechanics,32.4,26.0,1.2462,yes
+560,compare,physiology,29.7,24.0,1.2375,yes
+560,compare,other,27.0,20.0,1.35,yes
+560,calculate,biomechanics,33.6,45.5,0.7385,yes
+560,calculate,physiology,30.8,42.0,0.7333,yes
+560,calculate,other,28.0,35.0,0.8,yes
+560,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+560,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+560,optimize or simulate,other,20.0,40.0,0.5,yes
+560,detailed,biomechanics,24.0,39.0,0.6154,yes
+560,detailed,physiology,22.0,36.0,0.6111,yes
+560,detailed,other,20.0,30.0,0.6667,yes
+580,no keyword,biomechanics,24.0,26.0,0.9231,yes
+580,no keyword,physiology,22.0,24.0,0.9167,yes
+580,no keyword,other,20.0,20.0,1.0,yes
+580,explain,biomechanics,30.0,26.0,1.1538,yes
+580,explain,physiology,27.5,24.0,1.1458,yes
+580,explain,other,25.0,20.0,1.25,yes
+580,compare,biomechanics,32.4,26.0,1.2462,yes
+580,compare,physiology,29.7,24.0,1.2375,yes
+580,compare,other,27.0,20.0,1.35,yes
+580,calculate,biomechanics,33.6,45.5,0.7385,yes
+580,calculate,physiology,30.8,42.0,0.7333,yes
+580,calculate,other,28.0,35.0,0.8,yes
+580,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+580,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+580,optimize or simulate,other,20.0,40.0,0.5,yes
+580,detailed,biomechanics,24.0,39.0,0.6154,yes
+580,detailed,physiology,22.0,36.0,0.6111,yes
+580,detailed,other,20.0,30.0,0.6667,yes
+600,no keyword,biomechanics,24.0,26.0,0.9231,yes
+600,no keyword,physiology,22.0,24.0,0.9167,yes
+600,no keyword,other,20.0,20.0,1.0,yes
+600,explain,biomechanics,30.0,26.0,1.1538,yes
+600,explain,physiology,27.5,24.0,1.1458,yes
+600,explain,other,25.0,20.0,1.25,yes
+600,compare,biomechanics,32.4,26.0,1.2462,yes
+600,compare,physiology,29.7,24.0,1.2375,yes
+600,compare,other,27.0,20.0,1.35,yes
+600,calculate,biomechanics,33.6,45.5,0.7385,yes
+600,calculate,physiology,30.8,42.0,0.7333,yes
+600,calculate,other,28.0,35.0,0.8,yes
+600,optimize or simulate,biomechanics,24.0,52.0,0.4615,yes
+600,optimize or simulate,physiology,22.0,48.0,0.4583,yes
+600,optimize or simulate,other,20.0,40.0,0.5,yes
+600,detailed,biomechanics,24.0,39.0,0.6154,yes
+600,detailed,physiology,22.0,36.0,0.6111,yes
+600,detailed,other,20.0,30.0,0.6667,yes

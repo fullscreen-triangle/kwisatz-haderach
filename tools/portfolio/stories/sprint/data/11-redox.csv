@@ -1,0 +1,15 @@
+couple,source,low_mV,high_mV,centre_mV
+NADP+/NADPH (reference),derived from the Hess span (+/- sigma),0.0,0.0,0.0
+NADP+/NADPH (reference),textbook difference,-0.5,0.5,0.0
+NAD+/NADH,derived from the Hess span (+/- sigma),-5.9,9.1,1.6
+NAD+/NADH,textbook difference,3.5,4.5,4
+lipoamide,derived from the Hess span (+/- sigma),-4.0,54.2,25.1
+lipoamide,textbook difference,33.5,34.5,34
+thioredoxin,derived from the Hess span (+/- sigma),29.7,86.1,57.9
+thioredoxin,textbook difference,53.5,54.5,54
+GSSG/GSH,derived from the Hess span (+/- sigma),59.0,84.4,71.7
+GSSG/GSH,textbook difference,83.5,84.5,84
+pyruvate/lactate,derived from the Hess span (+/- sigma),128.1,149.3,138.7
+pyruvate/lactate,textbook difference,138.5,139.5,139
+oxaloacetate/malate,derived from the Hess span (+/- sigma),147.5,165.7,156.6
+oxaloacetate/malate,textbook difference,157.5,158.5,158

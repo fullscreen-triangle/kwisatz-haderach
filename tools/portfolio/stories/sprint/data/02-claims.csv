@@ -1,0 +1,10 @@
+table,item,low,high
+Predicted limit by model (s),Energy-only,9.2,9.4
+Predicted limit by model (s),Force–velocity,8.8,9.1
+Predicted limit by model (s),Neural recruitment,9.3,9.6
+Predicted limit by model (s),Oscillatory coupling,9.54,9.6
+Δt100 for ±10 % (s),stride length L,-0.34,0.34
+Δt100 for ±10 % (s),stride frequency f,-0.32,0.32
+Δt100 for ±10 % (s),coupling η,-0.08,0.08
+Δt100 for ±10 % (s),τ_PCr,-0.05,0.05
+Δt100 for ±10 % (s),P_available,-0.12,0.12

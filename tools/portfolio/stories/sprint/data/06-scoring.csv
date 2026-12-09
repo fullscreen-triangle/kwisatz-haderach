@@ -1,0 +1,157 @@
+gene,table,consequence,consequence_factor,sprint,power,muscle,endurance,metabolism,injury_risk,recovery,overall,traits_flagged
+ACE,performance,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACE,performance,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACE,performance,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACE,performance,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACE,performance,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACE,performance,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+ACTN3,performance,stop gained,1.0,0.855,0.9,0.765,0.0,0.0,0.0,0.0,0.3642,3
+ACTN3,performance,missense,0.8,0.684,0.72,0.612,0.0,0.0,0.0,0.0,0.2913,3
+ACTN3,performance,inframe deletion,0.7,0.5985,0.63,0.5355,0.0,0.0,0.0,0.0,0.2549,3
+ACTN3,performance,regulatory region,0.5,0.4275,0.45,0.3825,0.0,0.0,0.0,0.0,0.1821,3
+ACTN3,performance,other,0.3,0.2565,0.27,0.2295,0.0,0.0,0.0,0.0,0.1092,3
+ACTN3,performance,synonymous,0.1,0.0855,0.09,0.0765,0.0,0.0,0.0,0.0,0.0364,0
+AGT,performance,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+AGT,performance,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+AGT,performance,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+AGT,performance,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+AGT,performance,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+AGT,performance,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF1,performance,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+NRF2,performance,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+MSTN,power,stop gained,1.0,0.68,0.85,0.765,0.0,0.0,0.0,0.0,0.3295,3
+MSTN,power,missense,0.8,0.544,0.68,0.612,0.0,0.0,0.0,0.0,0.2636,3
+MSTN,power,inframe deletion,0.7,0.476,0.595,0.5355,0.0,0.0,0.0,0.0,0.2307,3
+MSTN,power,regulatory region,0.5,0.34,0.425,0.3825,0.0,0.0,0.0,0.0,0.1648,3
+MSTN,power,other,0.3,0.204,0.255,0.2295,0.0,0.0,0.0,0.0,0.0989,3
+MSTN,power,synonymous,0.1,0.068,0.085,0.0765,0.0,0.0,0.0,0.0,0.033,0
+IGF1,power,stop gained,1.0,0.64,0.8,0.68,0.0,0.0,0.0,0.0,0.3052,3
+IGF1,power,missense,0.8,0.512,0.64,0.544,0.0,0.0,0.0,0.0,0.2442,3
+IGF1,power,inframe deletion,0.7,0.448,0.56,0.476,0.0,0.0,0.0,0.0,0.2137,3
+IGF1,power,regulatory region,0.5,0.32,0.4,0.34,0.0,0.0,0.0,0.0,0.1526,3
+IGF1,power,other,0.3,0.192,0.24,0.204,0.0,0.0,0.0,0.0,0.0916,2
+IGF1,power,synonymous,0.1,0.064,0.08,0.068,0.0,0.0,0.0,0.0,0.0305,0
+IL6,power,stop gained,1.0,0.39,0.65,0.455,0.0,0.0,0.0,0.75,0.3314,4
+IL6,power,missense,0.8,0.312,0.52,0.364,0.0,0.0,0.0,0.6,0.2651,4
+IL6,power,inframe deletion,0.7,0.273,0.455,0.3185,0.0,0.0,0.0,0.525,0.232,4
+IL6,power,regulatory region,0.5,0.195,0.325,0.2275,0.0,0.0,0.0,0.375,0.1657,3
+IL6,power,other,0.3,0.117,0.195,0.1365,0.0,0.0,0.0,0.225,0.0994,1
+IL6,power,synonymous,0.1,0.039,0.065,0.0455,0.0,0.0,0.0,0.075,0.0331,0
+MTOR,power,stop gained,1.0,0.6,0.75,0.6,0.0,0.0,0.0,0.0,0.2815,3
+MTOR,power,missense,0.8,0.48,0.6,0.48,0.0,0.0,0.0,0.0,0.2252,3
+MTOR,power,inframe deletion,0.7,0.42,0.525,0.42,0.0,0.0,0.0,0.0,0.1971,3
+MTOR,power,regulatory region,0.5,0.3,0.375,0.3,0.0,0.0,0.0,0.0,0.1408,3
+MTOR,power,other,0.3,0.18,0.225,0.18,0.0,0.0,0.0,0.0,0.0845,1
+MTOR,power,synonymous,0.1,0.06,0.075,0.06,0.0,0.0,0.0,0.0,0.0282,0
+PPARGC1A,endurance,stop gained,1.0,0.0,0.0,0.0,0.85,0.68,0.0,0.0,0.204,2
+PPARGC1A,endurance,missense,0.8,0.0,0.0,0.0,0.68,0.544,0.0,0.0,0.1632,2
+PPARGC1A,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.595,0.476,0.0,0.0,0.1428,2
+PPARGC1A,endurance,regulatory region,0.5,0.0,0.0,0.0,0.425,0.34,0.0,0.0,0.102,2
+PPARGC1A,endurance,other,0.3,0.0,0.0,0.0,0.255,0.204,0.0,0.0,0.0612,2
+PPARGC1A,endurance,synonymous,0.1,0.0,0.0,0.0,0.085,0.068,0.0,0.0,0.0204,0
+EPAS1,endurance,stop gained,1.0,0.0,0.0,0.0,0.8,0.56,0.0,0.0,0.1834,2
+EPAS1,endurance,missense,0.8,0.0,0.0,0.0,0.64,0.448,0.0,0.0,0.1467,2
+EPAS1,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.56,0.392,0.0,0.0,0.1284,2
+EPAS1,endurance,regulatory region,0.5,0.0,0.0,0.0,0.4,0.28,0.0,0.0,0.0917,2
+EPAS1,endurance,other,0.3,0.0,0.0,0.0,0.24,0.168,0.0,0.0,0.055,1
+EPAS1,endurance,synonymous,0.1,0.0,0.0,0.0,0.08,0.056,0.0,0.0,0.0183,0
+ADRB2,endurance,stop gained,1.0,0.0,0.0,0.0,0.7,0.455,0.0,0.0,0.1567,2
+ADRB2,endurance,missense,0.8,0.0,0.0,0.0,0.56,0.364,0.0,0.0,0.1254,2
+ADRB2,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.49,0.3185,0.0,0.0,0.1097,2
+ADRB2,endurance,regulatory region,0.5,0.0,0.0,0.0,0.35,0.2275,0.0,0.0,0.0783,2
+ADRB2,endurance,other,0.3,0.0,0.0,0.0,0.21,0.1365,0.0,0.0,0.047,1
+ADRB2,endurance,synonymous,0.1,0.0,0.0,0.0,0.07,0.0455,0.0,0.0,0.0157,0
+VEGFA,endurance,stop gained,1.0,0.0,0.0,0.0,0.75,0.525,0.0,0.0,0.1719,2
+VEGFA,endurance,missense,0.8,0.0,0.0,0.0,0.6,0.42,0.0,0.0,0.1375,2
+VEGFA,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.525,0.3675,0.0,0.0,0.1203,2
+VEGFA,endurance,regulatory region,0.5,0.0,0.0,0.0,0.375,0.2625,0.0,0.0,0.086,2
+VEGFA,endurance,other,0.3,0.0,0.0,0.0,0.225,0.1575,0.0,0.0,0.0516,1
+VEGFA,endurance,synonymous,0.1,0.0,0.0,0.0,0.075,0.0525,0.0,0.0,0.0172,0
+HIF1A,endurance,stop gained,1.0,0.0,0.0,0.0,0.8,0.56,0.0,0.0,0.1834,2
+HIF1A,endurance,missense,0.8,0.0,0.0,0.0,0.64,0.448,0.0,0.0,0.1467,2
+HIF1A,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.56,0.392,0.0,0.0,0.1284,2
+HIF1A,endurance,regulatory region,0.5,0.0,0.0,0.0,0.4,0.28,0.0,0.0,0.0917,2
+HIF1A,endurance,other,0.3,0.0,0.0,0.0,0.24,0.168,0.0,0.0,0.055,1
+HIF1A,endurance,synonymous,0.1,0.0,0.0,0.0,0.08,0.056,0.0,0.0,0.0183,0
+AMPD1,endurance,stop gained,1.0,0.0,0.0,0.0,0.65,0.39,0.0,0.0,0.142,2
+AMPD1,endurance,missense,0.8,0.0,0.0,0.0,0.52,0.312,0.0,0.0,0.1136,2
+AMPD1,endurance,inframe deletion,0.7,0.0,0.0,0.0,0.455,0.273,0.0,0.0,0.0994,2
+AMPD1,endurance,regulatory region,0.5,0.0,0.0,0.0,0.325,0.195,0.0,0.0,0.071,1
+AMPD1,endurance,other,0.3,0.0,0.0,0.0,0.195,0.117,0.0,0.0,0.0426,0
+AMPD1,endurance,synonymous,0.1,0.0,0.0,0.0,0.065,0.039,0.0,0.0,0.0142,0
+COL1A1,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.85,0.0,0.1308,1
+COL1A1,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.68,0.0,0.1046,1
+COL1A1,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.595,0.0,0.0915,1
+COL1A1,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.425,0.0,0.0654,1
+COL1A1,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.255,0.0,0.0392,1
+COL1A1,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.085,0.0,0.0131,0
+COL5A1,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.1231,1
+COL5A1,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.64,0.0,0.0985,1
+COL5A1,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.56,0.0,0.0862,1
+COL5A1,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0615,1
+COL5A1,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.24,0.0,0.0369,1
+COL5A1,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.08,0.0,0.0123,0
+MMP3,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.7,0.0,0.1077,1
+MMP3,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.56,0.0,0.0862,1
+MMP3,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.49,0.0,0.0754,1
+MMP3,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.35,0.0,0.0538,1
+MMP3,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.21,0.0,0.0323,1
+MMP3,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.07,0.0,0.0108,0
+ACAN,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.75,0.0,0.1154,1
+ACAN,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.6,0.0,0.0923,1
+ACAN,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.525,0.0,0.0808,1
+ACAN,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.375,0.0,0.0577,1
+ACAN,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.225,0.0,0.0346,1
+ACAN,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.075,0.0,0.0115,0
+GDF5,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.65,0.0,0.1,1
+GDF5,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.52,0.0,0.08,1
+GDF5,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.455,0.0,0.07,1
+GDF5,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.325,0.0,0.05,1
+GDF5,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.195,0.0,0.03,0
+GDF5,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.065,0.0,0.01,0
+TIMP2,injury risk,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.6,0.0,0.0923,1
+TIMP2,injury risk,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.48,0.0,0.0738,1
+TIMP2,injury risk,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.42,0.0,0.0646,1
+TIMP2,injury risk,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.3,0.0,0.0462,1
+TIMP2,injury risk,other,0.3,0.0,0.0,0.0,0.0,0.0,0.18,0.0,0.0277,0
+TIMP2,injury risk,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.06,0.0,0.0092,0
+TNF,recovery,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.1077,1
+TNF,recovery,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.56,0.0862,1
+TNF,recovery,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.49,0.0754,1
+TNF,recovery,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.35,0.0538,1
+TNF,recovery,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.21,0.0323,1
+TNF,recovery,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.07,0.0108,0
+IL10,recovery,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8,0.1231,1
+IL10,recovery,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.64,0.0985,1
+IL10,recovery,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.56,0.0862,1
+IL10,recovery,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.0615,1
+IL10,recovery,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.24,0.0369,1
+IL10,recovery,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.08,0.0123,0
+CRP,recovery,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.65,0.1,1
+CRP,recovery,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.52,0.08,1
+CRP,recovery,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.455,0.07,1
+CRP,recovery,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.325,0.05,1
+CRP,recovery,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.195,0.03,0
+CRP,recovery,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.065,0.01,0
+SOD2,recovery,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.75,0.1154,1
+SOD2,recovery,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.0923,1
+SOD2,recovery,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.525,0.0808,1
+SOD2,recovery,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.375,0.0577,1
+SOD2,recovery,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.225,0.0346,1
+SOD2,recovery,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0115,0
+HSPA1A,recovery,stop gained,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.1077,1
+HSPA1A,recovery,missense,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.56,0.0862,1
+HSPA1A,recovery,inframe deletion,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.49,0.0754,1
+HSPA1A,recovery,regulatory region,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.35,0.0538,1
+HSPA1A,recovery,other,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.21,0.0323,1
+HSPA1A,recovery,synonymous,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.07,0.0108,0

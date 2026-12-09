@@ -1,0 +1,68 @@
+series,n_sources,mean_power,composite,simulated,kind
+"one source repeated, power 0.2",0,0.2,0.0,,formula
+"one source repeated, power 0.2",1,0.2,0.2,,formula
+"one source repeated, power 0.2",2,0.2,0.36,,formula
+"one source repeated, power 0.2",3,0.2,0.488,,formula
+"one source repeated, power 0.2",4,0.2,0.5904,,formula
+"one source repeated, power 0.2",5,0.2,0.67232,,formula
+"one source repeated, power 0.2",6,0.2,0.737856,,formula
+"one source repeated, power 0.2",7,0.2,0.790285,,formula
+"one source repeated, power 0.2",8,0.2,0.832228,,formula
+"one source repeated, power 0.2",9,0.2,0.865782,,formula
+"one source repeated, power 0.2",10,0.2,0.892626,,formula
+"one source repeated, power 0.2",11,0.2,0.914101,,formula
+"one source repeated, power 0.2",12,0.2,0.931281,,formula
+"one source repeated, power 0.35",0,0.35,0.0,,formula
+"one source repeated, power 0.35",1,0.35,0.35,,formula
+"one source repeated, power 0.35",2,0.35,0.5775,,formula
+"one source repeated, power 0.35",3,0.35,0.725375,,formula
+"one source repeated, power 0.35",4,0.35,0.821494,,formula
+"one source repeated, power 0.35",5,0.35,0.883971,,formula
+"one source repeated, power 0.35",6,0.35,0.924581,,formula
+"one source repeated, power 0.35",7,0.35,0.950978,,formula
+"one source repeated, power 0.35",8,0.35,0.968136,,formula
+"one source repeated, power 0.35",9,0.35,0.979288,,formula
+"one source repeated, power 0.35",10,0.35,0.986537,,formula
+"one source repeated, power 0.35",11,0.35,0.991249,,formula
+"one source repeated, power 0.35",12,0.35,0.994312,,formula
+"one source repeated, power 0.4",0,0.4,0.0,,formula
+"one source repeated, power 0.4",1,0.4,0.4,,formula
+"one source repeated, power 0.4",2,0.4,0.64,,formula
+"one source repeated, power 0.4",3,0.4,0.784,,formula
+"one source repeated, power 0.4",4,0.4,0.8704,,formula
+"one source repeated, power 0.4",5,0.4,0.92224,,formula
+"one source repeated, power 0.4",6,0.4,0.953344,,formula
+"one source repeated, power 0.4",7,0.4,0.972006,,formula
+"one source repeated, power 0.4",8,0.4,0.983204,,formula
+"one source repeated, power 0.4",9,0.4,0.989922,,formula
+"one source repeated, power 0.4",10,0.4,0.993953,,formula
+"one source repeated, power 0.4",11,0.4,0.996372,,formula
+"one source repeated, power 0.4",12,0.4,0.997823,,formula
+"one source repeated, power 0.6",0,0.6,0.0,,formula
+"one source repeated, power 0.6",1,0.6,0.6,,formula
+"one source repeated, power 0.6",2,0.6,0.84,,formula
+"one source repeated, power 0.6",3,0.6,0.936,,formula
+"one source repeated, power 0.6",4,0.6,0.9744,,formula
+"one source repeated, power 0.6",5,0.6,0.98976,,formula
+"one source repeated, power 0.6",6,0.6,0.995904,,formula
+"one source repeated, power 0.6",7,0.6,0.998362,,formula
+"one source repeated, power 0.6",8,0.6,0.999345,,formula
+"one source repeated, power 0.6",9,0.6,0.999738,,formula
+"one source repeated, power 0.6",10,0.6,0.999895,,formula
+"one source repeated, power 0.6",11,0.6,0.999958,,formula
+"one source repeated, power 0.6",12,0.6,0.999983,,formula
+four different sources (exp04),0,0.35,0.0,,formula
+four different sources (exp04),1,0.5,0.5,,formula
+four different sources (exp04),2,0.425,0.675,,formula
+four different sources (exp04),3,0.3833,0.7725,,formula
+four different sources (exp04),4,0.35,0.829375,,formula
+exp04 random chain,4,0.4085,0.908127,0.908127,experiment
+exp04 random chain,1,0.4114,0.411432,0.411432,experiment
+exp04 random chain,5,0.5182,0.985263,0.985263,experiment
+exp04 random chain,3,0.6595,0.985099,0.985099,experiment
+exp04 random chain,1,0.796,0.796028,0.796028,experiment
+exp04 random chain,5,0.5293,0.986566,0.986566,experiment
+exp04 random chain,6,0.4282,0.975047,0.975047,experiment
+exp04 random chain,2,0.8431,0.978635,0.978635,experiment
+exp04 random chain,5,0.4246,0.964204,0.964204,experiment
+exp04 random chain,4,0.4112,0.892648,0.892648,experiment

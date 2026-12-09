@@ -4,9 +4,7 @@
 # Caddy with no reverse_proxy, so the public address has no route to the desk. Idempotent.
 #
 # From the laptop:
-#     ssh olduvai 'mkdir -p /root/portfolio-upload/stories'
-#     scp tools/portfolio/{build.py,story.py,story.js,site.toml,style.css} olduvai:/root/portfolio-upload/
-#     scp tools/portfolio/stories/*.toml olduvai:/root/portfolio-upload/stories/
+#     tar czf - -C tools/portfolio $(cat tools/portfolio/SHIPPED) #       | ssh olduvai 'rm -rf /root/portfolio-upload && mkdir -p /root/portfolio-upload && tar xzf - -C /root/portfolio-upload'
 #     ssh olduvai 'bash -s' < deploy/server2-portfolio.sh
 #
 # Isolation, deliberately:
@@ -15,7 +13,10 @@
 #   - it reads only public data, anonymously: GitHub's public API, and for the stories, blobless
 #     mirrors of the public repositories a story names (git with no system or global config and
 #     no credential helper, HTTPS only), so it can only ever see what is already public.
-#   - the story pages run one script, story.js, served from this site (script-src 'self').
+#   - pages outside /story/ run only story.js from this site. The book under /story/ also runs the
+#     vendored runtimes in /lib/ (spectacular's WASM crossfilter in a blob worker, Temml), so its
+#     policy adds 'wasm-unsafe-eval', blob workers and inline styles; still no eval, no
+#     inline script and no third-party origin.
 #   - Caddy serves /srv/portfolio/www as files; the site block has no proxy of any kind.
 
 set -euo pipefail
@@ -31,14 +32,14 @@ U=portfolio
 
 say() { printf '\033[1;32m==>\033[0m %s\n' "$*"; }
 
-for f in build.py story.py story.js site.toml style.css; do [ -f "$UP/$f" ] || { echo "missing $UP/$f" >&2; exit 1; }; done
+for f in $(cat "$UP/SHIPPED"); do [ -e "$UP/$f" ] || { echo "missing $UP/$f" >&2; exit 1; }; done
 id "$U" >/dev/null 2>&1 || useradd --system --no-create-home --shell /usr/sbin/nologin $U
 install -d -m 755 -o root -g root "$APP"
 command -v git >/dev/null || { echo "git is needed for the stories" >&2; exit 1; }
-install -m 644 -o root -g root "$UP/build.py" "$UP/story.py" "$UP/story.js" "$UP/site.toml" "$UP/style.css" "$APP/"
-rm -rf "$APP/stories"
-install -d -m 755 -o root -g root "$APP/stories"
-if compgen -G "$UP/stories/*.toml" >/dev/null; then install -m 644 -o root -g root "$UP"/stories/*.toml "$APP/stories/"; fi
+for f in $(cat "$UP/SHIPPED"); do
+  if [ -d "$UP/$f" ]; then rm -rf "$APP/$f"; cp -r "$UP/$f" "$APP/$f"; else install -m 644 "$UP/$f" "$APP/$f"; fi
+done
+chown -R root:root "$APP"; chmod -R a+rX,go-w "$APP"
 install -d -m 755 -o $U -g $U "$WWW"
 install -d -m 700 -o $U -g $U "$STATE"
 
@@ -92,8 +93,11 @@ cat > /etc/caddy/portfolio.caddy <<CADDY
 $HOST {
 	root * $WWW/www
 	encode zstd gzip
+	@book path /story/* /lib/*
+	@site not path /story/* /lib/*
+	header @site Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+	header @book Content-Security-Policy "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 	header {
-		Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 		X-Content-Type-Options nosniff
 		Referrer-Policy no-referrer
 		-Server

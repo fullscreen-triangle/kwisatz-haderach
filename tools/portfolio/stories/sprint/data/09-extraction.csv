@@ -1,0 +1,397 @@
+run,order,paper,topic,venue,minutes_into_run,hour,seconds_for_paper
+run 5,1,Physical_Fitness_Components_Predictive_A.pdf,"strength, power, training",not inferable from the file name,0.57,17.9656,34.2
+run 5,2,Olympic Textbook of Science in Sport - 2008 - Maughan - Front Matter.pdf,textbook,Olympic Textbook of Science in Sport (Maughan 2008),0.592,17.966,1.3
+run 5,3,9709020v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),0.9,17.9711,18.5
+run 5,4,document_model_wind.pdf,"physics preprints (wind, altitude)",not inferable from the file name,0.986,17.9725,5.1
+run 5,5,j.jbiomech.2003.12.018.pdf,biomechanics and kinematics,Journal of Biomechanics,1.23,17.9766,14.7
+run 5,6,asymetry-in-sprinting.pdf,biomechanics and kinematics,not inferable from the file name,1.43,17.9799,11.9
+run 5,7,The_400_metres_By_Jurgen_Schiffer_OVERVI.pdf,championship race analysis,not inferable from the file name,1.503,17.9812,4.4
+run 5,8,evaluation-bolt.pdf,Bolt and Berlin 2009,not inferable from the file name,1.777,17.9857,16.4
+run 5,9,0006057v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (2000),2.071,17.9906,17.6
+run 5,10,[personal document withheld],withheld,not inferable from the file name,2.313,17.9947,14.5
+run 5,11,MSS.0000000000001039.pdf,article (topic not in file name),Medicine & Science in Sports & Exercise,2.434,17.9967,7.3
+run 5,12,hurdles.pdf,biomechanics and kinematics,not inferable from the file name,2.515,17.998,4.9
+run 5,13,BIOMECHANICAL_ANALYSIS_OF_STRIDE_LENGTH.pdf,biomechanics and kinematics,not inferable from the file name,2.526,17.9982,0.7
+run 5,14,Updates_on_improvement_of_human_athletic.pdf,article (topic not in file name),not inferable from the file name,2.932,18.005,24.4
+run 5,15,00007256-199417040-00006.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),2.959,18.0054,1.6
+run 5,16,bmiandspeed.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,3.122,18.0081,9.7
+run 5,17,Article19.pdf,article (topic not in file name),not inferable from the file name,3.302,18.0112,10.8
+run 5,18,Vertical_Stiffness_Jumps_and_Sprint_Kine.pdf,biomechanics and kinematics,not inferable from the file name,3.339,18.0118,2.2
+run 5,19,COMPARISON_OF_LOWER_LIMB_KINEMATICS_OF_M.pdf,biomechanics and kinematics,not inferable from the file name,3.836,18.0201,29.8
+run 5,20,Impact-of-mass-gain-tailwind-age-on-the-performance-of-Usain-Bolt-from-Beijing-2008-to-Rio-2016.pdf,Bolt and Berlin 2009,not inferable from the file name,3.958,18.0221,7.3
+run 5,21,kinematic_and_kinetic_comparisons_of_elite_and.2.pdf,biomechanics and kinematics,not inferable from the file name,4.148,18.0252,11.4
+run 5,22,bioengineering-10-01254.pdf,article (topic not in file name),Bioengineering (MDPI),4.475,18.0307,19.6
+run 5,23,fire.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,4.599,18.0328,7.5
+run 5,24,Is_There_a_Relative_Age_Effect_among_the_Most_Succ.pdf,"strength, power, training",not inferable from the file name,5.038,18.0401,26.3
+run 5,25,C2.1A – Athletic Shoe Regulations (effective from .pdf,World Athletics rules,World Athletics rules,5.527,18.0482,29.3
+run 5,26,ijspp-article-p88.pdf,article (topic not in file name),Int. J. Sports Physiology and Performance,5.985,18.0559,27.5
+run 5,27,12970_2017_Article_204.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,6.046,18.0569,3.7
+run 5,28,s40279-019-01138-1.pdf,article (topic not in file name),Sports Medicine (Springer),7.075,18.074,61.8
+run 5,29,nutrients-14-01526.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),7.2,18.0761,7.5
+run 5,30,11597140-000000000-00000.pdf,article (topic not in file name),not inferable from the file name,7.246,18.0769,2.8
+run 5,31,2 - Biomechanics Report WC Berlin 2009 Hurdles Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),7.652,18.0836,24.3
+run 5,32,Biomechanical_Differences_in_the_Sprint.pdf,biomechanics and kinematics,not inferable from the file name,8.172,18.0923,31.2
+run 5,33,The_IRONy_in_Athletic_Performance.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,8.462,18.0971,17.4
+run 5,34,journal.pone.0113106.pdf,article (topic not in file name),PLOS ONE,8.569,18.0989,6.4
+run 5,35,pone.0221572.pdf,article (topic not in file name),PLOS ONE,9.629,18.1166,63.6
+run 5,36,s40279-020-01350-4.pdf,article (topic not in file name),Sports Medicine (Springer),9.712,18.118,5.0
+run 5,37,strength_and_power_predictors_of_sports_speed.19.pdf,"strength, power, training",not inferable from the file name,9.861,18.1205,8.9
+run 5,38,Multicomponent_Velocity_Measurement_for.pdf,biomechanics and kinematics,not inferable from the file name,9.997,18.1227,8.2
+run 5,39,14763140408522829.pdf,article (topic not in file name),Sports Biomechanics,10.55,18.1319,33.1
+run 5,40,Pacing_Strategy_in_Men_s_400_m_Hurdles_A.pdf,championship race analysis,not inferable from the file name,10.757,18.1354,12.5
+run 5,41,upside_down.pdf,biomechanics and kinematics,not inferable from the file name,11.336,18.1451,34.7
+run 5,42,Men’s 60m – 2018 IAAF Indoor Championships Biomech.pdf,championship race analysis,IAAF/World Athletics championship analysis,11.655,18.1504,19.1
+run 5,43,9704023v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),11.663,18.1505,0.5
+run 5,44,02640414.2015.1026375.pdf,article (topic not in file name),Journal of Sports Sciences,11.864,18.1539,12.1
+run 5,45,ASSESSMENT_OF_PHYSICAL_FITNESS_COMPONENT.pdf,"strength, power, training",not inferable from the file name,12.551,18.1653,41.2
+run 5,46,bf00599521.pdf,article (topic not in file name),European Journal of Applied Physiology (Springer BF DOI),12.897,18.1711,20.8
+run 5,47,nutrients-13-03183.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),13.632,18.1833,44.1
+run 5,48,You_Cant_Teach_Speed_Sprinters_Falsify_t.pdf,"strength, power, training",not inferable from the file name,14.874,18.204,74.5
+run 5,49,ultrasound_proximity.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,15.097,18.2077,13.4
+run 5,50,The_demanding_grey_zone_Sport_indices_by_cardiac_m.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,15.413,18.213,18.9
+run 5,51,s42978-019-00042-4.pdf,article (topic not in file name),Journal of Science in Sport and Exercise,15.452,18.2137,2.4
+run 5,52,The_Relationship_between_200_m_Performan.pdf,championship race analysis,not inferable from the file name,16.072,18.224,37.2
+run 5,53,the_effects_of_different_speed_training_protocols.12.pdf,"strength, power, training",not inferable from the file name,17.46,18.2471,83.3
+run 5,54,p03-062.pdf,article (topic not in file name),not inferable from the file name,17.898,18.2544,26.3
+run 5,55,Biomechanics_of_Sprint_Running.pdf,biomechanics and kinematics,not inferable from the file name,17.922,18.2548,1.5
+run 5,56,Kinematic_Analysis_of_Olympic_Sprint_Per.pdf,biomechanics and kinematics,not inferable from the file name,18.684,18.2675,45.7
+run 5,57,Men's 5000m time analysis - 2017 IAAF World Champi.pdf,championship race analysis,IAAF/World Athletics championship analysis,18.845,18.2702,9.7
+run 5,58,00007256-200131060-00002.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),20.204,18.2928,81.5
+run 5,59,12970_2020_Article_38812.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,20.851,18.3036,38.8
+run 5,60,s00421-019-04139-011.pdf,article (topic not in file name),European Journal of Applied Physiology,21.079,18.3074,13.7
+run 5,61,estimating-body-composition.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,21.209,18.3096,7.8
+run 5,62,physiological-reference-man.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,22.263,18.3272,63.3
+run 5,63,2809.pdf,article (topic not in file name),not inferable from the file name,22.28,18.3275,1.0
+run 5,64,Physiological_Responses_in_Male_and_Fema.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,22.567,18.3322,17.2
+run 5,65,s13102-017-0067-z.pdf,article (topic not in file name),"BMC Sports Science, Medicine and Rehabilitation",22.973,18.339,24.4
+run 5,66,IMIPACT_OF_SOME_MOTOR_TESTS_IN_IMPLEMENT.pdf,"strength, power, training",not inferable from the file name,23.004,18.3395,1.8
+run 5,67,Running_Dynamics_in_Male_400M_Sprint_Eve.pdf,championship race analysis,not inferable from the file name,23.597,18.3494,35.6
+run 5,68,12970_2020_Article_3884.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,23.892,18.3543,17.7
+run 5,69,CONICET_Digital_Nro.9c10e260-fa78-4423-b586-212682292b8c_B.pdf,article (topic not in file name),CONICET Digital repository,23.987,18.3559,5.7
+run 5,70,Relationship_of_selected_physical_fitnes.pdf,article (topic not in file name),not inferable from the file name,24.57,18.3656,34.9
+run 5,71,j.jbiomech.2010.01.044.pdf,biomechanics and kinematics,Journal of Biomechanics,24.802,18.3695,14.0
+run 5,72,bio-03-08-689.pdf,article (topic not in file name),not inferable from the file name,25.169,18.3756,22.0
+run 5,73,4314.pdf,article (topic not in file name),not inferable from the file name,26.029,18.3899,51.6
+run 5,74,Does_physical_activity_protect_against_a.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,26.578,18.3991,33.0
+run 5,75,Predictive_Factors_of_Elite_Sprint_Perfo.pdf,article (topic not in file name),not inferable from the file name,26.716,18.4014,8.3
+run 5,76,sms.12389.pdf,article (topic not in file name),Scandinavian Journal of Medicine & Science in Sports,27.288,18.4109,34.3
+run 5,77,jab.2016-0356.pdf,biomechanics and kinematics,Journal of Applied Biomechanics,27.575,18.4157,17.2
+run 5,78,The_effect_of_different_first_200_m_paci.pdf,championship race analysis,not inferable from the file name,28.397,18.4294,49.3
+run 5,79,9704022v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),28.399,18.4294,0.1
+run 5,80,Relations_of_the_Variables_of_Power_and.pdf,"strength, power, training",not inferable from the file name,28.778,18.4357,22.7
+run 5,81,A_Kinematics_Analysis_Of_Three_Best_100.pdf,biomechanics and kinematics,not inferable from the file name,29.722,18.4515,56.6
+run 5,82,1 - Biomechanics Report WC Berlin 2009 Sprint Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),30.741,18.4685,61.1
+run 5,83,peerj-09-11004.pdf,article (topic not in file name),PeerJ,31.791,18.486,63.1
+run 5,84,The_Modern_Performance_Coach_Three_Steps.pdf,"strength, power, training",not inferable from the file name,33.021,18.5065,73.8
+run 5,85,Selection_and_Prediction_of_Speed_Abilit.pdf,"strength, power, training",not inferable from the file name,33.787,18.5192,45.9
+run 5,86,Relationships_Between_Vertical_Jump_Metr.pdf,"strength, power, training",not inferable from the file name,34.518,18.5314,43.9
+run 5,87,REGRESSION_ALGORITHMS_IN_ASSESSING_THE_I.pdf,"strength, power, training",not inferable from the file name,35.52,18.5481,60.1
+run 5,88,Mechanical_efficiency_in_athletes_during.pdf,biomechanics and kinematics,not inferable from the file name,35.615,18.5497,5.7
+run 5,89,9705004v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),36.151,18.5586,32.2
+run 5,90,D3.1 Anti-Doping Rules.pdf,World Athletics rules,World Athletics rules,36.975,18.5724,49.4
+run 5,91,The_Relationship_between_Selected_Motor.pdf,"strength, power, training",not inferable from the file name,37.399,18.5794,25.4
+run 5,92,Interdependencies_of_kinematic_character.pdf,biomechanics and kinematics,not inferable from the file name,38.041,18.5901,38.5
+run 5,93,maximizing_strength__the_stimuli_and_mediators_of.22.pdf,"strength, power, training",not inferable from the file name,38.069,18.5906,1.7
+run 5,94,BoltAddendum_Preprint_.pdf,Bolt and Berlin 2009,not inferable from the file name,38.878,18.6041,48.5
+run 5,95,The_Relationship_Between_Maximal_Strengt.pdf,article (topic not in file name),not inferable from the file name,39.039,18.6068,9.7
+run 5,96,[personal document withheld],withheld,not inferable from the file name,39.062,18.6071,1.4
+run 5,97,PS3-B04-MoveOSC.pdf,article (topic not in file name),not inferable from the file name,39.723,18.6182,39.7
+run 5,98,Diff_erences_in_Time_of_Start_Reaction_a.pdf,biomechanics and kinematics,not inferable from the file name,41.102,18.6412,82.7
+run 5,99,ANSURII-TR15-007.pdf,"physiology, nutrition, anthropometry",US Army ANSUR II anthropometric survey report,57.343,18.9118,974.5
+run 6,1,Physical_Fitness_Components_Predictive_A.pdf,"strength, power, training",not inferable from the file name,0.429,23.3099,25.7
+run 6,2,Olympic Textbook of Science in Sport - 2008 - Maughan - Front Matter.pdf,textbook,Olympic Textbook of Science in Sport (Maughan 2008),0.435,23.31,0.4
+run 6,3,9709020v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),0.616,23.3131,10.9
+run 6,4,j.jbiomech.2003.12.018.pdf,biomechanics and kinematics,Journal of Biomechanics,0.774,23.3157,9.5
+run 6,5,document_model_wind.pdf,"physics preprints (wind, altitude)",not inferable from the file name,0.795,23.316,1.3
+run 6,6,asymetry-in-sprinting.pdf,biomechanics and kinematics,not inferable from the file name,1.022,23.3198,13.6
+run 6,7,The_400_metres_By_Jurgen_Schiffer_OVERVI.pdf,championship race analysis,not inferable from the file name,1.196,23.3227,10.4
+run 6,8,evaluation-bolt.pdf,Bolt and Berlin 2009,not inferable from the file name,1.632,23.33,26.2
+run 6,9,0006057v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (2000),1.693,23.331,3.7
+run 6,10,[personal document withheld],withheld,not inferable from the file name,1.939,23.3351,14.7
+run 6,11,MSS.0000000000001039.pdf,article (topic not in file name),Medicine & Science in Sports & Exercise,1.968,23.3356,1.8
+run 6,12,BIOMECHANICAL_ANALYSIS_OF_STRIDE_LENGTH.pdf,biomechanics and kinematics,not inferable from the file name,2.159,23.3388,11.5
+run 6,13,bmiandspeed.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,2.427,23.3432,16.1
+run 6,14,hurdles.pdf,biomechanics and kinematics,not inferable from the file name,2.471,23.344,2.6
+run 6,15,Updates_on_improvement_of_human_athletic.pdf,article (topic not in file name),not inferable from the file name,2.533,23.345,3.7
+run 6,16,00007256-199417040-00006.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),2.766,23.3489,14.0
+run 6,17,Article19.pdf,article (topic not in file name),not inferable from the file name,2.89,23.3509,7.4
+run 6,18,Vertical_Stiffness_Jumps_and_Sprint_Kine.pdf,biomechanics and kinematics,not inferable from the file name,3.432,23.36,32.6
+run 6,19,Impact-of-mass-gain-tailwind-age-on-the-performance-of-Usain-Bolt-from-Beijing-2008-to-Rio-2016.pdf,Bolt and Berlin 2009,not inferable from the file name,3.504,23.3612,4.3
+run 6,20,kinematic_and_kinetic_comparisons_of_elite_and.2.pdf,biomechanics and kinematics,not inferable from the file name,3.576,23.3624,4.3
+run 6,21,COMPARISON_OF_LOWER_LIMB_KINEMATICS_OF_M.pdf,biomechanics and kinematics,not inferable from the file name,3.808,23.3662,13.9
+run 6,22,bioengineering-10-01254.pdf,article (topic not in file name),Bioengineering (MDPI),3.951,23.3686,8.6
+run 6,23,fire.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,3.992,23.3693,2.5
+run 6,24,Is_There_a_Relative_Age_Effect_among_the_Most_Succ.pdf,"strength, power, training",not inferable from the file name,4.474,23.3773,28.9
+run 6,25,C2.1A – Athletic Shoe Regulations (effective from .pdf,World Athletics rules,World Athletics rules,4.474,23.3773,0.0
+run 6,26,ijspp-article-p88.pdf,article (topic not in file name),Int. J. Sports Physiology and Performance,4.946,23.3852,28.4
+run 6,27,12970_2017_Article_204.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,5.288,23.3909,20.5
+run 6,28,s40279-019-01138-1.pdf,article (topic not in file name),Sports Medicine (Springer),6.006,23.4029,43.1
+run 6,29,11597140-000000000-00000.pdf,article (topic not in file name),not inferable from the file name,6.279,23.4074,16.4
+run 6,30,nutrients-14-01526.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),6.528,23.4116,15.0
+run 6,31,2 - Biomechanics Report WC Berlin 2009 Hurdles Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),6.569,23.4123,2.4
+run 6,32,The_IRONy_in_Athletic_Performance.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,7.053,23.4203,29.0
+run 6,33,Biomechanical_Differences_in_the_Sprint.pdf,biomechanics and kinematics,not inferable from the file name,7.322,23.4248,16.1
+run 6,34,journal.pone.0113106.pdf,article (topic not in file name),PLOS ONE,7.538,23.4284,12.9
+run 6,35,s40279-020-01350-4.pdf,article (topic not in file name),Sports Medicine (Springer),8.093,23.4377,33.3
+run 6,36,pone.0221572.pdf,article (topic not in file name),PLOS ONE,8.204,23.4395,6.6
+run 6,37,strength_and_power_predictors_of_sports_speed.19.pdf,"strength, power, training",not inferable from the file name,8.217,23.4397,0.8
+run 6,38,Multicomponent_Velocity_Measurement_for.pdf,biomechanics and kinematics,not inferable from the file name,8.327,23.4416,6.6
+run 6,39,14763140408522829.pdf,article (topic not in file name),Sports Biomechanics,8.971,23.4523,38.6
+run 6,40,Pacing_Strategy_in_Men_s_400_m_Hurdles_A.pdf,championship race analysis,not inferable from the file name,9.091,23.4543,7.2
+run 6,41,Men’s 60m – 2018 IAAF Indoor Championships Biomech.pdf,championship race analysis,IAAF/World Athletics championship analysis,9.505,23.4612,24.9
+run 6,42,9704023v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),9.732,23.465,13.6
+run 6,43,upside_down.pdf,biomechanics and kinematics,not inferable from the file name,9.872,23.4673,8.4
+run 6,44,02640414.2015.1026375.pdf,article (topic not in file name),Journal of Sports Sciences,10.266,23.4739,23.7
+run 6,45,ASSESSMENT_OF_PHYSICAL_FITNESS_COMPONENT.pdf,"strength, power, training",not inferable from the file name,10.357,23.4754,5.5
+run 6,46,bf00599521.pdf,article (topic not in file name),European Journal of Applied Physiology (Springer BF DOI),11.007,23.4862,39.0
+run 6,47,nutrients-13-03183.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),11.435,23.4934,25.7
+run 6,48,You_Cant_Teach_Speed_Sprinters_Falsify_t.pdf,"strength, power, training",not inferable from the file name,12.667,23.5139,73.9
+run 6,49,ultrasound_proximity.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,12.764,23.5155,5.8
+run 6,50,s42978-019-00042-4.pdf,article (topic not in file name),Journal of Science in Sport and Exercise,12.976,23.519,12.7
+run 6,51,The_demanding_grey_zone_Sport_indices_by_cardiac_m.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,12.979,23.5191,0.2
+run 6,52,The_Relationship_between_200_m_Performan.pdf,championship race analysis,not inferable from the file name,13.464,23.5272,29.1
+run 6,53,the_effects_of_different_speed_training_protocols.12.pdf,"strength, power, training",not inferable from the file name,14.43,23.5433,57.9
+run 6,54,p03-062.pdf,article (topic not in file name),not inferable from the file name,14.553,23.5453,7.4
+run 6,55,Biomechanics_of_Sprint_Running.pdf,biomechanics and kinematics,not inferable from the file name,14.76,23.5488,12.4
+run 6,56,Kinematic_Analysis_of_Olympic_Sprint_Per.pdf,biomechanics and kinematics,not inferable from the file name,15.292,23.5577,32.0
+run 6,57,Men's 5000m time analysis - 2017 IAAF World Champi.pdf,championship race analysis,IAAF/World Athletics championship analysis,15.49,23.5609,11.9
+run 6,58,00007256-200131060-00002.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),16.084,23.5708,35.6
+run 6,59,12970_2020_Article_38812.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,16.819,23.5831,44.1
+run 6,60,estimating-body-composition.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,16.993,23.586,10.4
+run 6,61,physiological-reference-man.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,17.324,23.5915,19.9
+run 6,62,s00421-019-04139-011.pdf,article (topic not in file name),European Journal of Applied Physiology,17.723,23.5982,24.0
+run 6,63,2809.pdf,article (topic not in file name),not inferable from the file name,17.875,23.6007,9.1
+run 6,64,IMIPACT_OF_SOME_MOTOR_TESTS_IN_IMPLEMENT.pdf,"strength, power, training",not inferable from the file name,18.145,23.6052,16.2
+run 6,65,Physiological_Responses_in_Male_and_Fema.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,18.444,23.6102,18.0
+run 6,66,s13102-017-0067-z.pdf,article (topic not in file name),"BMC Sports Science, Medicine and Rehabilitation",18.562,23.6121,7.0
+run 6,67,12970_2020_Article_3884.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,18.678,23.6141,7.0
+run 6,68,Running_Dynamics_in_Male_400M_Sprint_Eve.pdf,championship race analysis,not inferable from the file name,18.965,23.6189,17.2
+run 6,69,CONICET_Digital_Nro.9c10e260-fa78-4423-b586-212682292b8c_B.pdf,article (topic not in file name),CONICET Digital repository,19.154,23.622,11.4
+run 6,70,j.jbiomech.2010.01.044.pdf,biomechanics and kinematics,Journal of Biomechanics,19.461,23.6271,18.4
+run 6,71,Relationship_of_selected_physical_fitnes.pdf,article (topic not in file name),not inferable from the file name,19.529,23.6283,4.1
+run 6,72,bio-03-08-689.pdf,article (topic not in file name),not inferable from the file name,19.785,23.6325,15.4
+run 6,73,Does_physical_activity_protect_against_a.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,20.331,23.6416,32.7
+run 6,74,4314.pdf,article (topic not in file name),not inferable from the file name,20.573,23.6457,14.6
+run 6,75,Predictive_Factors_of_Elite_Sprint_Perfo.pdf,article (topic not in file name),not inferable from the file name,20.975,23.6524,24.1
+run 6,76,sms.12389.pdf,article (topic not in file name),Scandinavian Journal of Medicine & Science in Sports,21.052,23.6536,4.6
+run 6,77,jab.2016-0356.pdf,biomechanics and kinematics,Journal of Applied Biomechanics,21.502,23.6611,27.0
+run 6,78,Relations_of_the_Variables_of_Power_and.pdf,"strength, power, training",not inferable from the file name,21.953,23.6687,27.1
+run 6,79,9704022v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),22.112,23.6713,9.5
+run 6,80,The_effect_of_different_first_200_m_paci.pdf,championship race analysis,not inferable from the file name,22.362,23.6755,15.0
+run 6,81,A_Kinematics_Analysis_Of_Three_Best_100.pdf,biomechanics and kinematics,not inferable from the file name,22.816,23.683,27.3
+run 6,82,1 - Biomechanics Report WC Berlin 2009 Sprint Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),23.528,23.6949,42.7
+run 6,83,peerj-09-11004.pdf,article (topic not in file name),PeerJ,23.784,23.6992,15.4
+run 6,84,The_Modern_Performance_Coach_Three_Steps.pdf,"strength, power, training",not inferable from the file name,24.42,23.7098,38.1
+run 6,85,Selection_and_Prediction_of_Speed_Abilit.pdf,"strength, power, training",not inferable from the file name,25.529,23.7283,66.6
+run 6,86,Relationships_Between_Vertical_Jump_Metr.pdf,"strength, power, training",not inferable from the file name,25.55,23.7286,1.2
+run 6,87,Mechanical_efficiency_in_athletes_during.pdf,biomechanics and kinematics,not inferable from the file name,26.439,23.7434,53.3
+run 6,88,REGRESSION_ALGORITHMS_IN_ASSESSING_THE_I.pdf,"strength, power, training",not inferable from the file name,26.805,23.7495,22.0
+run 6,89,9705004v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),27.226,23.7565,25.2
+run 6,90,The_Relationship_between_Selected_Motor.pdf,"strength, power, training",not inferable from the file name,28.103,23.7712,52.6
+run 6,91,maximizing_strength__the_stimuli_and_mediators_of.22.pdf,"strength, power, training",not inferable from the file name,28.324,23.7749,13.3
+run 6,92,D3.1 Anti-Doping Rules.pdf,World Athletics rules,World Athletics rules,28.865,23.7839,32.4
+run 6,93,Interdependencies_of_kinematic_character.pdf,biomechanics and kinematics,not inferable from the file name,29.043,23.7868,10.7
+run 6,94,BoltAddendum_Preprint_.pdf,Bolt and Berlin 2009,not inferable from the file name,29.451,23.7936,24.5
+run 6,95,The_Relationship_Between_Maximal_Strengt.pdf,article (topic not in file name),not inferable from the file name,29.592,23.796,8.5
+run 6,96,PS3-B04-MoveOSC.pdf,article (topic not in file name),not inferable from the file name,30.133,23.805,32.4
+run 6,97,Diff_erences_in_Time_of_Start_Reaction_a.pdf,biomechanics and kinematics,not inferable from the file name,31.069,23.8206,56.2
+run 6,98,[personal document withheld],withheld,not inferable from the file name,32.264,23.8405,71.7
+run 6,99,ANSURII-TR15-007.pdf,"physiology, nutrition, anthropometry",US Army ANSUR II anthropometric survey report,44.892,24.051,757.7
+run 7,1,Olympic Textbook of Science in Sport - 2008 - Maughan - Front Matter.pdf,textbook,Olympic Textbook of Science in Sport (Maughan 2008),0.481,24.6085,28.8
+run 7,2,Physical_Fitness_Components_Predictive_A.pdf,"strength, power, training",not inferable from the file name,0.485,24.6086,0.2
+run 7,3,9709020v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),0.705,24.6123,13.2
+run 7,4,j.jbiomech.2003.12.018.pdf,biomechanics and kinematics,Journal of Biomechanics,0.809,24.614,6.2
+run 7,5,document_model_wind.pdf,"physics preprints (wind, altitude)",not inferable from the file name,0.82,24.6142,0.7
+run 7,6,asymetry-in-sprinting.pdf,biomechanics and kinematics,not inferable from the file name,1.071,24.6184,15.1
+run 7,7,evaluation-bolt.pdf,Bolt and Berlin 2009,not inferable from the file name,1.522,24.6259,27.0
+run 7,8,The_400_metres_By_Jurgen_Schiffer_OVERVI.pdf,championship race analysis,not inferable from the file name,1.58,24.6269,3.5
+run 7,9,[personal document withheld],withheld,not inferable from the file name,1.927,24.6326,20.8
+run 7,10,MSS.0000000000001039.pdf,article (topic not in file name),Medicine & Science in Sports & Exercise,2.076,24.6351,9.0
+run 7,11,0006057v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (2000),2.107,24.6356,1.9
+run 7,12,BIOMECHANICAL_ANALYSIS_OF_STRIDE_LENGTH.pdf,biomechanics and kinematics,not inferable from the file name,2.247,24.638,8.4
+run 7,13,hurdles.pdf,biomechanics and kinematics,not inferable from the file name,2.333,24.6394,5.1
+run 7,14,Updates_on_improvement_of_human_athletic.pdf,article (topic not in file name),not inferable from the file name,2.569,24.6433,14.2
+run 7,15,bmiandspeed.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,2.655,24.6448,5.1
+run 7,16,00007256-199417040-00006.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),2.746,24.6463,5.5
+run 7,17,Article19.pdf,article (topic not in file name),not inferable from the file name,3.36,24.6565,36.8
+run 7,18,kinematic_and_kinetic_comparisons_of_elite_and.2.pdf,biomechanics and kinematics,not inferable from the file name,3.515,24.6591,9.3
+run 7,19,Vertical_Stiffness_Jumps_and_Sprint_Kine.pdf,biomechanics and kinematics,not inferable from the file name,3.728,24.6627,12.8
+run 7,20,COMPARISON_OF_LOWER_LIMB_KINEMATICS_OF_M.pdf,biomechanics and kinematics,not inferable from the file name,3.814,24.6641,5.1
+run 7,21,fire.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,3.974,24.6668,9.6
+run 7,22,Impact-of-mass-gain-tailwind-age-on-the-performance-of-Usain-Bolt-from-Beijing-2008-to-Rio-2016.pdf,Bolt and Berlin 2009,not inferable from the file name,3.978,24.6668,0.2
+run 7,23,bioengineering-10-01254.pdf,article (topic not in file name),Bioengineering (MDPI),4.273,24.6717,17.7
+run 7,24,C2.1A – Athletic Shoe Regulations (effective from .pdf,World Athletics rules,World Athletics rules,4.631,24.6777,21.5
+run 7,25,Is_There_a_Relative_Age_Effect_among_the_Most_Succ.pdf,"strength, power, training",not inferable from the file name,4.679,24.6785,2.9
+run 7,26,ijspp-article-p88.pdf,article (topic not in file name),Int. J. Sports Physiology and Performance,5.045,24.6846,21.9
+run 7,27,12970_2017_Article_204.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,5.648,24.6947,36.2
+run 7,28,11597140-000000000-00000.pdf,article (topic not in file name),not inferable from the file name,6.092,24.7021,26.6
+run 7,29,s40279-019-01138-1.pdf,article (topic not in file name),Sports Medicine (Springer),6.376,24.7068,17.0
+run 7,30,nutrients-14-01526.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),6.492,24.7087,6.9
+run 7,31,2 - Biomechanics Report WC Berlin 2009 Hurdles Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),6.492,24.7087,0.0
+run 7,32,The_IRONy_in_Athletic_Performance.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,6.891,24.7154,23.9
+run 7,33,Biomechanical_Differences_in_the_Sprint.pdf,biomechanics and kinematics,not inferable from the file name,7.055,24.7181,9.8
+run 7,34,journal.pone.0113106.pdf,article (topic not in file name),PLOS ONE,7.4,24.7239,20.7
+run 7,35,s40279-020-01350-4.pdf,article (topic not in file name),Sports Medicine (Springer),7.695,24.7288,17.7
+run 7,36,Multicomponent_Velocity_Measurement_for.pdf,biomechanics and kinematics,not inferable from the file name,8.038,24.7345,20.6
+run 7,37,pone.0221572.pdf,article (topic not in file name),PLOS ONE,8.067,24.735,1.7
+run 7,38,strength_and_power_predictors_of_sports_speed.19.pdf,"strength, power, training",not inferable from the file name,8.091,24.7354,1.4
+run 7,39,Pacing_Strategy_in_Men_s_400_m_Hurdles_A.pdf,championship race analysis,not inferable from the file name,8.615,24.7441,31.4
+run 7,40,14763140408522829.pdf,article (topic not in file name),Sports Biomechanics,8.76,24.7465,8.7
+run 7,41,upside_down.pdf,biomechanics and kinematics,not inferable from the file name,9.306,24.7556,32.8
+run 7,42,Men’s 60m – 2018 IAAF Indoor Championships Biomech.pdf,championship race analysis,IAAF/World Athletics championship analysis,9.524,24.7593,13.1
+run 7,43,9704023v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),9.652,24.7614,7.6
+run 7,44,02640414.2015.1026375.pdf,article (topic not in file name),Journal of Sports Sciences,10.182,24.7702,31.8
+run 7,45,ASSESSMENT_OF_PHYSICAL_FITNESS_COMPONENT.pdf,"strength, power, training",not inferable from the file name,10.302,24.7722,7.3
+run 7,46,bf00599521.pdf,article (topic not in file name),European Journal of Applied Physiology (Springer BF DOI),10.893,24.7821,35.5
+run 7,47,nutrients-13-03183.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),11.113,24.7857,13.2
+run 7,48,You_Cant_Teach_Speed_Sprinters_Falsify_t.pdf,"strength, power, training",not inferable from the file name,11.872,24.7984,45.5
+run 7,49,The_demanding_grey_zone_Sport_indices_by_cardiac_m.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,12.309,24.8057,26.2
+run 7,50,ultrasound_proximity.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,12.363,24.8066,3.2
+run 7,51,s42978-019-00042-4.pdf,article (topic not in file name),Journal of Science in Sport and Exercise,12.369,24.8067,0.4
+run 7,52,The_Relationship_between_200_m_Performan.pdf,championship race analysis,not inferable from the file name,12.992,24.8171,37.4
+run 7,53,the_effects_of_different_speed_training_protocols.12.pdf,"strength, power, training",not inferable from the file name,13.769,24.83,46.6
+run 7,54,p03-062.pdf,article (topic not in file name),not inferable from the file name,13.861,24.8315,5.5
+run 7,55,Biomechanics_of_Sprint_Running.pdf,biomechanics and kinematics,not inferable from the file name,14.069,24.835,12.5
+run 7,56,Kinematic_Analysis_of_Olympic_Sprint_Per.pdf,biomechanics and kinematics,not inferable from the file name,14.588,24.8437,31.1
+run 7,57,Men's 5000m time analysis - 2017 IAAF World Champi.pdf,championship race analysis,IAAF/World Athletics championship analysis,14.842,24.8479,15.2
+run 7,58,00007256-200131060-00002.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),15.456,24.8581,36.8
+run 7,59,estimating-body-composition.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,16.323,24.8726,52.1
+run 7,60,12970_2020_Article_38812.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,16.429,24.8744,6.4
+run 7,61,s00421-019-04139-011.pdf,article (topic not in file name),European Journal of Applied Physiology,16.784,24.8803,21.3
+run 7,62,2809.pdf,article (topic not in file name),not inferable from the file name,17.172,24.8867,23.2
+run 7,63,physiological-reference-man.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,17.587,24.8936,24.9
+run 7,64,IMIPACT_OF_SOME_MOTOR_TESTS_IN_IMPLEMENT.pdf,"strength, power, training",not inferable from the file name,17.789,24.897,12.1
+run 7,65,s13102-017-0067-z.pdf,article (topic not in file name),"BMC Sports Science, Medicine and Rehabilitation",17.85,24.898,3.7
+run 7,66,Physiological_Responses_in_Male_and_Fema.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,18.013,24.9007,9.8
+run 7,67,12970_2020_Article_3884.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,18.155,24.9031,8.5
+run 7,68,Running_Dynamics_in_Male_400M_Sprint_Eve.pdf,championship race analysis,not inferable from the file name,18.426,24.9076,16.3
+run 7,69,CONICET_Digital_Nro.9c10e260-fa78-4423-b586-212682292b8c_B.pdf,article (topic not in file name),CONICET Digital repository,18.718,24.9125,17.5
+run 7,70,j.jbiomech.2010.01.044.pdf,biomechanics and kinematics,Journal of Biomechanics,18.937,24.9161,13.1
+run 7,71,Relationship_of_selected_physical_fitnes.pdf,article (topic not in file name),not inferable from the file name,19.102,24.9189,9.9
+run 7,72,bio-03-08-689.pdf,article (topic not in file name),not inferable from the file name,19.265,24.9216,9.8
+run 7,73,Does_physical_activity_protect_against_a.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,19.751,24.9297,29.2
+run 7,74,4314.pdf,article (topic not in file name),not inferable from the file name,20.044,24.9346,17.6
+run 7,75,sms.12389.pdf,article (topic not in file name),Scandinavian Journal of Medicine & Science in Sports,20.496,24.9421,27.2
+run 7,76,Predictive_Factors_of_Elite_Sprint_Perfo.pdf,article (topic not in file name),not inferable from the file name,20.636,24.9445,8.4
+run 7,77,jab.2016-0356.pdf,biomechanics and kinematics,Journal of Applied Biomechanics,20.71,24.9457,4.4
+run 7,78,9704022v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),21.432,24.9577,43.3
+run 7,79,Relations_of_the_Variables_of_Power_and.pdf,"strength, power, training",not inferable from the file name,21.439,24.9578,0.4
+run 7,80,The_effect_of_different_first_200_m_paci.pdf,championship race analysis,not inferable from the file name,21.95,24.9664,30.7
+run 7,81,A_Kinematics_Analysis_Of_Three_Best_100.pdf,biomechanics and kinematics,not inferable from the file name,22.459,24.9748,30.5
+run 7,82,peerj-09-11004.pdf,article (topic not in file name),PeerJ,23.027,24.9843,34.1
+run 7,83,1 - Biomechanics Report WC Berlin 2009 Sprint Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),23.415,24.9908,23.2
+run 7,84,The_Modern_Performance_Coach_Three_Steps.pdf,"strength, power, training",not inferable from the file name,23.912,24.9991,29.8
+run 7,85,Selection_and_Prediction_of_Speed_Abilit.pdf,"strength, power, training",not inferable from the file name,24.839,25.0145,55.7
+run 7,86,Relationships_Between_Vertical_Jump_Metr.pdf,"strength, power, training",not inferable from the file name,25.041,25.0179,12.1
+run 7,87,Mechanical_efficiency_in_athletes_during.pdf,biomechanics and kinematics,not inferable from the file name,26.196,25.0371,69.3
+run 7,88,REGRESSION_ALGORITHMS_IN_ASSESSING_THE_I.pdf,"strength, power, training",not inferable from the file name,26.489,25.042,17.5
+run 7,89,9705004v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),27.078,25.0518,35.4
+run 7,90,The_Relationship_between_Selected_Motor.pdf,"strength, power, training",not inferable from the file name,27.92,25.0659,50.5
+run 7,91,maximizing_strength__the_stimuli_and_mediators_of.22.pdf,"strength, power, training",not inferable from the file name,28.345,25.0729,25.4
+run 7,92,D3.1 Anti-Doping Rules.pdf,World Athletics rules,World Athletics rules,28.358,25.0732,0.8
+run 7,93,Interdependencies_of_kinematic_character.pdf,biomechanics and kinematics,not inferable from the file name,28.949,25.083,35.5
+run 7,94,[personal document withheld],withheld,not inferable from the file name,29.18,25.0869,13.9
+run 7,95,The_Relationship_Between_Maximal_Strengt.pdf,article (topic not in file name),not inferable from the file name,29.19,25.087,0.6
+run 7,96,BoltAddendum_Preprint_.pdf,Bolt and Berlin 2009,not inferable from the file name,29.449,25.0913,15.5
+run 7,97,PS3-B04-MoveOSC.pdf,article (topic not in file name),not inferable from the file name,29.932,25.0994,29.0
+run 7,98,Diff_erences_in_Time_of_Start_Reaction_a.pdf,biomechanics and kinematics,not inferable from the file name,31.35,25.123,85.1
+run 7,99,ANSURII-TR15-007.pdf,"physiology, nutrition, anthropometry",US Army ANSUR II anthropometric survey report,46.779,25.3802,925.7
+run 8,1,Olympic Textbook of Science in Sport - 2008 - Maughan - Front Matter.pdf,textbook,Olympic Textbook of Science in Sport (Maughan 2008),0.439,52.6354,26.4
+run 8,2,Physical_Fitness_Components_Predictive_A.pdf,"strength, power, training",not inferable from the file name,0.483,52.6361,2.6
+run 8,3,9709020v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),0.609,52.6382,7.5
+run 8,4,j.jbiomech.2003.12.018.pdf,biomechanics and kinematics,Journal of Biomechanics,0.715,52.64,6.4
+run 8,5,document_model_wind.pdf,"physics preprints (wind, altitude)",not inferable from the file name,0.814,52.6416,5.9
+run 8,6,asymetry-in-sprinting.pdf,biomechanics and kinematics,not inferable from the file name,0.988,52.6445,10.5
+run 8,7,The_400_metres_By_Jurgen_Schiffer_OVERVI.pdf,championship race analysis,not inferable from the file name,1.067,52.6458,4.7
+run 8,8,evaluation-bolt.pdf,Bolt and Berlin 2009,not inferable from the file name,1.433,52.6519,22.0
+run 8,9,0006057v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (2000),1.478,52.6527,2.7
+run 8,10,MSS.0000000000001039.pdf,article (topic not in file name),Medicine & Science in Sports & Exercise,1.896,52.6596,25.1
+run 8,11,[personal document withheld],withheld,not inferable from the file name,1.909,52.6599,0.8
+run 8,12,BIOMECHANICAL_ANALYSIS_OF_STRIDE_LENGTH.pdf,biomechanics and kinematics,not inferable from the file name,2.076,52.6626,10.0
+run 8,13,bmiandspeed.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,2.127,52.6635,3.1
+run 8,14,hurdles.pdf,biomechanics and kinematics,not inferable from the file name,2.18,52.6644,3.2
+run 8,15,00007256-199417040-00006.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),2.231,52.6652,3.0
+run 8,16,Updates_on_improvement_of_human_athletic.pdf,article (topic not in file name),not inferable from the file name,2.322,52.6667,5.5
+run 8,17,Vertical_Stiffness_Jumps_and_Sprint_Kine.pdf,biomechanics and kinematics,not inferable from the file name,2.799,52.6747,28.6
+run 8,18,Article19.pdf,article (topic not in file name),not inferable from the file name,2.991,52.6779,11.5
+run 8,19,Impact-of-mass-gain-tailwind-age-on-the-performance-of-Usain-Bolt-from-Beijing-2008-to-Rio-2016.pdf,Bolt and Berlin 2009,not inferable from the file name,2.991,52.6779,0.0
+run 8,20,kinematic_and_kinetic_comparisons_of_elite_and.2.pdf,biomechanics and kinematics,not inferable from the file name,3.098,52.6797,6.4
+run 8,21,COMPARISON_OF_LOWER_LIMB_KINEMATICS_OF_M.pdf,biomechanics and kinematics,not inferable from the file name,3.218,52.6817,7.2
+run 8,22,fire.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,3.54,52.687,19.4
+run 8,23,bioengineering-10-01254.pdf,article (topic not in file name),Bioengineering (MDPI),3.672,52.6892,7.9
+run 8,24,C2.1A – Athletic Shoe Regulations (effective from .pdf,World Athletics rules,World Athletics rules,3.812,52.6916,8.4
+run 8,25,Is_There_a_Relative_Age_Effect_among_the_Most_Succ.pdf,"strength, power, training",not inferable from the file name,3.852,52.6922,2.4
+run 8,26,ijspp-article-p88.pdf,article (topic not in file name),Int. J. Sports Physiology and Performance,4.235,52.6986,23.0
+run 8,27,12970_2017_Article_204.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,4.515,52.7033,16.8
+run 8,28,nutrients-14-01526.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),5.307,52.7165,47.5
+run 8,29,11597140-000000000-00000.pdf,article (topic not in file name),not inferable from the file name,5.445,52.7188,8.3
+run 8,30,s40279-019-01138-1.pdf,article (topic not in file name),Sports Medicine (Springer),5.507,52.7198,3.7
+run 8,31,2 - Biomechanics Report WC Berlin 2009 Hurdles Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),5.756,52.724,14.9
+run 8,32,The_IRONy_in_Athletic_Performance.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,5.959,52.7273,12.2
+run 8,33,Biomechanical_Differences_in_the_Sprint.pdf,biomechanics and kinematics,not inferable from the file name,6.092,52.7296,8.0
+run 8,34,journal.pone.0113106.pdf,article (topic not in file name),PLOS ONE,6.4,52.7347,18.5
+run 8,35,Multicomponent_Velocity_Measurement_for.pdf,biomechanics and kinematics,not inferable from the file name,6.929,52.7435,31.7
+run 8,36,pone.0221572.pdf,article (topic not in file name),PLOS ONE,7.035,52.7453,6.3
+run 8,37,strength_and_power_predictors_of_sports_speed.19.pdf,"strength, power, training",not inferable from the file name,7.1,52.7464,3.9
+run 8,38,s40279-020-01350-4.pdf,article (topic not in file name),Sports Medicine (Springer),7.227,52.7485,7.7
+run 8,39,14763140408522829.pdf,article (topic not in file name),Sports Biomechanics,7.677,52.756,27.0
+run 8,40,Pacing_Strategy_in_Men_s_400_m_Hurdles_A.pdf,championship race analysis,not inferable from the file name,7.77,52.7575,5.6
+run 8,41,Men’s 60m – 2018 IAAF Indoor Championships Biomech.pdf,championship race analysis,IAAF/World Athletics championship analysis,8.138,52.7637,22.0
+run 8,42,upside_down.pdf,biomechanics and kinematics,not inferable from the file name,8.309,52.7665,10.3
+run 8,43,9704023v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),8.359,52.7673,3.0
+run 8,44,02640414.2015.1026375.pdf,article (topic not in file name),Journal of Sports Sciences,8.618,52.7717,15.6
+run 8,45,ASSESSMENT_OF_PHYSICAL_FITNESS_COMPONENT.pdf,"strength, power, training",not inferable from the file name,8.998,52.778,22.8
+run 8,46,bf00599521.pdf,article (topic not in file name),European Journal of Applied Physiology (Springer BF DOI),9.291,52.7829,17.6
+run 8,47,nutrients-13-03183.pdf,"physiology, nutrition, anthropometry",Nutrients (MDPI),9.726,52.7901,26.1
+run 8,48,You_Cant_Teach_Speed_Sprinters_Falsify_t.pdf,"strength, power, training",not inferable from the file name,10.513,52.8032,47.2
+run 8,49,ultrasound_proximity.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,10.669,52.8058,9.4
+run 8,50,s42978-019-00042-4.pdf,article (topic not in file name),Journal of Science in Sport and Exercise,10.84,52.8087,10.3
+run 8,51,The_demanding_grey_zone_Sport_indices_by_cardiac_m.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,10.924,52.8101,5.0
+run 8,52,The_Relationship_between_200_m_Performan.pdf,championship race analysis,not inferable from the file name,11.339,52.817,24.9
+run 8,53,p03-062.pdf,article (topic not in file name),not inferable from the file name,12.18,52.831,50.5
+run 8,54,Biomechanics_of_Sprint_Running.pdf,biomechanics and kinematics,not inferable from the file name,12.337,52.8336,9.4
+run 8,55,the_effects_of_different_speed_training_protocols.12.pdf,"strength, power, training",not inferable from the file name,12.344,52.8338,0.4
+run 8,56,Kinematic_Analysis_of_Olympic_Sprint_Per.pdf,biomechanics and kinematics,not inferable from the file name,13.0,52.8447,39.4
+run 8,57,Men's 5000m time analysis - 2017 IAAF World Champi.pdf,championship race analysis,IAAF/World Athletics championship analysis,13.092,52.8462,5.5
+run 8,58,00007256-200131060-00002.pdf,article (topic not in file name),Sports Medicine (Adis/LWW DOI prefix),13.776,52.8576,41.1
+run 8,59,12970_2020_Article_38812.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,14.506,52.8698,43.8
+run 8,60,estimating-body-composition.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,14.607,52.8715,6.0
+run 8,61,s00421-019-04139-011.pdf,article (topic not in file name),European Journal of Applied Physiology,14.764,52.8741,9.4
+run 8,62,physiological-reference-man.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,15.085,52.8795,19.3
+run 8,63,2809.pdf,article (topic not in file name),not inferable from the file name,15.439,52.8853,21.2
+run 8,64,s13102-017-0067-z.pdf,article (topic not in file name),"BMC Sports Science, Medicine and Rehabilitation",15.574,52.8876,8.1
+run 8,65,IMIPACT_OF_SOME_MOTOR_TESTS_IN_IMPLEMENT.pdf,"strength, power, training",not inferable from the file name,15.65,52.8889,4.6
+run 8,66,Physiological_Responses_in_Male_and_Fema.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,15.752,52.8906,6.1
+run 8,67,12970_2020_Article_3884.pdf,"physiology, nutrition, anthropometry",J. Int. Society of Sports Nutrition,16.03,52.8952,16.7
+run 8,68,Running_Dynamics_in_Male_400M_Sprint_Eve.pdf,championship race analysis,not inferable from the file name,16.173,52.8976,8.6
+run 8,69,CONICET_Digital_Nro.9c10e260-fa78-4423-b586-212682292b8c_B.pdf,article (topic not in file name),CONICET Digital repository,16.303,52.8998,7.8
+run 8,70,Relationship_of_selected_physical_fitnes.pdf,article (topic not in file name),not inferable from the file name,16.66,52.9057,21.4
+run 8,71,j.jbiomech.2010.01.044.pdf,biomechanics and kinematics,Journal of Biomechanics,16.681,52.906,1.2
+run 8,72,bio-03-08-689.pdf,article (topic not in file name),not inferable from the file name,17.153,52.9139,28.3
+run 8,73,Does_physical_activity_protect_against_a.pdf,"physiology, nutrition, anthropometry",not inferable from the file name,17.301,52.9164,8.9
+run 8,74,4314.pdf,article (topic not in file name),not inferable from the file name,17.59,52.9212,17.3
+run 8,75,Predictive_Factors_of_Elite_Sprint_Perfo.pdf,article (topic not in file name),not inferable from the file name,18.102,52.9297,30.7
+run 8,76,jab.2016-0356.pdf,biomechanics and kinematics,Journal of Applied Biomechanics,18.121,52.93,1.1
+run 8,77,sms.12389.pdf,article (topic not in file name),Scandinavian Journal of Medicine & Science in Sports,18.322,52.9334,12.1
+run 8,78,Relations_of_the_Variables_of_Power_and.pdf,"strength, power, training",not inferable from the file name,18.761,52.9407,26.3
+run 8,79,9704022v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),18.96,52.944,11.9
+run 8,80,The_effect_of_different_first_200_m_paci.pdf,championship race analysis,not inferable from the file name,19.444,52.9521,29.1
+run 8,81,A_Kinematics_Analysis_Of_Three_Best_100.pdf,biomechanics and kinematics,not inferable from the file name,19.579,52.9544,8.1
+run 8,82,1 - Biomechanics Report WC Berlin 2009 Sprint Men.pdf,Bolt and Berlin 2009,IAAF/World Athletics biomechanics report (Berlin 2009),20.335,52.9669,45.3
+run 8,83,peerj-09-11004.pdf,article (topic not in file name),PeerJ,20.538,52.9703,12.2
+run 8,84,The_Modern_Performance_Coach_Three_Steps.pdf,"strength, power, training",not inferable from the file name,21.088,52.9795,33.0
+run 8,85,Selection_and_Prediction_of_Speed_Abilit.pdf,"strength, power, training",not inferable from the file name,22.113,52.9966,61.5
+run 8,86,Relationships_Between_Vertical_Jump_Metr.pdf,"strength, power, training",not inferable from the file name,22.192,52.9979,4.7
+run 8,87,Mechanical_efficiency_in_athletes_during.pdf,biomechanics and kinematics,not inferable from the file name,23.084,53.0128,53.5
+run 8,88,REGRESSION_ALGORITHMS_IN_ASSESSING_THE_I.pdf,"strength, power, training",not inferable from the file name,23.272,53.0159,11.3
+run 8,89,9705004v1.pdf,"physics preprints (wind, altitude)",arXiv preprint (1997),23.7,53.023,25.7
+run 8,90,The_Relationship_between_Selected_Motor.pdf,"strength, power, training",not inferable from the file name,24.415,53.0349,42.9
+run 8,91,maximizing_strength__the_stimuli_and_mediators_of.22.pdf,"strength, power, training",not inferable from the file name,24.806,53.0415,23.5
+run 8,92,D3.1 Anti-Doping Rules.pdf,World Athletics rules,World Athletics rules,24.841,53.042,2.1
+run 8,93,Interdependencies_of_kinematic_character.pdf,biomechanics and kinematics,not inferable from the file name,25.35,53.0505,30.6
+run 8,94,The_Relationship_Between_Maximal_Strengt.pdf,article (topic not in file name),not inferable from the file name,25.508,53.0532,9.5
+run 8,95,BoltAddendum_Preprint_.pdf,Bolt and Berlin 2009,not inferable from the file name,25.753,53.0572,14.7
+run 8,96,PS3-B04-MoveOSC.pdf,article (topic not in file name),not inferable from the file name,26.101,53.063,20.9
+run 8,97,[personal document withheld],withheld,not inferable from the file name,26.417,53.0683,19.0
+run 8,98,Diff_erences_in_Time_of_Start_Reaction_a.pdf,biomechanics and kinematics,not inferable from the file name,27.259,53.0823,50.5
+run 8,99,ANSURII-TR15-007.pdf,"physiology, nutrition, anthropometry",US Army ANSUR II anthropometric survey report,39.879,53.2927,757.2

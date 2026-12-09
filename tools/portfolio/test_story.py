@@ -59,25 +59,30 @@ def test_readme_paragraphs_skip_headings_badges_code_and_decode_entities():
     assert story.readme_paragraphs(md) == ["A real paragraph that explains what the tool does, long enough to be kept · here."]
 
 
-def test_story_page_carries_timeline_data_and_no_inline_styles():
-    html = story.render_story(ST, RECS, shell, PERSON)
+CHS = [{"slug": "01-first", "n": 1, "label": "Chapter 1", "mark": "1", "title": "First <ch>", "dek": "dek", "part": "e1", "mins": 30, "figures": 4,
+        "repos": ["pub"], "words": 6000}]
+
+
+def test_contents_page_carries_timeline_and_chapters_and_no_inline_styles():
+    html = story.render_story(ST, RECS, CHS, shell, PERSON)
     assert "style=" not in html and "<script>" not in html
-    assert 'src="../../story.js"' in html and 'href="../../style.css"' in html
-    assert "From &lt;a&gt; to b" in html and "second &lt;entry&gt;" in html
+    assert 'src="../../story.js"' in html and 'src="../../book.js"' in html and 'href="../../style.css"' in html
+    assert "From &lt;a&gt; to b" in html and "First &lt;ch&gt;" in html and 'href="01-first.html"' in html
     data = json.loads(re.search(r'id="story-data">(.*?)</script>', html).group(1))
     assert [r["name"] for r in data["repos"]] == ["pub", "priv"]
     assert data["repos"][0]["ticks"] == ["2025-04-01", "2025-09-01"] and data["repos"][1]["private"]
-    assert 'id="exp-e1" data-exp="e1"' in html and 'href="#exp-e1"' in html
-    assert "1 manuscript" in html and "1 manuscripts" not in html
-    assert "mailto:a@example.org" in html
+    assert 'id="part-e1" data-exp="e1"' in html
+    bk = json.loads(re.search(r'id="book-data">(.*?)</script>', html).group(1))
+    assert bk["chapters"][0]["slug"] == "01-first"
+    assert "mailto:a@example.org" in html and "1 manuscript" in html and "1 manuscripts" not in html
 
 
-def test_repo_pages_show_aim_manuscripts_code_and_notebook():
-    pub = story.render_repo(ST, ST["experiment"][0], 1, RECS["pub"], None, RECS["priv"], shell, PERSON)
+def test_repo_pages_show_aim_manuscripts_code_notebook_and_chapters():
+    pub = story.render_repo(ST, RECS["pub"], CHS, None, RECS["priv"], shell, PERSON)
     assert "The aim &lt;then&gt;." in pub and "2 Apr 2025" in pub
     assert "On &lt;x&gt;" in pub and "/blob/HEAD/docs/a%20b.tex" in pub
-    assert "/commit/" + "b" * 40 in pub and "priv.html" in pub
-    priv = story.render_repo(ST, ST["experiment"][0], 1, RECS["priv"], RECS["pub"], None, shell, PERSON)
+    assert "/commit/" + "b" * 40 in pub and "priv.html" in pub and 'href="01-first.html"' in pub
+    priv = story.render_repo(ST, RECS["priv"], [], RECS["pub"], None, shell, PERSON)
     assert "private repository" in priv and "github.com" not in priv.split("<footer")[0].split("</nav>", 1)[1]
     assert "one note" in priv and "style=" not in priv
 
@@ -95,7 +100,7 @@ def test_saved_readings_come_back_with_times():
 
 def test_shipped_stories_parse_and_name_known_lanes():
     stories = story.load_stories(HERE)
-    assert stories, "no stories/*.toml"
+    assert stories, "no stories"
     for st in stories:
         lanes = {l["id"] for l in st.get("lane", [])}
         for x in st["experiment"]:

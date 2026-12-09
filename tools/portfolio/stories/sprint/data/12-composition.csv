@@ -1,0 +1,13 @@
+regime,law,pearson_r,rmse,type_separation_eta
+separated,multiplicative,0.9882,0.0194,0.97085
+separated,additive,0.8412,0.1691,0.97085
+separated,geometric mean,0.8181,0.4495,0.97085
+separated,maximum,0.7346,0.3129,0.97085
+intermediate,multiplicative,0.8066,0.0549,0.23831
+intermediate,additive,0.6232,0.2242,0.23831
+intermediate,geometric mean,0.3078,0.4611,0.23831
+intermediate,maximum,0.3303,0.4228,0.23831
+compressed,multiplicative,0.6395,0.0856,0.00012
+compressed,additive,0.5891,0.2351,0.00012
+compressed,geometric mean,0.0334,0.4633,0.00012
+compressed,maximum,0.1544,0.4621,0.00012

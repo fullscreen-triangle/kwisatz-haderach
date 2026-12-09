@@ -26,6 +26,8 @@ import urllib.parse
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import book
+
 e = html.escape
 UTC = dt.timezone.utc
 NAME_RE = re.compile(r"^[A-Za-z0-9._-]+$")
@@ -75,6 +77,10 @@ def sync(owner: str, name: str, clones: Path) -> Path:
         shutil.rmtree(d, ignore_errors=True)
         git("clone", "--bare", "--filter=blob:none", "--quiet", url, str(d), timeout=900)
     else:
+        # A bare mirror's refs live in packed-refs, leaving refs/ as empty directories; a cleaner
+        # that removes empty directories makes git stop recognising the mirror. Put them back.
+        for sub in ("refs/heads", "refs/tags"):
+            (d / sub).mkdir(parents=True, exist_ok=True)
         git("-C", str(d), "fetch", "--quiet", "--prune", "origin", "+refs/heads/*:refs/heads/*", timeout=600)
     return d
 
@@ -307,7 +313,7 @@ def span(r: dict) -> str:
     return day(r["first"])
 
 
-def repo_card(st: dict, r: dict, exp: dict) -> str:
+def repo_card(r: dict, lane: str) -> str:
     stats = []
     if r["private"]:
         stats.append("private repository")
@@ -322,65 +328,84 @@ def repo_card(st: dict, r: dict, exp: dict) -> str:
         latest = f'<p class="latest"><time>{day(c["t"])}</time> {e(c["s"])}</p>'
     elif r.get("notes"):
         latest = f'<p class="latest">{e(r["notes"][-1])}</p>'
-    return (f'<a class="rcard lane-{e(exp["lane"])}" href="{e(r["name"])}.html"><span class="rname">{e(r["name"])}</span>'
+    return (f'<a class="rcard lane-{e(lane)}" href="{e(r["name"])}.html"><span class="rname">{e(r["name"])}</span>'
             f'<span class="rspan">{span(r)}</span><span class="rstats">{e(" · ".join(stats))}</span>{latest}</a>')
 
 
-def render_story(st: dict, recs: dict[str, dict], shell, person: dict) -> str:
+ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
+
+
+def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, person: dict) -> str:
+    """The book's cover and contents: the timeline, the chapters by part, and the appendix."""
     exps = st["experiment"]
+    parts = {x["id"]: (i, x) for i, x in enumerate(exps, 1)}
     allc = [c for r in recs.values() for c in r["commits"]]
     newest = max((r for r in recs.values() if r["last"]), key=lambda r: r["last"], default=None)
+    total_min = sum(c["mins"] for c in chapters)
     figs = "".join(f'<div><b>{e(f["value"])}</b><span>{e(f["label"])}</span></div>' for f in st.get("figure", []))
-    figs += f'<div><b>{len(recs)}</b><span>repositories</span></div><div><b>{len(allc):,}</b><span>lab notebook entries</span></div>'
-    newline = (f'<p class="newest">Newest entry: {day(newest["last"])}, in <a href="{e(newest["name"])}.html">{e(newest["name"])}</a>'
+    figs += (f'<div><b>{len(chapters)}</b><span>chapters</span></div>'
+             f'<div><b>{sum(c["figures"] for c in chapters)}</b><span>interactive figures</span></div>'
+             f'<div><b>{total_min / 60:.0f} h</b><span>of reading</span></div>'
+             f'<div><b>{len(recs)}</b><span>repositories</span></div><div><b>{len(allc):,}</b><span>lab notebook entries</span></div>')
+    newline = (f'<p class="newest">Latest change to the material: {day(newest["last"])}, in <a href="{e(newest["name"])}.html">{e(newest["name"])}</a>'
                + (f': {e(newest["commits"][0]["s"])}' if newest["commits"] else "") + "</p>") if newest else ""
-    toc = ['<a href="#materials">Materials</a>'] + [f'<a href="#exp-{e(x["id"])}">{i}. {e(x["title"])}</a>'
-                                                     for i, x in enumerate(exps, 1)] + ['<a href="#results">Results</a>', '<a href="#help">Help finish it</a>']
+    start = f'<a class="begin" href="{e(chapters[0]["slug"])}.html">Begin reading →</a>' if chapters else ""
     body = [f'<header class="shero"><div class="wrap"><p class="crumb"><a href="../../index.html">{e(person["name"])}</a></p>'
             f'<h1>{e(st["title"])}</h1><p class="sub">{e(st.get("subtitle", ""))}</p>{paras(st.get("lede", ""))}'
-            f'<div class="sfigs">{figs}</div>{newline}</div></header>',
-            '<section class="tlband"><div class="wrap"><div id="tl" class="tl" role="img" '
+            f'<div class="sfigs">{figs}</div>{newline}<p class="starts">{start}<span id="resume"></span></p></div></header>',
+            '<section class="tlband"><div class="wrap"><h2>The programme at a glance</h2><div id="tl" class="tl" role="img" '
             'aria-label="Timeline of every repository in the story; each tick is a lab notebook entry"></div>'
             '<div id="tip" class="tip" hidden></div>'
             + ('<ol class="mlegend">' + "".join(f'<li><b>{i}</b> <time>{day(m["date"])}</time> {e(m["label"])}</li>'
                                               for i, m in enumerate(st.get("marker", []), 1)) + '</ol>' if st.get("marker") else "") +
             '<p class="tlnote">Each bar is a repository, from its first commit to its latest; each tick is one entry in its '
-            'lab notebook. Every repository began by importing older work, so a bar\u2019s left end is the latest its work can '
-            'have started. Hover for detail; click a bar to open that repository’s manuscripts, code and notebook. '
-            'While you read, the bars of the experiment in view stay lit.</p></div></section>',
-            f'<nav class="toc"><div class="wrap">{"".join(toc)}</div></nav>']
-    mat = st.get("materials", {})
-    if mat:
-        items = "".join(f"<li>{e(i)}</li>" for i in mat.get("items", []))
-        body.append(f'<section id="materials" class="exp"><div class="wrap"><div class="eside"><span class="enum">Materials</span></div>'
-                    f'<div class="emain"><h2>The test subject</h2>{paras(mat.get("text", ""))}<ul class="kit">{items}</ul></div></div></section>')
-    for i, x in enumerate(exps, 1):
-        rs = [recs[r["name"]] for r in x.get("repo", []) if r["name"] in recs]
-        firsts = [r["first"] for r in rs if r["first"]]
-        lasts = [r["last"] for r in rs if r["last"]]
-        when = f"{min(firsts):%b %Y} \u2013 {max(lasts):%b %Y}" if firsts and lasts else ""
-        hind = f'<aside class="hind"><b>In hindsight.</b> {e(" ".join(x["hindsight"].split()))}</aside>' if x.get("hindsight") else ""
-        body.append(f'<section class="exp" id="exp-{e(x["id"])}" data-exp="{e(x["id"])}"><div class="wrap">'
-                    f'<div class="eside"><span class="enum">Experiment {i}</span><span class="ewhen lane-{e(x["lane"])}">{when}</span></div>'
-                    f'<div class="emain"><h2>{e(x["title"])}</h2><dl class="arm"><dt>Aim</dt><dd>{e(x.get("aim", ""))}</dd>'
-                    f'<dt>Method</dt><dd>{e(x.get("method", ""))}</dd></dl>{paras(x.get("text", ""))}{hind}'
-                    f'<div class="rcards">{"".join(repo_card(st, r, x) for r in rs)}</div></div></div></section>')
+            'lab notebook. Every repository began by importing older work, so a bar’s left end is the latest its work can '
+            'have started. Hover for detail; click a bar to open the repository’s dossier. While the contents scroll past, '
+            'the bars of the part in view stay lit.</p></div></section>']
+    toc = [f'<a href="#part-{e(x["id"])}">{ROMAN[i]}. {e(x["title"])}</a>' for i, x in enumerate(exps, 1)]
+    toc += ['<a href="#appendix">Appendix</a>']
+    body.append(f'<nav class="toc"><div class="wrap">{"".join(toc)}</div></nav>')
+    groups: list[tuple[str, list[dict]]] = []
+    for c in chapters:
+        if not groups or groups[-1][0] != c["part"]:
+            groups.append((c["part"], []))
+        groups[-1][1].append(c)
+    cont = []
+    for pid, chs in groups:
+        items = "".join(
+            f'<li><a class="chl" href="{e(c["slug"])}.html" data-slug="{e(c["slug"])}"><span class="cn">{e(c["mark"])}</span>'
+            f'<span class="ct">{e(c["title"])}</span><span class="cd">{e(c["dek"])}</span>'
+            f'<span class="cm">{c["mins"]} min' + (f' · {c["figures"]} figures' if c["figures"] else "") + '<i class="tick"></i></span></a></li>'
+            for c in chs)
+        if pid in parts:
+            i, x = parts[pid]
+            rs = [recs[r["name"]] for r in x.get("repo", []) if r["name"] in recs]
+            firsts = [r["first"] for r in rs if r["first"]]
+            lasts = [r["last"] for r in rs if r["last"]]
+            when = f"{min(firsts):%b %Y} – {max(lasts):%b %Y}" if firsts and lasts else ""
+            cont.append(f'<section class="part lane-{e(x["lane"])}" id="part-{e(pid)}" data-exp="{e(pid)}"><div class="wrap">'
+                        f'<div class="eside"><span class="enum">Part {ROMAN[i]}</span><span class="ewhen">{when}</span></div>'
+                        f'<div class="emain"><h2>{e(x["title"])}</h2>{paras(x.get("text", ""))}<ol class="chs">{items}</ol></div></div></section>')
+        else:
+            cont.append(f'<section class="part"><div class="wrap"><div class="eside"></div><div class="emain"><ol class="chs">{items}</ol></div></div></section>')
+    body.append('<div id="contents">' + "".join(cont) + "</div>")
     cls = {"passed": "ok", "waiting": "wait", "cannot": "no", "open": "open"}
     rows = "".join(f'<tr><td><b>{e(c["name"])}</b></td><td>{e(c["reads"])}</td>'
                    f'<td><span class="st {cls.get(c.get("status"), "open")}">{e(c["result"])}</span></td></tr>'
                    for c in st.get("check", []))
-    body.append(f'<section id="results" class="exp tinted"><div class="wrap"><div class="eside"><span class="enum">Results</span></div>'
-                f'<div class="emain"><h2>Where placing the race stands</h2><div class="scroll"><table class="checks">'
-                f'<thead><tr><th>Check</th><th>What it reads</th><th>Result so far</th></tr></thead><tbody>{rows}</tbody></table></div></div></div></section>')
+    cards = "".join(repo_card(recs[r["name"]], x["lane"]) for x in exps for r in x.get("repo", []) if r["name"] in recs)
     asks = "".join(f'<div class="ask"><h3>{e(a["title"])}</h3><p>{e(a["text"])}</p></div>' for a in st.get("ask", []))
     mail = person.get("email", "")
-    body.append(f'<section id="help" class="exp"><div class="wrap"><div class="eside"><span class="enum">Open</span></div>'
-                f'<div class="emain"><h2>Help finish it</h2><p>The report stops where the evidence does. Any of these would move it on; '
-                f'so would a correction to anything above.</p><div class="asks">{asks}</div>'
+    body.append(f'<section id="appendix" class="part tinted"><div class="wrap"><div class="eside"><span class="enum">Appendix</span></div>'
+                f'<div class="emain"><h2>Where placing the race stands</h2><div class="scroll"><table class="checks">'
+                f'<thead><tr><th>Check</th><th>What it reads</th><th>Result so far</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<h2 id="help">Open questions</h2><p>The account stops where the evidence does. Any of these would move it on; '
+                f'so would a correction to anything in the book.</p><div class="asks">{asks}</div>'
                 + (f'<p class="contact">Write to <a href="mailto:{e(mail)}">{e(mail)}</a>.</p>' if mail else "")
-                + "</div></div></section>")
+                + f'<h2 id="dossiers">Repository dossiers</h2><p>Each repository as its history records it: the aim as first written, '
+                f'every manuscript, the code, and every lab notebook entry.</p><div class="rcards">{cards}</div></div></div></section>')
     data = {"lanes": st.get("lane", []),
-            "exps": [{"id": x["id"], "title": x["title"], "lane": x["lane"], "n": i} for i, x in enumerate(exps, 1)],
+            "exps": [{"id": x["id"], "title": x["title"], "lane": x["lane"], "n": ROMAN[i]} for i, x in enumerate(exps, 1)],
             "repos": [{"name": r["name"], "exp": x["id"], "lane": x["lane"], "private": recs[r["name"]]["private"],
                        "from": recs[r["name"]]["first"].date().isoformat() if recs[r["name"]]["first"] else None,
                        "to": recs[r["name"]]["last"].date().isoformat() if recs[r["name"]]["last"] else None,
@@ -388,16 +413,22 @@ def render_story(st: dict, recs: dict[str, dict], shell, person: dict) -> str:
                        "ticks": sorted({c["t"].date().isoformat() for c in recs[r["name"]]["commits"]})}
                       for x in exps for r in x.get("repo", []) if r["name"] in recs],
             "markers": [{"date": m["date"].isoformat(), "label": m["label"]} for m in st.get("marker", [])]}
-    blob = json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")
-    body.append(f'<script type="application/json" id="story-data">{blob}</script><script src="../../story.js" defer></script>')
+    book = {"book": st["id"], "chapters": [{"slug": c["slug"], "n": c["n"], "label": c["label"], "title": c["title"], "mins": c["mins"]} for c in chapters]}
+    dump = lambda o: json.dumps(o, separators=(",", ":")).replace("<", "\\u003c")
+    body.append(f'<script type="application/json" id="story-data">{dump(data)}</script>'
+                f'<script type="application/json" id="book-data">{dump(book)}</script>'
+                '<script src="../../story.js" defer></script><script src="../../book.js" defer></script>')
     return shell(f'{st["title"]} · {person["name"]}', "\n".join(body), depth=2)
 
 
-def render_repo(st: dict, x: dict, i: int, r: dict, prev: dict | None, nxt: dict | None, shell, person: dict) -> str:
-    head = (f'<header class="rhero"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a> \u203a '
-            f'<a href="index.html#exp-{e(x["id"])}">Experiment {i}: {e(x["title"])}</a></p><h1>{e(r["name"])}</h1>'
+def render_repo(st: dict, r: dict, chs: list[dict], prev: dict | None, nxt: dict | None, shell, person: dict) -> str:
+    where = " · ".join(f'<a href="{e(c["slug"])}.html">{e(c["label"])}: {e(c["title"])}</a>' for c in chs)
+    head = (f'<header class="rhero"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a> › '
+            f'<a href="index.html#dossiers">Repository dossiers</a></p><h1>{e(r["name"])}</h1>'
             f'<p class="sub">{span(r)}' + (f' · {plural(len(r["commits"]), "lab notebook entry", "lab notebook entries")} · {plural(r["files"], "file")}' if not r["private"] else " · private repository")
-            + "</p>" + (f'<p class="links"><a href="{e(r["url"])}">The code on GitHub</a></p>' if r["url"] else "") + "</div></header>")
+            + "</p>" + (f'<p class="links"><a href="{e(r["url"])}">The code on GitHub</a></p>' if r["url"] else "")
+            + (f'<p class="inch">Told in {where}</p>' if where else "") + "</div></header>")
+
     secs = []
     if r["private"]:
         notes = "".join(f"<li>{e(n)}</li>" for n in r["notes"])
@@ -443,13 +474,138 @@ def render_repo(st: dict, x: dict, i: int, r: dict, prev: dict | None, nxt: dict
 
 # ── assembly ────────────────────────────────────────────────────────────────────
 
+MAX_REPO_FILE = 60 * 1024 * 1024   # a data or media file read from a repository
+
+
 def load_stories(here: Path) -> list[dict]:
+    """stories/<id>/story.toml (with chapters/, data/, media/ beside it) or stories/<id>.toml."""
     out = []
-    for f in sorted((here / "stories").glob("*.toml")):
+    for f in sorted((here / "stories").glob("*/story.toml")) + sorted((here / "stories").glob("*.toml")):
         st = tomllib.loads(f.read_text(encoding="utf-8"))
         if NAME_RE.match(st.get("id", "")):
+            st["_dir"] = f.parent if f.name == "story.toml" else None
             out.append(st)
     return out
+
+
+def repo_files(owner: str, name: str, clones: Path, cache: Path, paths: list[str]) -> dict[str, bytes]:
+    """Files at HEAD of a public repository's mirror, kept by hash so each is fetched once."""
+    d = sync(owner, name, clones)
+    shas = {}
+    for p in paths:
+        try:
+            shas[p] = git("-C", str(d), "rev-parse", "--verify", "--quiet", f"HEAD:{p}").strip()
+        except Exception:
+            log(f"{name}: no {p} at HEAD")
+    cache.mkdir(parents=True, exist_ok=True)
+    want = [s for s in shas.values() if not (cache / s).exists()]
+    if want:
+        try:
+            git("-C", str(d), "fetch", "--quiet", "--no-tags", "--no-write-fetch-head", "--recurse-submodules=no",
+                "--filter=blob:none", "origin", *want, timeout=900)
+        except Exception as ex:
+            log(f"{name}: batch fetch failed ({ex}); fetching one by one")
+    out = {}
+    for p, sha in shas.items():
+        f = cache / sha
+        if not f.exists():
+            proc = subprocess.run(["git", "-c", "credential.helper=", "-c", "protocol.allow=never", "-c",
+                                   "protocol.https.allow=always", "-C", str(d), "cat-file", "blob", sha],
+                                  env=git_env(), capture_output=True, timeout=900)
+            if proc.returncode != 0 or len(proc.stdout) > MAX_REPO_FILE:
+                log(f"{name}: {p} not read ({'too large' if proc.returncode == 0 else 'git error'})")
+                continue
+            f.write_bytes(proc.stdout)
+        out[p] = f.read_bytes()
+    return out
+
+
+def read_story_repos(st: dict, chapters: list, owner: str, public: dict, state: Path, clones: Path, blobs: Blobs,
+                     offline: bool) -> dict[str, dict]:
+    recs: dict[str, dict] = {}
+    declared = [r for x in st.get("experiment", []) for r in x.get("repo", [])]
+    names = [r["name"] for r in declared] + [n for c in chapters for n in c.fm.get("repos", [])]
+    by_name = {r["name"]: r for r in declared}
+    for name in dict.fromkeys(names):
+        if not NAME_RE.match(name):
+            continue
+        r = by_name.get(name, {"name": name})
+        if r.get("private") or name not in public:
+            recs[name] = private_repo(r)
+            continue
+        cache = state / f"story-{name}.json"
+        try:
+            if offline:
+                raise RuntimeError("offline")
+            recs[name] = read_repo(owner, name, clones, blobs)
+            cache.write_text(json.dumps(recs[name], default=str), encoding="utf-8")
+        except Exception as ex:
+            log(f"{name}: {ex}; using the last good reading")
+            recs[name] = revive(cache) or private_repo({"name": name})
+    return recs
+
+
+def gather_files(st: dict, chapters: list, owner: str, public: dict, state: Path, clones: Path,
+                 offline: bool) -> tuple[dict[str, Path | bytes], dict[str, Path | bytes]]:
+    """Data and media by name: the story's own files, then files chapters read from public repositories."""
+    data: dict[str, Path | bytes] = {}
+    media: dict[str, Path | bytes] = {}
+    sd = st.get("_dir")
+    if sd:
+        for f in sorted((sd / "data").glob("*")) if (sd / "data").is_dir() else []:
+            if f.is_file() and NAME_RE.match(f.name):
+                data[f.name] = f
+        for f in sorted((sd / "media").glob("*")) if (sd / "media").is_dir() else []:
+            if f.is_file() and NAME_RE.match(f.name):
+                media[f.name] = f
+    wants: dict[str, list[tuple[str, str, dict]]] = defaultdict(list)
+    for c in chapters:
+        for kind, store in (("data", data), ("assets", media)):
+            for item in c.fm.get(kind, []):
+                if NAME_RE.match(item.get("name", "")) and item.get("repo") in public and item["name"] not in store:
+                    wants[item["repo"]].append((item["path"], item["name"], data if kind == "data" else media))
+    for repo, items in wants.items():
+        try:
+            if offline:
+                raise RuntimeError("offline")
+            got = repo_files(owner, repo, clones, state / "story-files", [p for p, _, _ in items])
+        except Exception as ex:
+            log(f"{repo}: files not read ({ex})")
+            got = {}
+        for p, name, store in items:
+            if p in got:
+                store[name] = got[p]
+    return data, media
+
+
+def write_file(dst: Path, src: Path | bytes) -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(src, Path):
+        shutil.copyfile(src, dst)
+    else:
+        dst.write_bytes(src)
+
+
+def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dict, shell) -> tuple[list[dict], list[str], set, dict[str, str]]:
+    """(chapter summaries, problems, data names used, page html by slug)."""
+    parts = {x["id"]: (i, x) for i, x in enumerate(st.get("experiment", []), 1)}
+    murls = {n: f"media/{n}" for n in media}
+    summaries, problems, used, pages = [], [], set(), {}
+    rendered = []
+    for ch in chapters:
+        ctx = book.Ctx(data=data, media=murls, repos=recs)
+        doc = book.render(ch.body, ctx)
+        rendered.append((ch, doc, ctx))
+        problems += [f"{ch.slug}: {p}" for p in ctx.problems]
+        used |= ctx.used_data
+        summaries.append({"slug": ch.slug, "n": ch.n, "label": ch.label, "mark": ch.mark, "title": ch.title, "dek": ch.fm.get("dek", ""),
+                          "part": ch.fm.get("part", ""), "mins": book.minutes(doc, ctx),
+                          "figures": ctx.charts + ctx.videos, "repos": ch.fm.get("repos", []), "words": doc.words})
+    for k, (ch, doc, ctx) in enumerate(rendered):
+        prev = chapters[k - 1] if k else None
+        nxt = chapters[k + 1] if k + 1 < len(chapters) else None
+        pages[ch.slug] = book.chapter_page(st, ch, doc, ctx, summaries[k]["mins"], prev, nxt, parts, shell)
+    return summaries, problems, used, pages
 
 
 def build_stories(stories: list[dict], owner: str, public: dict, state: Path, out: Path, shell, person: dict,
@@ -460,39 +616,39 @@ def build_stories(stories: list[dict], owner: str, public: dict, state: Path, ou
     blobs = Blobs(state / f"story-blobs-v{READ_VERSION}.json")
     summaries = []
     for st in stories:
-        recs: dict[str, dict] = {}
-        for x in st.get("experiment", []):
-            for r in x.get("repo", []):
-                name = r["name"]
-                if name in recs or not NAME_RE.match(name):
-                    continue
-                if r.get("private") or name not in public:
-                    recs[name] = private_repo(r)
-                    continue
-                cache = state / f"story-{name}.json"
-                try:
-                    if offline:
-                        raise RuntimeError("offline")
-                    recs[name] = read_repo(owner, name, clones, blobs)
-                    cache.write_text(json.dumps(recs[name], default=str), encoding="utf-8")
-                except Exception as ex:
-                    log(f"{name}: {ex}; using the last good reading")
-                    recs[name] = revive(cache) or private_repo({"name": name})
+        chapters = book.load_chapters(st["_dir"]) if st.get("_dir") else []
+        recs = read_story_repos(st, chapters, owner, public, state, clones, blobs, offline)
+        data, media = gather_files(st, chapters, owner, public, state, clones, offline)
+        chs, problems, used, pages = render_chapters(st, chapters, recs, data, media, shell)
+        for p in problems:
+            log(f'{st["id"]}: {p}')
         d = out / "story" / st["id"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(render_story(st, recs, shell, person), encoding="utf-8", newline="\n")
-        order = [(i, x, recs[r["name"]]) for i, x in enumerate(st.get("experiment", []), 1)
-                 for r in x.get("repo", []) if r["name"] in recs]
-        for k, (i, x, r) in enumerate(order):
-            prev = order[k - 1][2] if k else None
-            nxt = order[k + 1][2] if k + 1 < len(order) else None
-            (d / f'{r["name"]}.html').write_text(render_repo(st, x, i, r, prev, nxt, shell, person), encoding="utf-8", newline="\n")
+        for name in used:
+            if name.endswith(".csv"):
+                write_file(d / "data" / (name[:-4] + ".json"), book.csv_to_json(data[name]))
+            else:
+                write_file(d / "data" / name, data[name])
+        for name, src in media.items():
+            write_file(d / "media" / name, src)
+        for slug, page_html in pages.items():
+            (d / f"{slug}.html").write_text(page_html, encoding="utf-8", newline="\n")
+        (d / "index.html").write_text(render_story(st, recs, chs, shell, person), encoding="utf-8", newline="\n")
+        order = [recs[r["name"]] for x in st.get("experiment", []) for r in x.get("repo", []) if r["name"] in recs]
+        order += [r for r in recs.values() if r not in order]
+        for k, r in enumerate(order):
+            told = [c for c in chs if r["name"] in c["repos"]]
+            prev = order[k - 1] if k else None
+            nxt = order[k + 1] if k + 1 < len(order) else None
+            (d / f'{r["name"]}.html').write_text(render_repo(st, r, told, prev, nxt, shell, person), encoding="utf-8", newline="\n")
         newest = max((r for r in recs.values() if r["last"]), key=lambda r: r["last"], default=None)
         summaries.append({"id": st["id"], "title": st["title"], "subtitle": st.get("subtitle", ""), "lede": st.get("lede", ""),
                           "repos": len(recs), "entries": sum(len(r["commits"]) for r in recs.values()),
-                          "experiments": len(st.get("experiment", [])),
+                          "experiments": len(st.get("experiment", [])), "chapters": len(chs),
+                          "hours": sum(c["mins"] for c in chs) / 60, "figures": sum(c["figures"] for c in chs),
                           "newest": (newest["name"], newest["last"]) if newest else None})
-        log(f'{st["id"]}: {len(recs)} repositories, {summaries[-1]["entries"]} notebook entries')
+        log(f'{st["id"]}: {len(chs)} chapters, {len(recs)} repositories, {summaries[-1]["entries"]} notebook entries, '
+            f'{len(problems)} problems')
     blobs.save()
     return summaries
 
@@ -512,3 +668,81 @@ def revive(cache: Path) -> dict | None:
     r["langs"] = [tuple(x) for x in r["langs"]]
     r["dirs"] = [tuple(x) for x in r["dirs"]]
     return r
+
+
+# ── checking a story while writing it ───────────────────────────────────────────
+
+SPECTACULAR_CLI = Path.home() / "Documents" / "vision" / "spectacular" / "cli" / "spectacular.mjs"
+
+
+def check(story_id: str, state: Path | None = None) -> int:
+    """Renders every chapter of a story offline and reports what would break: unknown blocks,
+    missing data files or columns, repositories not in the story, and (when spectacular's CLI
+    is installed) every chart spec as spectacular itself validates it. Exit 1 on any problem."""
+    import tempfile
+    stories = [s for s in load_stories(Path(__file__).resolve().parent) if s["id"] == story_id]
+    if not stories or not stories[0].get("_dir"):
+        print(f"no story directory stories/{story_id}/", file=sys.stderr)
+        return 2
+    st = stories[0]
+    chapters = book.load_chapters(st["_dir"])
+    names = [r["name"] for x in st.get("experiment", []) for r in x.get("repo", [])] + \
+            [n for c in chapters for n in c.fm.get("repos", [])]
+    recs = {}
+    for n in dict.fromkeys(names):
+        cached = revive(state / f"story-{n}.json") if state else None
+        recs[n] = cached or private_repo({"name": n})
+    data, media = gather_files(st, [], "", {}, Path(tempfile.gettempdir()), Path(tempfile.gettempdir()), True)
+    for c in chapters:  # files read from repositories at build time: present by name here
+        for item in c.fm.get("data", []):
+            data.setdefault(item["name"], b"")
+        for item in c.fm.get("assets", []):
+            media.setdefault(item["name"], b"")
+    chs, problems, used, _ = render_chapters(st, chapters, recs, data, media, lambda t, b, depth=2, head="": "")
+    total_w = total_m = total_f = 0
+    for c in chs:
+        print(f'{c["slug"]:<48} {c["words"]:>6} words {c["mins"]:>4} min {c["figures"]:>3} figures')
+        total_w += c["words"]; total_m += c["mins"]; total_f += c["figures"]
+    print(f'{"total":<48} {total_w:>6} words {total_m:>4} min {total_f:>3} figures ({total_m / 60:.1f} h)')
+    node = shutil.which("node")
+    if node and SPECTACULAR_CLI.exists():
+        with tempfile.TemporaryDirectory() as tmp:
+            k = 0
+            for ch in chapters:
+                for m in re.finditer(r"```chart[^\n]*\n(.*?)\n```", ch.body, re.S):
+                    k += 1
+                    try:
+                        spec = json.loads(m.group(1))["spec"]
+                    except Exception as ex:
+                        problems.append(f"{ch.slug}: chart {k}: {ex}")
+                        continue
+                    name = Path(spec.get("data", {}).get("url", "")).name
+                    src = data.get(name)
+                    if isinstance(src, Path):
+                        shutil.copyfile(src, Path(tmp) / name)
+                    elif not src:
+                        continue  # read from a repository at build time, or already reported
+                    else:
+                        (Path(tmp) / name).write_bytes(src)
+                    sp = Path(tmp) / f"chart-{k}.spec.json"
+                    sp.write_text(json.dumps({**spec, "data": {**spec["data"], "url": name}}), encoding="utf-8")
+                    p = subprocess.run([node, str(SPECTACULAR_CLI), "validate", str(sp), "--json"],
+                                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+                    if p.returncode != 0:
+                        problems.append(f"{ch.slug}: chart on {name}: spectacular says {(p.stdout or p.stderr).strip()[:600]}")
+    else:
+        print("spectacular CLI not found; chart specs were not validated by it", file=sys.stderr)
+    for p in problems:
+        print("PROBLEM", p)
+    print("clean" if not problems else f"{len(problems)} problems")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(description="Check a story's chapters while writing them.")
+    ap.add_argument("cmd", choices=["check"])
+    ap.add_argument("story")
+    ap.add_argument("--state", type=Path, default=None, help="a build's state dir, for real repository readings")
+    a = ap.parse_args()
+    sys.exit(check(a.story, a.state))

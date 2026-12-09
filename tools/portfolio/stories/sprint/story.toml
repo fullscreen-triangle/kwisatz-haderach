@@ -1,0 +1,245 @@
+# A book on groupbench.com: /story/sprint/. Chapters are chapters/NN-slug.md; data and media
+# for their figures are data/ and media/, or files the chapters read from public repositories.
+# The words change only when edited here; dates, commit counts, manuscripts, code and the lab
+# notebooks come from the repositories at every hourly build. A repository is fetched only if
+# it is public on GitHub; one marked private = true is described from the notes below.
+
+id = "sprint"
+title = "From 10.78 to 9.58"
+subtitle = "Two years, seventeen repositories and every computing method tried on one sprint race"
+lede = """
+A sprinter whose best over 100 metres was 10.78 seconds set out to understand how Usain Bolt ran
+9.58 in Berlin on 16 August 2009. Over two years the question was put to equations of the body,
+wearable sensors, genomics, video analysis, language models and models of the cell. Then the
+question changed: not how the race was run, but when, to the second, on the world's clock. The
+method built to answer it, which reads the electric grid out of footage, outgrew the race. This
+book follows the programme chapter by chapter, with the theory behind each tool, the data it
+produced and the places where it went wrong. The account is not finished; its last pages list
+what would finish it."""
+
+[[figure]]
+value = "10.78 s"
+label = "the author’s best, 100 m"
+
+[[figure]]
+value = "9.58 s"
+label = "Berlin, 16 August 2009"
+
+[[figure]]
+value = "1.20 s"
+label = "the gap to be explained"
+
+# Lanes of the timeline, in order.
+[[lane]]
+id = "body"
+title = "The body"
+
+[[lane]]
+id = "data"
+title = "Data and language"
+
+[[lane]]
+id = "phys"
+title = "Inside the body"
+
+[[lane]]
+id = "grid"
+title = "The race in time"
+
+[[marker]]
+date = 2025-10-04
+label = "The Berlin 100 m derivation"
+
+[[marker]]
+date = 2026-12-02
+label = "The race entered in the geocoder"
+
+# ── Parts of the book, in the order the work was done. A repository's dates come from git
+# and are the latest its work can have started: each began by importing older work. ───────────
+[[experiment]]
+id = "equations"
+lane = "body"
+title = "The body as equations"
+text = """
+The programme began with the body written as equations: segments, joints and muscles as coupled
+oscillators, solved for the phases of a sprint, with the Berlin final as the worked case. The
+work started in a general solver for oscillatory dynamics and moved into a dedicated framework,
+which later grew a language for musculoskeletal models whose primitive is the closed loop."""
+[[experiment.repo]]
+name = "huygens"
+
+[[experiment.repo]]
+name = "hehahe"
+
+[[experiment]]
+id = "athlete-data"
+lane = "body"
+title = "The athlete as data"
+text = """
+The second approach held the athlete as data: a data model of the sprinting body, the
+high-resolution reconstruction of position from the GPS of sports watches on a running track, and
+the reading of whole genomes for the variants associated with sprint performance."""
+[[experiment.repo]]
+name = "homo-veloce"
+
+[[experiment.repo]]
+name = "sighthound"
+
+[[experiment.repo]]
+name = "gospel"
+
+[[experiment]]
+id = "video"
+lane = "body"
+title = "Reading the race from video"
+text = """
+Most of what is known about the fastest runners exists only as footage. Two systems set out to
+recover a sprinter's body from ordinary video: pose estimation, velocity from frames, and
+three-dimensional biomechanical models fitted to broadcast clips, down to the maximum-velocity
+phase of the 9.58."""
+[[experiment.repo]]
+name = "moriarty-sese-seko"
+
+[[experiment.repo]]
+name = "space-computer"
+
+[[experiment]]
+id = "language"
+lane = "data"
+title = "Language models of sprinting"
+text = """
+The literature on sprinting runs to hundreds of papers. Two systems tried to make it answerable: a
+framework for distilling small language models on a single domain, and an eight-stage retrieval
+pipeline over the papers and over postures extracted from races."""
+[[experiment.repo]]
+name = "purpose"
+
+[[experiment.repo]]
+name = "four-sided-triangle"
+
+[[experiment]]
+id = "inside"
+lane = "phys"
+title = "Inside the body"
+text = """
+Below the skin: the cell as a hierarchy of electrical circuits with ATP as the unit of rate, what
+substances do in a sprinter's body, and the gut microbiome as a system of coupled oscillators. All
+three took the 9.58 as their worked example."""
+[[experiment.repo]]
+name = "nebuchadnezzar"
+
+[[experiment.repo]]
+name = "mekaneck"
+
+[[experiment.repo]]
+name = "hippodrome"
+
+[[experiment]]
+id = "utc"
+lane = "grid"
+title = "The race on the UTC timeline"
+text = """
+A different question: when, exactly, was the race run? The footage comes from many cameras, and no
+camera's clock can be trusted. Every camera in the stadium shared one clock, though: the European
+electric grid, whose frequency wanders by tens of millihertz and is recorded. The hum and the
+flicker of the lights are a timestamp. The idea became a geocoder that tests a stated place and
+time against independent emitters: the grid, the sun, aircraft, scheduled sources."""
+[[experiment.repo]]
+name = "geodcat-ap-plus-consumer"
+private = true
+from = 2026-10-21
+to = 2026-12-08
+about = "A consumer of wearable recordings (FIT, TCX, GPX) that became a geocoder: a stated place and time tested against the grid, the sun, aircraft and scheduled sources."
+notes = ["2026-10-21 · Begins as a consumer of wearable activity recordings.",
+         "2026-12-02 · Geocoding by the electric network frequency; the Berlin final entered as a claim, 19:35 UTC.",
+         "2026-12-06 · The geocode and imprint crates; tests on a synthetic grid record."]
+
+[[experiment]]
+id = "outgrew"
+lane = "grid"
+title = "What outgrew the race"
+text = """
+The checks built for the race proved more general than the question. Mains hum read from any
+recording; a single camera tested against one rigid world, one light and one grid; road friction
+from probe vehicles; the costs a firm's ledger cannot see. Each took a piece of the geocoder with
+it."""
+[[experiment.repo]]
+name = "tsuchi"
+private = true
+from = 2026-12-06
+to = 2026-12-06
+about = "Mains hum read from any recording, adapted from the geocoder's schema; 50 Hz and 60 Hz areas."
+notes = ["2026-12-06 · Adapted from the geocoding schema; matching hum against a grid-frequency record is the geocoder's verification path."]
+
+[[experiment.repo]]
+name = "kage"
+private = true
+from = 2026-12-06
+to = 2026-12-08
+about = "One camera, one rigid world, one light, one time scale, one grid, one speed of sound."
+notes = ["2026-12-06 · Checks a stated place and time against frequency records, shadows and Doppler.",
+         "2026-12-08 · Manuscript, Table 1: 100 Hz flicker aliases to 0 Hz at 25 and 50 fps."]
+
+[[experiment.repo]]
+name = "mobility-dcat-ap-plus-road"
+private = true
+from = 2026-10-22
+to = 2026-12-08
+about = "Road friction from probe vehicles, published only where grip binds."
+notes = ["2026-12-08 · Placement uses the geocoder's corroboration rule."]
+
+[[experiment.repo]]
+name = "dcat-ap-plus-finance"
+private = true
+from = 2026-11-10
+to = 2026-12-09
+about = "The cost a firm's ledger of supplier tiers cannot see, as an exact interval."
+notes = ["2026-12-08 · Place and time checked from position fixes and shadow bearings against the sun."]
+
+# ── Results so far: where placing the race stands. status: passed | waiting | cannot | open ──
+[[check]]
+name = "Sun position"
+reads = "Solar elevation at the stadium at 19:35 UTC"
+result = "The sun was below the horizon, as the night footage shows"
+status = "passed"
+
+[[check]]
+name = "Grid flicker in frames"
+reads = "Brightness of lit surfaces, frame by frame"
+result = "Cannot apply to frame means at 25 or 50 fps: 100 Hz aliases to 0 Hz"
+status = "cannot"
+
+[[check]]
+name = "Grid hum in audio"
+reads = "Mains hum in the broadcast sound, matched to the grid's frequency record"
+result = "Waits for the 2009 Continental Europe frequency record"
+status = "waiting"
+
+[[check]]
+name = "Aircraft Doppler"
+reads = "Engine tones over the stadium against flight tracks"
+result = "Declared, not yet run"
+status = "open"
+
+[[check]]
+name = "Verdict"
+reads = "All checks together"
+result = "Undecided"
+status = "waiting"
+
+# ── What would finish it. ───────────────────────────────────────────────────────────────────
+[[ask]]
+title = "The grid's frequency on 16 August 2009"
+text = "A record of the Continental Europe grid frequency for 19:30 to 19:40 UTC that evening, at one-second resolution or better."
+
+[[ask]]
+title = "The broadcast as it went out"
+text = "The original broadcast audio, or a recording of it that was never re-encoded, so the mains hum survives."
+
+[[ask]]
+title = "Aircraft over Berlin that evening"
+text = "Flight tracks over the Olympiastadion between 19:30 and 19:40 UTC, to test the Doppler of any engine on the soundtrack."
+
+[[ask]]
+title = "A camera's own clock"
+text = "Footage from any camera in the stadium whose frame rate and shutter are known, especially one with a rolling shutter."

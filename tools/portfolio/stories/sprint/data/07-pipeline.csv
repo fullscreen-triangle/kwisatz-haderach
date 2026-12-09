@@ -1,0 +1,22 @@
+source,target,module,file
+video frames,person boxes (Faster R-CNN),pose,src/core/pose/human_detector.py
+person boxes (Faster R-CNN),identities (IoU + Hungarian),pose,src/core/pose/multi_person_tracker.py
+identities (IoU + Hungarian),athletes (distance to track green),pose,src/core/pose/athlete_detection.py
+athletes (distance to track green),speed (one px-per-m scale),motion,src/core/motion/movement_detector.py
+video frames,33 landmarks (BlazePose),pose,src/pipeline.py
+33 landmarks (BlazePose),One-Euro smoothing,pose,src/core/pose/one_euro_filter.py
+One-Euro smoothing,"kinematics (angles, velocities)",dynamics,src/core/dynamics/kinematics_analyzer.py
+"kinematics (angles, velocities)","stride (length, frequency, contact)",dynamics,src/core/dynamics/stride_analyzer.py
+"stride (length, frequency, contact)",synchronisation (coherence),dynamics,src/core/dynamics/sync_analyzer.py
+"kinematics (angles, velocities)",ground reaction force,dynamics,src/core/dynamics/grf_analyzer.py
+ground reaction force,leg inverse dynamics,dynamics,src/core/dynamics/dynamics_analyzer.py
+One-Euro smoothing,stabilography (sway),motion,src/core/motion/stabilography.py
+video frames,scene cuts and quality,scene,src/core/scene
+"stride (length, frequency, contact)",language model (OPT-1.3B),interpretation,src/moriarty_pipeline.py
+ground reaction force,language model (OPT-1.3B),interpretation,src/moriarty_pipeline.py
+synchronisation (coherence),language model (OPT-1.3B),interpretation,src/moriarty_pipeline.py
+stabilography (sway),language model (OPT-1.3B),interpretation,src/moriarty_pipeline.py
+leg inverse dynamics,reports and overlays,interpretation,src/core/motion/visualization.py
+speed (one px-per-m scale),reports and overlays,interpretation,src/core/motion/visualization.py
+scene cuts and quality,reports and overlays,interpretation,src/core/motion/visualization.py
+language model (OPT-1.3B),reports and overlays,interpretation,src/core/motion/visualization.py

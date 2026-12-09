@@ -1,0 +1,9 @@
+source,target,relation,date
+tsuchi,geodcat-ap-plus-consumer,"adapted its schema (bands, outcomes, grid emitter)",2026-12-06
+gdc-imprints,tsuchi,"the same nine source files, renamed vocabulary",2026-12-06
+geodcat-ap-plus-consumer,gdc-imprints,reads hum tracks from it,2026-12-06
+kage,geodcat-ap-plus-consumer,hands derived places and times to it,2026-12-06
+kage,tsuchi,reads its hum report,2026-12-06
+mobility-dcat-ap-plus-road,geodcat-ap-plus-consumer,cites its corroboration rule,2026-12-08
+dcat-ap-plus-finance,geodcat-ap-plus-consumer,same ephemeris and shadow test (not cited),2026-12-08
+tsuchi,heihachi,lives in its tree; plans to use its matching engine,2026-12-06

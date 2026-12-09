@@ -172,7 +172,7 @@ def axis_svg(ax: Axis) -> str:
     return f'<svg class="axis" viewBox="0 0 150 18" aria-hidden="true">{"".join(labels)}</svg>'
 
 
-def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "") -> str:
+def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "", head: str = "") -> str:
     """One page of the site. depth is how many folders below the root the page sits."""
     person = cfg["person"]
     now = dt.datetime.now(UTC)
@@ -190,7 +190,7 @@ def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "") -> st
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc[:300])}">
-{canon}<link rel="stylesheet" href="{up}style.css">
+{canon}<link rel="stylesheet" href="{up}style.css">{head}
 </head><body>
 <nav class="top"><div class="wrap">
 <a class="me" href="{home}#top">{e(person['name'])}</a>
@@ -210,13 +210,16 @@ def render_stories(summaries: list[dict]) -> str:
         newest = ""
         if s.get("newest"):
             name, t = s["newest"]
-            newest = f'<p class="newest">Newest entry {t.day} {t:%b %Y}, in {e(name)}</p>'
+            newest = f'<p class="newest">Latest change to the material {t.day} {t:%b %Y}, in {e(name)}</p>'
+        hours = s.get("hours", 0)
+        nums = ((f'<b>{s.get("chapters", 0)}</b> chapters · ' if s.get("chapters") else "")
+                + (f'about <b>{hours:.0f} hours</b> of reading · <b>{s.get("figures", 0)}</b> interactive figures · ' if hours >= 1 else "")
+                + f'<b>{s["repos"]}</b> repositories · <b>{s["entries"]:,}</b> lab notebook entries')
         cards.append(f'<a class="storycard" href="story/{e(s["id"])}/">'
                      f'<h3>{e(s["title"])}</h3><p class="sub">{e(s["subtitle"])}</p>{prose(s["lede"])}'
-                     f'<p class="nums"><b>{s["experiments"]}</b> experiments · <b>{s["repos"]}</b> repositories · '
-                     f'<b>{s["entries"]:,}</b> lab notebook entries</p>{newest}<span class="go">Read the report →</span></a>')
+                     f'<p class="nums">{nums}</p>{newest}<span class="go">Open the book →</span></a>')
     return ('<section id="story"><div class="wrap"><h2>Story</h2>'
-            '<p class="lead">The same years, told through one question at a time. Each report is rebuilt from the '
+            '<p class="lead">The same years, told at length through one question. Each book is rebuilt from the '
             'repositories every hour, so it grows as the work does.</p>'
             f'<div class="stories">{"".join(cards)}</div></div></section>')
 
@@ -393,7 +396,7 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     stories = story.load_stories(HERE)
     if stories:
         cfg = {**cfg, "_stories": stories}
-        shell = lambda title, body, depth=2: page(title, body, cfg, depth)
+        shell = lambda title, body, depth=2, head="": page(title, body, cfg, depth, head=head)
         try:
             cfg["_stories"] = story.build_stories(stories, cfg["owner"], public, state, tmp, shell,
                                                   cfg["person"], offline=offline) or stories
@@ -401,7 +404,9 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
             log(f"stories failed ({ex}); building without them")
             shutil.rmtree(tmp / "story", ignore_errors=True)
             cfg["_stories"] = []
-        shutil.copyfile(HERE / "story.js", tmp / "story.js")
+        for js in ("story.js", "book.js"):
+            shutil.copyfile(HERE / js, tmp / js)
+        shutil.copytree(HERE / "vendor", tmp / "lib", ignore=shutil.ignore_patterns("README.md"))
     (tmp / "index.html").write_text(render_index(cfg, groups, earlier, ax), encoding="utf-8", newline="\n")
     shutil.copyfile(HERE / "style.css", tmp / "style.css")
 

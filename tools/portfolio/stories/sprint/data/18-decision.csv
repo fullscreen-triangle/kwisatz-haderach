@@ -1,0 +1,24 @@
+case,system,sensor,low_s,high_s,role
+1. hum alone,hum (ENF match),microphone,-1.8,2.1,open
+1. hum alone,value,none,,,undecided
+2. hum and shadow,hum (ENF match),microphone,-1.8,2.1,corroborating
+2. hum and shadow,shadow bearing,image sensor,-40.0,35.0,corroborating
+2. hum and shadow,value,intersection,-1.8,2.1,solved value
+3. hum and stars,hum (ENF match),microphone,-1.8,2.1,corroborating
+3. hum and stars,star bearings,image sensor,0.4,0.9,corroborating
+3. hum and stars,value,intersection,0.4,0.9,solved value
+"4. two harmonics, one microphone","hum, 2nd harmonic",microphone,-1.8,2.1,open
+"4. two harmonics, one microphone","hum, 3rd harmonic",microphone,-2.5,1.2,open
+"4. two harmonics, one microphone",value,none,,,undecided
+5. an outlier,hum (ENF match),microphone,-1.8,2.1,corroborating
+5. an outlier,star bearings,image sensor,0.4,0.9,corroborating
+5. an outlier,second camera's stars,camera 2,31.0,33.5,declined
+5. an outlier,value,intersection,0.4,0.9,solved value
+6. two cliques tie,hum (ENF match),microphone,-1.8,2.1,open
+6. two cliques tie,star bearings,image sensor,0.4,0.9,open
+6. two cliques tie,second recording's hum,microphone 2,60.5,63.0,open
+6. two cliques tie,second recording's stars,camera 2,61.0,61.8,open
+6. two cliques tie,value,none,,,undecided
+7. a shared error,hum (record 30 s late),microphone,28.2,32.1,corroborating
+7. a shared error,stars (clock 30 s late),image sensor,30.4,30.9,corroborating
+7. a shared error,value,intersection,30.4,30.9,solved value

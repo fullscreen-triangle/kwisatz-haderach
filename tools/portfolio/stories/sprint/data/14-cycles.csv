@@ -1,0 +1,41 @@
+cycle,channel,sum_s,low_s,high_s,verdict,camera_d
+A-B-C,picture,-0.0059,-0.1559,0.1441,closes,avoids D
+A-B-C,sound,0.0006,-0.0294,0.0306,closes,avoids D
+A-B-D,picture,-1.9953,-2.1453,-1.8453,does not close,through D
+A-B-D,sound,-2.001,-2.031,-1.971,does not close,through D
+A-B-E,picture,0.0086,-0.1414,0.1586,closes,avoids D
+A-B-E,sound,-0.0007,-0.0307,0.0293,closes,avoids D
+A-B-F,picture,0.021,-0.129,0.171,closes,avoids D
+A-B-F,sound,0.0009,-0.0291,0.0309,closes,avoids D
+A-C-D,picture,-0.0077,-0.1577,0.1423,closes,through D
+A-C-D,sound,-0.0036,-0.0336,0.0264,closes,through D
+A-C-E,picture,0.0114,-0.1386,0.1614,closes,avoids D
+A-C-E,sound,-0.0007,-0.0307,0.0293,closes,avoids D
+A-C-F,picture,0.0072,-0.1428,0.1572,closes,avoids D
+A-C-F,sound,-0.0005,-0.0305,0.0295,closes,avoids D
+A-D-E,picture,0.0091,-0.1409,0.1591,closes,through D
+A-D-E,sound,0.0019,-0.0281,0.0319,closes,through D
+A-D-F,picture,2.0063,1.8563,2.1563,does not close,through D
+A-D-F,sound,2.0033,1.9733,2.0333,does not close,through D
+A-E-F,picture,0.0155,-0.1345,0.1655,closes,avoids D
+A-E-F,sound,0.0004,-0.0296,0.0304,closes,avoids D
+B-C-D,picture,1.9817,1.8317,2.1317,does not close,through D
+B-C-D,sound,1.998,1.968,2.028,does not close,through D
+B-C-E,picture,-0.0031,-0.1531,0.1469,closes,avoids D
+B-C-E,sound,0.0006,-0.0294,0.0306,closes,avoids D
+B-C-F,picture,-0.0197,-0.1697,0.1303,closes,avoids D
+B-C-F,sound,-0.0008,-0.0308,0.0292,closes,avoids D
+B-D-E,picture,-1.9949,-2.1449,-1.8449,does not close,through D
+B-D-E,sound,-1.9984,-2.0284,-1.9684,does not close,through D
+B-D-F,picture,-0.01,-0.16,0.14,closes,through D
+B-D-F,sound,0.0015,-0.0285,0.0315,closes,through D
+B-E-F,picture,0.0031,-0.1469,0.1531,closes,avoids D
+B-E-F,sound,-0.0012,-0.0312,0.0288,closes,avoids D
+C-D-E,picture,-0.0101,-0.1601,0.1399,closes,through D
+C-D-E,sound,-0.001,-0.031,0.029,closes,through D
+C-D-F,picture,1.9914,1.8414,2.1414,does not close,through D
+C-D-F,sound,2.0002,1.9702,2.0302,does not close,through D
+C-E-F,picture,0.0197,-0.1303,0.1697,closes,avoids D
+C-E-F,sound,0.0002,-0.0298,0.0302,closes,avoids D
+D-E-F,picture,-1.9817,-2.1317,-1.8317,does not close,through D
+D-E-F,sound,-2.001,-2.031,-1.971,does not close,through D

@@ -1,0 +1,11 @@
+system,level,low,high
+Glycolytic ATP (mmol/kg/min),current elite,100,120
+Glycolytic ATP (mmol/kg/min),theoretical maximum,190,210
+PCr system (mmol/kg/s),current elite,15,18
+PCr system (mmol/kg/s),theoretical maximum,20,22
+Neural frequency (Hz),current elite,80,120
+Neural frequency (Hz),theoretical maximum,120,140
+Motor-unit recruitment (%),current elite,85,90
+Motor-unit recruitment (%),theoretical maximum,95,98
+Power output (W/kg),current elite,25,28
+Power output (W/kg),theoretical maximum,31,33

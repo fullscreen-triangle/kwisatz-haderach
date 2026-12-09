@@ -1,0 +1,78 @@
+group,heat,athlete,nation,lane,rank,time_s,adjusted_s,low_s,high_s,lane_advantage_s,lane_term_race_analysis_s,mean_speed_ms
+Paris 2024 heats,Heat 1,Matthew Hudson-Smith,Great Britain,6,1,44.78,43.92,43.92,44.78,0.858,-0.03,8.933
+Paris 2024 heats,Heat 1,Christopher Bailey,United States,3,2,44.89,45.32,44.89,45.32,-0.43,0.05,8.911
+Paris 2024 heats,Heat 1,Håvard Bentdal Ingvaldsen,Norway,4,3,45.46,45.46,45.46,45.46,0.0,0.0,8.799
+Paris 2024 heats,Heat 1,Chidi Okezie,Nigeria,7,4,45.52,44.21,44.21,45.52,1.308,-0.04,8.787
+Paris 2024 heats,Heat 1,Kentaro Sato,Japan,2,5,45.6,46.47,45.6,46.47,-0.874,0.07,8.772
+Paris 2024 heats,Heat 1,Oleksandr Pohorilko,Ukraine,8,6,45.71,43.96,43.96,45.71,1.752,-0.05,8.751
+Paris 2024 heats,Heat 1,Deandre Watkin,Jamaica,5,7,45.97,45.53,45.53,45.97,0.44,-0.02,8.701
+Paris 2024 heats,Heat 2,Michael Norman,United States,6,1,44.1,43.25,43.25,44.1,0.845,-0.03,9.07
+Paris 2024 heats,Heat 2,Jereem Richards,Trinidad and Tobago,9,2,44.31,42.19,42.19,44.31,2.123,-0.06,9.027
+Paris 2024 heats,Heat 2,Busang Kebinatshipi,Botswana,2,3,44.45,45.3,44.45,45.3,-0.852,0.07,8.999
+Paris 2024 heats,Heat 2,Ammar Ibrahim,Qatar,8,4,44.66,42.95,42.95,44.66,1.712,-0.05,8.957
+Paris 2024 heats,Heat 2,Sean Bailey,Jamaica,5,5,44.68,44.25,44.25,44.68,0.428,-0.02,8.953
+Paris 2024 heats,Heat 2,Attila Molnár,Hungary,4,6,45.24,45.24,45.24,45.24,0.0,0.0,8.842
+Paris 2024 heats,Heat 2,Anthony Zambrano,Colombia,7,7,45.49,44.18,44.18,45.49,1.308,-0.04,8.793
+Paris 2024 heats,Heat 2,Michael Joseph,Saint Lucia,3,8,45.69,46.13,45.69,46.13,-0.438,0.05,8.755
+Paris 2024 heats,Heat 3,Muzala Samukonga,Zambia,3,1,44.56,44.99,44.56,44.99,-0.427,0.05,8.977
+Paris 2024 heats,Heat 3,Bayapo Ndori,Botswana,2,2,44.87,45.73,44.87,45.73,-0.86,0.07,8.915
+Paris 2024 heats,Heat 3,Luca Sito,Italy,8,3,44.99,43.27,43.27,44.99,1.724,-0.05,8.891
+Paris 2024 heats,Heat 3,Jean Paul Bredau,Germany,5,4,45.07,44.64,44.64,45.07,0.432,-0.02,8.875
+Paris 2024 heats,Heat 3,Dylan Borlée,Belgium,7,5,45.36,44.06,44.06,45.36,1.304,-0.04,8.818
+Paris 2024 heats,Heat 3,Yuki Joseph Nakajima,Japan,9,6,45.37,43.2,43.2,45.37,2.174,-0.06,8.816
+Paris 2024 heats,Heat 3,Lythe Pillay,South Africa,6,7,45.6,44.73,44.73,45.6,0.874,-0.03,8.772
+Paris 2024 heats,Heat 3,Matěj Krsek,Czech Republic,4,8,45.71,45.71,45.71,45.71,0.0,0.0,8.751
+Paris 2024 heats,Heat 4,Quincy Hall,United States,7,1,44.28,43.01,43.01,44.28,1.273,-0.04,9.033
+Paris 2024 heats,Heat 4,Samuel Ogazi,Nigeria,5,2,44.5,44.07,44.07,44.5,0.426,-0.02,8.989
+Paris 2024 heats,Heat 4,Reece Holder,Australia,6,3,44.53,43.68,43.68,44.53,0.853,-0.03,8.983
+Paris 2024 heats,Heat 4,Jonathan Sacoor,Belgium,8,4,45.08,43.35,43.35,45.08,1.728,-0.05,8.873
+Paris 2024 heats,Heat 4,Alexander Ogando,Dominican Republic,2,5,45.11,45.97,45.11,45.97,-0.864,0.07,8.867
+Paris 2024 heats,Heat 4,Elián Larregina,Argentina,3,6,47.8,48.26,47.8,48.26,-0.458,0.05,8.368
+Paris 2024 heats,Heat 5,Kirani James,Grenada,6,1,44.78,43.92,43.92,44.78,0.858,-0.03,8.933
+Paris 2024 heats,Heat 5,Christopher Morales Williams,Canada,8,2,44.96,43.24,43.24,44.96,1.723,-0.05,8.897
+Paris 2024 heats,Heat 5,Aruna Darshana,Sri Lanka,9,3,44.99,42.83,42.83,44.99,2.155,-0.06,8.891
+Paris 2024 heats,Heat 5,Zakithi Nene,South Africa,4,4,45.01,45.01,45.01,45.01,0.0,0.0,8.887
+Paris 2024 heats,Heat 5,Leungo Scotch,Botswana,7,5,45.28,43.98,43.98,45.28,1.302,-0.04,8.834
+Paris 2024 heats,Heat 5,Lionel Spitz,Switzerland,3,6,45.81,46.25,45.81,46.25,-0.439,0.05,8.732
+Paris 2024 heats,Heat 5,Lucas Carvalho,Brazil,5,7,45.85,45.41,45.41,45.85,0.439,-0.02,8.724
+Paris 2024 heats,Heat 5,Davide Re,Italy,2,8,46.74,47.64,46.74,47.64,-0.896,0.07,8.558
+Paris 2024 heats,Heat 6,Charlie Dobson,Great Britain,5,1,44.96,44.53,44.53,44.96,0.431,-0.02,8.897
+Paris 2024 heats,Heat 6,Alexander Doom,Belgium,7,2,45.01,43.72,43.72,45.01,1.294,-0.04,8.887
+Paris 2024 heats,Heat 6,Jevaughn Powell,Jamaica,3,3,45.12,45.55,45.12,45.55,-0.432,0.05,8.865
+Paris 2024 heats,Heat 6,João Coelho,Portugal,9,4,45.35,43.18,43.18,45.35,2.173,-0.06,8.82
+Paris 2024 heats,Heat 6,Cheikh Tidiane Diouf,Senegal,2,5,45.59,46.46,45.59,46.46,-0.874,0.07,8.774
+Paris 2024 heats,Heat 6,Fuga Sato,Japan,8,6,46.13,44.36,44.36,46.13,1.768,-0.05,8.671
+Paris 2024 heats,Heat 6,Fabio Rinaldi,Switzerland,4,7,46.14,,,,,0.0,8.669
+Paris 2024 heats,Heat 6,Sinclaire Johnson,Guyana,6,8,46.63,,,,,-0.03,8.578
+Paris 2024 semi-finals,Semifinal 1,Quincy Hall,United States,5,1,43.95,,,,,-0.02,9.101
+Paris 2024 semi-finals,Semifinal 1,Jereem Richards,Trinidad and Tobago,7,2,44.33,,,,,-0.04,9.023
+Paris 2024 semi-finals,Semifinal 1,Busang Kebinatshipi,Botswana,4,3,44.43,,,,,0.0,9.003
+Paris 2024 semi-finals,Semifinal 1,Charlie Dobson,Great Britain,8,4,44.48,,,,,-0.05,8.993
+Paris 2024 semi-finals,Semifinal 1,Ammar Ibrahim,Qatar,3,5,44.63,,,,,0.05,8.963
+Paris 2024 semi-finals,Semifinal 1,Cheikh Tidiane Diouf,Senegal,2,6,44.94,,,,,0.07,8.901
+Paris 2024 semi-finals,Semifinal 1,Håvard Bentdal Ingvaldsen,Norway,9,7,45.6,,,,,-0.06,8.772
+Paris 2024 semi-finals,Semifinal 2,Kirani James,Grenada,8,1,43.78,,,,,-0.05,9.137
+Paris 2024 semi-finals,Semifinal 2,Muzala Samukonga,Zambia,5,2,43.81,,,,,-0.02,9.13
+Paris 2024 semi-finals,Semifinal 2,Christopher Bailey,United States,6,3,44.31,,,,,-0.03,9.027
+Paris 2024 semi-finals,Semifinal 2,Bayapo Ndori,Botswana,7,4,44.43,,,,,-0.04,9.003
+Paris 2024 semi-finals,Semifinal 2,Luca Sito,Italy,9,5,45.01,,,,,-0.06,8.887
+Paris 2024 semi-finals,Semifinal 2,Elián Larregina,Argentina,2,6,45.02,,,,,0.07,8.885
+Paris 2024 semi-finals,Semifinal 2,Lythe Pillay,South Africa,3,7,45.24,,,,,0.05,8.842
+Paris 2024 semi-finals,Semifinal 3,Matthew Hudson-Smith,Great Britain,7,1,44.07,,,,,-0.04,9.076
+Paris 2024 semi-finals,Semifinal 3,Michael Norman,United States,6,2,44.26,,,,,-0.03,9.038
+Paris 2024 semi-finals,Semifinal 3,Samuel Ogazi,Nigeria,5,3,44.41,,,,,-0.02,9.007
+Paris 2024 semi-finals,Semifinal 3,Jevaughn Powell,Jamaica,9,4,44.91,,,,,-0.06,8.907
+Paris 2024 semi-finals,Semifinal 3,Reece Holder,Australia,4,5,44.94,,,,,0.0,8.901
+Paris 2024 semi-finals,Semifinal 3,Zakithi Nene,South Africa,3,6,45.06,,,,,0.05,8.877
+Paris 2024 semi-finals,Semifinal 3,Leungo Scotch,Botswana,2,7,45.16,,,,,0.07,8.857
+Paris 2024 semi-finals,Semifinal 3,Christopher Morales Williams,Canada,8,8,45.25,,,,,-0.05,8.84
+Paris 2024 final,Final,Quincy Hall,United States,8,1,43.4,,,,,-0.05,9.217
+Paris 2024 final,Final,Matthew Hudson-Smith,Great Britain,6,2,43.44,,,,,-0.03,9.208
+Paris 2024 final,Final,Muzala Samukonga,Zambia,7,3,43.74,,,,,-0.04,9.145
+Paris 2024 final,Final,Jereem Richards,Trinidad and Tobago,9,4,43.78,,,,,-0.06,9.137
+Paris 2024 final,Final,Kirani James,Grenada,5,5,43.87,,,,,-0.02,9.118
+Paris 2024 final,Final,Christopher Bailey,United States,2,6,44.58,,,,,0.07,8.973
+Paris 2024 final,Final,Samuel Ogazi,Nigeria,3,7,44.73,,,,,0.05,8.943
+Paris 2024 final,Final,Michael Norman,United States,4,8,45.62,,,,,0.0,8.768
+Recorded training laps,"Puchheim, 2022-04-27",Garmin lap,,,,93.232,,,,,,4.686
+Recorded training laps,"Freising, 2022-02-04",Coros track-mode lap,,,,107.0,,,,,,3.849

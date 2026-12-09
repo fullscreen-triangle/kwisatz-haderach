@@ -1,0 +1,12 @@
+source,target,enzyme,rate_law,vmax,atp
+glucose,G6P,hexokinase,Michaelis,100,invests 1 ATP
+G6P,F6P,phosphoglucose isomerase,linear,50,no ATP
+F6P,"F1,6BP",phosphofructokinase,cooperative,80,invests 1 ATP
+"F1,6BP",DHAP,aldolase,linear,60,no ATP
+"F1,6BP",GAP,aldolase,linear,60,no ATP
+DHAP,GAP,triose phosphate isomerase,linear,200,no ATP
+GAP,"1,3BPG",GAPDH,Michaelis,120,no ATP
+"1,3BPG",3PG,phosphoglycerate kinase,linear,150,yields 1 ATP
+3PG,2PG,phosphoglycerate mutase,linear,90,no ATP
+2PG,PEP,enolase,linear,70,no ATP
+PEP,pyruvate,pyruvate kinase,cooperative,110,yields 1 ATP

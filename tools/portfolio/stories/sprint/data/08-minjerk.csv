@@ -1,0 +1,304 @@
+case,tau,position,velocity,acceleration,jerk
+rest to rest,0.0,0.0,0.0,0.0,60.0
+rest to rest,0.01,0.0,0.0029,0.582,56.44
+rest to rest,0.02,0.0001,0.0115,1.129,52.94
+rest to rest,0.03,0.0003,0.0254,1.641,49.52
+rest to rest,0.04,0.0006,0.0442,2.12,46.18
+rest to rest,0.05,0.0012,0.0677,2.565,42.9
+rest to rest,0.06,0.002,0.0954,2.978,39.7
+rest to rest,0.07,0.0031,0.1271,3.359,36.56
+rest to rest,0.08,0.0045,0.1625,3.709,33.5
+rest to rest,0.09,0.0063,0.2012,4.029,30.52
+rest to rest,0.1,0.0086,0.243,4.32,27.6
+rest to rest,0.11,0.0112,0.2875,4.582,24.76
+rest to rest,0.12,0.0143,0.3345,4.815,21.98
+rest to rest,0.13,0.0179,0.3837,5.022,19.28
+rest to rest,0.14,0.022,0.4349,5.201,16.66
+rest to rest,0.15,0.0266,0.4877,5.355,14.1
+rest to rest,0.16,0.0318,0.5419,5.484,11.62
+rest to rest,0.17,0.0375,0.5973,5.588,9.2
+rest to rest,0.18,0.0437,0.6536,5.668,6.86
+rest to rest,0.19,0.0505,0.7106,5.725,4.6
+rest to rest,0.2,0.0579,0.768,5.76,2.4
+rest to rest,0.21,0.0659,0.8257,5.773,0.28
+rest to rest,0.22,0.0744,0.8834,5.766,-1.78
+rest to rest,0.23,0.0836,0.9409,5.738,-3.76
+rest to rest,0.24,0.0933,0.9981,5.691,-5.66
+rest to rest,0.25,0.1035,1.0547,5.625,-7.5
+rest to rest,0.26,0.1143,1.1105,5.541,-9.26
+rest to rest,0.27,0.1257,1.1655,5.44,-10.96
+rest to rest,0.28,0.1376,1.2193,5.322,-12.58
+rest to rest,0.29,0.1501,1.2718,5.189,-14.12
+rest to rest,0.3,0.1631,1.323,5.04,-15.6
+rest to rest,0.31,0.1766,1.3726,4.877,-17.0
+rest to rest,0.32,0.1905,1.4205,4.7,-18.34
+rest to rest,0.33,0.205,1.4666,4.51,-19.6
+rest to rest,0.34,0.2199,1.5107,4.308,-20.78
+rest to rest,0.35,0.2352,1.5527,4.095,-21.9
+rest to rest,0.36,0.2509,1.5925,3.871,-22.94
+rest to rest,0.37,0.267,1.6301,3.636,-23.92
+rest to rest,0.38,0.2835,1.6652,3.393,-24.82
+rest to rest,0.39,0.3003,1.6979,3.14,-25.64
+rest to rest,0.4,0.3174,1.728,2.88,-26.4
+rest to rest,0.41,0.3349,1.7555,2.613,-27.08
+rest to rest,0.42,0.3525,1.7802,2.339,-27.7
+rest to rest,0.43,0.3705,1.8022,2.059,-28.24
+rest to rest,0.44,0.3886,1.8214,1.774,-28.7
+rest to rest,0.45,0.4069,1.8377,1.485,-29.1
+rest to rest,0.46,0.4253,1.8511,1.192,-29.42
+rest to rest,0.47,0.4439,1.8615,0.897,-29.68
+rest to rest,0.48,0.4625,1.869,0.599,-29.86
+rest to rest,0.49,0.4813,1.8735,0.3,-29.96
+rest to rest,0.5,0.5,1.875,0.0,-30.0
+rest to rest,0.51,0.5187,1.8735,-0.3,-29.96
+rest to rest,0.52,0.5375,1.869,-0.599,-29.86
+rest to rest,0.53,0.5561,1.8615,-0.897,-29.68
+rest to rest,0.54,0.5747,1.8511,-1.192,-29.42
+rest to rest,0.55,0.5931,1.8377,-1.485,-29.1
+rest to rest,0.56,0.6114,1.8214,-1.774,-28.7
+rest to rest,0.57,0.6295,1.8022,-2.059,-28.24
+rest to rest,0.58,0.6475,1.7802,-2.339,-27.7
+rest to rest,0.59,0.6651,1.7555,-2.613,-27.08
+rest to rest,0.6,0.6826,1.728,-2.88,-26.4
+rest to rest,0.61,0.6997,1.6979,-3.14,-25.64
+rest to rest,0.62,0.7165,1.6652,-3.393,-24.82
+rest to rest,0.63,0.733,1.6301,-3.636,-23.92
+rest to rest,0.64,0.7491,1.5925,-3.871,-22.94
+rest to rest,0.65,0.7648,1.5527,-4.095,-21.9
+rest to rest,0.66,0.7801,1.5107,-4.308,-20.78
+rest to rest,0.67,0.795,1.4666,-4.51,-19.6
+rest to rest,0.68,0.8095,1.4205,-4.7,-18.34
+rest to rest,0.69,0.8234,1.3726,-4.877,-17.0
+rest to rest,0.7,0.8369,1.323,-5.04,-15.6
+rest to rest,0.71,0.8499,1.2718,-5.189,-14.12
+rest to rest,0.72,0.8624,1.2193,-5.322,-12.58
+rest to rest,0.73,0.8743,1.1655,-5.44,-10.96
+rest to rest,0.74,0.8857,1.1105,-5.541,-9.26
+rest to rest,0.75,0.8965,1.0547,-5.625,-7.5
+rest to rest,0.76,0.9067,0.9981,-5.691,-5.66
+rest to rest,0.77,0.9164,0.9409,-5.738,-3.76
+rest to rest,0.78,0.9256,0.8834,-5.766,-1.78
+rest to rest,0.79,0.9341,0.8257,-5.773,0.28
+rest to rest,0.8,0.9421,0.768,-5.76,2.4
+rest to rest,0.81,0.9495,0.7106,-5.725,4.6
+rest to rest,0.82,0.9563,0.6536,-5.668,6.86
+rest to rest,0.83,0.9625,0.5973,-5.588,9.2
+rest to rest,0.84,0.9682,0.5419,-5.484,11.62
+rest to rest,0.85,0.9734,0.4877,-5.355,14.1
+rest to rest,0.86,0.978,0.4349,-5.201,16.66
+rest to rest,0.87,0.9821,0.3837,-5.022,19.28
+rest to rest,0.88,0.9857,0.3345,-4.815,21.98
+rest to rest,0.89,0.9888,0.2875,-4.582,24.76
+rest to rest,0.9,0.9914,0.243,-4.32,27.6
+rest to rest,0.91,0.9937,0.2012,-4.029,30.52
+rest to rest,0.92,0.9955,0.1625,-3.709,33.5
+rest to rest,0.93,0.9969,0.1271,-3.359,36.56
+rest to rest,0.94,0.998,0.0954,-2.978,39.7
+rest to rest,0.95,0.9988,0.0677,-2.565,42.9
+rest to rest,0.96,0.9994,0.0442,-2.12,46.18
+rest to rest,0.97,0.9997,0.0254,-1.641,49.52
+rest to rest,0.98,0.9999,0.0115,-1.129,52.94
+rest to rest,0.99,1.0,0.0029,-0.582,56.44
+rest to rest,1.0,1.0,0.0,0.0,60.0
+"from rest, arriving at speed 1.5",0.0,0.0,0.0,0.0,24.0
+"from rest, arriving at speed 1.5",0.01,0.0,0.0012,0.235,22.93
+"from rest, arriving at speed 1.5",0.02,0.0,0.0047,0.459,21.88
+"from rest, arriving at speed 1.5",0.03,0.0001,0.0103,0.672,20.84
+"from rest, arriving at speed 1.5",0.04,0.0002,0.0181,0.876,19.82
+"from rest, arriving at speed 1.5",0.05,0.0005,0.0278,1.069,18.82
+"from rest, arriving at speed 1.5",0.06,0.0008,0.0394,1.252,17.84
+"from rest, arriving at speed 1.5",0.07,0.0013,0.0528,1.426,16.88
+"from rest, arriving at speed 1.5",0.08,0.0019,0.0679,1.59,15.94
+"from rest, arriving at speed 1.5",0.09,0.0026,0.0846,1.744,15.01
+"from rest, arriving at speed 1.5",0.1,0.0036,0.1028,1.89,14.1
+"from rest, arriving at speed 1.5",0.11,0.0047,0.1223,2.027,13.21
+"from rest, arriving at speed 1.5",0.12,0.006,0.1433,2.154,12.34
+"from rest, arriving at speed 1.5",0.13,0.0076,0.1654,2.273,11.48
+"from rest, arriving at speed 1.5",0.14,0.0093,0.1887,2.384,10.64
+"from rest, arriving at speed 1.5",0.15,0.0113,0.213,2.486,9.83
+"from rest, arriving at speed 1.5",0.16,0.0136,0.2384,2.58,9.02
+"from rest, arriving at speed 1.5",0.17,0.0161,0.2646,2.667,8.24
+"from rest, arriving at speed 1.5",0.18,0.0189,0.2917,2.745,7.48
+"from rest, arriving at speed 1.5",0.19,0.0219,0.3195,2.816,6.73
+"from rest, arriving at speed 1.5",0.2,0.0253,0.348,2.88,6.0
+"from rest, arriving at speed 1.5",0.21,0.0289,0.3771,2.936,5.29
+"from rest, arriving at speed 1.5",0.22,0.0328,0.4067,2.986,4.6
+"from rest, arriving at speed 1.5",0.23,0.037,0.4368,3.028,3.92
+"from rest, arriving at speed 1.5",0.24,0.0416,0.4673,3.064,3.26
+"from rest, arriving at speed 1.5",0.25,0.0464,0.498,3.094,2.62
+"from rest, arriving at speed 1.5",0.26,0.0515,0.5291,3.117,2.0
+"from rest, arriving at speed 1.5",0.27,0.057,0.5604,3.134,1.4
+"from rest, arriving at speed 1.5",0.28,0.0627,0.5918,3.145,0.82
+"from rest, arriving at speed 1.5",0.29,0.0688,0.6232,3.15,0.25
+"from rest, arriving at speed 1.5",0.3,0.0752,0.6548,3.15,-0.3
+"from rest, arriving at speed 1.5",0.31,0.0819,0.6862,3.144,-0.83
+"from rest, arriving at speed 1.5",0.32,0.0889,0.7176,3.133,-1.34
+"from rest, arriving at speed 1.5",0.33,0.0963,0.7489,3.118,-1.84
+"from rest, arriving at speed 1.5",0.34,0.1039,0.78,3.097,-2.32
+"from rest, arriving at speed 1.5",0.35,0.1119,0.8108,3.071,-2.77
+"from rest, arriving at speed 1.5",0.36,0.1201,0.8414,3.041,-3.22
+"from rest, arriving at speed 1.5",0.37,0.1287,0.8716,3.007,-3.64
+"from rest, arriving at speed 1.5",0.38,0.1375,0.9015,2.969,-4.04
+"from rest, arriving at speed 1.5",0.39,0.1467,0.931,2.926,-4.43
+"from rest, arriving at speed 1.5",0.4,0.1562,0.96,2.88,-4.8
+"from rest, arriving at speed 1.5",0.41,0.1659,0.9886,2.83,-5.15
+"from rest, arriving at speed 1.5",0.42,0.1759,1.0166,2.777,-5.48
+"from rest, arriving at speed 1.5",0.43,0.1862,1.0441,2.721,-5.8
+"from rest, arriving at speed 1.5",0.44,0.1968,1.071,2.661,-6.1
+"from rest, arriving at speed 1.5",0.45,0.2077,1.0973,2.599,-6.38
+"from rest, arriving at speed 1.5",0.46,0.2188,1.123,2.534,-6.64
+"from rest, arriving at speed 1.5",0.47,0.2301,1.148,2.466,-6.88
+"from rest, arriving at speed 1.5",0.48,0.2417,1.1723,2.396,-7.1
+"from rest, arriving at speed 1.5",0.49,0.2536,1.1959,2.324,-7.31
+"from rest, arriving at speed 1.5",0.5,0.2656,1.2188,2.25,-7.5
+"from rest, arriving at speed 1.5",0.51,0.2779,1.2409,2.174,-7.67
+"from rest, arriving at speed 1.5",0.52,0.2904,1.2622,2.097,-7.82
+"from rest, arriving at speed 1.5",0.53,0.3032,1.2828,2.018,-7.96
+"from rest, arriving at speed 1.5",0.54,0.3161,1.3026,1.938,-8.08
+"from rest, arriving at speed 1.5",0.55,0.3292,1.3215,1.856,-8.18
+"from rest, arriving at speed 1.5",0.56,0.3425,1.3397,1.774,-8.26
+"from rest, arriving at speed 1.5",0.57,0.356,1.357,1.691,-8.32
+"from rest, arriving at speed 1.5",0.58,0.3697,1.3735,1.608,-8.36
+"from rest, arriving at speed 1.5",0.59,0.3835,1.3892,1.524,-8.39
+"from rest, arriving at speed 1.5",0.6,0.3974,1.404,1.44,-8.4
+"from rest, arriving at speed 1.5",0.61,0.4116,1.418,1.356,-8.39
+"from rest, arriving at speed 1.5",0.62,0.4258,1.4311,1.272,-8.36
+"from rest, arriving at speed 1.5",0.63,0.4402,1.4434,1.189,-8.32
+"from rest, arriving at speed 1.5",0.64,0.4547,1.4549,1.106,-8.26
+"from rest, arriving at speed 1.5",0.65,0.4693,1.4655,1.024,-8.17
+"from rest, arriving at speed 1.5",0.66,0.484,1.4754,0.942,-8.08
+"from rest, arriving at speed 1.5",0.67,0.4988,1.4844,0.862,-7.96
+"from rest, arriving at speed 1.5",0.68,0.5137,1.4926,0.783,-7.82
+"from rest, arriving at speed 1.5",0.69,0.5286,1.5001,0.706,-7.67
+"from rest, arriving at speed 1.5",0.7,0.5437,1.5068,0.63,-7.5
+"from rest, arriving at speed 1.5",0.71,0.5588,1.5127,0.556,-7.31
+"from rest, arriving at speed 1.5",0.72,0.5739,1.5179,0.484,-7.1
+"from rest, arriving at speed 1.5",0.73,0.5891,1.5224,0.414,-6.88
+"from rest, arriving at speed 1.5",0.74,0.6044,1.5262,0.346,-6.64
+"from rest, arriving at speed 1.5",0.75,0.6196,1.5293,0.281,-6.38
+"from rest, arriving at speed 1.5",0.76,0.6349,1.5318,0.219,-6.1
+"from rest, arriving at speed 1.5",0.77,0.6503,1.5337,0.159,-5.8
+"from rest, arriving at speed 1.5",0.78,0.6656,1.535,0.103,-5.48
+"from rest, arriving at speed 1.5",0.79,0.681,1.5358,0.05,-5.15
+"from rest, arriving at speed 1.5",0.8,0.6963,1.536,-0.0,-4.8
+"from rest, arriving at speed 1.5",0.81,0.7117,1.5358,-0.046,-4.43
+"from rest, arriving at speed 1.5",0.82,0.727,1.5351,-0.089,-4.04
+"from rest, arriving at speed 1.5",0.83,0.7424,1.534,-0.127,-3.64
+"from rest, arriving at speed 1.5",0.84,0.7577,1.5326,-0.161,-3.22
+"from rest, arriving at speed 1.5",0.85,0.773,1.5308,-0.191,-2.78
+"from rest, arriving at speed 1.5",0.86,0.7883,1.5288,-0.217,-2.32
+"from rest, arriving at speed 1.5",0.87,0.8036,1.5265,-0.238,-1.84
+"from rest, arriving at speed 1.5",0.88,0.8189,1.524,-0.253,-1.34
+"from rest, arriving at speed 1.5",0.89,0.8341,1.5214,-0.264,-0.83
+"from rest, arriving at speed 1.5",0.9,0.8493,1.5187,-0.27,-0.3
+"from rest, arriving at speed 1.5",0.91,0.8645,1.516,-0.27,0.25
+"from rest, arriving at speed 1.5",0.92,0.8796,1.5134,-0.265,0.82
+"from rest, arriving at speed 1.5",0.93,0.8947,1.5108,-0.254,1.4
+"from rest, arriving at speed 1.5",0.94,0.9098,1.5083,-0.237,2.0
+"from rest, arriving at speed 1.5",0.95,0.9249,1.506,-0.214,2.62
+"from rest, arriving at speed 1.5",0.96,0.9399,1.5041,-0.184,3.26
+"from rest, arriving at speed 1.5",0.97,0.955,1.5024,-0.148,3.92
+"from rest, arriving at speed 1.5",0.98,0.97,1.5011,-0.106,4.6
+"from rest, arriving at speed 1.5",0.99,0.985,1.5003,-0.056,5.29
+"from rest, arriving at speed 1.5",1.0,1.0,1.5,0.0,6.0
+"leaving at speed 1.5, arriving at rest",0.0,0.0,1.5,0.0,6.0
+"leaving at speed 1.5, arriving at rest",0.01,0.015,1.5003,0.056,5.29
+"leaving at speed 1.5, arriving at rest",0.02,0.03,1.5011,0.106,4.6
+"leaving at speed 1.5, arriving at rest",0.03,0.045,1.5024,0.148,3.92
+"leaving at speed 1.5, arriving at rest",0.04,0.0601,1.5041,0.184,3.26
+"leaving at speed 1.5, arriving at rest",0.05,0.0751,1.506,0.214,2.62
+"leaving at speed 1.5, arriving at rest",0.06,0.0902,1.5083,0.237,2.0
+"leaving at speed 1.5, arriving at rest",0.07,0.1053,1.5108,0.254,1.4
+"leaving at speed 1.5, arriving at rest",0.08,0.1204,1.5134,0.265,0.82
+"leaving at speed 1.5, arriving at rest",0.09,0.1355,1.516,0.27,0.25
+"leaving at speed 1.5, arriving at rest",0.1,0.1507,1.5188,0.27,-0.3
+"leaving at speed 1.5, arriving at rest",0.11,0.1659,1.5214,0.264,-0.83
+"leaving at speed 1.5, arriving at rest",0.12,0.1811,1.524,0.253,-1.34
+"leaving at speed 1.5, arriving at rest",0.13,0.1964,1.5265,0.238,-1.84
+"leaving at speed 1.5, arriving at rest",0.14,0.2117,1.5288,0.217,-2.32
+"leaving at speed 1.5, arriving at rest",0.15,0.227,1.5308,0.191,-2.77
+"leaving at speed 1.5, arriving at rest",0.16,0.2423,1.5326,0.161,-3.22
+"leaving at speed 1.5, arriving at rest",0.17,0.2576,1.534,0.127,-3.64
+"leaving at speed 1.5, arriving at rest",0.18,0.273,1.5351,0.089,-4.04
+"leaving at speed 1.5, arriving at rest",0.19,0.2883,1.5358,0.046,-4.43
+"leaving at speed 1.5, arriving at rest",0.2,0.3037,1.536,-0.0,-4.8
+"leaving at speed 1.5, arriving at rest",0.21,0.319,1.5358,-0.05,-5.15
+"leaving at speed 1.5, arriving at rest",0.22,0.3344,1.535,-0.103,-5.48
+"leaving at speed 1.5, arriving at rest",0.23,0.3497,1.5337,-0.159,-5.8
+"leaving at speed 1.5, arriving at rest",0.24,0.3651,1.5318,-0.219,-6.1
+"leaving at speed 1.5, arriving at rest",0.25,0.3804,1.5293,-0.281,-6.38
+"leaving at speed 1.5, arriving at rest",0.26,0.3956,1.5262,-0.346,-6.64
+"leaving at speed 1.5, arriving at rest",0.27,0.4109,1.5224,-0.414,-6.88
+"leaving at speed 1.5, arriving at rest",0.28,0.4261,1.5179,-0.484,-7.1
+"leaving at speed 1.5, arriving at rest",0.29,0.4412,1.5127,-0.556,-7.31
+"leaving at speed 1.5, arriving at rest",0.3,0.4563,1.5068,-0.63,-7.5
+"leaving at speed 1.5, arriving at rest",0.31,0.4714,1.5001,-0.706,-7.67
+"leaving at speed 1.5, arriving at rest",0.32,0.4863,1.4926,-0.783,-7.82
+"leaving at speed 1.5, arriving at rest",0.33,0.5012,1.4844,-0.862,-7.96
+"leaving at speed 1.5, arriving at rest",0.34,0.516,1.4754,-0.942,-8.08
+"leaving at speed 1.5, arriving at rest",0.35,0.5307,1.4655,-1.024,-8.18
+"leaving at speed 1.5, arriving at rest",0.36,0.5453,1.4549,-1.106,-8.26
+"leaving at speed 1.5, arriving at rest",0.37,0.5598,1.4434,-1.189,-8.32
+"leaving at speed 1.5, arriving at rest",0.38,0.5742,1.4311,-1.272,-8.36
+"leaving at speed 1.5, arriving at rest",0.39,0.5884,1.418,-1.356,-8.39
+"leaving at speed 1.5, arriving at rest",0.4,0.6026,1.404,-1.44,-8.4
+"leaving at speed 1.5, arriving at rest",0.41,0.6165,1.3892,-1.524,-8.39
+"leaving at speed 1.5, arriving at rest",0.42,0.6303,1.3735,-1.608,-8.36
+"leaving at speed 1.5, arriving at rest",0.43,0.644,1.357,-1.691,-8.32
+"leaving at speed 1.5, arriving at rest",0.44,0.6575,1.3397,-1.774,-8.26
+"leaving at speed 1.5, arriving at rest",0.45,0.6708,1.3215,-1.856,-8.17
+"leaving at speed 1.5, arriving at rest",0.46,0.6839,1.3026,-1.938,-8.08
+"leaving at speed 1.5, arriving at rest",0.47,0.6968,1.2828,-2.018,-7.96
+"leaving at speed 1.5, arriving at rest",0.48,0.7096,1.2622,-2.097,-7.82
+"leaving at speed 1.5, arriving at rest",0.49,0.7221,1.2409,-2.174,-7.67
+"leaving at speed 1.5, arriving at rest",0.5,0.7344,1.2188,-2.25,-7.5
+"leaving at speed 1.5, arriving at rest",0.51,0.7464,1.1959,-2.324,-7.31
+"leaving at speed 1.5, arriving at rest",0.52,0.7583,1.1723,-2.396,-7.1
+"leaving at speed 1.5, arriving at rest",0.53,0.7699,1.148,-2.466,-6.88
+"leaving at speed 1.5, arriving at rest",0.54,0.7812,1.123,-2.534,-6.64
+"leaving at speed 1.5, arriving at rest",0.55,0.7923,1.0973,-2.599,-6.37
+"leaving at speed 1.5, arriving at rest",0.56,0.8032,1.071,-2.661,-6.1
+"leaving at speed 1.5, arriving at rest",0.57,0.8138,1.0441,-2.721,-5.8
+"leaving at speed 1.5, arriving at rest",0.58,0.8241,1.0166,-2.777,-5.48
+"leaving at speed 1.5, arriving at rest",0.59,0.8341,0.9886,-2.83,-5.15
+"leaving at speed 1.5, arriving at rest",0.6,0.8438,0.96,-2.88,-4.8
+"leaving at speed 1.5, arriving at rest",0.61,0.8533,0.931,-2.926,-4.43
+"leaving at speed 1.5, arriving at rest",0.62,0.8625,0.9015,-2.969,-4.04
+"leaving at speed 1.5, arriving at rest",0.63,0.8713,0.8716,-3.007,-3.64
+"leaving at speed 1.5, arriving at rest",0.64,0.8799,0.8414,-3.041,-3.22
+"leaving at speed 1.5, arriving at rest",0.65,0.8881,0.8108,-3.071,-2.77
+"leaving at speed 1.5, arriving at rest",0.66,0.8961,0.78,-3.097,-2.32
+"leaving at speed 1.5, arriving at rest",0.67,0.9037,0.7489,-3.118,-1.84
+"leaving at speed 1.5, arriving at rest",0.68,0.9111,0.7176,-3.133,-1.34
+"leaving at speed 1.5, arriving at rest",0.69,0.9181,0.6862,-3.144,-0.83
+"leaving at speed 1.5, arriving at rest",0.7,0.9248,0.6548,-3.15,-0.3
+"leaving at speed 1.5, arriving at rest",0.71,0.9312,0.6232,-3.15,0.25
+"leaving at speed 1.5, arriving at rest",0.72,0.9373,0.5918,-3.145,0.82
+"leaving at speed 1.5, arriving at rest",0.73,0.943,0.5604,-3.134,1.4
+"leaving at speed 1.5, arriving at rest",0.74,0.9485,0.5291,-3.117,2.0
+"leaving at speed 1.5, arriving at rest",0.75,0.9536,0.498,-3.094,2.62
+"leaving at speed 1.5, arriving at rest",0.76,0.9584,0.4673,-3.064,3.26
+"leaving at speed 1.5, arriving at rest",0.77,0.963,0.4368,-3.028,3.92
+"leaving at speed 1.5, arriving at rest",0.78,0.9672,0.4067,-2.986,4.6
+"leaving at speed 1.5, arriving at rest",0.79,0.9711,0.3771,-2.936,5.29
+"leaving at speed 1.5, arriving at rest",0.8,0.9747,0.348,-2.88,6.0
+"leaving at speed 1.5, arriving at rest",0.81,0.9781,0.3195,-2.816,6.73
+"leaving at speed 1.5, arriving at rest",0.82,0.9811,0.2917,-2.745,7.48
+"leaving at speed 1.5, arriving at rest",0.83,0.9839,0.2646,-2.667,8.24
+"leaving at speed 1.5, arriving at rest",0.84,0.9864,0.2384,-2.58,9.02
+"leaving at speed 1.5, arriving at rest",0.85,0.9887,0.213,-2.486,9.82
+"leaving at speed 1.5, arriving at rest",0.86,0.9907,0.1887,-2.384,10.64
+"leaving at speed 1.5, arriving at rest",0.87,0.9924,0.1654,-2.273,11.48
+"leaving at speed 1.5, arriving at rest",0.88,0.994,0.1433,-2.154,12.34
+"leaving at speed 1.5, arriving at rest",0.89,0.9953,0.1223,-2.027,13.21
+"leaving at speed 1.5, arriving at rest",0.9,0.9964,0.1027,-1.89,14.1
+"leaving at speed 1.5, arriving at rest",0.91,0.9974,0.0846,-1.744,15.01
+"leaving at speed 1.5, arriving at rest",0.92,0.9981,0.0679,-1.59,15.94
+"leaving at speed 1.5, arriving at rest",0.93,0.9987,0.0528,-1.426,16.88
+"leaving at speed 1.5, arriving at rest",0.94,0.9992,0.0394,-1.252,17.84
+"leaving at speed 1.5, arriving at rest",0.95,0.9995,0.0278,-1.069,18.83
+"leaving at speed 1.5, arriving at rest",0.96,0.9998,0.0181,-0.876,19.82
+"leaving at speed 1.5, arriving at rest",0.97,0.9999,0.0103,-0.672,20.84
+"leaving at speed 1.5, arriving at rest",0.98,1.0,0.0047,-0.459,21.88
+"leaving at speed 1.5, arriving at rest",0.99,1.0,0.0012,-0.235,22.93
+"leaving at speed 1.5, arriving at rest",1.0,1.0,0.0,0.0,24.0

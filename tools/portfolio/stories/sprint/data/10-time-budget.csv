@@ -1,0 +1,45 @@
+scenario,stage,pass,start_s,end_s,seconds,scenario_total_s
+one pass,0 Query Processor,first pass,0,10,10,155
+one pass,1 Semantic ATDB,first pass,10,20,10,155
+one pass,2 Domain Knowledge,first pass,20,40,20,155
+one pass,3 Reasoning Optimization,first pass,40,70,30,155
+one pass,4 Solution Generation,first pass,70,115,45,155
+one pass,5 Response Scoring,first pass,115,130,15,155
+one pass,6 Ensemble Diversification,first pass,130,145,15,155
+one pass,7 Threshold Verification,first pass,145,155,10,155
+each stage refined once,0 Query Processor,first pass,0,10,10,310
+each stage refined once,0 Query Processor,refinement 1,10,20,10,310
+each stage refined once,1 Semantic ATDB,first pass,20,30,10,310
+each stage refined once,1 Semantic ATDB,refinement 1,30,40,10,310
+each stage refined once,2 Domain Knowledge,first pass,40,60,20,310
+each stage refined once,2 Domain Knowledge,refinement 1,60,80,20,310
+each stage refined once,3 Reasoning Optimization,first pass,80,110,30,310
+each stage refined once,3 Reasoning Optimization,refinement 1,110,140,30,310
+each stage refined once,4 Solution Generation,first pass,140,185,45,310
+each stage refined once,4 Solution Generation,refinement 1,185,230,45,310
+each stage refined once,5 Response Scoring,first pass,230,245,15,310
+each stage refined once,5 Response Scoring,refinement 1,245,260,15,310
+each stage refined once,6 Ensemble Diversification,first pass,260,275,15,310
+each stage refined once,6 Ensemble Diversification,refinement 1,275,290,15,310
+each stage refined once,7 Threshold Verification,first pass,290,300,10,310
+each stage refined once,7 Threshold Verification,refinement 1,300,310,10,310
+each stage refined to its maximum,0 Query Processor,first pass,0,10,10,415
+each stage refined to its maximum,0 Query Processor,refinement 1,10,20,10,415
+each stage refined to its maximum,0 Query Processor,refinement 2,20,30,10,415
+each stage refined to its maximum,1 Semantic ATDB,first pass,30,40,10,415
+each stage refined to its maximum,1 Semantic ATDB,refinement 1,40,50,10,415
+each stage refined to its maximum,2 Domain Knowledge,first pass,50,70,20,415
+each stage refined to its maximum,2 Domain Knowledge,refinement 1,70,90,20,415
+each stage refined to its maximum,2 Domain Knowledge,refinement 2,90,110,20,415
+each stage refined to its maximum,3 Reasoning Optimization,first pass,110,140,30,415
+each stage refined to its maximum,3 Reasoning Optimization,refinement 1,140,170,30,415
+each stage refined to its maximum,3 Reasoning Optimization,refinement 2,170,200,30,415
+each stage refined to its maximum,4 Solution Generation,first pass,200,245,45,415
+each stage refined to its maximum,4 Solution Generation,refinement 1,245,290,45,415
+each stage refined to its maximum,4 Solution Generation,refinement 2,290,335,45,415
+each stage refined to its maximum,5 Response Scoring,first pass,335,350,15,415
+each stage refined to its maximum,5 Response Scoring,refinement 1,350,365,15,415
+each stage refined to its maximum,6 Ensemble Diversification,first pass,365,380,15,415
+each stage refined to its maximum,6 Ensemble Diversification,refinement 1,380,395,15,415
+each stage refined to its maximum,7 Threshold Verification,first pass,395,405,10,415
+each stage refined to its maximum,7 Threshold Verification,refinement 1,405,415,10,415

@@ -1,0 +1,9 @@
+athlete,actual_s,predicted_s,residual_s
+Bolt,9.58,9.57,-0.01
+Gay,9.71,9.73,0.02
+Powell,9.84,9.81,-0.03
+Bailey,9.93,9.95,0.02
+Thompson,9.93,9.91,-0.02
+Chambers,10.0,10.03,0.03
+Burns,10.0,9.98,-0.02
+Patton,10.34,10.31,-0.03

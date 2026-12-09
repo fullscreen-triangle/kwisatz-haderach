@@ -1,0 +1,1789 @@
+readings,true_friction,run,margin_nats,leader
+2,"0.80, inside 'good'",run 1,1.315,good
+3,"0.80, inside 'good'",run 1,2.341,good
+4,"0.80, inside 'good'",run 1,4.387,good
+5,"0.80, inside 'good'",run 1,4.2,good
+6,"0.80, inside 'good'",run 1,6.409,good
+7,"0.80, inside 'good'",run 1,7.762,good
+8,"0.80, inside 'good'",run 1,8.902,good
+9,"0.80, inside 'good'",run 1,10.82,good
+10,"0.80, inside 'good'",run 1,13.058,good
+11,"0.80, inside 'good'",run 1,15.093,good
+12,"0.80, inside 'good'",run 1,16.559,good
+13,"0.80, inside 'good'",run 1,18.641,good
+14,"0.80, inside 'good'",run 1,20.63,good
+15,"0.80, inside 'good'",run 1,19.845,good
+16,"0.80, inside 'good'",run 1,22.093,good
+17,"0.80, inside 'good'",run 1,22.379,good
+18,"0.80, inside 'good'",run 1,23.891,good
+19,"0.80, inside 'good'",run 1,25.654,good
+20,"0.80, inside 'good'",run 1,27.927,good
+21,"0.80, inside 'good'",run 1,29.87,good
+22,"0.80, inside 'good'",run 1,31.878,good
+23,"0.80, inside 'good'",run 1,34.12,good
+24,"0.80, inside 'good'",run 1,35.501,good
+25,"0.80, inside 'good'",run 1,37.286,good
+26,"0.80, inside 'good'",run 1,39.434,good
+27,"0.80, inside 'good'",run 1,41.086,good
+28,"0.80, inside 'good'",run 1,42.401,good
+29,"0.80, inside 'good'",run 1,44.587,good
+30,"0.80, inside 'good'",run 1,46.867,good
+31,"0.80, inside 'good'",run 1,48.679,good
+32,"0.80, inside 'good'",run 1,50.962,good
+33,"0.80, inside 'good'",run 1,52.87,good
+34,"0.80, inside 'good'",run 1,55.109,good
+35,"0.80, inside 'good'",run 1,55.657,good
+36,"0.80, inside 'good'",run 1,57.84,good
+37,"0.80, inside 'good'",run 1,60.117,good
+38,"0.80, inside 'good'",run 1,62.384,good
+39,"0.80, inside 'good'",run 1,63.945,good
+40,"0.80, inside 'good'",run 1,66.183,good
+41,"0.80, inside 'good'",run 1,66.449,good
+42,"0.80, inside 'good'",run 1,68.217,good
+43,"0.80, inside 'good'",run 1,69.539,good
+44,"0.80, inside 'good'",run 1,71.746,good
+45,"0.80, inside 'good'",run 1,73.99,good
+46,"0.80, inside 'good'",run 1,76.231,good
+47,"0.80, inside 'good'",run 1,77.001,good
+48,"0.80, inside 'good'",run 1,78.953,good
+49,"0.80, inside 'good'",run 1,81.004,good
+50,"0.80, inside 'good'",run 1,83.271,good
+51,"0.80, inside 'good'",run 1,84.405,good
+52,"0.80, inside 'good'",run 1,86.6,good
+53,"0.80, inside 'good'",run 1,88.869,good
+54,"0.80, inside 'good'",run 1,90.554,good
+55,"0.80, inside 'good'",run 1,92.721,good
+56,"0.80, inside 'good'",run 1,94.988,good
+57,"0.80, inside 'good'",run 1,94.941,good
+58,"0.80, inside 'good'",run 1,95.334,good
+59,"0.80, inside 'good'",run 1,95.854,good
+60,"0.80, inside 'good'",run 1,98.122,good
+61,"0.80, inside 'good'",run 1,100.361,good
+62,"0.80, inside 'good'",run 1,102.622,good
+63,"0.80, inside 'good'",run 1,104.913,good
+64,"0.80, inside 'good'",run 1,107.199,good
+65,"0.80, inside 'good'",run 1,108.832,good
+66,"0.80, inside 'good'",run 1,111.103,good
+67,"0.80, inside 'good'",run 1,113.395,good
+68,"0.80, inside 'good'",run 1,115.431,good
+69,"0.80, inside 'good'",run 1,117.719,good
+70,"0.80, inside 'good'",run 1,119.8,good
+71,"0.80, inside 'good'",run 1,122.038,good
+72,"0.80, inside 'good'",run 1,124.33,good
+73,"0.80, inside 'good'",run 1,122.737,good
+74,"0.80, inside 'good'",run 1,124.826,good
+75,"0.80, inside 'good'",run 1,127.093,good
+76,"0.80, inside 'good'",run 1,129.271,good
+77,"0.80, inside 'good'",run 1,130.727,good
+78,"0.80, inside 'good'",run 1,132.945,good
+79,"0.80, inside 'good'",run 1,134.859,good
+80,"0.80, inside 'good'",run 1,136.512,good
+81,"0.80, inside 'good'",run 1,138.791,good
+82,"0.80, inside 'good'",run 1,140.764,good
+83,"0.80, inside 'good'",run 1,143.005,good
+84,"0.80, inside 'good'",run 1,144.345,good
+85,"0.80, inside 'good'",run 1,145.92,good
+86,"0.80, inside 'good'",run 1,147.22,good
+87,"0.80, inside 'good'",run 1,148.342,good
+88,"0.80, inside 'good'",run 1,150.006,good
+89,"0.80, inside 'good'",run 1,151.659,good
+90,"0.80, inside 'good'",run 1,153.711,good
+91,"0.80, inside 'good'",run 1,155.532,good
+92,"0.80, inside 'good'",run 1,157.226,good
+93,"0.80, inside 'good'",run 1,158.706,good
+94,"0.80, inside 'good'",run 1,160.555,good
+95,"0.80, inside 'good'",run 1,162.729,good
+96,"0.80, inside 'good'",run 1,164.745,good
+97,"0.80, inside 'good'",run 1,166.758,good
+98,"0.80, inside 'good'",run 1,168.097,good
+99,"0.80, inside 'good'",run 1,170.297,good
+100,"0.80, inside 'good'",run 1,172.592,good
+101,"0.80, inside 'good'",run 1,174.329,good
+102,"0.80, inside 'good'",run 1,175.257,good
+103,"0.80, inside 'good'",run 1,176.261,good
+104,"0.80, inside 'good'",run 1,178.346,good
+105,"0.80, inside 'good'",run 1,180.482,good
+106,"0.80, inside 'good'",run 1,182.715,good
+107,"0.80, inside 'good'",run 1,182.413,good
+108,"0.80, inside 'good'",run 1,184.126,good
+109,"0.80, inside 'good'",run 1,186.376,good
+110,"0.80, inside 'good'",run 1,188.146,good
+111,"0.80, inside 'good'",run 1,190.398,good
+112,"0.80, inside 'good'",run 1,192.689,good
+113,"0.80, inside 'good'",run 1,194.978,good
+114,"0.80, inside 'good'",run 1,196.9,good
+115,"0.80, inside 'good'",run 1,197.555,good
+116,"0.80, inside 'good'",run 1,199.302,good
+117,"0.80, inside 'good'",run 1,201.174,good
+118,"0.80, inside 'good'",run 1,203.382,good
+119,"0.80, inside 'good'",run 1,204.738,good
+120,"0.80, inside 'good'",run 1,207.016,good
+121,"0.80, inside 'good'",run 1,209.049,good
+122,"0.80, inside 'good'",run 1,209.3,good
+123,"0.80, inside 'good'",run 1,211.505,good
+124,"0.80, inside 'good'",run 1,213.785,good
+125,"0.80, inside 'good'",run 1,215.646,good
+126,"0.80, inside 'good'",run 1,217.766,good
+127,"0.80, inside 'good'",run 1,218.271,good
+128,"0.80, inside 'good'",run 1,220.292,good
+129,"0.80, inside 'good'",run 1,222.283,good
+130,"0.80, inside 'good'",run 1,224.415,good
+131,"0.80, inside 'good'",run 1,226.628,good
+132,"0.80, inside 'good'",run 1,227.968,good
+133,"0.80, inside 'good'",run 1,230.204,good
+134,"0.80, inside 'good'",run 1,231.978,good
+135,"0.80, inside 'good'",run 1,234.201,good
+136,"0.80, inside 'good'",run 1,236.391,good
+137,"0.80, inside 'good'",run 1,238.643,good
+138,"0.80, inside 'good'",run 1,240.295,good
+139,"0.80, inside 'good'",run 1,240.512,good
+140,"0.80, inside 'good'",run 1,242.762,good
+141,"0.80, inside 'good'",run 1,245.056,good
+142,"0.80, inside 'good'",run 1,247.352,good
+143,"0.80, inside 'good'",run 1,249.418,good
+144,"0.80, inside 'good'",run 1,251.113,good
+145,"0.80, inside 'good'",run 1,253.385,good
+146,"0.80, inside 'good'",run 1,255.082,good
+147,"0.80, inside 'good'",run 1,257.377,good
+148,"0.80, inside 'good'",run 1,259.582,good
+149,"0.80, inside 'good'",run 1,259.511,good
+150,"0.80, inside 'good'",run 1,261.67,good
+2,"0.80, inside 'good'",run 2,2.427,good
+3,"0.80, inside 'good'",run 2,3.71,good
+4,"0.80, inside 'good'",run 2,4.675,good
+5,"0.80, inside 'good'",run 2,6.832,good
+6,"0.80, inside 'good'",run 2,9.017,good
+7,"0.80, inside 'good'",run 2,11.179,good
+8,"0.80, inside 'good'",run 2,13.069,good
+9,"0.80, inside 'good'",run 2,15.249,good
+10,"0.80, inside 'good'",run 2,17.493,good
+11,"0.80, inside 'good'",run 2,19.717,good
+12,"0.80, inside 'good'",run 2,21.851,good
+13,"0.80, inside 'good'",run 2,21.869,good
+14,"0.80, inside 'good'",run 2,22.01,good
+15,"0.80, inside 'good'",run 2,22.41,good
+16,"0.80, inside 'good'",run 2,24.029,good
+17,"0.80, inside 'good'",run 2,26.246,good
+18,"0.80, inside 'good'",run 2,28.484,good
+19,"0.80, inside 'good'",run 2,30.754,good
+20,"0.80, inside 'good'",run 2,32.941,good
+21,"0.80, inside 'good'",run 2,35.157,good
+22,"0.80, inside 'good'",run 2,37.09,good
+23,"0.80, inside 'good'",run 2,38.915,good
+24,"0.80, inside 'good'",run 2,41.002,good
+25,"0.80, inside 'good'",run 2,43.224,good
+26,"0.80, inside 'good'",run 2,45.411,good
+27,"0.80, inside 'good'",run 2,47.69,good
+28,"0.80, inside 'good'",run 2,49.748,good
+29,"0.80, inside 'good'",run 2,48.467,good
+30,"0.80, inside 'good'",run 2,50.745,good
+31,"0.80, inside 'good'",run 2,51.632,good
+32,"0.80, inside 'good'",run 2,53.895,good
+33,"0.80, inside 'good'",run 2,55.926,good
+34,"0.80, inside 'good'",run 2,58.192,good
+35,"0.80, inside 'good'",run 2,60.15,good
+36,"0.80, inside 'good'",run 2,62.418,good
+37,"0.80, inside 'good'",run 2,64.637,good
+38,"0.80, inside 'good'",run 2,66.787,good
+39,"0.80, inside 'good'",run 2,68.871,good
+40,"0.80, inside 'good'",run 2,71.159,good
+41,"0.80, inside 'good'",run 2,73.184,good
+42,"0.80, inside 'good'",run 2,75.38,good
+43,"0.80, inside 'good'",run 2,76.434,good
+44,"0.80, inside 'good'",run 2,78.71,good
+45,"0.80, inside 'good'",run 2,80.489,good
+46,"0.80, inside 'good'",run 2,82.184,good
+47,"0.80, inside 'good'",run 2,82.97,good
+48,"0.80, inside 'good'",run 2,85.19,good
+49,"0.80, inside 'good'",run 2,85.983,good
+50,"0.80, inside 'good'",run 2,88.203,good
+51,"0.80, inside 'good'",run 2,89.631,good
+52,"0.80, inside 'good'",run 2,91.694,good
+53,"0.80, inside 'good'",run 2,93.939,good
+54,"0.80, inside 'good'",run 2,96.024,good
+55,"0.80, inside 'good'",run 2,97.368,good
+56,"0.80, inside 'good'",run 2,98.872,good
+57,"0.80, inside 'good'",run 2,100.343,good
+58,"0.80, inside 'good'",run 2,102.462,good
+59,"0.80, inside 'good'",run 2,104.685,good
+60,"0.80, inside 'good'",run 2,106.959,good
+61,"0.80, inside 'good'",run 2,109.191,good
+62,"0.80, inside 'good'",run 2,111.336,good
+63,"0.80, inside 'good'",run 2,113.384,good
+64,"0.80, inside 'good'",run 2,115.235,good
+65,"0.80, inside 'good'",run 2,117.526,good
+66,"0.80, inside 'good'",run 2,119.496,good
+67,"0.80, inside 'good'",run 2,121.501,good
+68,"0.80, inside 'good'",run 2,122.986,good
+69,"0.80, inside 'good'",run 2,124.73,good
+70,"0.80, inside 'good'",run 2,126.845,good
+71,"0.80, inside 'good'",run 2,129.117,good
+72,"0.80, inside 'good'",run 2,131.361,good
+73,"0.80, inside 'good'",run 2,133.654,good
+74,"0.80, inside 'good'",run 2,135.729,good
+75,"0.80, inside 'good'",run 2,138.002,good
+76,"0.80, inside 'good'",run 2,138.902,good
+77,"0.80, inside 'good'",run 2,140.846,good
+78,"0.80, inside 'good'",run 2,143.133,good
+79,"0.80, inside 'good'",run 2,143.357,good
+80,"0.80, inside 'good'",run 2,145.504,good
+81,"0.80, inside 'good'",run 2,147.797,good
+82,"0.80, inside 'good'",run 2,150.083,good
+83,"0.80, inside 'good'",run 2,152.267,good
+84,"0.80, inside 'good'",run 2,154.503,good
+85,"0.80, inside 'good'",run 2,155.85,good
+86,"0.80, inside 'good'",run 2,158.132,good
+87,"0.80, inside 'good'",run 2,160.211,good
+88,"0.80, inside 'good'",run 2,162.261,good
+89,"0.80, inside 'good'",run 2,162.923,good
+90,"0.80, inside 'good'",run 2,165.196,good
+91,"0.80, inside 'good'",run 2,167.482,good
+92,"0.80, inside 'good'",run 2,169.607,good
+93,"0.80, inside 'good'",run 2,171.388,good
+94,"0.80, inside 'good'",run 2,173.536,good
+95,"0.80, inside 'good'",run 2,174.976,good
+96,"0.80, inside 'good'",run 2,177.124,good
+97,"0.80, inside 'good'",run 2,178.923,good
+98,"0.80, inside 'good'",run 2,181.216,good
+99,"0.80, inside 'good'",run 2,182.651,good
+100,"0.80, inside 'good'",run 2,184.873,good
+101,"0.80, inside 'good'",run 2,187.022,good
+102,"0.80, inside 'good'",run 2,189.303,good
+103,"0.80, inside 'good'",run 2,190.663,good
+104,"0.80, inside 'good'",run 2,192.868,good
+105,"0.80, inside 'good'",run 2,194.689,good
+106,"0.80, inside 'good'",run 2,196.821,good
+107,"0.80, inside 'good'",run 2,198.646,good
+108,"0.80, inside 'good'",run 2,200.402,good
+109,"0.80, inside 'good'",run 2,202.685,good
+110,"0.80, inside 'good'",run 2,204.829,good
+111,"0.80, inside 'good'",run 2,206.811,good
+112,"0.80, inside 'good'",run 2,208.814,good
+113,"0.80, inside 'good'",run 2,209.31,good
+114,"0.80, inside 'good'",run 2,211.012,good
+115,"0.80, inside 'good'",run 2,213.302,good
+116,"0.80, inside 'good'",run 2,214.727,good
+117,"0.80, inside 'good'",run 2,216.969,good
+118,"0.80, inside 'good'",run 2,219.247,good
+119,"0.80, inside 'good'",run 2,219.861,good
+120,"0.80, inside 'good'",run 2,222.078,good
+121,"0.80, inside 'good'",run 2,222.89,good
+122,"0.80, inside 'good'",run 2,223.288,good
+123,"0.80, inside 'good'",run 2,224.689,good
+124,"0.80, inside 'good'",run 2,226.955,good
+125,"0.80, inside 'good'",run 2,229.195,good
+126,"0.80, inside 'good'",run 2,231.056,good
+127,"0.80, inside 'good'",run 2,232.844,good
+128,"0.80, inside 'good'",run 2,235.074,good
+129,"0.80, inside 'good'",run 2,237.068,good
+130,"0.80, inside 'good'",run 2,238.232,good
+131,"0.80, inside 'good'",run 2,240.528,good
+132,"0.80, inside 'good'",run 2,242.625,good
+133,"0.80, inside 'good'",run 2,244.921,good
+134,"0.80, inside 'good'",run 2,243.883,good
+135,"0.80, inside 'good'",run 2,245.661,good
+136,"0.80, inside 'good'",run 2,246.23,good
+137,"0.80, inside 'good'",run 2,248.458,good
+138,"0.80, inside 'good'",run 2,250.541,good
+139,"0.80, inside 'good'",run 2,252.837,good
+140,"0.80, inside 'good'",run 2,255.032,good
+141,"0.80, inside 'good'",run 2,256.53,good
+142,"0.80, inside 'good'",run 2,258.202,good
+143,"0.80, inside 'good'",run 2,260.322,good
+144,"0.80, inside 'good'",run 2,262.612,good
+145,"0.80, inside 'good'",run 2,263.834,good
+146,"0.80, inside 'good'",run 2,266.121,good
+147,"0.80, inside 'good'",run 2,268.384,good
+148,"0.80, inside 'good'",run 2,270.626,good
+149,"0.80, inside 'good'",run 2,272.883,good
+150,"0.80, inside 'good'",run 2,275.179,good
+2,"0.80, inside 'good'",run 3,1.838,good
+3,"0.80, inside 'good'",run 3,3.55,good
+4,"0.80, inside 'good'",run 3,5.514,good
+5,"0.80, inside 'good'",run 3,7.577,good
+6,"0.80, inside 'good'",run 3,9.649,good
+7,"0.80, inside 'good'",run 3,11.833,good
+8,"0.80, inside 'good'",run 3,13.246,good
+9,"0.80, inside 'good'",run 3,14.926,good
+10,"0.80, inside 'good'",run 3,16.39,good
+11,"0.80, inside 'good'",run 3,18.637,good
+12,"0.80, inside 'good'",run 3,19.427,good
+13,"0.80, inside 'good'",run 3,20.319,good
+14,"0.80, inside 'good'",run 3,22.571,good
+15,"0.80, inside 'good'",run 3,24.676,good
+16,"0.80, inside 'good'",run 3,26.393,good
+17,"0.80, inside 'good'",run 3,28.494,good
+18,"0.80, inside 'good'",run 3,30.678,good
+19,"0.80, inside 'good'",run 3,32.88,good
+20,"0.80, inside 'good'",run 3,35.129,good
+21,"0.80, inside 'good'",run 3,36.648,good
+22,"0.80, inside 'good'",run 3,37.182,good
+23,"0.80, inside 'good'",run 3,38.008,good
+24,"0.80, inside 'good'",run 3,39.944,good
+25,"0.80, inside 'good'",run 3,40.597,good
+26,"0.80, inside 'good'",run 3,42.694,good
+27,"0.80, inside 'good'",run 3,44.312,good
+28,"0.80, inside 'good'",run 3,45.751,good
+29,"0.80, inside 'good'",run 3,47.986,good
+30,"0.80, inside 'good'",run 3,49.959,good
+31,"0.80, inside 'good'",run 3,52.222,good
+32,"0.80, inside 'good'",run 3,54.247,good
+33,"0.80, inside 'good'",run 3,55.827,good
+34,"0.80, inside 'good'",run 3,58.111,good
+35,"0.80, inside 'good'",run 3,58.512,good
+36,"0.80, inside 'good'",run 3,60.738,good
+37,"0.80, inside 'good'",run 3,62.038,good
+38,"0.80, inside 'good'",run 3,63.256,good
+39,"0.80, inside 'good'",run 3,65.215,good
+40,"0.80, inside 'good'",run 3,67.365,good
+41,"0.80, inside 'good'",run 3,69.425,good
+42,"0.80, inside 'good'",run 3,71.461,good
+43,"0.80, inside 'good'",run 3,73.127,good
+44,"0.80, inside 'good'",run 3,75.322,good
+45,"0.80, inside 'good'",run 3,77.579,good
+46,"0.80, inside 'good'",run 3,79.651,good
+47,"0.80, inside 'good'",run 3,81.739,good
+48,"0.80, inside 'good'",run 3,83.968,good
+49,"0.80, inside 'good'",run 3,86.167,good
+50,"0.80, inside 'good'",run 3,87.273,good
+51,"0.80, inside 'good'",run 3,89.317,good
+52,"0.80, inside 'good'",run 3,91.607,good
+53,"0.80, inside 'good'",run 3,93.258,good
+54,"0.80, inside 'good'",run 3,95.548,good
+55,"0.80, inside 'good'",run 3,97.753,good
+56,"0.80, inside 'good'",run 3,99.364,good
+57,"0.80, inside 'good'",run 3,101.381,good
+58,"0.80, inside 'good'",run 3,103.58,good
+59,"0.80, inside 'good'",run 3,104.503,good
+60,"0.80, inside 'good'",run 3,106.788,good
+61,"0.80, inside 'good'",run 3,109.073,good
+62,"0.80, inside 'good'",run 3,111.349,good
+63,"0.80, inside 'good'",run 3,113.154,good
+64,"0.80, inside 'good'",run 3,114.879,good
+65,"0.80, inside 'good'",run 3,116.445,good
+66,"0.80, inside 'good'",run 3,117.809,good
+67,"0.80, inside 'good'",run 3,119.67,good
+68,"0.80, inside 'good'",run 3,121.95,good
+69,"0.80, inside 'good'",run 3,124.241,good
+70,"0.80, inside 'good'",run 3,126.505,good
+71,"0.80, inside 'good'",run 3,128.151,good
+72,"0.80, inside 'good'",run 3,129.219,good
+73,"0.80, inside 'good'",run 3,131.473,good
+74,"0.80, inside 'good'",run 3,133.6,good
+75,"0.80, inside 'good'",run 3,135.674,good
+76,"0.80, inside 'good'",run 3,137.853,good
+77,"0.80, inside 'good'",run 3,139.121,good
+78,"0.80, inside 'good'",run 3,140.44,good
+79,"0.80, inside 'good'",run 3,142.525,good
+80,"0.80, inside 'good'",run 3,144.499,good
+81,"0.80, inside 'good'",run 3,146.65,good
+82,"0.80, inside 'good'",run 3,148.757,good
+83,"0.80, inside 'good'",run 3,150.191,good
+84,"0.80, inside 'good'",run 3,151.577,good
+85,"0.80, inside 'good'",run 3,153.855,good
+86,"0.80, inside 'good'",run 3,155.988,good
+87,"0.80, inside 'good'",run 3,158.251,good
+88,"0.80, inside 'good'",run 3,160.365,good
+89,"0.80, inside 'good'",run 3,161.668,good
+90,"0.80, inside 'good'",run 3,163.741,good
+91,"0.80, inside 'good'",run 3,165.636,good
+92,"0.80, inside 'good'",run 3,167.871,good
+93,"0.80, inside 'good'",run 3,170.126,good
+94,"0.80, inside 'good'",run 3,172.409,good
+95,"0.80, inside 'good'",run 3,174.647,good
+96,"0.80, inside 'good'",run 3,176.357,good
+97,"0.80, inside 'good'",run 3,178.52,good
+98,"0.80, inside 'good'",run 3,180.785,good
+99,"0.80, inside 'good'",run 3,182.453,good
+100,"0.80, inside 'good'",run 3,184.238,good
+101,"0.80, inside 'good'",run 3,186.227,good
+102,"0.80, inside 'good'",run 3,188.069,good
+103,"0.80, inside 'good'",run 3,190.36,good
+104,"0.80, inside 'good'",run 3,192.396,good
+105,"0.80, inside 'good'",run 3,194.668,good
+106,"0.80, inside 'good'",run 3,196.942,good
+107,"0.80, inside 'good'",run 3,197.833,good
+108,"0.80, inside 'good'",run 3,199.103,good
+109,"0.80, inside 'good'",run 3,201.087,good
+110,"0.80, inside 'good'",run 3,202.096,good
+111,"0.80, inside 'good'",run 3,203.513,good
+112,"0.80, inside 'good'",run 3,205.57,good
+113,"0.80, inside 'good'",run 3,207.118,good
+114,"0.80, inside 'good'",run 3,208.423,good
+115,"0.80, inside 'good'",run 3,210.244,good
+116,"0.80, inside 'good'",run 3,211.752,good
+117,"0.80, inside 'good'",run 3,213.563,good
+118,"0.80, inside 'good'",run 3,215.803,good
+119,"0.80, inside 'good'",run 3,216.094,good
+120,"0.80, inside 'good'",run 3,218.349,good
+121,"0.80, inside 'good'",run 3,220.086,good
+122,"0.80, inside 'good'",run 3,217.482,good
+123,"0.80, inside 'good'",run 3,219.776,good
+124,"0.80, inside 'good'",run 3,219.973,good
+125,"0.80, inside 'good'",run 3,219.885,good
+126,"0.80, inside 'good'",run 3,221.823,good
+127,"0.80, inside 'good'",run 3,224.118,good
+128,"0.80, inside 'good'",run 3,224.937,good
+129,"0.80, inside 'good'",run 3,226.782,good
+130,"0.80, inside 'good'",run 3,228.256,good
+131,"0.80, inside 'good'",run 3,230.486,good
+132,"0.80, inside 'good'",run 3,232.353,good
+133,"0.80, inside 'good'",run 3,234.471,good
+134,"0.80, inside 'good'",run 3,236.45,good
+135,"0.80, inside 'good'",run 3,238.746,good
+136,"0.80, inside 'good'",run 3,240.917,good
+137,"0.80, inside 'good'",run 3,243.0,good
+138,"0.80, inside 'good'",run 3,243.695,good
+139,"0.80, inside 'good'",run 3,245.958,good
+140,"0.80, inside 'good'",run 3,248.225,good
+141,"0.80, inside 'good'",run 3,250.226,good
+142,"0.80, inside 'good'",run 3,251.37,good
+143,"0.80, inside 'good'",run 3,253.66,good
+144,"0.80, inside 'good'",run 3,255.954,good
+145,"0.80, inside 'good'",run 3,258.117,good
+146,"0.80, inside 'good'",run 3,260.026,good
+147,"0.80, inside 'good'",run 3,261.77,good
+148,"0.80, inside 'good'",run 3,263.689,good
+149,"0.80, inside 'good'",run 3,265.767,good
+150,"0.80, inside 'good'",run 3,267.364,good
+2,"0.52, inside 'fair'",run 1,2.808,fair
+3,"0.52, inside 'fair'",run 1,4.58,fair
+4,"0.52, inside 'fair'",run 1,4.991,fair
+5,"0.52, inside 'fair'",run 1,6.251,fair
+6,"0.52, inside 'fair'",run 1,5.667,fair
+7,"0.52, inside 'fair'",run 1,7.451,fair
+8,"0.52, inside 'fair'",run 1,6.07,fair
+9,"0.52, inside 'fair'",run 1,6.562,fair
+10,"0.52, inside 'fair'",run 1,6.807,fair
+11,"0.52, inside 'fair'",run 1,6.118,fair
+12,"0.52, inside 'fair'",run 1,7.048,fair
+13,"0.52, inside 'fair'",run 1,8.55,fair
+14,"0.52, inside 'fair'",run 1,9.224,fair
+15,"0.52, inside 'fair'",run 1,11.218,fair
+16,"0.52, inside 'fair'",run 1,10.96,fair
+17,"0.52, inside 'fair'",run 1,12.666,fair
+18,"0.52, inside 'fair'",run 1,14.706,fair
+19,"0.52, inside 'fair'",run 1,15.238,fair
+20,"0.52, inside 'fair'",run 1,16.611,fair
+21,"0.52, inside 'fair'",run 1,17.839,fair
+22,"0.52, inside 'fair'",run 1,18.811,fair
+23,"0.52, inside 'fair'",run 1,18.915,fair
+24,"0.52, inside 'fair'",run 1,21.601,fair
+25,"0.52, inside 'fair'",run 1,22.642,fair
+26,"0.52, inside 'fair'",run 1,23.431,fair
+27,"0.52, inside 'fair'",run 1,24.013,fair
+28,"0.52, inside 'fair'",run 1,24.53,fair
+29,"0.52, inside 'fair'",run 1,23.704,fair
+30,"0.52, inside 'fair'",run 1,24.734,fair
+31,"0.52, inside 'fair'",run 1,25.854,fair
+32,"0.52, inside 'fair'",run 1,26.492,fair
+33,"0.52, inside 'fair'",run 1,25.201,fair
+34,"0.52, inside 'fair'",run 1,25.728,fair
+35,"0.52, inside 'fair'",run 1,26.441,fair
+36,"0.52, inside 'fair'",run 1,26.628,fair
+37,"0.52, inside 'fair'",run 1,27.61,fair
+38,"0.52, inside 'fair'",run 1,27.816,fair
+39,"0.52, inside 'fair'",run 1,29.683,fair
+40,"0.52, inside 'fair'",run 1,31.194,fair
+41,"0.52, inside 'fair'",run 1,32.132,fair
+42,"0.52, inside 'fair'",run 1,33.819,fair
+43,"0.52, inside 'fair'",run 1,33.21,fair
+44,"0.52, inside 'fair'",run 1,34.722,fair
+45,"0.52, inside 'fair'",run 1,36.737,fair
+46,"0.52, inside 'fair'",run 1,86.507,fair
+47,"0.52, inside 'fair'",run 1,88.771,fair
+48,"0.52, inside 'fair'",run 1,90.939,fair
+49,"0.52, inside 'fair'",run 1,92.91,fair
+50,"0.52, inside 'fair'",run 1,94.764,fair
+51,"0.52, inside 'fair'",run 1,97.036,fair
+52,"0.52, inside 'fair'",run 1,99.323,fair
+53,"0.52, inside 'fair'",run 1,101.597,fair
+54,"0.52, inside 'fair'",run 1,102.384,fair
+55,"0.52, inside 'fair'",run 1,104.081,fair
+56,"0.52, inside 'fair'",run 1,105.9,fair
+57,"0.52, inside 'fair'",run 1,108.191,fair
+58,"0.52, inside 'fair'",run 1,110.129,fair
+59,"0.52, inside 'fair'",run 1,112.42,fair
+60,"0.52, inside 'fair'",run 1,114.643,fair
+61,"0.52, inside 'fair'",run 1,116.617,fair
+62,"0.52, inside 'fair'",run 1,118.74,fair
+63,"0.52, inside 'fair'",run 1,120.81,fair
+64,"0.52, inside 'fair'",run 1,121.543,fair
+65,"0.52, inside 'fair'",run 1,123.773,fair
+66,"0.52, inside 'fair'",run 1,126.063,fair
+67,"0.52, inside 'fair'",run 1,128.322,fair
+68,"0.52, inside 'fair'",run 1,129.113,fair
+69,"0.52, inside 'fair'",run 1,130.82,fair
+70,"0.52, inside 'fair'",run 1,131.944,fair
+71,"0.52, inside 'fair'",run 1,133.652,fair
+72,"0.52, inside 'fair'",run 1,135.689,fair
+73,"0.52, inside 'fair'",run 1,137.904,fair
+74,"0.52, inside 'fair'",run 1,140.087,fair
+75,"0.52, inside 'fair'",run 1,142.32,fair
+76,"0.52, inside 'fair'",run 1,144.524,fair
+77,"0.52, inside 'fair'",run 1,146.695,fair
+78,"0.52, inside 'fair'",run 1,147.874,fair
+79,"0.52, inside 'fair'",run 1,148.888,fair
+80,"0.52, inside 'fair'",run 1,151.028,fair
+81,"0.52, inside 'fair'",run 1,152.23,fair
+82,"0.52, inside 'fair'",run 1,154.493,fair
+83,"0.52, inside 'fair'",run 1,156.421,fair
+84,"0.52, inside 'fair'",run 1,158.71,fair
+85,"0.52, inside 'fair'",run 1,160.8,fair
+86,"0.52, inside 'fair'",run 1,161.474,fair
+87,"0.52, inside 'fair'",run 1,163.687,fair
+88,"0.52, inside 'fair'",run 1,165.692,fair
+89,"0.52, inside 'fair'",run 1,167.98,fair
+90,"0.52, inside 'fair'",run 1,170.127,fair
+91,"0.52, inside 'fair'",run 1,171.423,fair
+92,"0.52, inside 'fair'",run 1,173.635,fair
+93,"0.52, inside 'fair'",run 1,175.589,fair
+94,"0.52, inside 'fair'",run 1,177.843,fair
+95,"0.52, inside 'fair'",run 1,179.833,fair
+96,"0.52, inside 'fair'",run 1,181.049,fair
+97,"0.52, inside 'fair'",run 1,182.65,fair
+98,"0.52, inside 'fair'",run 1,184.929,fair
+99,"0.52, inside 'fair'",run 1,187.195,fair
+100,"0.52, inside 'fair'",run 1,189.097,fair
+101,"0.52, inside 'fair'",run 1,191.364,fair
+102,"0.52, inside 'fair'",run 1,193.374,fair
+103,"0.52, inside 'fair'",run 1,195.258,fair
+104,"0.52, inside 'fair'",run 1,196.718,fair
+105,"0.52, inside 'fair'",run 1,198.386,fair
+106,"0.52, inside 'fair'",run 1,199.307,fair
+107,"0.52, inside 'fair'",run 1,201.6,fair
+108,"0.52, inside 'fair'",run 1,203.501,fair
+109,"0.52, inside 'fair'",run 1,205.683,fair
+110,"0.52, inside 'fair'",run 1,207.586,fair
+111,"0.52, inside 'fair'",run 1,209.723,fair
+112,"0.52, inside 'fair'",run 1,212.018,fair
+113,"0.52, inside 'fair'",run 1,213.136,fair
+114,"0.52, inside 'fair'",run 1,215.329,fair
+115,"0.52, inside 'fair'",run 1,217.536,fair
+116,"0.52, inside 'fair'",run 1,218.72,fair
+117,"0.52, inside 'fair'",run 1,220.344,fair
+118,"0.52, inside 'fair'",run 1,222.625,fair
+119,"0.52, inside 'fair'",run 1,223.831,fair
+120,"0.52, inside 'fair'",run 1,226.047,fair
+121,"0.52, inside 'fair'",run 1,227.128,fair
+122,"0.52, inside 'fair'",run 1,228.528,fair
+123,"0.52, inside 'fair'",run 1,229.784,fair
+124,"0.52, inside 'fair'",run 1,231.154,fair
+125,"0.52, inside 'fair'",run 1,233.356,fair
+126,"0.52, inside 'fair'",run 1,235.293,fair
+127,"0.52, inside 'fair'",run 1,237.544,fair
+128,"0.52, inside 'fair'",run 1,239.79,fair
+129,"0.52, inside 'fair'",run 1,242.034,fair
+130,"0.52, inside 'fair'",run 1,244.271,fair
+131,"0.52, inside 'fair'",run 1,246.469,fair
+132,"0.52, inside 'fair'",run 1,248.254,fair
+133,"0.52, inside 'fair'",run 1,250.44,fair
+134,"0.52, inside 'fair'",run 1,252.688,fair
+135,"0.52, inside 'fair'",run 1,254.977,fair
+136,"0.52, inside 'fair'",run 1,256.422,fair
+137,"0.52, inside 'fair'",run 1,256.265,fair
+138,"0.52, inside 'fair'",run 1,257.706,fair
+139,"0.52, inside 'fair'",run 1,259.705,fair
+140,"0.52, inside 'fair'",run 1,260.914,fair
+141,"0.52, inside 'fair'",run 1,262.544,fair
+142,"0.52, inside 'fair'",run 1,264.332,fair
+143,"0.52, inside 'fair'",run 1,265.914,fair
+144,"0.52, inside 'fair'",run 1,266.785,fair
+145,"0.52, inside 'fair'",run 1,268.875,fair
+146,"0.52, inside 'fair'",run 1,270.562,fair
+147,"0.52, inside 'fair'",run 1,272.713,fair
+148,"0.52, inside 'fair'",run 1,274.453,fair
+149,"0.52, inside 'fair'",run 1,276.007,fair
+150,"0.52, inside 'fair'",run 1,278.27,fair
+2,"0.52, inside 'fair'",run 2,3.838,fair
+3,"0.52, inside 'fair'",run 2,4.105,fair
+4,"0.52, inside 'fair'",run 2,3.347,fair
+5,"0.52, inside 'fair'",run 2,4.259,fair
+6,"0.52, inside 'fair'",run 2,6.205,fair
+7,"0.52, inside 'fair'",run 2,7.465,fair
+8,"0.52, inside 'fair'",run 2,9.034,fair
+9,"0.52, inside 'fair'",run 2,9.969,fair
+10,"0.52, inside 'fair'",run 2,10.804,fair
+11,"0.52, inside 'fair'",run 2,11.901,fair
+12,"0.52, inside 'fair'",run 2,10.741,fair
+13,"0.52, inside 'fair'",run 2,11.258,fair
+14,"0.52, inside 'fair'",run 2,10.961,fair
+15,"0.52, inside 'fair'",run 2,11.086,fair
+16,"0.52, inside 'fair'",run 2,10.569,fair
+17,"0.52, inside 'fair'",run 2,13.002,fair
+18,"0.52, inside 'fair'",run 2,15.851,fair
+19,"0.52, inside 'fair'",run 2,16.483,fair
+20,"0.52, inside 'fair'",run 2,16.799,fair
+21,"0.52, inside 'fair'",run 2,16.141,fair
+22,"0.52, inside 'fair'",run 2,17.455,fair
+23,"0.52, inside 'fair'",run 2,17.753,fair
+24,"0.52, inside 'fair'",run 2,18.521,fair
+25,"0.52, inside 'fair'",run 2,19.221,fair
+26,"0.52, inside 'fair'",run 2,18.457,fair
+27,"0.52, inside 'fair'",run 2,17.65,fair
+28,"0.52, inside 'fair'",run 2,19.363,fair
+29,"0.52, inside 'fair'",run 2,19.289,fair
+30,"0.52, inside 'fair'",run 2,20.468,fair
+31,"0.52, inside 'fair'",run 2,19.485,fair
+32,"0.52, inside 'fair'",run 2,19.362,fair
+33,"0.52, inside 'fair'",run 2,20.687,fair
+34,"0.52, inside 'fair'",run 2,21.168,fair
+35,"0.52, inside 'fair'",run 2,22.739,fair
+36,"0.52, inside 'fair'",run 2,23.018,fair
+37,"0.52, inside 'fair'",run 2,23.881,fair
+38,"0.52, inside 'fair'",run 2,23.128,fair
+39,"0.52, inside 'fair'",run 2,25.417,fair
+40,"0.52, inside 'fair'",run 2,25.729,fair
+41,"0.52, inside 'fair'",run 2,28.26,fair
+42,"0.52, inside 'fair'",run 2,28.074,fair
+43,"0.52, inside 'fair'",run 2,31.265,fair
+44,"0.52, inside 'fair'",run 2,31.275,fair
+45,"0.52, inside 'fair'",run 2,30.187,fair
+46,"0.52, inside 'fair'",run 2,30.564,fair
+47,"0.52, inside 'fair'",run 2,32.183,fair
+48,"0.52, inside 'fair'",run 2,34.434,fair
+49,"0.52, inside 'fair'",run 2,34.294,fair
+50,"0.52, inside 'fair'",run 2,34.945,fair
+51,"0.52, inside 'fair'",run 2,36.331,fair
+52,"0.52, inside 'fair'",run 2,95.891,fair
+53,"0.52, inside 'fair'",run 2,98.175,fair
+54,"0.52, inside 'fair'",run 2,99.878,fair
+55,"0.52, inside 'fair'",run 2,102.168,fair
+56,"0.52, inside 'fair'",run 2,104.196,fair
+57,"0.52, inside 'fair'",run 2,106.471,fair
+58,"0.52, inside 'fair'",run 2,108.755,fair
+59,"0.52, inside 'fair'",run 2,111.039,fair
+60,"0.52, inside 'fair'",run 2,112.917,fair
+61,"0.52, inside 'fair'",run 2,115.207,fair
+62,"0.52, inside 'fair'",run 2,117.416,fair
+63,"0.52, inside 'fair'",run 2,118.802,fair
+64,"0.52, inside 'fair'",run 2,121.07,fair
+65,"0.52, inside 'fair'",run 2,123.328,fair
+66,"0.52, inside 'fair'",run 2,125.009,fair
+67,"0.52, inside 'fair'",run 2,127.141,fair
+68,"0.52, inside 'fair'",run 2,129.43,fair
+69,"0.52, inside 'fair'",run 2,130.357,fair
+70,"0.52, inside 'fair'",run 2,132.575,fair
+71,"0.52, inside 'fair'",run 2,134.839,fair
+72,"0.52, inside 'fair'",run 2,134.292,fair
+73,"0.52, inside 'fair'",run 2,136.468,fair
+74,"0.52, inside 'fair'",run 2,138.697,fair
+75,"0.52, inside 'fair'",run 2,140.746,fair
+76,"0.52, inside 'fair'",run 2,143.038,fair
+77,"0.52, inside 'fair'",run 2,144.896,fair
+78,"0.52, inside 'fair'",run 2,147.162,fair
+79,"0.52, inside 'fair'",run 2,149.452,fair
+80,"0.52, inside 'fair'",run 2,151.504,fair
+81,"0.52, inside 'fair'",run 2,153.776,fair
+82,"0.52, inside 'fair'",run 2,155.909,fair
+83,"0.52, inside 'fair'",run 2,157.862,fair
+84,"0.52, inside 'fair'",run 2,159.982,fair
+85,"0.52, inside 'fair'",run 2,161.742,fair
+86,"0.52, inside 'fair'",run 2,164.027,fair
+87,"0.52, inside 'fair'",run 2,166.313,fair
+88,"0.52, inside 'fair'",run 2,166.377,fair
+89,"0.52, inside 'fair'",run 2,168.224,fair
+90,"0.52, inside 'fair'",run 2,169.019,fair
+91,"0.52, inside 'fair'",run 2,171.299,fair
+92,"0.52, inside 'fair'",run 2,172.664,fair
+93,"0.52, inside 'fair'",run 2,174.91,fair
+94,"0.52, inside 'fair'",run 2,177.027,fair
+95,"0.52, inside 'fair'",run 2,177.732,fair
+96,"0.52, inside 'fair'",run 2,179.699,fair
+97,"0.52, inside 'fair'",run 2,181.989,fair
+98,"0.52, inside 'fair'",run 2,183.965,fair
+99,"0.52, inside 'fair'",run 2,185.081,fair
+100,"0.52, inside 'fair'",run 2,187.287,fair
+101,"0.52, inside 'fair'",run 2,189.462,fair
+102,"0.52, inside 'fair'",run 2,191.753,fair
+103,"0.52, inside 'fair'",run 2,193.915,fair
+104,"0.52, inside 'fair'",run 2,195.92,fair
+105,"0.52, inside 'fair'",run 2,198.214,fair
+106,"0.52, inside 'fair'",run 2,199.669,fair
+107,"0.52, inside 'fair'",run 2,201.417,fair
+108,"0.52, inside 'fair'",run 2,203.704,fair
+109,"0.52, inside 'fair'",run 2,205.755,fair
+110,"0.52, inside 'fair'",run 2,208.047,fair
+111,"0.52, inside 'fair'",run 2,209.492,fair
+112,"0.52, inside 'fair'",run 2,211.536,fair
+113,"0.52, inside 'fair'",run 2,213.667,fair
+114,"0.52, inside 'fair'",run 2,215.834,fair
+115,"0.52, inside 'fair'",run 2,215.399,fair
+116,"0.52, inside 'fair'",run 2,217.694,fair
+117,"0.52, inside 'fair'",run 2,219.946,fair
+118,"0.52, inside 'fair'",run 2,222.173,fair
+119,"0.52, inside 'fair'",run 2,224.302,fair
+120,"0.52, inside 'fair'",run 2,226.403,fair
+121,"0.52, inside 'fair'",run 2,228.499,fair
+122,"0.52, inside 'fair'",run 2,230.698,fair
+123,"0.52, inside 'fair'",run 2,232.973,fair
+124,"0.52, inside 'fair'",run 2,235.088,fair
+125,"0.52, inside 'fair'",run 2,236.901,fair
+126,"0.52, inside 'fair'",run 2,237.329,fair
+127,"0.52, inside 'fair'",run 2,239.32,fair
+128,"0.52, inside 'fair'",run 2,241.604,fair
+129,"0.52, inside 'fair'",run 2,243.746,fair
+130,"0.52, inside 'fair'",run 2,246.007,fair
+131,"0.52, inside 'fair'",run 2,247.848,fair
+132,"0.52, inside 'fair'",run 2,250.103,fair
+133,"0.52, inside 'fair'",run 2,251.712,fair
+134,"0.52, inside 'fair'",run 2,253.993,fair
+135,"0.52, inside 'fair'",run 2,255.534,fair
+136,"0.52, inside 'fair'",run 2,257.772,fair
+137,"0.52, inside 'fair'",run 2,259.943,fair
+138,"0.52, inside 'fair'",run 2,261.618,fair
+139,"0.52, inside 'fair'",run 2,263.71,fair
+140,"0.52, inside 'fair'",run 2,265.972,fair
+141,"0.52, inside 'fair'",run 2,268.169,fair
+142,"0.52, inside 'fair'",run 2,270.198,fair
+143,"0.52, inside 'fair'",run 2,272.427,fair
+144,"0.52, inside 'fair'",run 2,273.55,fair
+145,"0.52, inside 'fair'",run 2,275.742,fair
+146,"0.52, inside 'fair'",run 2,277.66,fair
+147,"0.52, inside 'fair'",run 2,279.437,fair
+148,"0.52, inside 'fair'",run 2,281.222,fair
+149,"0.52, inside 'fair'",run 2,283.489,fair
+150,"0.52, inside 'fair'",run 2,285.673,fair
+2,"0.52, inside 'fair'",run 3,1.154,fair
+3,"0.52, inside 'fair'",run 3,2.324,fair
+4,"0.52, inside 'fair'",run 3,3.0,fair
+5,"0.52, inside 'fair'",run 3,4.407,fair
+6,"0.52, inside 'fair'",run 3,5.62,fair
+7,"0.52, inside 'fair'",run 3,5.926,fair
+8,"0.52, inside 'fair'",run 3,6.191,fair
+9,"0.52, inside 'fair'",run 3,7.395,fair
+10,"0.52, inside 'fair'",run 3,9.642,fair
+11,"0.52, inside 'fair'",run 3,11.209,fair
+12,"0.52, inside 'fair'",run 3,12.214,fair
+13,"0.52, inside 'fair'",run 3,13.26,fair
+14,"0.52, inside 'fair'",run 3,14.108,fair
+15,"0.52, inside 'fair'",run 3,12.874,fair
+16,"0.52, inside 'fair'",run 3,13.148,fair
+17,"0.52, inside 'fair'",run 3,14.152,fair
+18,"0.52, inside 'fair'",run 3,15.192,fair
+19,"0.52, inside 'fair'",run 3,16.829,fair
+20,"0.52, inside 'fair'",run 3,16.063,fair
+21,"0.52, inside 'fair'",run 3,17.412,fair
+22,"0.52, inside 'fair'",run 3,19.453,fair
+23,"0.52, inside 'fair'",run 3,18.878,fair
+24,"0.52, inside 'fair'",run 3,21.636,fair
+25,"0.52, inside 'fair'",run 3,21.299,fair
+26,"0.52, inside 'fair'",run 3,21.67,fair
+27,"0.52, inside 'fair'",run 3,21.771,fair
+28,"0.52, inside 'fair'",run 3,21.339,fair
+29,"0.52, inside 'fair'",run 3,20.406,fair
+30,"0.52, inside 'fair'",run 3,21.557,fair
+31,"0.52, inside 'fair'",run 3,23.397,fair
+32,"0.52, inside 'fair'",run 3,24.136,fair
+33,"0.52, inside 'fair'",run 3,24.477,fair
+34,"0.52, inside 'fair'",run 3,24.763,fair
+35,"0.52, inside 'fair'",run 3,25.326,fair
+36,"0.52, inside 'fair'",run 3,25.243,fair
+37,"0.52, inside 'fair'",run 3,27.099,fair
+38,"0.52, inside 'fair'",run 3,27.712,fair
+39,"0.52, inside 'fair'",run 3,27.991,fair
+40,"0.52, inside 'fair'",run 3,29.437,fair
+41,"0.52, inside 'fair'",run 3,29.707,fair
+42,"0.52, inside 'fair'",run 3,29.05,fair
+43,"0.52, inside 'fair'",run 3,29.454,fair
+44,"0.52, inside 'fair'",run 3,29.158,fair
+45,"0.52, inside 'fair'",run 3,32.265,fair
+46,"0.52, inside 'fair'",run 3,33.37,fair
+47,"0.52, inside 'fair'",run 3,32.267,fair
+48,"0.52, inside 'fair'",run 3,34.577,fair
+49,"0.52, inside 'fair'",run 3,37.142,fair
+50,"0.52, inside 'fair'",run 3,37.835,fair
+51,"0.52, inside 'fair'",run 3,36.044,fair
+52,"0.52, inside 'fair'",run 3,38.529,fair
+53,"0.52, inside 'fair'",run 3,92.655,fair
+54,"0.52, inside 'fair'",run 3,92.132,fair
+55,"0.52, inside 'fair'",run 3,89.309,fair
+56,"0.52, inside 'fair'",run 3,91.599,fair
+57,"0.52, inside 'fair'",run 3,93.736,fair
+58,"0.52, inside 'fair'",run 3,95.833,fair
+59,"0.52, inside 'fair'",run 3,98.046,fair
+60,"0.52, inside 'fair'",run 3,100.228,fair
+61,"0.52, inside 'fair'",run 3,102.478,fair
+62,"0.52, inside 'fair'",run 3,104.757,fair
+63,"0.52, inside 'fair'",run 3,106.914,fair
+64,"0.52, inside 'fair'",run 3,108.183,fair
+65,"0.52, inside 'fair'",run 3,110.251,fair
+66,"0.52, inside 'fair'",run 3,111.459,fair
+67,"0.52, inside 'fair'",run 3,113.726,fair
+68,"0.52, inside 'fair'",run 3,114.305,fair
+69,"0.52, inside 'fair'",run 3,116.503,fair
+70,"0.52, inside 'fair'",run 3,118.683,fair
+71,"0.52, inside 'fair'",run 3,119.61,fair
+72,"0.52, inside 'fair'",run 3,121.772,fair
+73,"0.52, inside 'fair'",run 3,122.953,fair
+74,"0.52, inside 'fair'",run 3,125.07,fair
+75,"0.52, inside 'fair'",run 3,127.337,fair
+76,"0.52, inside 'fair'",run 3,129.535,fair
+77,"0.52, inside 'fair'",run 3,131.738,fair
+78,"0.52, inside 'fair'",run 3,133.915,fair
+79,"0.52, inside 'fair'",run 3,136.083,fair
+80,"0.52, inside 'fair'",run 3,137.877,fair
+81,"0.52, inside 'fair'",run 3,139.987,fair
+82,"0.52, inside 'fair'",run 3,141.952,fair
+83,"0.52, inside 'fair'",run 3,144.103,fair
+84,"0.52, inside 'fair'",run 3,145.253,fair
+85,"0.52, inside 'fair'",run 3,147.286,fair
+86,"0.52, inside 'fair'",run 3,148.401,fair
+87,"0.52, inside 'fair'",run 3,150.439,fair
+88,"0.52, inside 'fair'",run 3,152.687,fair
+89,"0.52, inside 'fair'",run 3,154.683,fair
+90,"0.52, inside 'fair'",run 3,156.736,fair
+91,"0.52, inside 'fair'",run 3,158.832,fair
+92,"0.52, inside 'fair'",run 3,161.023,fair
+93,"0.52, inside 'fair'",run 3,163.195,fair
+94,"0.52, inside 'fair'",run 3,165.229,fair
+95,"0.52, inside 'fair'",run 3,167.311,fair
+96,"0.52, inside 'fair'",run 3,169.469,fair
+97,"0.52, inside 'fair'",run 3,171.637,fair
+98,"0.52, inside 'fair'",run 3,173.919,fair
+99,"0.52, inside 'fair'",run 3,175.419,fair
+100,"0.52, inside 'fair'",run 3,177.181,fair
+101,"0.52, inside 'fair'",run 3,179.472,fair
+102,"0.52, inside 'fair'",run 3,180.161,fair
+103,"0.52, inside 'fair'",run 3,181.917,fair
+104,"0.52, inside 'fair'",run 3,184.209,fair
+105,"0.52, inside 'fair'",run 3,186.44,fair
+106,"0.52, inside 'fair'",run 3,188.692,fair
+107,"0.52, inside 'fair'",run 3,190.951,fair
+108,"0.52, inside 'fair'",run 3,193.065,fair
+109,"0.52, inside 'fair'",run 3,194.45,fair
+110,"0.52, inside 'fair'",run 3,196.181,fair
+111,"0.52, inside 'fair'",run 3,198.473,fair
+112,"0.52, inside 'fair'",run 3,200.66,fair
+113,"0.52, inside 'fair'",run 3,202.069,fair
+114,"0.52, inside 'fair'",run 3,203.383,fair
+115,"0.52, inside 'fair'",run 3,204.796,fair
+116,"0.52, inside 'fair'",run 3,204.4,fair
+117,"0.52, inside 'fair'",run 3,205.025,fair
+118,"0.52, inside 'fair'",run 3,204.876,fair
+119,"0.52, inside 'fair'",run 3,207.021,fair
+120,"0.52, inside 'fair'",run 3,208.568,fair
+121,"0.52, inside 'fair'",run 3,210.862,fair
+122,"0.52, inside 'fair'",run 3,212.668,fair
+123,"0.52, inside 'fair'",run 3,214.954,fair
+124,"0.52, inside 'fair'",run 3,216.526,fair
+125,"0.52, inside 'fair'",run 3,218.819,fair
+126,"0.52, inside 'fair'",run 3,220.838,fair
+127,"0.52, inside 'fair'",run 3,222.341,fair
+128,"0.52, inside 'fair'",run 3,224.26,fair
+129,"0.52, inside 'fair'",run 3,226.241,fair
+130,"0.52, inside 'fair'",run 3,228.389,fair
+131,"0.52, inside 'fair'",run 3,230.377,fair
+132,"0.52, inside 'fair'",run 3,232.563,fair
+133,"0.52, inside 'fair'",run 3,234.844,fair
+134,"0.52, inside 'fair'",run 3,236.729,fair
+135,"0.52, inside 'fair'",run 3,238.873,fair
+136,"0.52, inside 'fair'",run 3,241.075,fair
+137,"0.52, inside 'fair'",run 3,243.34,fair
+138,"0.52, inside 'fair'",run 3,245.397,fair
+139,"0.52, inside 'fair'",run 3,246.959,fair
+140,"0.52, inside 'fair'",run 3,248.312,fair
+141,"0.52, inside 'fair'",run 3,250.511,fair
+142,"0.52, inside 'fair'",run 3,251.74,fair
+143,"0.52, inside 'fair'",run 3,253.981,fair
+144,"0.52, inside 'fair'",run 3,255.618,fair
+145,"0.52, inside 'fair'",run 3,256.454,fair
+146,"0.52, inside 'fair'",run 3,258.64,fair
+147,"0.52, inside 'fair'",run 3,260.795,fair
+148,"0.52, inside 'fair'",run 3,262.718,fair
+149,"0.52, inside 'fair'",run 3,264.79,fair
+150,"0.52, inside 'fair'",run 3,266.626,fair
+2,"0.63, near a boundary",run 1,2.696,fair
+3,"0.63, near a boundary",run 1,1.165,fair
+4,"0.63, near a boundary",run 1,0.31,fair
+5,"0.63, near a boundary",run 1,0.632,good
+6,"0.63, near a boundary",run 1,0.043,fair
+7,"0.63, near a boundary",run 1,0.384,good
+8,"0.63, near a boundary",run 1,0.849,fair
+9,"0.63, near a boundary",run 1,0.766,good
+10,"0.63, near a boundary",run 1,1.562,good
+11,"0.63, near a boundary",run 1,1.467,good
+12,"0.63, near a boundary",run 1,2.47,good
+13,"0.63, near a boundary",run 1,2.007,good
+14,"0.63, near a boundary",run 1,2.049,good
+15,"0.63, near a boundary",run 1,2.456,good
+16,"0.63, near a boundary",run 1,2.634,good
+17,"0.63, near a boundary",run 1,1.496,good
+18,"0.63, near a boundary",run 1,3.683,good
+19,"0.63, near a boundary",run 1,5.048,good
+20,"0.63, near a boundary",run 1,5.067,good
+21,"0.63, near a boundary",run 1,5.905,good
+22,"0.63, near a boundary",run 1,5.553,good
+23,"0.63, near a boundary",run 1,5.548,good
+24,"0.63, near a boundary",run 1,4.561,good
+25,"0.63, near a boundary",run 1,3.947,good
+26,"0.63, near a boundary",run 1,5.513,good
+27,"0.63, near a boundary",run 1,5.357,good
+28,"0.63, near a boundary",run 1,4.863,good
+29,"0.63, near a boundary",run 1,3.69,good
+30,"0.63, near a boundary",run 1,2.977,good
+31,"0.63, near a boundary",run 1,2.312,good
+32,"0.63, near a boundary",run 1,2.465,good
+33,"0.63, near a boundary",run 1,2.21,good
+34,"0.63, near a boundary",run 1,2.566,good
+35,"0.63, near a boundary",run 1,3.408,good
+36,"0.63, near a boundary",run 1,3.014,good
+37,"0.63, near a boundary",run 1,2.692,good
+38,"0.63, near a boundary",run 1,3.019,good
+39,"0.63, near a boundary",run 1,3.21,good
+40,"0.63, near a boundary",run 1,3.212,good
+41,"0.63, near a boundary",run 1,3.437,good
+42,"0.63, near a boundary",run 1,3.563,good
+43,"0.63, near a boundary",run 1,3.112,good
+44,"0.63, near a boundary",run 1,3.06,good
+45,"0.63, near a boundary",run 1,3.82,good
+46,"0.63, near a boundary",run 1,3.497,good
+47,"0.63, near a boundary",run 1,3.565,good
+48,"0.63, near a boundary",run 1,2.957,good
+49,"0.63, near a boundary",run 1,3.855,good
+50,"0.63, near a boundary",run 1,3.77,good
+51,"0.63, near a boundary",run 1,4.195,good
+52,"0.63, near a boundary",run 1,4.328,good
+53,"0.63, near a boundary",run 1,4.783,good
+54,"0.63, near a boundary",run 1,4.996,good
+55,"0.63, near a boundary",run 1,5.232,good
+56,"0.63, near a boundary",run 1,5.366,good
+57,"0.63, near a boundary",run 1,5.5,good
+58,"0.63, near a boundary",run 1,5.358,good
+59,"0.63, near a boundary",run 1,5.834,good
+60,"0.63, near a boundary",run 1,5.749,good
+61,"0.63, near a boundary",run 1,6.226,good
+62,"0.63, near a boundary",run 1,6.091,good
+63,"0.63, near a boundary",run 1,6.591,good
+64,"0.63, near a boundary",run 1,6.482,good
+65,"0.63, near a boundary",run 1,5.998,good
+66,"0.63, near a boundary",run 1,5.921,good
+67,"0.63, near a boundary",run 1,6.467,good
+68,"0.63, near a boundary",run 1,6.503,good
+69,"0.63, near a boundary",run 1,7.262,good
+70,"0.63, near a boundary",run 1,7.581,good
+71,"0.63, near a boundary",run 1,8.105,good
+72,"0.63, near a boundary",run 1,8.679,good
+73,"0.63, near a boundary",run 1,8.593,good
+74,"0.63, near a boundary",run 1,7.889,good
+75,"0.63, near a boundary",run 1,8.051,good
+76,"0.63, near a boundary",run 1,9.074,good
+77,"0.63, near a boundary",run 1,8.714,good
+78,"0.63, near a boundary",run 1,9.419,good
+79,"0.63, near a boundary",run 1,9.279,good
+80,"0.63, near a boundary",run 1,9.539,good
+81,"0.63, near a boundary",run 1,9.781,good
+82,"0.63, near a boundary",run 1,10.347,good
+83,"0.63, near a boundary",run 1,10.077,good
+84,"0.63, near a boundary",run 1,9.407,good
+85,"0.63, near a boundary",run 1,9.319,good
+86,"0.63, near a boundary",run 1,9.753,good
+87,"0.63, near a boundary",run 1,9.933,good
+88,"0.63, near a boundary",run 1,10.208,good
+89,"0.63, near a boundary",run 1,10.665,good
+90,"0.63, near a boundary",run 1,10.104,good
+91,"0.63, near a boundary",run 1,10.641,good
+92,"0.63, near a boundary",run 1,11.22,good
+93,"0.63, near a boundary",run 1,11.756,good
+94,"0.63, near a boundary",run 1,12.054,good
+95,"0.63, near a boundary",run 1,12.239,good
+96,"0.63, near a boundary",run 1,12.253,good
+97,"0.63, near a boundary",run 1,11.985,good
+98,"0.63, near a boundary",run 1,12.007,good
+99,"0.63, near a boundary",run 1,12.179,good
+100,"0.63, near a boundary",run 1,12.644,good
+101,"0.63, near a boundary",run 1,12.671,good
+102,"0.63, near a boundary",run 1,13.082,good
+103,"0.63, near a boundary",run 1,13.005,good
+104,"0.63, near a boundary",run 1,13.905,good
+105,"0.63, near a boundary",run 1,12.99,good
+106,"0.63, near a boundary",run 1,13.612,good
+107,"0.63, near a boundary",run 1,13.844,good
+108,"0.63, near a boundary",run 1,13.262,good
+109,"0.63, near a boundary",run 1,13.812,good
+110,"0.63, near a boundary",run 1,13.688,good
+111,"0.63, near a boundary",run 1,14.645,good
+112,"0.63, near a boundary",run 1,14.965,good
+113,"0.63, near a boundary",run 1,15.525,good
+114,"0.63, near a boundary",run 1,16.366,good
+115,"0.63, near a boundary",run 1,16.508,good
+116,"0.63, near a boundary",run 1,15.463,good
+117,"0.63, near a boundary",run 1,15.848,good
+118,"0.63, near a boundary",run 1,16.1,good
+119,"0.63, near a boundary",run 1,17.36,good
+120,"0.63, near a boundary",run 1,17.201,good
+121,"0.63, near a boundary",run 1,16.621,good
+122,"0.63, near a boundary",run 1,15.732,good
+123,"0.63, near a boundary",run 1,16.637,good
+124,"0.63, near a boundary",run 1,16.314,good
+125,"0.63, near a boundary",run 1,16.432,good
+126,"0.63, near a boundary",run 1,16.228,good
+127,"0.63, near a boundary",run 1,15.967,good
+128,"0.63, near a boundary",run 1,17.267,good
+129,"0.63, near a boundary",run 1,17.671,good
+130,"0.63, near a boundary",run 1,17.635,good
+131,"0.63, near a boundary",run 1,18.558,good
+132,"0.63, near a boundary",run 1,18.12,good
+133,"0.63, near a boundary",run 1,17.968,good
+134,"0.63, near a boundary",run 1,17.983,good
+135,"0.63, near a boundary",run 1,17.812,good
+136,"0.63, near a boundary",run 1,17.873,good
+137,"0.63, near a boundary",run 1,18.153,good
+138,"0.63, near a boundary",run 1,18.323,good
+139,"0.63, near a boundary",run 1,19.896,good
+140,"0.63, near a boundary",run 1,19.25,good
+141,"0.63, near a boundary",run 1,19.496,good
+142,"0.63, near a boundary",run 1,19.289,good
+143,"0.63, near a boundary",run 1,20.089,good
+144,"0.63, near a boundary",run 1,19.591,good
+145,"0.63, near a boundary",run 1,19.756,good
+146,"0.63, near a boundary",run 1,20.022,good
+147,"0.63, near a boundary",run 1,20.532,good
+148,"0.63, near a boundary",run 1,19.671,good
+149,"0.63, near a boundary",run 1,19.777,good
+150,"0.63, near a boundary",run 1,19.884,good
+2,"0.63, near a boundary",run 2,1.881,fair
+3,"0.63, near a boundary",run 2,1.248,fair
+4,"0.63, near a boundary",run 2,0.389,fair
+5,"0.63, near a boundary",run 2,0.041,good
+6,"0.63, near a boundary",run 2,2.191,good
+7,"0.63, near a boundary",run 2,2.684,good
+8,"0.63, near a boundary",run 2,3.457,good
+9,"0.63, near a boundary",run 2,2.757,good
+10,"0.63, near a boundary",run 2,1.993,good
+11,"0.63, near a boundary",run 2,2.274,good
+12,"0.63, near a boundary",run 2,3.357,good
+13,"0.63, near a boundary",run 2,4.179,good
+14,"0.63, near a boundary",run 2,4.466,good
+15,"0.63, near a boundary",run 2,5.005,good
+16,"0.63, near a boundary",run 2,6.532,good
+17,"0.63, near a boundary",run 2,7.76,good
+18,"0.63, near a boundary",run 2,5.367,good
+19,"0.63, near a boundary",run 2,7.128,good
+20,"0.63, near a boundary",run 2,6.504,good
+21,"0.63, near a boundary",run 2,7.865,good
+22,"0.63, near a boundary",run 2,8.119,good
+23,"0.63, near a boundary",run 2,7.983,good
+24,"0.63, near a boundary",run 2,8.738,good
+25,"0.63, near a boundary",run 2,9.343,good
+26,"0.63, near a boundary",run 2,8.427,good
+27,"0.63, near a boundary",run 2,8.89,good
+28,"0.63, near a boundary",run 2,7.976,good
+29,"0.63, near a boundary",run 2,8.506,good
+30,"0.63, near a boundary",run 2,9.459,good
+31,"0.63, near a boundary",run 2,10.567,good
+32,"0.63, near a boundary",run 2,10.22,good
+33,"0.63, near a boundary",run 2,9.345,good
+34,"0.63, near a boundary",run 2,9.796,good
+35,"0.63, near a boundary",run 2,10.844,good
+36,"0.63, near a boundary",run 2,10.993,good
+37,"0.63, near a boundary",run 2,12.128,good
+38,"0.63, near a boundary",run 2,11.582,good
+39,"0.63, near a boundary",run 2,11.071,good
+40,"0.63, near a boundary",run 2,12.258,good
+41,"0.63, near a boundary",run 2,13.341,good
+42,"0.63, near a boundary",run 2,13.498,good
+43,"0.63, near a boundary",run 2,14.082,good
+44,"0.63, near a boundary",run 2,14.736,good
+45,"0.63, near a boundary",run 2,16.12,good
+46,"0.63, near a boundary",run 2,16.031,good
+47,"0.63, near a boundary",run 2,14.865,good
+48,"0.63, near a boundary",run 2,16.009,good
+49,"0.63, near a boundary",run 2,15.759,good
+50,"0.63, near a boundary",run 2,16.45,good
+51,"0.63, near a boundary",run 2,17.272,good
+52,"0.63, near a boundary",run 2,18.335,good
+53,"0.63, near a boundary",run 2,18.115,good
+54,"0.63, near a boundary",run 2,19.482,good
+55,"0.63, near a boundary",run 2,20.686,good
+56,"0.63, near a boundary",run 2,20.673,good
+57,"0.63, near a boundary",run 2,22.184,good
+58,"0.63, near a boundary",run 2,22.313,good
+59,"0.63, near a boundary",run 2,21.896,good
+60,"0.63, near a boundary",run 2,23.279,good
+61,"0.63, near a boundary",run 2,23.738,good
+62,"0.63, near a boundary",run 2,21.998,good
+63,"0.63, near a boundary",run 2,22.072,good
+64,"0.63, near a boundary",run 2,21.118,good
+65,"0.63, near a boundary",run 2,22.715,good
+66,"0.63, near a boundary",run 2,24.067,good
+67,"0.63, near a boundary",run 2,24.607,good
+68,"0.63, near a boundary",run 2,23.695,good
+69,"0.63, near a boundary",run 2,23.677,good
+70,"0.63, near a boundary",run 2,24.341,good
+71,"0.63, near a boundary",run 2,25.874,good
+72,"0.63, near a boundary",run 2,27.016,good
+73,"0.63, near a boundary",run 2,27.897,good
+74,"0.63, near a boundary",run 2,28.294,good
+75,"0.63, near a boundary",run 2,27.019,good
+76,"0.63, near a boundary",run 2,29.083,good
+77,"0.63, near a boundary",run 2,30.711,good
+78,"0.63, near a boundary",run 2,31.074,good
+79,"0.63, near a boundary",run 2,29.022,good
+80,"0.63, near a boundary",run 2,31.043,good
+81,"0.63, near a boundary",run 2,32.38,good
+82,"0.63, near a boundary",run 2,32.642,good
+83,"0.63, near a boundary",run 2,33.559,good
+84,"0.63, near a boundary",run 2,32.594,good
+85,"0.63, near a boundary",run 2,32.93,good
+86,"0.63, near a boundary",run 2,33.336,good
+87,"0.63, near a boundary",run 2,33.24,good
+88,"0.63, near a boundary",run 2,33.846,good
+89,"0.63, near a boundary",run 2,34.029,good
+90,"0.63, near a boundary",run 2,32.748,good
+91,"0.63, near a boundary",run 2,31.854,good
+92,"0.63, near a boundary",run 2,31.095,good
+93,"0.63, near a boundary",run 2,32.204,good
+94,"0.63, near a boundary",run 2,33.441,good
+95,"0.63, near a boundary",run 2,33.441,good
+96,"0.63, near a boundary",run 2,33.846,good
+97,"0.63, near a boundary",run 2,34.54,good
+98,"0.63, near a boundary",run 2,165.385,good
+99,"0.63, near a boundary",run 2,167.676,good
+100,"0.63, near a boundary",run 2,169.746,good
+101,"0.63, near a boundary",run 2,34.945,good
+102,"0.63, near a boundary",run 2,34.252,good
+103,"0.63, near a boundary",run 2,34.54,good
+104,"0.63, near a boundary",run 2,34.029,good
+105,"0.63, near a boundary",run 2,34.945,good
+106,"0.63, near a boundary",run 2,33.153,good
+107,"0.63, near a boundary",run 2,33.559,good
+108,"0.63, near a boundary",run 2,32.999,good
+109,"0.63, near a boundary",run 2,33.846,good
+110,"0.63, near a boundary",run 2,34.54,good
+111,"0.63, near a boundary",run 2,188.988,good
+112,"0.63, near a boundary",run 2,191.211,good
+113,"0.63, near a boundary",run 2,193.031,good
+114,"0.63, near a boundary",run 2,195.119,good
+115,"0.63, near a boundary",run 2,197.412,good
+116,"0.63, near a boundary",run 2,199.003,good
+117,"0.63, near a boundary",run 2,200.983,good
+118,"0.63, near a boundary",run 2,199.518,good
+119,"0.63, near a boundary",run 2,201.69,good
+120,"0.63, near a boundary",run 2,203.793,good
+121,"0.63, near a boundary",run 2,205.625,good
+122,"0.63, near a boundary",run 2,206.183,good
+123,"0.63, near a boundary",run 2,208.035,good
+124,"0.63, near a boundary",run 2,205.878,good
+125,"0.63, near a boundary",run 2,208.162,good
+126,"0.63, near a boundary",run 2,210.392,good
+127,"0.63, near a boundary",run 2,212.675,good
+128,"0.63, near a boundary",run 2,211.892,good
+129,"0.63, near a boundary",run 2,214.167,good
+130,"0.63, near a boundary",run 2,216.416,good
+131,"0.63, near a boundary",run 2,218.571,good
+132,"0.63, near a boundary",run 2,219.515,good
+133,"0.63, near a boundary",run 2,219.35,good
+134,"0.63, near a boundary",run 2,221.627,good
+135,"0.63, near a boundary",run 2,223.922,good
+136,"0.63, near a boundary",run 2,225.013,good
+137,"0.63, near a boundary",run 2,226.348,good
+138,"0.63, near a boundary",run 2,228.502,good
+139,"0.63, near a boundary",run 2,230.79,good
+140,"0.63, near a boundary",run 2,232.989,good
+141,"0.63, near a boundary",run 2,234.787,good
+142,"0.63, near a boundary",run 2,237.081,good
+143,"0.63, near a boundary",run 2,238.958,good
+144,"0.63, near a boundary",run 2,241.133,good
+145,"0.63, near a boundary",run 2,243.031,good
+146,"0.63, near a boundary",run 2,244.737,good
+147,"0.63, near a boundary",run 2,246.339,good
+148,"0.63, near a boundary",run 2,248.292,good
+149,"0.63, near a boundary",run 2,250.47,good
+150,"0.63, near a boundary",run 2,251.486,good
+2,"0.63, near a boundary",run 3,1.801,fair
+3,"0.63, near a boundary",run 3,2.048,fair
+4,"0.63, near a boundary",run 3,1.025,fair
+5,"0.63, near a boundary",run 3,1.579,fair
+6,"0.63, near a boundary",run 3,0.165,fair
+7,"0.63, near a boundary",run 3,0.433,fair
+8,"0.63, near a boundary",run 3,0.301,fair
+9,"0.63, near a boundary",run 3,0.789,good
+10,"0.63, near a boundary",run 3,0.688,good
+11,"0.63, near a boundary",run 3,0.93,good
+12,"0.63, near a boundary",run 3,1.542,good
+13,"0.63, near a boundary",run 3,2.523,good
+14,"0.63, near a boundary",run 3,2.613,good
+15,"0.63, near a boundary",run 3,2.12,good
+16,"0.63, near a boundary",run 3,2.267,good
+17,"0.63, near a boundary",run 3,1.503,good
+18,"0.63, near a boundary",run 3,1.694,good
+19,"0.63, near a boundary",run 3,2.123,good
+20,"0.63, near a boundary",run 3,2.619,good
+21,"0.63, near a boundary",run 3,3.128,good
+22,"0.63, near a boundary",run 3,3.738,good
+23,"0.63, near a boundary",run 3,3.558,good
+24,"0.63, near a boundary",run 3,3.955,good
+25,"0.63, near a boundary",run 3,4.092,good
+26,"0.63, near a boundary",run 3,3.645,good
+27,"0.63, near a boundary",run 3,3.858,good
+28,"0.63, near a boundary",run 3,3.955,good
+29,"0.63, near a boundary",run 3,4.893,good
+30,"0.63, near a boundary",run 3,5.096,good
+31,"0.63, near a boundary",run 3,4.966,good
+32,"0.63, near a boundary",run 3,5.846,good
+33,"0.63, near a boundary",run 3,6.835,good
+34,"0.63, near a boundary",run 3,6.022,good
+35,"0.63, near a boundary",run 3,5.92,good
+36,"0.63, near a boundary",run 3,6.133,good
+37,"0.63, near a boundary",run 3,5.975,good
+38,"0.63, near a boundary",run 3,5.475,good
+39,"0.63, near a boundary",run 3,5.554,good
+40,"0.63, near a boundary",run 3,5.816,good
+41,"0.63, near a boundary",run 3,6.715,good
+42,"0.63, near a boundary",run 3,6.962,good
+43,"0.63, near a boundary",run 3,7.587,good
+44,"0.63, near a boundary",run 3,7.417,good
+45,"0.63, near a boundary",run 3,7.909,good
+46,"0.63, near a boundary",run 3,7.442,good
+47,"0.63, near a boundary",run 3,7.102,good
+48,"0.63, near a boundary",run 3,7.316,good
+49,"0.63, near a boundary",run 3,7.513,good
+50,"0.63, near a boundary",run 3,7.916,good
+51,"0.63, near a boundary",run 3,8.326,good
+52,"0.63, near a boundary",run 3,9.199,good
+53,"0.63, near a boundary",run 3,9.122,good
+54,"0.63, near a boundary",run 3,8.796,good
+55,"0.63, near a boundary",run 3,9.25,good
+56,"0.63, near a boundary",run 3,9.792,good
+57,"0.63, near a boundary",run 3,9.827,good
+58,"0.63, near a boundary",run 3,9.998,good
+59,"0.63, near a boundary",run 3,11.391,good
+60,"0.63, near a boundary",run 3,10.736,good
+61,"0.63, near a boundary",run 3,9.867,good
+62,"0.63, near a boundary",run 3,9.778,good
+63,"0.63, near a boundary",run 3,9.396,good
+64,"0.63, near a boundary",run 3,8.879,good
+65,"0.63, near a boundary",run 3,8.137,good
+66,"0.63, near a boundary",run 3,8.036,good
+67,"0.63, near a boundary",run 3,8.563,good
+68,"0.63, near a boundary",run 3,8.485,good
+69,"0.63, near a boundary",run 3,8.055,good
+70,"0.63, near a boundary",run 3,7.697,good
+71,"0.63, near a boundary",run 3,7.303,good
+72,"0.63, near a boundary",run 3,6.655,good
+73,"0.63, near a boundary",run 3,7.023,good
+74,"0.63, near a boundary",run 3,7.59,good
+75,"0.63, near a boundary",run 3,7.289,good
+76,"0.63, near a boundary",run 3,7.24,good
+77,"0.63, near a boundary",run 3,8.217,good
+78,"0.63, near a boundary",run 3,8.152,good
+79,"0.63, near a boundary",run 3,8.132,good
+80,"0.63, near a boundary",run 3,8.183,good
+81,"0.63, near a boundary",run 3,8.448,good
+82,"0.63, near a boundary",run 3,7.918,good
+83,"0.63, near a boundary",run 3,8.447,good
+84,"0.63, near a boundary",run 3,8.396,good
+85,"0.63, near a boundary",run 3,8.739,good
+86,"0.63, near a boundary",run 3,8.305,good
+87,"0.63, near a boundary",run 3,8.841,good
+88,"0.63, near a boundary",run 3,9.096,good
+89,"0.63, near a boundary",run 3,8.958,good
+90,"0.63, near a boundary",run 3,9.85,good
+91,"0.63, near a boundary",run 3,9.967,good
+92,"0.63, near a boundary",run 3,9.881,good
+93,"0.63, near a boundary",run 3,10.599,good
+94,"0.63, near a boundary",run 3,11.348,good
+95,"0.63, near a boundary",run 3,11.97,good
+96,"0.63, near a boundary",run 3,11.816,good
+97,"0.63, near a boundary",run 3,11.735,good
+98,"0.63, near a boundary",run 3,12.235,good
+99,"0.63, near a boundary",run 3,11.848,good
+100,"0.63, near a boundary",run 3,11.085,good
+101,"0.63, near a boundary",run 3,11.047,good
+102,"0.63, near a boundary",run 3,12.186,good
+103,"0.63, near a boundary",run 3,12.046,good
+104,"0.63, near a boundary",run 3,12.408,good
+105,"0.63, near a boundary",run 3,11.981,good
+106,"0.63, near a boundary",run 3,11.837,good
+107,"0.63, near a boundary",run 3,13.219,good
+108,"0.63, near a boundary",run 3,12.726,good
+109,"0.63, near a boundary",run 3,13.091,good
+110,"0.63, near a boundary",run 3,12.623,good
+111,"0.63, near a boundary",run 3,12.824,good
+112,"0.63, near a boundary",run 3,14.052,good
+113,"0.63, near a boundary",run 3,14.643,good
+114,"0.63, near a boundary",run 3,14.35,good
+115,"0.63, near a boundary",run 3,14.362,good
+116,"0.63, near a boundary",run 3,14.565,good
+117,"0.63, near a boundary",run 3,14.369,good
+118,"0.63, near a boundary",run 3,14.159,good
+119,"0.63, near a boundary",run 3,15.319,good
+120,"0.63, near a boundary",run 3,14.941,good
+121,"0.63, near a boundary",run 3,14.461,good
+122,"0.63, near a boundary",run 3,13.958,good
+123,"0.63, near a boundary",run 3,14.191,good
+124,"0.63, near a boundary",run 3,14.394,good
+125,"0.63, near a boundary",run 3,15.294,good
+126,"0.63, near a boundary",run 3,15.399,good
+127,"0.63, near a boundary",run 3,16.249,good
+128,"0.63, near a boundary",run 3,16.517,good
+129,"0.63, near a boundary",run 3,16.993,good
+130,"0.63, near a boundary",run 3,17.197,good
+131,"0.63, near a boundary",run 3,17.949,good
+132,"0.63, near a boundary",run 3,18.679,good
+133,"0.63, near a boundary",run 3,18.688,good
+134,"0.63, near a boundary",run 3,19.111,good
+135,"0.63, near a boundary",run 3,19.878,good
+136,"0.63, near a boundary",run 3,20.793,good
+137,"0.63, near a boundary",run 3,20.884,good
+138,"0.63, near a boundary",run 3,20.565,good
+139,"0.63, near a boundary",run 3,20.592,good
+140,"0.63, near a boundary",run 3,20.068,good
+141,"0.63, near a boundary",run 3,20.742,good
+142,"0.63, near a boundary",run 3,20.703,good
+143,"0.63, near a boundary",run 3,20.634,good
+144,"0.63, near a boundary",run 3,20.993,good
+145,"0.63, near a boundary",run 3,20.862,good
+146,"0.63, near a boundary",run 3,20.452,good
+147,"0.63, near a boundary",run 3,21.285,good
+148,"0.63, near a boundary",run 3,20.942,good
+149,"0.63, near a boundary",run 3,21.467,good
+150,"0.63, near a boundary",run 3,21.792,good
+2,"0.60, on the boundary",run 1,1.684,fair
+3,"0.60, on the boundary",run 1,1.431,fair
+4,"0.60, on the boundary",run 1,1.276,fair
+5,"0.60, on the boundary",run 1,0.141,fair
+6,"0.60, on the boundary",run 1,0.66,fair
+7,"0.60, on the boundary",run 1,1.694,fair
+8,"0.60, on the boundary",run 1,1.124,fair
+9,"0.60, on the boundary",run 1,1.369,fair
+10,"0.60, on the boundary",run 1,1.367,fair
+11,"0.60, on the boundary",run 1,1.081,fair
+12,"0.60, on the boundary",run 1,1.305,fair
+13,"0.60, on the boundary",run 1,0.801,fair
+14,"0.60, on the boundary",run 1,1.39,fair
+15,"0.60, on the boundary",run 1,1.037,fair
+16,"0.60, on the boundary",run 1,0.913,fair
+17,"0.60, on the boundary",run 1,0.512,fair
+18,"0.60, on the boundary",run 1,1.339,fair
+19,"0.60, on the boundary",run 1,1.265,fair
+20,"0.60, on the boundary",run 1,1.056,fair
+21,"0.60, on the boundary",run 1,1.239,fair
+22,"0.60, on the boundary",run 1,0.566,fair
+23,"0.60, on the boundary",run 1,0.686,fair
+24,"0.60, on the boundary",run 1,0.719,fair
+25,"0.60, on the boundary",run 1,0.073,fair
+26,"0.60, on the boundary",run 1,0.336,fair
+27,"0.60, on the boundary",run 1,0.583,fair
+28,"0.60, on the boundary",run 1,0.78,fair
+29,"0.60, on the boundary",run 1,1.191,fair
+30,"0.60, on the boundary",run 1,0.577,fair
+31,"0.60, on the boundary",run 1,0.423,fair
+32,"0.60, on the boundary",run 1,1.007,fair
+33,"0.60, on the boundary",run 1,0.869,fair
+34,"0.60, on the boundary",run 1,0.729,fair
+35,"0.60, on the boundary",run 1,0.98,fair
+36,"0.60, on the boundary",run 1,1.113,fair
+37,"0.60, on the boundary",run 1,0.954,fair
+38,"0.60, on the boundary",run 1,1.147,fair
+39,"0.60, on the boundary",run 1,0.94,fair
+40,"0.60, on the boundary",run 1,0.665,fair
+41,"0.60, on the boundary",run 1,0.881,fair
+42,"0.60, on the boundary",run 1,0.448,fair
+43,"0.60, on the boundary",run 1,0.563,fair
+44,"0.60, on the boundary",run 1,0.485,fair
+45,"0.60, on the boundary",run 1,0.585,fair
+46,"0.60, on the boundary",run 1,0.874,fair
+47,"0.60, on the boundary",run 1,0.872,fair
+48,"0.60, on the boundary",run 1,0.863,fair
+49,"0.60, on the boundary",run 1,0.726,fair
+50,"0.60, on the boundary",run 1,0.551,fair
+51,"0.60, on the boundary",run 1,0.113,good
+52,"0.60, on the boundary",run 1,0.247,good
+53,"0.60, on the boundary",run 1,0.176,good
+54,"0.60, on the boundary",run 1,0.343,good
+55,"0.60, on the boundary",run 1,0.516,good
+56,"0.60, on the boundary",run 1,0.382,good
+57,"0.60, on the boundary",run 1,0.587,good
+58,"0.60, on the boundary",run 1,0.414,good
+59,"0.60, on the boundary",run 1,0.036,good
+60,"0.60, on the boundary",run 1,0.071,good
+61,"0.60, on the boundary",run 1,0.336,good
+62,"0.60, on the boundary",run 1,0.453,good
+63,"0.60, on the boundary",run 1,0.31,good
+64,"0.60, on the boundary",run 1,0.282,good
+65,"0.60, on the boundary",run 1,0.233,good
+66,"0.60, on the boundary",run 1,0.09,fair
+67,"0.60, on the boundary",run 1,0.199,fair
+68,"0.60, on the boundary",run 1,0.047,good
+69,"0.60, on the boundary",run 1,0.323,good
+70,"0.60, on the boundary",run 1,0.15,good
+71,"0.60, on the boundary",run 1,0.102,good
+72,"0.60, on the boundary",run 1,0.067,fair
+73,"0.60, on the boundary",run 1,0.08,fair
+74,"0.60, on the boundary",run 1,0.308,fair
+75,"0.60, on the boundary",run 1,0.065,good
+76,"0.60, on the boundary",run 1,0.187,fair
+77,"0.60, on the boundary",run 1,0.208,good
+78,"0.60, on the boundary",run 1,0.113,good
+79,"0.60, on the boundary",run 1,0.3,good
+80,"0.60, on the boundary",run 1,0.208,good
+81,"0.60, on the boundary",run 1,0.007,fair
+82,"0.60, on the boundary",run 1,0.087,fair
+83,"0.60, on the boundary",run 1,0.042,good
+84,"0.60, on the boundary",run 1,0.012,fair
+85,"0.60, on the boundary",run 1,0.197,fair
+86,"0.60, on the boundary",run 1,0.455,fair
+87,"0.60, on the boundary",run 1,0.319,fair
+88,"0.60, on the boundary",run 1,0.354,fair
+89,"0.60, on the boundary",run 1,0.588,fair
+90,"0.60, on the boundary",run 1,0.576,fair
+91,"0.60, on the boundary",run 1,0.601,fair
+92,"0.60, on the boundary",run 1,0.556,fair
+93,"0.60, on the boundary",run 1,0.561,fair
+94,"0.60, on the boundary",run 1,0.615,fair
+95,"0.60, on the boundary",run 1,0.657,fair
+96,"0.60, on the boundary",run 1,0.687,fair
+97,"0.60, on the boundary",run 1,0.619,fair
+98,"0.60, on the boundary",run 1,0.429,fair
+99,"0.60, on the boundary",run 1,0.616,fair
+100,"0.60, on the boundary",run 1,0.571,fair
+101,"0.60, on the boundary",run 1,0.737,fair
+102,"0.60, on the boundary",run 1,0.744,fair
+103,"0.60, on the boundary",run 1,0.475,fair
+104,"0.60, on the boundary",run 1,0.302,fair
+105,"0.60, on the boundary",run 1,0.287,fair
+106,"0.60, on the boundary",run 1,0.661,fair
+107,"0.60, on the boundary",run 1,0.617,fair
+108,"0.60, on the boundary",run 1,0.384,fair
+109,"0.60, on the boundary",run 1,0.435,fair
+110,"0.60, on the boundary",run 1,0.337,fair
+111,"0.60, on the boundary",run 1,0.359,fair
+112,"0.60, on the boundary",run 1,0.189,fair
+113,"0.60, on the boundary",run 1,0.309,fair
+114,"0.60, on the boundary",run 1,0.248,fair
+115,"0.60, on the boundary",run 1,0.322,fair
+116,"0.60, on the boundary",run 1,0.269,fair
+117,"0.60, on the boundary",run 1,0.103,fair
+118,"0.60, on the boundary",run 1,0.096,fair
+119,"0.60, on the boundary",run 1,0.162,fair
+120,"0.60, on the boundary",run 1,0.219,fair
+121,"0.60, on the boundary",run 1,0.272,fair
+122,"0.60, on the boundary",run 1,0.021,fair
+123,"0.60, on the boundary",run 1,0.009,fair
+124,"0.60, on the boundary",run 1,0.038,good
+125,"0.60, on the boundary",run 1,0.098,good
+126,"0.60, on the boundary",run 1,0.256,fair
+127,"0.60, on the boundary",run 1,0.035,fair
+128,"0.60, on the boundary",run 1,0.223,fair
+129,"0.60, on the boundary",run 1,0.293,fair
+130,"0.60, on the boundary",run 1,0.506,fair
+131,"0.60, on the boundary",run 1,0.297,fair
+132,"0.60, on the boundary",run 1,0.334,fair
+133,"0.60, on the boundary",run 1,0.488,fair
+134,"0.60, on the boundary",run 1,0.12,fair
+135,"0.60, on the boundary",run 1,0.025,good
+136,"0.60, on the boundary",run 1,0.008,good
+137,"0.60, on the boundary",run 1,0.065,good
+138,"0.60, on the boundary",run 1,0.14,fair
+139,"0.60, on the boundary",run 1,0.118,fair
+140,"0.60, on the boundary",run 1,0.099,fair
+141,"0.60, on the boundary",run 1,0.08,fair
+142,"0.60, on the boundary",run 1,0.16,fair
+143,"0.60, on the boundary",run 1,0.035,good
+144,"0.60, on the boundary",run 1,0.033,fair
+145,"0.60, on the boundary",run 1,0.191,good
+146,"0.60, on the boundary",run 1,0.008,fair
+147,"0.60, on the boundary",run 1,0.024,good
+148,"0.60, on the boundary",run 1,0.043,fair
+149,"0.60, on the boundary",run 1,0.151,fair
+150,"0.60, on the boundary",run 1,0.276,fair
+2,"0.60, on the boundary",run 2,1.688,fair
+3,"0.60, on the boundary",run 2,3.216,fair
+4,"0.60, on the boundary",run 2,3.229,fair
+5,"0.60, on the boundary",run 2,2.362,fair
+6,"0.60, on the boundary",run 2,1.331,fair
+7,"0.60, on the boundary",run 2,2.082,fair
+8,"0.60, on the boundary",run 2,1.838,fair
+9,"0.60, on the boundary",run 2,2.313,fair
+10,"0.60, on the boundary",run 2,2.377,fair
+11,"0.60, on the boundary",run 2,1.556,fair
+12,"0.60, on the boundary",run 2,1.904,fair
+13,"0.60, on the boundary",run 2,2.464,fair
+14,"0.60, on the boundary",run 2,2.32,fair
+15,"0.60, on the boundary",run 2,1.676,fair
+16,"0.60, on the boundary",run 2,1.631,fair
+17,"0.60, on the boundary",run 2,1.213,fair
+18,"0.60, on the boundary",run 2,1.338,fair
+19,"0.60, on the boundary",run 2,1.36,fair
+20,"0.60, on the boundary",run 2,1.125,fair
+21,"0.60, on the boundary",run 2,0.861,fair
+22,"0.60, on the boundary",run 2,1.044,fair
+23,"0.60, on the boundary",run 2,1.244,fair
+24,"0.60, on the boundary",run 2,1.233,fair
+25,"0.60, on the boundary",run 2,1.033,fair
+26,"0.60, on the boundary",run 2,1.23,fair
+27,"0.60, on the boundary",run 2,0.88,fair
+28,"0.60, on the boundary",run 2,0.621,fair
+29,"0.60, on the boundary",run 2,0.803,fair
+30,"0.60, on the boundary",run 2,0.711,fair
+31,"0.60, on the boundary",run 2,0.635,fair
+32,"0.60, on the boundary",run 2,0.694,fair
+33,"0.60, on the boundary",run 2,0.648,fair
+34,"0.60, on the boundary",run 2,0.904,fair
+35,"0.60, on the boundary",run 2,1.51,fair
+36,"0.60, on the boundary",run 2,1.579,fair
+37,"0.60, on the boundary",run 2,1.262,fair
+38,"0.60, on the boundary",run 2,1.209,fair
+39,"0.60, on the boundary",run 2,1.601,fair
+40,"0.60, on the boundary",run 2,1.379,fair
+41,"0.60, on the boundary",run 2,1.156,fair
+42,"0.60, on the boundary",run 2,0.995,fair
+43,"0.60, on the boundary",run 2,1.035,fair
+44,"0.60, on the boundary",run 2,0.77,fair
+45,"0.60, on the boundary",run 2,0.687,fair
+46,"0.60, on the boundary",run 2,0.718,fair
+47,"0.60, on the boundary",run 2,0.509,fair
+48,"0.60, on the boundary",run 2,0.642,fair
+49,"0.60, on the boundary",run 2,0.53,fair
+50,"0.60, on the boundary",run 2,0.744,fair
+51,"0.60, on the boundary",run 2,0.604,fair
+52,"0.60, on the boundary",run 2,0.745,fair
+53,"0.60, on the boundary",run 2,0.383,fair
+54,"0.60, on the boundary",run 2,0.552,fair
+55,"0.60, on the boundary",run 2,0.59,fair
+56,"0.60, on the boundary",run 2,0.49,fair
+57,"0.60, on the boundary",run 2,0.235,fair
+58,"0.60, on the boundary",run 2,0.762,fair
+59,"0.60, on the boundary",run 2,0.685,fair
+60,"0.60, on the boundary",run 2,1.182,fair
+61,"0.60, on the boundary",run 2,1.552,fair
+62,"0.60, on the boundary",run 2,1.482,fair
+63,"0.60, on the boundary",run 2,1.269,fair
+64,"0.60, on the boundary",run 2,1.433,fair
+65,"0.60, on the boundary",run 2,1.533,fair
+66,"0.60, on the boundary",run 2,1.581,fair
+67,"0.60, on the boundary",run 2,1.522,fair
+68,"0.60, on the boundary",run 2,1.551,fair
+69,"0.60, on the boundary",run 2,1.342,fair
+70,"0.60, on the boundary",run 2,1.284,fair
+71,"0.60, on the boundary",run 2,1.298,fair
+72,"0.60, on the boundary",run 2,1.404,fair
+73,"0.60, on the boundary",run 2,1.629,fair
+74,"0.60, on the boundary",run 2,1.687,fair
+75,"0.60, on the boundary",run 2,1.607,fair
+76,"0.60, on the boundary",run 2,1.719,fair
+77,"0.60, on the boundary",run 2,1.688,fair
+78,"0.60, on the boundary",run 2,1.862,fair
+79,"0.60, on the boundary",run 2,1.637,fair
+80,"0.60, on the boundary",run 2,1.604,fair
+81,"0.60, on the boundary",run 2,1.624,fair
+82,"0.60, on the boundary",run 2,1.377,fair
+83,"0.60, on the boundary",run 2,1.283,fair
+84,"0.60, on the boundary",run 2,1.383,fair
+85,"0.60, on the boundary",run 2,1.508,fair
+86,"0.60, on the boundary",run 2,1.327,fair
+87,"0.60, on the boundary",run 2,1.517,fair
+88,"0.60, on the boundary",run 2,1.415,fair
+89,"0.60, on the boundary",run 2,1.366,fair
+90,"0.60, on the boundary",run 2,1.48,fair
+91,"0.60, on the boundary",run 2,1.3,fair
+92,"0.60, on the boundary",run 2,1.506,fair
+93,"0.60, on the boundary",run 2,1.511,fair
+94,"0.60, on the boundary",run 2,1.466,fair
+95,"0.60, on the boundary",run 2,1.52,fair
+96,"0.60, on the boundary",run 2,1.828,fair
+97,"0.60, on the boundary",run 2,1.437,fair
+98,"0.60, on the boundary",run 2,1.164,fair
+99,"0.60, on the boundary",run 2,1.277,fair
+100,"0.60, on the boundary",run 2,1.522,fair
+101,"0.60, on the boundary",run 2,1.565,fair
+102,"0.60, on the boundary",run 2,1.568,fair
+103,"0.60, on the boundary",run 2,1.413,fair
+104,"0.60, on the boundary",run 2,1.375,fair
+105,"0.60, on the boundary",run 2,1.37,fair
+106,"0.60, on the boundary",run 2,1.368,fair
+107,"0.60, on the boundary",run 2,1.437,fair
+108,"0.60, on the boundary",run 2,1.59,fair
+109,"0.60, on the boundary",run 2,1.707,fair
+110,"0.60, on the boundary",run 2,1.583,fair
+111,"0.60, on the boundary",run 2,1.532,fair
+112,"0.60, on the boundary",run 2,1.536,fair
+113,"0.60, on the boundary",run 2,1.461,fair
+114,"0.60, on the boundary",run 2,1.427,fair
+115,"0.60, on the boundary",run 2,1.125,fair
+116,"0.60, on the boundary",run 2,1.043,fair
+117,"0.60, on the boundary",run 2,0.846,fair
+118,"0.60, on the boundary",run 2,0.889,fair
+119,"0.60, on the boundary",run 2,1.055,fair
+120,"0.60, on the boundary",run 2,1.2,fair
+121,"0.60, on the boundary",run 2,1.309,fair
+122,"0.60, on the boundary",run 2,1.326,fair
+123,"0.60, on the boundary",run 2,1.233,fair
+124,"0.60, on the boundary",run 2,1.082,fair
+125,"0.60, on the boundary",run 2,0.844,fair
+126,"0.60, on the boundary",run 2,0.877,fair
+127,"0.60, on the boundary",run 2,1.01,fair
+128,"0.60, on the boundary",run 2,1.053,fair
+129,"0.60, on the boundary",run 2,1.066,fair
+130,"0.60, on the boundary",run 2,1.104,fair
+131,"0.60, on the boundary",run 2,1.226,fair
+132,"0.60, on the boundary",run 2,0.952,fair
+133,"0.60, on the boundary",run 2,1.031,fair
+134,"0.60, on the boundary",run 2,1.144,fair
+135,"0.60, on the boundary",run 2,1.163,fair
+136,"0.60, on the boundary",run 2,1.069,fair
+137,"0.60, on the boundary",run 2,1.001,fair
+138,"0.60, on the boundary",run 2,1.113,fair
+139,"0.60, on the boundary",run 2,1.058,fair
+140,"0.60, on the boundary",run 2,1.242,fair
+141,"0.60, on the boundary",run 2,1.278,fair
+142,"0.60, on the boundary",run 2,1.281,fair
+143,"0.60, on the boundary",run 2,1.159,fair
+144,"0.60, on the boundary",run 2,1.121,fair
+145,"0.60, on the boundary",run 2,0.962,fair
+146,"0.60, on the boundary",run 2,0.885,fair
+147,"0.60, on the boundary",run 2,0.706,fair
+148,"0.60, on the boundary",run 2,0.73,fair
+149,"0.60, on the boundary",run 2,0.717,fair
+150,"0.60, on the boundary",run 2,0.877,fair
+2,"0.60, on the boundary",run 3,2.015,fair
+3,"0.60, on the boundary",run 3,2.885,fair
+4,"0.60, on the boundary",run 3,2.797,fair
+5,"0.60, on the boundary",run 3,1.773,fair
+6,"0.60, on the boundary",run 3,3.067,fair
+7,"0.60, on the boundary",run 3,2.306,fair
+8,"0.60, on the boundary",run 3,2.01,fair
+9,"0.60, on the boundary",run 3,2.727,fair
+10,"0.60, on the boundary",run 3,4.233,fair
+11,"0.60, on the boundary",run 3,3.537,fair
+12,"0.60, on the boundary",run 3,2.834,fair
+13,"0.60, on the boundary",run 3,3.473,fair
+14,"0.60, on the boundary",run 3,3.181,fair
+15,"0.60, on the boundary",run 3,2.984,fair
+16,"0.60, on the boundary",run 3,2.874,fair
+17,"0.60, on the boundary",run 3,3.317,fair
+18,"0.60, on the boundary",run 3,2.968,fair
+19,"0.60, on the boundary",run 3,3.597,fair
+20,"0.60, on the boundary",run 3,3.417,fair
+21,"0.60, on the boundary",run 3,3.66,fair
+22,"0.60, on the boundary",run 3,3.375,fair
+23,"0.60, on the boundary",run 3,3.673,fair
+24,"0.60, on the boundary",run 3,3.811,fair
+25,"0.60, on the boundary",run 3,3.758,fair
+26,"0.60, on the boundary",run 3,4.062,fair
+27,"0.60, on the boundary",run 3,3.472,fair
+28,"0.60, on the boundary",run 3,3.357,fair
+29,"0.60, on the boundary",run 3,3.641,fair
+30,"0.60, on the boundary",run 3,3.401,fair
+31,"0.60, on the boundary",run 3,3.609,fair
+32,"0.60, on the boundary",run 3,3.567,fair
+33,"0.60, on the boundary",run 3,4.198,fair
+34,"0.60, on the boundary",run 3,3.693,fair
+35,"0.60, on the boundary",run 3,3.556,fair
+36,"0.60, on the boundary",run 3,4.269,fair
+37,"0.60, on the boundary",run 3,4.319,fair
+38,"0.60, on the boundary",run 3,4.661,fair
+39,"0.60, on the boundary",run 3,4.827,fair
+40,"0.60, on the boundary",run 3,4.609,fair
+41,"0.60, on the boundary",run 3,4.677,fair
+42,"0.60, on the boundary",run 3,4.736,fair
+43,"0.60, on the boundary",run 3,4.725,fair
+44,"0.60, on the boundary",run 3,4.834,fair
+45,"0.60, on the boundary",run 3,4.856,fair
+46,"0.60, on the boundary",run 3,4.428,fair
+47,"0.60, on the boundary",run 3,4.745,fair
+48,"0.60, on the boundary",run 3,4.679,fair
+49,"0.60, on the boundary",run 3,4.247,fair
+50,"0.60, on the boundary",run 3,3.769,fair
+51,"0.60, on the boundary",run 3,3.499,fair
+52,"0.60, on the boundary",run 3,3.467,fair
+53,"0.60, on the boundary",run 3,3.338,fair
+54,"0.60, on the boundary",run 3,3.301,fair
+55,"0.60, on the boundary",run 3,3.276,fair
+56,"0.60, on the boundary",run 3,3.252,fair
+57,"0.60, on the boundary",run 3,3.255,fair
+58,"0.60, on the boundary",run 3,3.248,fair
+59,"0.60, on the boundary",run 3,3.388,fair
+60,"0.60, on the boundary",run 3,3.821,fair
+61,"0.60, on the boundary",run 3,3.47,fair
+62,"0.60, on the boundary",run 3,3.518,fair
+63,"0.60, on the boundary",run 3,3.691,fair
+64,"0.60, on the boundary",run 3,3.638,fair
+65,"0.60, on the boundary",run 3,3.438,fair
+66,"0.60, on the boundary",run 3,3.025,fair
+67,"0.60, on the boundary",run 3,2.862,fair
+68,"0.60, on the boundary",run 3,2.78,fair
+69,"0.60, on the boundary",run 3,2.669,fair
+70,"0.60, on the boundary",run 3,2.549,fair
+71,"0.60, on the boundary",run 3,2.584,fair
+72,"0.60, on the boundary",run 3,2.405,fair
+73,"0.60, on the boundary",run 3,2.367,fair
+74,"0.60, on the boundary",run 3,2.543,fair
+75,"0.60, on the boundary",run 3,2.375,fair
+76,"0.60, on the boundary",run 3,2.372,fair
+77,"0.60, on the boundary",run 3,2.381,fair
+78,"0.60, on the boundary",run 3,2.294,fair
+79,"0.60, on the boundary",run 3,2.14,fair
+80,"0.60, on the boundary",run 3,2.213,fair
+81,"0.60, on the boundary",run 3,2.278,fair
+82,"0.60, on the boundary",run 3,2.352,fair
+83,"0.60, on the boundary",run 3,2.355,fair
+84,"0.60, on the boundary",run 3,2.202,fair
+85,"0.60, on the boundary",run 3,2.133,fair
+86,"0.60, on the boundary",run 3,2.028,fair
+87,"0.60, on the boundary",run 3,1.998,fair
+88,"0.60, on the boundary",run 3,1.934,fair
+89,"0.60, on the boundary",run 3,1.658,fair
+90,"0.60, on the boundary",run 3,1.349,fair
+91,"0.60, on the boundary",run 3,1.433,fair
+92,"0.60, on the boundary",run 3,1.097,fair
+93,"0.60, on the boundary",run 3,1.161,fair
+94,"0.60, on the boundary",run 3,1.187,fair
+95,"0.60, on the boundary",run 3,1.014,fair
+96,"0.60, on the boundary",run 3,0.512,fair
+97,"0.60, on the boundary",run 3,0.433,fair
+98,"0.60, on the boundary",run 3,0.452,fair
+99,"0.60, on the boundary",run 3,0.285,fair
+100,"0.60, on the boundary",run 3,0.306,fair
+101,"0.60, on the boundary",run 3,0.167,fair
+102,"0.60, on the boundary",run 3,0.224,fair
+103,"0.60, on the boundary",run 3,0.201,fair
+104,"0.60, on the boundary",run 3,0.619,fair
+105,"0.60, on the boundary",run 3,0.812,fair
+106,"0.60, on the boundary",run 3,0.926,fair
+107,"0.60, on the boundary",run 3,1.036,fair
+108,"0.60, on the boundary",run 3,1.141,fair
+109,"0.60, on the boundary",run 3,1.208,fair
+110,"0.60, on the boundary",run 3,1.371,fair
+111,"0.60, on the boundary",run 3,1.39,fair
+112,"0.60, on the boundary",run 3,1.416,fair
+113,"0.60, on the boundary",run 3,1.322,fair
+114,"0.60, on the boundary",run 3,1.505,fair
+115,"0.60, on the boundary",run 3,1.379,fair
+116,"0.60, on the boundary",run 3,1.368,fair
+117,"0.60, on the boundary",run 3,1.323,fair
+118,"0.60, on the boundary",run 3,1.383,fair
+119,"0.60, on the boundary",run 3,1.319,fair
+120,"0.60, on the boundary",run 3,1.52,fair
+121,"0.60, on the boundary",run 3,1.849,fair
+122,"0.60, on the boundary",run 3,1.776,fair
+123,"0.60, on the boundary",run 3,1.901,fair
+124,"0.60, on the boundary",run 3,1.864,fair
+125,"0.60, on the boundary",run 3,1.766,fair
+126,"0.60, on the boundary",run 3,1.961,fair
+127,"0.60, on the boundary",run 3,1.77,fair
+128,"0.60, on the boundary",run 3,1.653,fair
+129,"0.60, on the boundary",run 3,1.385,fair
+130,"0.60, on the boundary",run 3,1.49,fair
+131,"0.60, on the boundary",run 3,1.397,fair
+132,"0.60, on the boundary",run 3,1.239,fair
+133,"0.60, on the boundary",run 3,1.502,fair
+134,"0.60, on the boundary",run 3,1.457,fair
+135,"0.60, on the boundary",run 3,1.335,fair
+136,"0.60, on the boundary",run 3,1.495,fair
+137,"0.60, on the boundary",run 3,1.448,fair
+138,"0.60, on the boundary",run 3,1.427,fair
+139,"0.60, on the boundary",run 3,1.556,fair
+140,"0.60, on the boundary",run 3,1.765,fair
+141,"0.60, on the boundary",run 3,1.603,fair
+142,"0.60, on the boundary",run 3,1.648,fair
+143,"0.60, on the boundary",run 3,1.729,fair
+144,"0.60, on the boundary",run 3,1.815,fair
+145,"0.60, on the boundary",run 3,1.912,fair
+146,"0.60, on the boundary",run 3,1.831,fair
+147,"0.60, on the boundary",run 3,2.011,fair
+148,"0.60, on the boundary",run 3,2.232,fair
+149,"0.60, on the boundary",run 3,2.2,fair
+150,"0.60, on the boundary",run 3,2.356,fair

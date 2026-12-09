@@ -1,0 +1,18 @@
+source,target,step
+"Claim: Olympiastadion ±150 m, first frame 19:30–19:40 UTC","Dataset: grid frequency, Continental Europe (placeholder)",coverage
+"Claim: Olympiastadion ±150 m, first frame 19:30–19:40 UTC",Dataset: solar ephemeris (computed),coverage
+"Dataset: grid frequency, Continental Europe (placeholder)","Emitter: Continental Europe grid, 50 Hz",records
+Dataset: solar ephemeris (computed),Emitter: the Sun,records
+"Emitter: Continental Europe grid, 50 Hz",Signature: enf_hum (audio),imprints
+"Emitter: Continental Europe grid, 50 Hz",Signature: enf_flicker (image),imprints
+Emitter: the Sun,Signature: shadow_azimuth (image),imprints
+Signature: enf_hum (audio),System: hum track against the grid record,read by
+Signature: enf_flicker (image),System: flicker against the grid record,read by
+Signature: shadow_azimuth (image),System: shadow bearing against the ephemeris,read by
+System: hum track against the grid record,Outcome: dataset_gap,outcome
+System: flicker against the grid record,Outcome: dataset_gap,outcome
+System: shadow bearing against the ephemeris,Outcome: precondition_unmet,outcome
+Outcome: dataset_gap,Node first_frame: undecided,solution
+Outcome: dataset_gap,Node first_frame: undecided,solution
+Outcome: precondition_unmet,Node first_frame: undecided,solution
+Node first_frame: undecided,Verdict: claim undecided,decision

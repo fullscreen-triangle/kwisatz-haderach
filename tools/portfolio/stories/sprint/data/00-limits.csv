@@ -1,0 +1,11 @@
+order,date,repo,file,method,value_s,low_s,high_s,kind
+1,2025-09-26,huygens,berlin.md,1. capacity integral,9.18,9.11,9.25,stated ±
+2,2025-09-26,huygens,biochemical-oscillatory-coupling.tex,2. oscillatory decoupling,9.18,9.06,9.3,stated ±
+3,2025-10-08,hehahe,hundred-berlin-metres.tex,3. extreme value (stated),9.56,9.556,9.564,point value
+4,2025-10-08,hehahe,hundred-berlin-metres.tex,4. 95% lower bound (stated),9.49,9.486,9.494,point value
+5,2026-01-25,hehahe,race-phases.tex,5. phase sum,9.5,9.496,9.504,point value
+6,2026-01-25,hehahe,race-phases.tex,6. phase sum + precision,9.57,9.5,9.64,stated ±
+7,2026-01-25,hehahe,hundred-metres-limit-derivation.tex,7. figure caption: physical laws,9.27,9.12,9.42,stated ±
+8,2026-01-25,hehahe,hundred-metres-limit-derivation.tex,8. Step 4 arithmetic,9.601,9.597,9.605,point value
+9,2026-01-25,hehahe,hundred-metres-limit-derivation.tex,9. boxed theorem,9.57,9.54,9.6,stated ±
+10,2009-08-16,record,,10. the record itself,9.58,9.576,9.584,point value

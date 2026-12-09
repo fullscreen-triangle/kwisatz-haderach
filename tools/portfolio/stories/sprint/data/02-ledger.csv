@@ -1,0 +1,20 @@
+route,term,value_s,low_s,high_s
+Step 4 (l. 302),reaction,0.145,0.0,0.145
+Step 4 (l. 302),0–30 m,3.75,0.145,3.895
+Step 4 (l. 302),30–65 m,2.81,3.895,6.705
+Step 4 (l. 302),65–100 m,2.86,6.705,9.565
+Step 4 (l. 302),coupling +0.8(1−η),0.086,9.565,9.651
+Step 4 (l. 302),surface,-0.05,9.601,9.651
+kinematics.tex (l. 430),reaction,0.145,0.0,0.145
+kinematics.tex (l. 430),0–30 m,3.75,0.145,3.895
+kinematics.tex (l. 430),30–65 m,2.81,3.895,6.705
+kinematics.tex (l. 430),65–100 m,2.86,6.705,9.565
+race-phases.tex (l. 328),reaction,0.145,0.0,0.145
+race-phases.tex (l. 328),0–30 m,3.75,0.145,3.895
+race-phases.tex (l. 328),30–65 m,2.75,3.895,6.645
+race-phases.tex (l. 328),65–100 m,2.85,6.645,9.495
+"Step 3, first attempt (l. 276)",0–30 m,3.75,0.0,3.75
+"Step 3, first attempt (l. 276)",30–65 m,2.81,3.75,6.56
+"Step 3, first attempt (l. 276)",65–100 m,2.86,6.56,9.42
+"Step 3, first attempt (l. 276)",÷ η^0.8 as printed,0.81,9.42,10.23
+boxed theorem (l. 330),9.57 ± 0.03,9.57,9.54,9.6

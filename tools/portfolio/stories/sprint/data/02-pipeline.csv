@@ -1,0 +1,12 @@
+source,target
+"C3 stride: L ≤ 2.6 L_leg, f ≤ 1/(t_c+t_f)",Step 1: v_max = 2.77 × 4.50 = 12.47
+C4 power: v ≤ (2P/ρAC_d)^(1/3),Step 1: v_max = 2.77 × 4.50 = 12.47
+Step 1: v_max = 2.77 × 4.50 = 12.47,"Step 2: profile v(x), t_kin = 9.42"
+"Step 2: profile v(x), t_kin = 9.42",Step 3: coupling Δt = 0.086
+C2 neural: t = 9.2 + 0.8(1−η),Step 3: coupling Δt = 0.086
+Step 3: coupling Δt = 0.086,Step 4: 0.145 + 9.42 + 0.086 − 0.05 = 9.601
+reaction 0.145 s,Step 4: 0.145 + 9.42 + 0.086 − 0.05 = 9.601
+surface −0.05 s (§8),Step 4: 0.145 + 9.42 + 0.086 − 0.05 = 9.601
+Step 4: 0.145 + 9.42 + 0.086 − 0.05 = 9.601,Theorem: 9.57 ± 0.03 s
+Step 5: σ = 0.027 s,Theorem: 9.57 ± 0.03 s
+C1 biochemical: t ≤ τ_PCr + σ = 10.0,Theorem: 9.57 ± 0.03 s

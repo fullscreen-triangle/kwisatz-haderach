@@ -1,0 +1,617 @@
+method,budget,subquery,roi,allocation,share,marginal_gain,gain_illustrative,total_gain_illustrative
+2025 glycolytic cycle (ROI shares),20,stride length and frequency for 9.58 s,0.7989,5.0,0.25,0.67389,3.6731,22.4799
+2025 glycolytic cycle (ROI shares),20,energy systems by phase,2.0167,5.0,0.25,1.15707,7.7364,22.4799
+2025 glycolytic cycle (ROI shares),20,reaction times of the Berlin finalists,2.5905,5.0,0.25,1.27247,9.2703,22.4799
+2025 glycolytic cycle (ROI shares),20,tailwind of +0.9 m/s,0.3858,5.0,0.25,0.3354,1.8001,22.4799
+2026 water-filling (one price),20,stride length and frequency for 9.58 s,0.7989,2.1949,0.1097,0.7414,1.6896,26.1725
+2026 water-filling (one price),20,energy systems by phase,2.0167,9.0059,0.4503,0.7414,11.4774,26.1725
+2026 water-filling (one price),20,reaction times of the Berlin finalists,2.5905,8.7992,0.44,0.7414,13.0055,26.1725
+2026 water-filling (one price),20,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,26.1725
+2025 glycolytic cycle (ROI shares),25,stride length and frequency for 9.58 s,0.7989,5.6897,0.2276,0.65825,4.1325,27.3196
+2025 glycolytic cycle (ROI shares),25,energy systems by phase,2.0167,6.7409,0.2696,0.95357,9.5679,27.3196
+2025 glycolytic cycle (ROI shares),25,reaction times of the Berlin finalists,2.5905,7.2363,0.2895,0.92589,11.7079,27.3196
+2025 glycolytic cycle (ROI shares),25,tailwind of +0.9 m/s,0.3858,5.3331,0.2133,0.33228,1.9113,27.3196
+2026 water-filling (one price),25,stride length and frequency for 9.58 s,0.7989,5.4296,0.2172,0.66411,3.9605,29.6827
+2026 water-filling (one price),25,energy systems by phase,2.0167,9.9968,0.3999,0.66411,12.173,29.6827
+2026 water-filling (one price),25,reaction times of the Berlin finalists,2.5905,9.5736,0.3829,0.66411,13.5491,29.6827
+2026 water-filling (one price),25,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,29.6827
+2025 glycolytic cycle (ROI shares),30,stride length and frequency for 9.58 s,0.7989,6.3794,0.2126,0.64298,4.5812,31.1615
+2025 glycolytic cycle (ROI shares),30,energy systems by phase,2.0167,8.4819,0.2827,0.78585,11.0773,31.1615
+2025 glycolytic cycle (ROI shares),30,reaction times of the Berlin finalists,2.5905,9.4727,0.3158,0.6737,13.4816,31.1615
+2025 glycolytic cycle (ROI shares),30,tailwind of +0.9 m/s,0.3858,5.6661,0.1889,0.3292,2.0214,31.1615
+2026 water-filling (one price),30,stride length and frequency for 9.58 s,0.7989,8.6643,0.2888,0.59487,5.9947,32.827
+2026 water-filling (one price),30,energy systems by phase,2.0167,10.9877,0.3663,0.59487,12.7962,32.827
+2026 water-filling (one price),30,reaction times of the Berlin finalists,2.5905,10.3479,0.3449,0.59487,14.0361,32.827
+2026 water-filling (one price),30,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,32.827
+2025 glycolytic cycle (ROI shares),35,stride length and frequency for 9.58 s,0.7989,7.069,0.202,0.62806,5.0195,34.2435
+2025 glycolytic cycle (ROI shares),35,energy systems by phase,2.0167,10.2228,0.2921,0.64764,12.3212,34.2435
+2025 glycolytic cycle (ROI shares),35,reaction times of the Berlin finalists,2.5905,11.709,0.3345,0.49021,14.7722,34.2435
+2025 glycolytic cycle (ROI shares),35,tailwind of +0.9 m/s,0.3858,5.9992,0.1714,0.32614,2.1306,34.2435
+2026 water-filling (one price),35,stride length and frequency for 9.58 s,0.7989,11.8991,0.34,0.53285,7.8168,35.6434
+2026 water-filling (one price),35,energy systems by phase,2.0167,11.9786,0.3422,0.53285,13.3543,35.6434
+2026 water-filling (one price),35,reaction times of the Berlin finalists,2.5905,11.1223,0.3178,0.53285,14.4723,35.6434
+2026 water-filling (one price),35,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,35.6434
+2025 glycolytic cycle (ROI shares),40,stride length and frequency for 9.58 s,0.7989,7.7587,0.194,0.61349,5.4476,36.7439
+2025 glycolytic cycle (ROI shares),40,energy systems by phase,2.0167,11.9637,0.2991,0.53373,13.3464,36.7439
+2025 glycolytic cycle (ROI shares),40,reaction times of the Berlin finalists,2.5905,13.9453,0.3486,0.35669,15.7113,36.7439
+2025 glycolytic cycle (ROI shares),40,tailwind of +0.9 m/s,0.3858,6.3322,0.1583,0.32311,2.2387,36.7439
+2026 water-filling (one price),40,stride length and frequency for 9.58 s,0.7989,15.1338,0.3783,0.4773,9.4489,38.1662
+2026 water-filling (one price),40,energy systems by phase,2.0167,12.9695,0.3242,0.4773,13.8543,38.1662
+2026 water-filling (one price),40,reaction times of the Berlin finalists,2.5905,11.8967,0.2974,0.4773,14.863,38.1662
+2026 water-filling (one price),40,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,38.1662
+2025 glycolytic cycle (ROI shares),45,stride length and frequency for 9.58 s,0.7989,8.4484,0.1877,0.59926,5.8658,38.7974
+2025 glycolytic cycle (ROI shares),45,energy systems by phase,2.0167,13.7047,0.3045,0.43986,14.1912,38.7974
+2025 glycolytic cycle (ROI shares),45,reaction times of the Berlin finalists,2.5905,16.1816,0.3596,0.25954,16.3946,38.7974
+2025 glycolytic cycle (ROI shares),45,tailwind of +0.9 m/s,0.3858,6.6653,0.1481,0.32011,2.3458,38.7974
+2026 water-filling (one price),45,stride length and frequency for 9.58 s,0.7989,18.3685,0.4082,0.42754,10.9109,40.4261
+2026 water-filling (one price),45,energy systems by phase,2.0167,13.9604,0.3102,0.42754,14.3022,40.4261
+2026 water-filling (one price),45,reaction times of the Berlin finalists,2.5905,12.671,0.2816,0.42754,15.213,40.4261
+2026 water-filling (one price),45,tailwind of +0.9 m/s,0.3858,0.0,0.0,0.38581,0.0,40.4261
+2025 glycolytic cycle (ROI shares),50,stride length and frequency for 9.58 s,0.7989,9.1381,0.1828,0.58536,6.2743,40.5054
+2025 glycolytic cycle (ROI shares),50,energy systems by phase,2.0167,15.4456,0.3089,0.3625,14.8875,40.5054
+2025 glycolytic cycle (ROI shares),50,reaction times of the Berlin finalists,2.5905,18.418,0.3684,0.18885,16.8918,40.5054
+2025 glycolytic cycle (ROI shares),50,tailwind of +0.9 m/s,0.3858,6.9984,0.14,0.31714,2.4519,40.5054
+2026 water-filling (one price),50,stride length and frequency for 9.58 s,0.7989,21.5075,0.4302,0.38421,12.1838,42.4505
+2026 water-filling (one price),50,energy systems by phase,2.0167,14.922,0.2984,0.38421,14.6921,42.4505
+2026 water-filling (one price),50,reaction times of the Berlin finalists,2.5905,13.4225,0.2685,0.38421,15.5177,42.4505
+2026 water-filling (one price),50,tailwind of +0.9 m/s,0.3858,0.148,0.003,0.38421,0.057,42.4505
+2025 glycolytic cycle (ROI shares),55,stride length and frequency for 9.58 s,0.7989,9.8277,0.1787,0.57177,6.6733,41.9452
+2025 glycolytic cycle (ROI shares),55,energy systems by phase,2.0167,17.1865,0.3125,0.29874,15.4613,41.9452
+2025 glycolytic cycle (ROI shares),55,reaction times of the Berlin finalists,2.5905,20.6543,0.3755,0.13741,17.2535,41.9452
+2025 glycolytic cycle (ROI shares),55,tailwind of +0.9 m/s,0.3858,7.3314,0.1333,0.3142,2.557,41.9452
+2026 water-filling (one price),55,stride length and frequency for 9.58 s,0.7989,23.3184,0.424,0.36125,12.8585,44.3136
+2026 water-filling (one price),55,energy systems by phase,2.0167,15.4767,0.2814,0.36125,14.8988,44.3136
+2026 water-filling (one price),55,reaction times of the Berlin finalists,2.5905,13.856,0.2519,0.36125,15.6792,44.3136
+2026 water-filling (one price),55,tailwind of +0.9 m/s,0.3858,2.3488,0.0427,0.36125,0.877,44.3136
+2025 glycolytic cycle (ROI shares),60,stride length and frequency for 9.58 s,0.7989,10.5174,0.1753,0.55851,7.063,43.1752
+2025 glycolytic cycle (ROI shares),60,energy systems by phase,2.0167,18.9275,0.3155,0.2462,15.9342,43.1752
+2025 glycolytic cycle (ROI shares),60,reaction times of the Berlin finalists,2.5905,22.8906,0.3815,0.09999,17.5168,43.1752
+2025 glycolytic cycle (ROI shares),60,tailwind of +0.9 m/s,0.3858,7.6645,0.1277,0.31128,2.6612,43.1752
+2026 water-filling (one price),60,stride length and frequency for 9.58 s,0.7989,25.1293,0.4188,0.33965,13.493,46.0653
+2026 water-filling (one price),60,energy systems by phase,2.0167,16.0315,0.2672,0.33965,15.0931,46.0653
+2026 water-filling (one price),60,reaction times of the Berlin finalists,2.5905,14.2895,0.2382,0.33965,15.8311,46.0653
+2026 water-filling (one price),60,tailwind of +0.9 m/s,0.3858,4.5497,0.0758,0.33965,1.6481,46.0653
+2025 glycolytic cycle (ROI shares),65,stride length and frequency for 9.58 s,0.7989,11.2071,0.1724,0.54555,7.4437,44.2403
+2025 glycolytic cycle (ROI shares),65,energy systems by phase,2.0167,20.6684,0.318,0.2029,16.3239,44.2403
+2025 glycolytic cycle (ROI shares),65,reaction times of the Berlin finalists,2.5905,25.1269,0.3866,0.07275,17.7083,44.2403
+2025 glycolytic cycle (ROI shares),65,tailwind of +0.9 m/s,0.3858,7.9975,0.123,0.30839,2.7644,44.2403
+2026 water-filling (one price),65,stride length and frequency for 9.58 s,0.7989,26.9402,0.4145,0.31935,14.0895,47.7122
+2026 water-filling (one price),65,energy systems by phase,2.0167,16.5862,0.2552,0.31935,15.2758,47.7122
+2026 water-filling (one price),65,reaction times of the Berlin finalists,2.5905,14.723,0.2265,0.31935,15.9739,47.7122
+2026 water-filling (one price),65,tailwind of +0.9 m/s,0.3858,6.7505,0.1039,0.31935,2.373,47.7122
+2025 glycolytic cycle (ROI shares),70,stride length and frequency for 9.58 s,0.7989,11.8968,0.17,0.53289,7.8156,45.175
+2025 glycolytic cycle (ROI shares),70,energy systems by phase,2.0167,22.4093,0.3201,0.16721,16.6451,45.175
+2025 glycolytic cycle (ROI shares),70,reaction times of the Berlin finalists,2.5905,27.3633,0.3909,0.05294,17.8477,45.175
+2025 glycolytic cycle (ROI shares),70,tailwind of +0.9 m/s,0.3858,8.3306,0.119,0.30553,2.8666,45.175
+2026 water-filling (one price),70,stride length and frequency for 9.58 s,0.7989,28.7511,0.4107,0.30026,14.6503,49.2608
+2026 water-filling (one price),70,energy systems by phase,2.0167,17.1409,0.2449,0.30026,15.4476,49.2608
+2026 water-filling (one price),70,reaction times of the Berlin finalists,2.5905,15.1566,0.2165,0.30026,16.1082,49.2608
+2026 water-filling (one price),70,tailwind of +0.9 m/s,0.3858,8.9514,0.1279,0.30026,3.0547,49.2608
+2025 glycolytic cycle (ROI shares),75,stride length and frequency for 9.58 s,0.7989,12.5865,0.1678,0.52053,8.1788,46.0056
+2025 glycolytic cycle (ROI shares),75,energy systems by phase,2.0167,24.1503,0.322,0.1378,16.9098,46.0056
+2025 glycolytic cycle (ROI shares),75,reaction times of the Berlin finalists,2.5905,29.5996,0.3947,0.03852,17.9491,46.0056
+2025 glycolytic cycle (ROI shares),75,tailwind of +0.9 m/s,0.3858,8.6637,0.1155,0.30269,2.9679,46.0056
+2026 water-filling (one price),75,stride length and frequency for 9.58 s,0.7989,30.562,0.4075,0.28231,15.1776,50.7168
+2026 water-filling (one price),75,energy systems by phase,2.0167,17.6957,0.2359,0.28231,15.6092,50.7168
+2026 water-filling (one price),75,reaction times of the Berlin finalists,2.5905,15.5901,0.2079,0.28231,16.2344,50.7168
+2026 water-filling (one price),75,tailwind of +0.9 m/s,0.3858,11.1522,0.1487,0.28231,3.6955,50.7168
+2025 glycolytic cycle (ROI shares),80,stride length and frequency for 9.58 s,0.7989,13.2761,0.166,0.50845,8.5337,46.7527
+2025 glycolytic cycle (ROI shares),80,energy systems by phase,2.0167,25.8912,0.3236,0.11357,17.1279,46.7527
+2025 glycolytic cycle (ROI shares),80,reaction times of the Berlin finalists,2.5905,31.8359,0.3979,0.02803,18.0229,46.7527
+2025 glycolytic cycle (ROI shares),80,tailwind of +0.9 m/s,0.3858,8.9967,0.1125,0.29988,3.0683,46.7527
+2026 water-filling (one price),80,stride length and frequency for 9.58 s,0.7989,32.3729,0.4047,0.26544,15.6734,52.0857
+2026 water-filling (one price),80,energy systems by phase,2.0167,18.2504,0.2281,0.26544,15.7611,52.0857
+2026 water-filling (one price),80,reaction times of the Berlin finalists,2.5905,16.0236,0.2003,0.26544,16.3531,52.0857
+2026 water-filling (one price),80,tailwind of +0.9 m/s,0.3858,13.3531,0.1669,0.26544,4.2981,52.0857
+2025 glycolytic cycle (ROI shares),85,stride length and frequency for 9.58 s,0.7989,13.9658,0.1643,0.49666,8.8802,47.4321
+2025 glycolytic cycle (ROI shares),85,energy systems by phase,2.0167,27.6321,0.3251,0.09359,17.3077,47.4321
+2025 glycolytic cycle (ROI shares),85,reaction times of the Berlin finalists,2.5905,34.0723,0.4009,0.02039,18.0766,47.4321
+2025 glycolytic cycle (ROI shares),85,tailwind of +0.9 m/s,0.3858,9.3298,0.1098,0.2971,3.1677,47.4321
+2026 water-filling (one price),85,stride length and frequency for 9.58 s,0.7989,34.1838,0.4022,0.24957,16.1396,53.3728
+2026 water-filling (one price),85,energy systems by phase,2.0167,18.8051,0.2212,0.24957,15.9039,53.3728
+2026 water-filling (one price),85,reaction times of the Berlin finalists,2.5905,16.4571,0.1936,0.24957,16.4647,53.3728
+2026 water-filling (one price),85,tailwind of +0.9 m/s,0.3858,15.5539,0.183,0.24957,4.8647,53.3728
+2025 glycolytic cycle (ROI shares),90,stride length and frequency for 9.58 s,0.7989,14.6555,0.1628,0.48513,9.2188,48.0564
+2025 glycolytic cycle (ROI shares),90,energy systems by phase,2.0167,29.3731,0.3264,0.07713,17.4558,48.0564
+2025 glycolytic cycle (ROI shares),90,reaction times of the Berlin finalists,2.5905,36.3086,0.4034,0.01484,18.1156,48.0564
+2025 glycolytic cycle (ROI shares),90,tailwind of +0.9 m/s,0.3858,9.6628,0.1074,0.29434,3.2662,48.0564
+2026 water-filling (one price),90,stride length and frequency for 9.58 s,0.7989,35.9947,0.3999,0.23465,16.5779,54.583
+2026 water-filling (one price),90,energy systems by phase,2.0167,19.3599,0.2151,0.23465,16.0381,54.583
+2026 water-filling (one price),90,reaction times of the Berlin finalists,2.5905,16.8906,0.1877,0.23465,16.5696,54.583
+2026 water-filling (one price),90,tailwind of +0.9 m/s,0.3858,17.7548,0.1973,0.23465,5.3973,54.583
+2025 glycolytic cycle (ROI shares),95,stride length and frequency for 9.58 s,0.7989,15.3452,0.1615,0.47388,9.5495,48.6352
+2025 glycolytic cycle (ROI shares),95,energy systems by phase,2.0167,31.114,0.3275,0.06357,17.5779,48.6352
+2025 glycolytic cycle (ROI shares),95,reaction times of the Berlin finalists,2.5905,38.5449,0.4057,0.0108,18.1441,48.6352
+2025 glycolytic cycle (ROI shares),95,tailwind of +0.9 m/s,0.3858,9.9959,0.1052,0.29161,3.3637,48.6352
+2026 water-filling (one price),95,stride length and frequency for 9.58 s,0.7989,37.8056,0.398,0.22063,16.99,55.7208
+2026 water-filling (one price),95,energy systems by phase,2.0167,19.9146,0.2096,0.22063,16.1644,55.7208
+2026 water-filling (one price),95,reaction times of the Berlin finalists,2.5905,17.3241,0.1824,0.22063,16.6683,55.7208
+2026 water-filling (one price),95,tailwind of +0.9 m/s,0.3858,19.9557,0.2101,0.22063,5.8982,55.7208
+2025 glycolytic cycle (ROI shares),100,stride length and frequency for 9.58 s,0.7989,16.0349,0.1603,0.46288,9.8725,49.1762
+2025 glycolytic cycle (ROI shares),100,energy systems by phase,2.0167,32.8549,0.3285,0.05239,17.6785,49.1762
+2025 glycolytic cycle (ROI shares),100,reaction times of the Berlin finalists,2.5905,40.7812,0.4078,0.00786,18.1647,49.1762
+2025 glycolytic cycle (ROI shares),100,tailwind of +0.9 m/s,0.3858,10.329,0.1033,0.2889,3.4604,49.1762
+2026 water-filling (one price),100,stride length and frequency for 9.58 s,0.7989,39.6165,0.3962,0.20744,17.3775,56.7907
+2026 water-filling (one price),100,energy systems by phase,2.0167,20.4693,0.2047,0.20744,16.2831,56.7907
+2026 water-filling (one price),100,reaction times of the Berlin finalists,2.5905,17.7576,0.1776,0.20744,16.761,56.7907
+2026 water-filling (one price),100,tailwind of +0.9 m/s,0.3858,22.1565,0.2216,0.20744,6.3691,56.7907
+2025 glycolytic cycle (ROI shares),105,stride length and frequency for 9.58 s,0.7989,16.7245,0.1593,0.45214,10.188,49.6854
+2025 glycolytic cycle (ROI shares),105,energy systems by phase,2.0167,34.5959,0.3295,0.04317,17.7614,49.6854
+2025 glycolytic cycle (ROI shares),105,reaction times of the Berlin finalists,2.5905,43.0176,0.4097,0.00572,18.1798,49.6854
+2025 glycolytic cycle (ROI shares),105,tailwind of +0.9 m/s,0.3858,10.662,0.1015,0.28622,3.5562,49.6854
+2026 water-filling (one price),105,stride length and frequency for 9.58 s,0.7989,41.4274,0.3945,0.19504,17.7418,57.7965
+2026 water-filling (one price),105,energy systems by phase,2.0167,21.0241,0.2002,0.19504,16.3947,57.7965
+2026 water-filling (one price),105,reaction times of the Berlin finalists,2.5905,18.1912,0.1732,0.19504,16.8482,57.7965
+2026 water-filling (one price),105,tailwind of +0.9 m/s,0.3858,24.3574,0.232,0.19504,6.8118,57.7965
+2025 glycolytic cycle (ROI shares),110,stride length and frequency for 9.58 s,0.7989,17.4142,0.1583,0.44165,10.4962,50.1678
+2025 glycolytic cycle (ROI shares),110,energy systems by phase,2.0167,36.3368,0.3303,0.03558,17.8298,50.1678
+2025 glycolytic cycle (ROI shares),110,reaction times of the Berlin finalists,2.5905,45.2539,0.4114,0.00416,18.1907,50.1678
+2025 glycolytic cycle (ROI shares),110,tailwind of +0.9 m/s,0.3858,10.9951,0.1,0.28356,3.6511,50.1678
+2026 water-filling (one price),110,stride length and frequency for 9.58 s,0.7989,43.2383,0.3931,0.18338,18.0843,58.7423
+2026 water-filling (one price),110,energy systems by phase,2.0167,21.5788,0.1962,0.18338,16.4996,58.7423
+2026 water-filling (one price),110,reaction times of the Berlin finalists,2.5905,18.6247,0.1693,0.18338,16.9302,58.7423
+2026 water-filling (one price),110,tailwind of +0.9 m/s,0.3858,26.5582,0.2414,0.18338,7.2281,58.7423
+2025 glycolytic cycle (ROI shares),115,stride length and frequency for 9.58 s,0.7989,18.1039,0.1574,0.43141,10.7973,50.6272
+2025 glycolytic cycle (ROI shares),115,energy systems by phase,2.0167,38.0778,0.3311,0.02932,17.8861,50.6272
+2025 glycolytic cycle (ROI shares),115,reaction times of the Berlin finalists,2.5905,47.4902,0.413,0.00303,18.1987,50.6272
+2025 glycolytic cycle (ROI shares),115,tailwind of +0.9 m/s,0.3858,11.3281,0.0985,0.28093,3.7451,50.6272
+2026 water-filling (one price),115,stride length and frequency for 9.58 s,0.7989,45.0492,0.3917,0.17242,18.4064,59.6315
+2026 water-filling (one price),115,energy systems by phase,2.0167,22.1335,0.1925,0.17242,16.5982,59.6315
+2026 water-filling (one price),115,reaction times of the Berlin finalists,2.5905,19.0582,0.1657,0.17242,17.0073,59.6315
+2026 water-filling (one price),115,tailwind of +0.9 m/s,0.3858,28.7591,0.2501,0.17242,7.6195,59.6315
+2025 glycolytic cycle (ROI shares),120,stride length and frequency for 9.58 s,0.7989,18.7936,0.1566,0.4214,11.0913,51.0666
+2025 glycolytic cycle (ROI shares),120,energy systems by phase,2.0167,39.8187,0.3318,0.02416,17.9325,51.0666
+2025 glycolytic cycle (ROI shares),120,reaction times of the Berlin finalists,2.5905,49.7266,0.4144,0.0022,18.2045,51.0666
+2025 glycolytic cycle (ROI shares),120,tailwind of +0.9 m/s,0.3858,11.6612,0.0972,0.27832,3.8382,51.0666
+2026 water-filling (one price),120,stride length and frequency for 9.58 s,0.7989,46.8601,0.3905,0.16211,18.7092,60.4675
+2026 water-filling (one price),120,energy systems by phase,2.0167,22.6883,0.1891,0.16211,16.691,60.4675
+2026 water-filling (one price),120,reaction times of the Berlin finalists,2.5905,19.4917,0.1624,0.16211,17.0798,60.4675
+2026 water-filling (one price),120,tailwind of +0.9 m/s,0.3858,30.9599,0.258,0.16211,7.9875,60.4675
+2025 glycolytic cycle (ROI shares),125,stride length and frequency for 9.58 s,0.7989,19.4832,0.1559,0.41162,11.3786,51.4885
+2025 glycolytic cycle (ROI shares),125,energy systems by phase,2.0167,41.5596,0.3325,0.01991,17.9708,51.4885
+2025 glycolytic cycle (ROI shares),125,reaction times of the Berlin finalists,2.5905,51.9629,0.4157,0.0016,18.2087,51.4885
+2025 glycolytic cycle (ROI shares),125,tailwind of +0.9 m/s,0.3858,11.9943,0.096,0.27573,3.9305,51.4885
+2026 water-filling (one price),125,stride length and frequency for 9.58 s,0.7989,48.671,0.3894,0.15242,18.9939,61.2536
+2026 water-filling (one price),125,energy systems by phase,2.0167,23.243,0.1859,0.15242,16.7782,61.2536
+2026 water-filling (one price),125,reaction times of the Berlin finalists,2.5905,19.9252,0.1594,0.15242,17.148,61.2536
+2026 water-filling (one price),125,tailwind of +0.9 m/s,0.3858,33.1608,0.2653,0.15242,8.3336,61.2536
+2025 glycolytic cycle (ROI shares),130,stride length and frequency for 9.58 s,0.7989,20.1729,0.1552,0.40207,11.6592,51.8951
+2025 glycolytic cycle (ROI shares),130,energy systems by phase,2.0167,43.3006,0.3331,0.01641,18.0023,51.8951
+2025 glycolytic cycle (ROI shares),130,reaction times of the Berlin finalists,2.5905,54.1992,0.4169,0.00117,18.2118,51.8951
+2025 glycolytic cycle (ROI shares),130,tailwind of +0.9 m/s,0.3858,12.3273,0.0948,0.27317,4.0219,51.8951
+2026 water-filling (one price),130,stride length and frequency for 9.58 s,0.7989,50.4819,0.3883,0.14331,19.2616,61.9927
+2026 water-filling (one price),130,energy systems by phase,2.0167,23.7977,0.1831,0.14331,16.8602,61.9927
+2026 water-filling (one price),130,reaction times of the Berlin finalists,2.5905,20.3587,0.1566,0.14331,17.2121,61.9927
+2026 water-filling (one price),130,tailwind of +0.9 m/s,0.3858,35.3616,0.272,0.14331,8.6589,61.9927
+2025 glycolytic cycle (ROI shares),135,stride length and frequency for 9.58 s,0.7989,20.8626,0.1545,0.39274,11.9332,52.288
+2025 glycolytic cycle (ROI shares),135,energy systems by phase,2.0167,45.0415,0.3336,0.01353,18.0283,52.288
+2025 glycolytic cycle (ROI shares),135,reaction times of the Berlin finalists,2.5905,56.4355,0.418,0.00085,18.214,52.288
+2025 glycolytic cycle (ROI shares),135,tailwind of +0.9 m/s,0.3858,12.6604,0.0938,0.27064,4.1124,52.288
+2026 water-filling (one price),135,stride length and frequency for 9.58 s,0.7989,52.2928,0.3874,0.13474,19.5132,62.6876
+2026 water-filling (one price),135,energy systems by phase,2.0167,24.3525,0.1804,0.13474,16.9373,62.6876
+2026 water-filling (one price),135,reaction times of the Berlin finalists,2.5905,20.7922,0.154,0.13474,17.2723,62.6876
+2026 water-filling (one price),135,tailwind of +0.9 m/s,0.3858,37.5625,0.2782,0.13474,8.9648,62.6876
+2025 glycolytic cycle (ROI shares),140,stride length and frequency for 9.58 s,0.7989,21.5523,0.1539,0.38363,12.2009,52.6684
+2025 glycolytic cycle (ROI shares),140,energy systems by phase,2.0167,46.7824,0.3342,0.01115,18.0497,52.6684
+2025 glycolytic cycle (ROI shares),140,reaction times of the Berlin finalists,2.5905,58.6719,0.4191,0.00062,18.2157,52.6684
+2025 glycolytic cycle (ROI shares),140,tailwind of +0.9 m/s,0.3858,12.9934,0.0928,0.26812,4.2022,52.6684
+2026 water-filling (one price),140,stride length and frequency for 9.58 s,0.7989,54.1037,0.3865,0.12669,19.7499,63.341
+2026 water-filling (one price),140,energy systems by phase,2.0167,24.9072,0.1779,0.12669,17.0098,63.341
+2026 water-filling (one price),140,reaction times of the Berlin finalists,2.5905,21.2258,0.1516,0.12669,17.329,63.341
+2026 water-filling (one price),140,tailwind of +0.9 m/s,0.3858,39.7633,0.284,0.12669,9.2524,63.341
+2025 glycolytic cycle (ROI shares),145,stride length and frequency for 9.58 s,0.7989,22.242,0.1534,0.37473,12.4624,53.0377
+2025 glycolytic cycle (ROI shares),145,energy systems by phase,2.0167,48.5234,0.3346,0.00919,18.0673,53.0377
+2025 glycolytic cycle (ROI shares),145,reaction times of the Berlin finalists,2.5905,60.9082,0.4201,0.00045,18.2168,53.0377
+2025 glycolytic cycle (ROI shares),145,tailwind of +0.9 m/s,0.3858,13.3265,0.0919,0.26564,4.291,53.0377
+2026 water-filling (one price),145,stride length and frequency for 9.58 s,0.7989,55.9146,0.3856,0.11912,19.9724,63.9553
+2026 water-filling (one price),145,energy systems by phase,2.0167,25.4619,0.1756,0.11912,17.078,63.9553
+2026 water-filling (one price),145,reaction times of the Berlin finalists,2.5905,21.6593,0.1494,0.11912,17.3822,63.9553
+2026 water-filling (one price),145,tailwind of +0.9 m/s,0.3858,41.9642,0.2894,0.11912,9.5228,63.9553
+2025 glycolytic cycle (ROI shares),150,stride length and frequency for 9.58 s,0.7989,22.9316,0.1529,0.36604,12.7179,53.3965
+2025 glycolytic cycle (ROI shares),150,energy systems by phase,2.0167,50.2643,0.3351,0.00757,18.0819,53.3965
+2025 glycolytic cycle (ROI shares),150,reaction times of the Berlin finalists,2.5905,63.1445,0.421,0.00033,18.2177,53.3965
+2025 glycolytic cycle (ROI shares),150,tailwind of +0.9 m/s,0.3858,13.6596,0.0911,0.26317,4.3791,53.3965
+2026 water-filling (one price),150,stride length and frequency for 9.58 s,0.7989,57.7255,0.3848,0.112,20.1816,64.5329
+2026 water-filling (one price),150,energy systems by phase,2.0167,26.0167,0.1734,0.112,17.142,64.5329
+2026 water-filling (one price),150,reaction times of the Berlin finalists,2.5905,22.0928,0.1473,0.112,17.4323,64.5329
+2026 water-filling (one price),150,tailwind of +0.9 m/s,0.3858,44.1651,0.2944,0.112,9.777,64.5329
+2025 glycolytic cycle (ROI shares),155,stride length and frequency for 9.58 s,0.7989,23.6213,0.1524,0.35754,12.9674,53.7459
+2025 glycolytic cycle (ROI shares),155,energy systems by phase,2.0167,52.0052,0.3355,0.00624,18.0938,53.7459
+2025 glycolytic cycle (ROI shares),155,reaction times of the Berlin finalists,2.5905,65.3808,0.4218,0.00024,18.2183,53.7459
+2025 glycolytic cycle (ROI shares),155,tailwind of +0.9 m/s,0.3858,13.9926,0.0903,0.26073,4.4664,53.7459
+2026 water-filling (one price),155,stride length and frequency for 9.58 s,0.7989,59.5364,0.3841,0.1053,20.3783,65.076
+2026 water-filling (one price),155,energy systems by phase,2.0167,26.5714,0.1714,0.1053,17.2023,65.076
+2026 water-filling (one price),155,reaction times of the Berlin finalists,2.5905,22.5263,0.1453,0.1053,17.4794,65.076
+2026 water-filling (one price),155,tailwind of +0.9 m/s,0.3858,46.3659,0.2991,0.1053,10.0161,65.076
+2025 glycolytic cycle (ROI shares),160,stride length and frequency for 9.58 s,0.7989,24.311,0.1519,0.34925,13.2111,54.0864
+2025 glycolytic cycle (ROI shares),160,energy systems by phase,2.0167,53.7462,0.3359,0.00514,18.1037,54.0864
+2025 glycolytic cycle (ROI shares),160,reaction times of the Berlin finalists,2.5905,67.6172,0.4226,0.00017,18.2188,54.0864
+2025 glycolytic cycle (ROI shares),160,tailwind of +0.9 m/s,0.3858,14.3257,0.0895,0.25831,4.5528,54.0864
+2026 water-filling (one price),160,stride length and frequency for 9.58 s,0.7989,61.3473,0.3834,0.09901,20.5632,65.5866
+2026 water-filling (one price),160,energy systems by phase,2.0167,27.1261,0.1695,0.09901,17.2589,65.5866
+2026 water-filling (one price),160,reaction times of the Berlin finalists,2.5905,22.9598,0.1435,0.09901,17.5237,65.5866
+2026 water-filling (one price),160,tailwind of +0.9 m/s,0.3858,48.5668,0.3035,0.09901,10.2408,65.5866
+2025 glycolytic cycle (ROI shares),165,stride length and frequency for 9.58 s,0.7989,25.0007,0.1515,0.34114,13.4492,54.4186
+2025 glycolytic cycle (ROI shares),165,energy systems by phase,2.0167,55.4871,0.3363,0.00424,18.1119,54.4186
+2025 glycolytic cycle (ROI shares),165,reaction times of the Berlin finalists,2.5905,69.8535,0.4234,0.00013,18.2191,54.4186
+2025 glycolytic cycle (ROI shares),165,tailwind of +0.9 m/s,0.3858,14.6587,0.0888,0.25591,4.6384,54.4186
+2026 water-filling (one price),165,stride length and frequency for 9.58 s,0.7989,63.1582,0.3828,0.09309,20.7371,66.0667
+2026 water-filling (one price),165,energy systems by phase,2.0167,27.6809,0.1678,0.09309,17.3122,66.0667
+2026 water-filling (one price),165,reaction times of the Berlin finalists,2.5905,23.3933,0.1418,0.09309,17.5653,66.0667
+2026 water-filling (one price),165,tailwind of +0.9 m/s,0.3858,50.7676,0.3077,0.09309,10.4521,66.0667
+2025 glycolytic cycle (ROI shares),170,stride length and frequency for 9.58 s,0.7989,25.6903,0.1511,0.33323,13.6817,54.7429
+2025 glycolytic cycle (ROI shares),170,energy systems by phase,2.0167,57.228,0.3366,0.00349,18.1186,54.7429
+2025 glycolytic cycle (ROI shares),170,reaction times of the Berlin finalists,2.5905,72.0898,0.4241,9e-05,18.2194,54.7429
+2025 glycolytic cycle (ROI shares),170,tailwind of +0.9 m/s,0.3858,14.9918,0.0882,0.25353,4.7233,54.7429
+2026 water-filling (one price),170,stride length and frequency for 9.58 s,0.7989,64.9691,0.3822,0.08752,20.9005,66.5181
+2026 water-filling (one price),170,energy systems by phase,2.0167,28.2356,0.1661,0.08752,17.3623,66.5181
+2026 water-filling (one price),170,reaction times of the Berlin finalists,2.5905,23.8268,0.1402,0.08752,17.6044,66.5181
+2026 water-filling (one price),170,tailwind of +0.9 m/s,0.3858,52.9685,0.3116,0.08752,10.6508,66.5181
+2025 glycolytic cycle (ROI shares),175,stride length and frequency for 9.58 s,0.7989,26.38,0.1507,0.3255,13.9088,55.0598
+2025 glycolytic cycle (ROI shares),175,energy systems by phase,2.0167,58.969,0.337,0.00288,18.1241,55.0598
+2025 glycolytic cycle (ROI shares),175,reaction times of the Berlin finalists,2.5905,74.3262,0.4247,7e-05,18.2195,55.0598
+2025 glycolytic cycle (ROI shares),175,tailwind of +0.9 m/s,0.3858,15.3249,0.0876,0.25118,4.8073,55.0598
+2026 water-filling (one price),175,stride length and frequency for 9.58 s,0.7989,66.78,0.3816,0.08229,21.0543,66.9425
+2026 water-filling (one price),175,energy systems by phase,2.0167,28.7903,0.1645,0.08229,17.4094,66.9425
+2026 water-filling (one price),175,reaction times of the Berlin finalists,2.5905,24.2604,0.1386,0.08229,17.6412,66.9425
+2026 water-filling (one price),175,tailwind of +0.9 m/s,0.3858,55.1693,0.3153,0.08229,10.8376,66.9425
+2025 glycolytic cycle (ROI shares),180,stride length and frequency for 9.58 s,0.7989,27.0697,0.1504,0.31795,14.1307,55.3696
+2025 glycolytic cycle (ROI shares),180,energy systems by phase,2.0167,60.7099,0.3373,0.00237,18.1287,55.3696
+2025 glycolytic cycle (ROI shares),180,reaction times of the Berlin finalists,2.5905,76.5625,0.4253,5e-05,18.2197,55.3696
+2025 glycolytic cycle (ROI shares),180,tailwind of +0.9 m/s,0.3858,15.6579,0.087,0.24885,4.8906,55.3696
+2026 water-filling (one price),180,stride length and frequency for 9.58 s,0.7989,68.5909,0.3811,0.07737,21.1988,67.3415
+2026 water-filling (one price),180,energy systems by phase,2.0167,29.3451,0.163,0.07737,17.4536,67.3415
+2026 water-filling (one price),180,reaction times of the Berlin finalists,2.5905,24.6939,0.1372,0.07737,17.6758,67.3415
+2026 water-filling (one price),180,tailwind of +0.9 m/s,0.3858,57.3702,0.3187,0.07737,11.0133,67.3415
+2025 glycolytic cycle (ROI shares),185,stride length and frequency for 9.58 s,0.7989,27.7594,0.1501,0.31057,14.3474,55.6727
+2025 glycolytic cycle (ROI shares),185,energy systems by phase,2.0167,62.4508,0.3376,0.00195,18.1324,55.6727
+2025 glycolytic cycle (ROI shares),185,reaction times of the Berlin finalists,2.5905,78.7988,0.4259,4e-05,18.2198,55.6727
+2025 glycolytic cycle (ROI shares),185,tailwind of +0.9 m/s,0.3858,15.991,0.0864,0.24653,4.9731,55.6727
+2026 water-filling (one price),185,stride length and frequency for 9.58 s,0.7989,70.4018,0.3806,0.07275,21.3347,67.7167
+2026 water-filling (one price),185,energy systems by phase,2.0167,29.8998,0.1616,0.07275,17.4953,67.7167
+2026 water-filling (one price),185,reaction times of the Berlin finalists,2.5905,25.1274,0.1358,0.07275,17.7083,67.7167
+2026 water-filling (one price),185,tailwind of +0.9 m/s,0.3858,59.571,0.322,0.07275,11.1784,67.7167
+2025 glycolytic cycle (ROI shares),190,stride length and frequency for 9.58 s,0.7989,28.4491,0.1497,0.30336,14.5591,55.9693
+2025 glycolytic cycle (ROI shares),190,energy systems by phase,2.0167,64.1918,0.3379,0.00161,18.1355,55.9693
+2025 glycolytic cycle (ROI shares),190,reaction times of the Berlin finalists,2.5905,81.0351,0.4265,3e-05,18.2198,55.9693
+2025 glycolytic cycle (ROI shares),190,tailwind of +0.9 m/s,0.3858,16.324,0.0859,0.24425,5.0548,55.9693
+2026 water-filling (one price),190,stride length and frequency for 9.58 s,0.7989,72.2127,0.3801,0.0684,21.4624,68.0694
+2026 water-filling (one price),190,energy systems by phase,2.0167,30.4545,0.1603,0.0684,17.5344,68.0694
+2026 water-filling (one price),190,reaction times of the Berlin finalists,2.5905,25.5609,0.1345,0.0684,17.7389,68.0694
+2026 water-filling (one price),190,tailwind of +0.9 m/s,0.3858,61.7719,0.3251,0.0684,11.3337,68.0694
+2025 glycolytic cycle (ROI shares),195,stride length and frequency for 9.58 s,0.7989,29.1387,0.1494,0.29633,14.7659,56.2596
+2025 glycolytic cycle (ROI shares),195,energy systems by phase,2.0167,65.9327,0.3381,0.00133,18.1381,56.2596
+2025 glycolytic cycle (ROI shares),195,reaction times of the Berlin finalists,2.5905,83.2715,0.427,2e-05,18.2199,56.2596
+2025 glycolytic cycle (ROI shares),195,tailwind of +0.9 m/s,0.3858,16.6571,0.0854,0.24198,5.1358,56.2596
+2026 water-filling (one price),195,stride length and frequency for 9.58 s,0.7989,74.0236,0.3796,0.06431,21.5826,68.4011
+2026 water-filling (one price),195,energy systems by phase,2.0167,31.0093,0.159,0.06431,17.5712,68.4011
+2026 water-filling (one price),195,reaction times of the Berlin finalists,2.5905,25.9944,0.1333,0.06431,17.7677,68.4011
+2026 water-filling (one price),195,tailwind of +0.9 m/s,0.3858,63.9727,0.3281,0.06431,11.4797,68.4011
+2025 glycolytic cycle (ROI shares),200,stride length and frequency for 9.58 s,0.7989,29.8284,0.1491,0.28945,14.9679,56.544
+2025 glycolytic cycle (ROI shares),200,energy systems by phase,2.0167,67.6736,0.3384,0.00109,18.1402,56.544
+2025 glycolytic cycle (ROI shares),200,reaction times of the Berlin finalists,2.5905,85.5078,0.4275,1e-05,18.2199,56.544
+2025 glycolytic cycle (ROI shares),200,tailwind of +0.9 m/s,0.3858,16.9901,0.085,0.23973,5.216,56.544
+2026 water-filling (one price),200,stride length and frequency for 9.58 s,0.7989,75.8345,0.3792,0.06047,21.6955,68.713
+2026 water-filling (one price),200,energy systems by phase,2.0167,31.564,0.1578,0.06047,17.6058,68.713
+2026 water-filling (one price),200,reaction times of the Berlin finalists,2.5905,26.4279,0.1321,0.06047,17.7947,68.713
+2026 water-filling (one price),200,tailwind of +0.9 m/s,0.3858,66.1736,0.3309,0.06047,11.6169,68.713
+2025 glycolytic cycle (ROI shares),205,stride length and frequency for 9.58 s,0.7989,30.5181,0.1489,0.28274,15.1652,56.8225
+2025 glycolytic cycle (ROI shares),205,energy systems by phase,2.0167,69.4146,0.3386,0.0009,18.1419,56.8225
+2025 glycolytic cycle (ROI shares),205,reaction times of the Berlin finalists,2.5905,87.7441,0.428,1e-05,18.2199,56.8225
+2025 glycolytic cycle (ROI shares),205,tailwind of +0.9 m/s,0.3858,17.3232,0.0845,0.23751,5.2955,56.8225
+2026 water-filling (one price),205,stride length and frequency for 9.58 s,0.7989,77.6454,0.3788,0.05685,21.8017,69.0062
+2026 water-filling (one price),205,energy systems by phase,2.0167,32.1187,0.1567,0.05685,17.6383,69.0062
+2026 water-filling (one price),205,reaction times of the Berlin finalists,2.5905,26.8614,0.131,0.05685,17.8201,69.0062
+2026 water-filling (one price),205,tailwind of +0.9 m/s,0.3858,68.3745,0.3335,0.05685,11.746,69.0062
+2025 glycolytic cycle (ROI shares),210,stride length and frequency for 9.58 s,0.7989,31.2078,0.1486,0.27618,15.358,57.0954
+2025 glycolytic cycle (ROI shares),210,energy systems by phase,2.0167,71.1555,0.3388,0.00074,18.1433,57.0954
+2025 glycolytic cycle (ROI shares),210,reaction times of the Berlin finalists,2.5905,89.9805,0.4285,1e-05,18.2199,57.0954
+2025 glycolytic cycle (ROI shares),210,tailwind of +0.9 m/s,0.3858,17.6563,0.0841,0.2353,5.3742,57.0954
+2026 water-filling (one price),210,stride length and frequency for 9.58 s,0.7989,79.4563,0.3784,0.05345,21.9015,69.2818
+2026 water-filling (one price),210,energy systems by phase,2.0167,32.6735,0.1556,0.05345,17.6689,69.2818
+2026 water-filling (one price),210,reaction times of the Berlin finalists,2.5905,27.295,0.13,0.05345,17.844,69.2818
+2026 water-filling (one price),210,tailwind of +0.9 m/s,0.3858,70.5753,0.3361,0.05345,11.8673,69.2818
+2025 glycolytic cycle (ROI shares),215,stride length and frequency for 9.58 s,0.7989,31.8975,0.1484,0.26977,15.5462,57.3629
+2025 glycolytic cycle (ROI shares),215,energy systems by phase,2.0167,72.8964,0.3391,0.00061,18.1445,57.3629
+2025 glycolytic cycle (ROI shares),215,reaction times of the Berlin finalists,2.5905,92.2168,0.4289,1e-05,18.22,57.3629
+2025 glycolytic cycle (ROI shares),215,tailwind of +0.9 m/s,0.3858,17.9893,0.0837,0.23312,5.4522,57.3629
+2026 water-filling (one price),215,stride length and frequency for 9.58 s,0.7989,81.2672,0.378,0.05026,21.9954,69.541
+2026 water-filling (one price),215,energy systems by phase,2.0167,33.2282,0.1545,0.05026,17.6977,69.541
+2026 water-filling (one price),215,reaction times of the Berlin finalists,2.5905,27.7285,0.129,0.05026,17.8665,69.541
+2026 water-filling (one price),215,tailwind of +0.9 m/s,0.3858,72.7762,0.3385,0.05026,11.9814,69.541
+2025 glycolytic cycle (ROI shares),220,stride length and frequency for 9.58 s,0.7989,32.5871,0.1481,0.26351,15.7301,57.625
+2025 glycolytic cycle (ROI shares),220,energy systems by phase,2.0167,74.6374,0.3393,0.0005,18.1455,57.625
+2025 glycolytic cycle (ROI shares),220,reaction times of the Berlin finalists,2.5905,94.4531,0.4293,0.0,18.22,57.625
+2025 glycolytic cycle (ROI shares),220,tailwind of +0.9 m/s,0.3858,18.3224,0.0833,0.23095,5.5295,57.625
+2026 water-filling (one price),220,stride length and frequency for 9.58 s,0.7989,83.0781,0.3776,0.04725,22.0837,69.7847
+2026 water-filling (one price),220,energy systems by phase,2.0167,33.7829,0.1536,0.04725,17.7247,69.7847
+2026 water-filling (one price),220,reaction times of the Berlin finalists,2.5905,28.162,0.128,0.04725,17.8876,69.7847
+2026 water-filling (one price),220,tailwind of +0.9 m/s,0.3858,74.977,0.3408,0.04725,12.0887,69.7847
+2025 glycolytic cycle (ROI shares),225,stride length and frequency for 9.58 s,0.7989,33.2768,0.1479,0.2574,15.9097,57.882
+2025 glycolytic cycle (ROI shares),225,energy systems by phase,2.0167,76.3783,0.3395,0.00042,18.1463,57.882
+2025 glycolytic cycle (ROI shares),225,reaction times of the Berlin finalists,2.5905,96.6894,0.4297,0.0,18.22,57.882
+2025 glycolytic cycle (ROI shares),225,tailwind of +0.9 m/s,0.3858,18.6554,0.0829,0.22881,5.606,57.882
+2026 water-filling (one price),225,stride length and frequency for 9.58 s,0.7989,84.889,0.3773,0.04443,22.1667,70.0139
+2026 water-filling (one price),225,energy systems by phase,2.0167,34.3377,0.1526,0.04443,17.7501,70.0139
+2026 water-filling (one price),225,reaction times of the Berlin finalists,2.5905,28.5955,0.1271,0.04443,17.9075,70.0139
+2026 water-filling (one price),225,tailwind of +0.9 m/s,0.3858,77.1779,0.343,0.04443,12.1896,70.0139
+2025 glycolytic cycle (ROI shares),230,stride length and frequency for 9.58 s,0.7989,33.9665,0.1477,0.25142,16.0852,58.134
+2025 glycolytic cycle (ROI shares),230,energy systems by phase,2.0167,78.1192,0.3396,0.00034,18.1469,58.134
+2025 glycolytic cycle (ROI shares),230,reaction times of the Berlin finalists,2.5905,98.9258,0.4301,0.0,18.22,58.134
+2025 glycolytic cycle (ROI shares),230,tailwind of +0.9 m/s,0.3858,18.9885,0.0826,0.22668,5.6819,58.134
+2026 water-filling (one price),230,stride length and frequency for 9.58 s,0.7989,86.6999,0.377,0.04177,22.2447,70.2293
+2026 water-filling (one price),230,energy systems by phase,2.0167,34.8924,0.1517,0.04177,17.774,70.2293
+2026 water-filling (one price),230,reaction times of the Berlin finalists,2.5905,29.029,0.1262,0.04177,17.9262,70.2293
+2026 water-filling (one price),230,tailwind of +0.9 m/s,0.3858,79.3787,0.3451,0.04177,12.2844,70.2293
+2025 glycolytic cycle (ROI shares),235,stride length and frequency for 9.58 s,0.7989,34.6562,0.1475,0.24559,16.2565,58.381
+2025 glycolytic cycle (ROI shares),235,energy systems by phase,2.0167,79.8602,0.3398,0.00028,18.1475,58.381
+2025 glycolytic cycle (ROI shares),235,reaction times of the Berlin finalists,2.5905,101.1621,0.4305,0.0,18.22,58.381
+2025 glycolytic cycle (ROI shares),235,tailwind of +0.9 m/s,0.3858,19.3216,0.0822,0.22458,5.757,58.381
+2026 water-filling (one price),235,stride length and frequency for 9.58 s,0.7989,88.5108,0.3766,0.03928,22.3181,70.4319
+2026 water-filling (one price),235,energy systems by phase,2.0167,35.4471,0.1508,0.03928,17.7965,70.4319
+2026 water-filling (one price),235,reaction times of the Berlin finalists,2.5905,29.4625,0.1254,0.03928,17.9438,70.4319
+2026 water-filling (one price),235,tailwind of +0.9 m/s,0.3858,81.5796,0.3471,0.03928,12.3736,70.4319
+2025 glycolytic cycle (ROI shares),240,stride length and frequency for 9.58 s,0.7989,35.3458,0.1473,0.23989,16.424,58.6233
+2025 glycolytic cycle (ROI shares),240,energy systems by phase,2.0167,81.6011,0.34,0.00023,18.1479,58.6233
+2025 glycolytic cycle (ROI shares),240,reaction times of the Berlin finalists,2.5905,103.3984,0.4308,0.0,18.22,58.6233
+2025 glycolytic cycle (ROI shares),240,tailwind of +0.9 m/s,0.3858,19.6546,0.0819,0.22249,5.8315,58.6233
+2026 water-filling (one price),240,stride length and frequency for 9.58 s,0.7989,90.3217,0.3763,0.03693,22.387,70.6223
+2026 water-filling (one price),240,energy systems by phase,2.0167,36.0019,0.15,0.03693,17.8176,70.6223
+2026 water-filling (one price),240,reaction times of the Berlin finalists,2.5905,29.896,0.1246,0.03693,17.9603,70.6223
+2026 water-filling (one price),240,tailwind of +0.9 m/s,0.3858,83.7804,0.3491,0.03693,12.4574,70.6223
+2025 glycolytic cycle (ROI shares),245,stride length and frequency for 9.58 s,0.7989,36.0355,0.1471,0.23433,16.5875,58.861
+2025 glycolytic cycle (ROI shares),245,energy systems by phase,2.0167,83.342,0.3402,0.00019,18.1483,58.861
+2025 glycolytic cycle (ROI shares),245,reaction times of the Berlin finalists,2.5905,105.6347,0.4312,0.0,18.22,58.861
+2025 glycolytic cycle (ROI shares),245,tailwind of +0.9 m/s,0.3858,19.9877,0.0816,0.22043,5.9053,58.861
+2026 water-filling (one price),245,stride length and frequency for 9.58 s,0.7989,92.1325,0.3761,0.03472,22.4519,70.8014
+2026 water-filling (one price),245,energy systems by phase,2.0167,36.5566,0.1492,0.03472,17.8375,70.8014
+2026 water-filling (one price),245,reaction times of the Berlin finalists,2.5905,30.3296,0.1238,0.03472,17.9758,70.8014
+2026 water-filling (one price),245,tailwind of +0.9 m/s,0.3858,85.9813,0.3509,0.03472,12.5362,70.8014
+2025 glycolytic cycle (ROI shares),250,stride length and frequency for 9.58 s,0.7989,36.7252,0.1469,0.22889,16.7472,59.0941
+2025 glycolytic cycle (ROI shares),250,energy systems by phase,2.0167,85.083,0.3403,0.00016,18.1486,59.0941
+2025 glycolytic cycle (ROI shares),250,reaction times of the Berlin finalists,2.5905,107.8711,0.4315,0.0,18.22,59.0941
+2025 glycolytic cycle (ROI shares),250,tailwind of +0.9 m/s,0.3858,20.3207,0.0813,0.21838,5.9783,59.0941
+2026 water-filling (one price),250,stride length and frequency for 9.58 s,0.7989,93.9434,0.3758,0.03265,22.5129,70.9698
+2026 water-filling (one price),250,energy systems by phase,2.0167,37.1113,0.1484,0.03265,17.8562,70.9698
+2026 water-filling (one price),250,reaction times of the Berlin finalists,2.5905,30.7631,0.1231,0.03265,17.9904,70.9698
+2026 water-filling (one price),250,tailwind of +0.9 m/s,0.3858,88.1821,0.3527,0.03265,12.6103,70.9698
+2025 glycolytic cycle (ROI shares),255,stride length and frequency for 9.58 s,0.7989,37.4149,0.1467,0.22358,16.9032,59.3228
+2025 glycolytic cycle (ROI shares),255,energy systems by phase,2.0167,86.8239,0.3405,0.00013,18.1488,59.3228
+2025 glycolytic cycle (ROI shares),255,reaction times of the Berlin finalists,2.5905,110.1074,0.4318,0.0,18.22,59.3228
+2025 glycolytic cycle (ROI shares),255,tailwind of +0.9 m/s,0.3858,20.6538,0.081,0.21635,6.0507,59.3228
+2026 water-filling (one price),255,stride length and frequency for 9.58 s,0.7989,95.7543,0.3755,0.03069,22.5702,71.1281
+2026 water-filling (one price),255,energy systems by phase,2.0167,37.6661,0.1477,0.03069,17.8737,71.1281
+2026 water-filling (one price),255,reaction times of the Berlin finalists,2.5905,31.1966,0.1223,0.03069,18.0041,71.1281
+2026 water-filling (one price),255,tailwind of +0.9 m/s,0.3858,90.383,0.3544,0.03069,12.68,71.1281
+2025 glycolytic cycle (ROI shares),260,stride length and frequency for 9.58 s,0.7989,38.1046,0.1466,0.21839,17.0556,59.5471
+2025 glycolytic cycle (ROI shares),260,energy systems by phase,2.0167,88.5648,0.3406,0.00011,18.149,59.5471
+2025 glycolytic cycle (ROI shares),260,reaction times of the Berlin finalists,2.5905,112.3437,0.4321,0.0,18.22,59.5471
+2025 glycolytic cycle (ROI shares),260,tailwind of +0.9 m/s,0.3858,20.9869,0.0807,0.21435,6.1224,59.5471
+2026 water-filling (one price),260,stride length and frequency for 9.58 s,0.7989,97.5652,0.3753,0.02886,22.6241,71.2769
+2026 water-filling (one price),260,energy systems by phase,2.0167,38.2208,0.147,0.02886,17.8903,71.2769
+2026 water-filling (one price),260,reaction times of the Berlin finalists,2.5905,31.6301,0.1217,0.02886,18.017,71.2769
+2026 water-filling (one price),260,tailwind of +0.9 m/s,0.3858,92.5839,0.3561,0.02886,12.7455,71.2769
+2025 glycolytic cycle (ROI shares),265,stride length and frequency for 9.58 s,0.7989,38.7942,0.1464,0.21333,17.2045,59.7672
+2025 glycolytic cycle (ROI shares),265,energy systems by phase,2.0167,90.3058,0.3408,9e-05,18.1492,59.7672
+2025 glycolytic cycle (ROI shares),265,reaction times of the Berlin finalists,2.5905,114.5801,0.4324,0.0,18.22,59.7672
+2025 glycolytic cycle (ROI shares),265,tailwind of +0.9 m/s,0.3858,21.3199,0.0805,0.21236,6.1935,59.7672
+2026 water-filling (one price),265,stride length and frequency for 9.58 s,0.7989,99.3761,0.375,0.02713,22.6748,71.4168
+2026 water-filling (one price),265,energy systems by phase,2.0167,38.7755,0.1463,0.02713,17.9058,71.4168
+2026 water-filling (one price),265,reaction times of the Berlin finalists,2.5905,32.0636,0.121,0.02713,18.0292,71.4168
+2026 water-filling (one price),265,tailwind of +0.9 m/s,0.3858,94.7847,0.3577,0.02713,12.8071,71.4168
+2025 glycolytic cycle (ROI shares),270,stride length and frequency for 9.58 s,0.7989,39.4839,0.1462,0.20838,17.3499,59.9832
+2025 glycolytic cycle (ROI shares),270,energy systems by phase,2.0167,92.0467,0.3409,7e-05,18.1493,59.9832
+2025 glycolytic cycle (ROI shares),270,reaction times of the Berlin finalists,2.5905,116.8164,0.4327,0.0,18.22,59.9832
+2025 glycolytic cycle (ROI shares),270,tailwind of +0.9 m/s,0.3858,21.653,0.0802,0.21038,6.2639,59.9832
+2026 water-filling (one price),270,stride length and frequency for 9.58 s,0.7989,101.187,0.3748,0.02551,22.7224,71.5484
+2026 water-filling (one price),270,energy systems by phase,2.0167,39.3303,0.1457,0.02551,17.9204,71.5484
+2026 water-filling (one price),270,reaction times of the Berlin finalists,2.5905,32.4971,0.1204,0.02551,18.0406,71.5484
+2026 water-filling (one price),270,tailwind of +0.9 m/s,0.3858,96.9856,0.3592,0.02551,12.865,71.5484
+2025 glycolytic cycle (ROI shares),275,stride length and frequency for 9.58 s,0.7989,40.1736,0.1461,0.20354,17.4919,60.1951
+2025 glycolytic cycle (ROI shares),275,energy systems by phase,2.0167,93.7876,0.341,6e-05,18.1495,60.1951
+2025 glycolytic cycle (ROI shares),275,reaction times of the Berlin finalists,2.5905,119.0527,0.4329,0.0,18.22,60.1951
+2025 glycolytic cycle (ROI shares),275,tailwind of +0.9 m/s,0.3858,21.986,0.0799,0.20843,6.3336,60.1951
+2026 water-filling (one price),275,stride length and frequency for 9.58 s,0.7989,102.9979,0.3745,0.02399,22.7672,71.6721
+2026 water-filling (one price),275,energy systems by phase,2.0167,39.885,0.145,0.02399,17.9341,71.6721
+2026 water-filling (one price),275,reaction times of the Berlin finalists,2.5905,32.9306,0.1197,0.02399,18.0513,71.6721
+2026 water-filling (one price),275,tailwind of +0.9 m/s,0.3858,99.1864,0.3607,0.02399,12.9195,71.6721
+2025 glycolytic cycle (ROI shares),280,stride length and frequency for 9.58 s,0.7989,40.8633,0.1459,0.19882,17.6307,60.403
+2025 glycolytic cycle (ROI shares),280,energy systems by phase,2.0167,95.5286,0.3412,5e-05,18.1496,60.403
+2025 glycolytic cycle (ROI shares),280,reaction times of the Berlin finalists,2.5905,121.289,0.4332,0.0,18.22,60.403
+2025 glycolytic cycle (ROI shares),280,tailwind of +0.9 m/s,0.3858,22.3191,0.0797,0.2065,6.4027,60.403
+2026 water-filling (one price),280,stride length and frequency for 9.58 s,0.7989,104.8088,0.3743,0.02255,22.8094,71.7884
+2026 water-filling (one price),280,energy systems by phase,2.0167,40.4397,0.1444,0.02255,17.947,71.7884
+2026 water-filling (one price),280,reaction times of the Berlin finalists,2.5905,33.3642,0.1192,0.02255,18.0614,71.7884
+2026 water-filling (one price),280,tailwind of +0.9 m/s,0.3858,101.3873,0.3621,0.02255,12.9707,71.7884
+2025 glycolytic cycle (ROI shares),285,stride length and frequency for 9.58 s,0.7989,41.553,0.1458,0.19421,17.7662,60.607
+2025 glycolytic cycle (ROI shares),285,energy systems by phase,2.0167,97.2695,0.3413,4e-05,18.1496,60.607
+2025 glycolytic cycle (ROI shares),285,reaction times of the Berlin finalists,2.5905,123.5254,0.4334,0.0,18.22,60.607
+2025 glycolytic cycle (ROI shares),285,tailwind of +0.9 m/s,0.3858,22.6522,0.0795,0.20458,6.4712,60.607
+2026 water-filling (one price),285,stride length and frequency for 9.58 s,0.7989,106.6197,0.3741,0.02121,22.849,71.8978
+2026 water-filling (one price),285,energy systems by phase,2.0167,40.9945,0.1438,0.02121,17.9592,71.8978
+2026 water-filling (one price),285,reaction times of the Berlin finalists,2.5905,33.7977,0.1186,0.02121,18.0709,71.8978
+2026 water-filling (one price),285,tailwind of +0.9 m/s,0.3858,103.5881,0.3635,0.02121,13.0188,71.8978
+2025 glycolytic cycle (ROI shares),290,stride length and frequency for 9.58 s,0.7989,42.2426,0.1457,0.1897,17.8986,60.8073
+2025 glycolytic cycle (ROI shares),290,energy systems by phase,2.0167,99.0105,0.3414,3e-05,18.1497,60.8073
+2025 glycolytic cycle (ROI shares),290,reaction times of the Berlin finalists,2.5905,125.7617,0.4337,0.0,18.22,60.8073
+2025 glycolytic cycle (ROI shares),290,tailwind of +0.9 m/s,0.3858,22.9852,0.0793,0.20268,6.539,60.8073
+2026 water-filling (one price),290,stride length and frequency for 9.58 s,0.7989,108.4306,0.3739,0.01994,22.8862,72.0006
+2026 water-filling (one price),290,energy systems by phase,2.0167,41.5492,0.1433,0.01994,17.9706,72.0006
+2026 water-filling (one price),290,reaction times of the Berlin finalists,2.5905,34.2312,0.118,0.01994,18.0798,72.0006
+2026 water-filling (one price),290,tailwind of +0.9 m/s,0.3858,105.789,0.3648,0.01994,13.0641,72.0006
+2025 glycolytic cycle (ROI shares),295,stride length and frequency for 9.58 s,0.7989,42.9323,0.1455,0.1853,18.0279,61.0039
+2025 glycolytic cycle (ROI shares),295,energy systems by phase,2.0167,100.7514,0.3415,3e-05,18.1498,61.0039
+2025 glycolytic cycle (ROI shares),295,reaction times of the Berlin finalists,2.5905,127.998,0.4339,0.0,18.22,61.0039
+2025 glycolytic cycle (ROI shares),295,tailwind of +0.9 m/s,0.3858,23.3183,0.079,0.2008,6.6062,61.0039
+2026 water-filling (one price),295,stride length and frequency for 9.58 s,0.7989,110.2415,0.3737,0.01875,22.9212,72.0973
+2026 water-filling (one price),295,energy systems by phase,2.0167,42.1039,0.1427,0.01875,17.9813,72.0973
+2026 water-filling (one price),295,reaction times of the Berlin finalists,2.5905,34.6647,0.1175,0.01875,18.0882,72.0973
+2026 water-filling (one price),295,tailwind of +0.9 m/s,0.3858,107.9898,0.3661,0.01875,13.1066,72.0973
+2025 glycolytic cycle (ROI shares),300,stride length and frequency for 9.58 s,0.7989,43.622,0.1454,0.181,18.1542,61.1968
+2025 glycolytic cycle (ROI shares),300,energy systems by phase,2.0167,102.4923,0.3416,2e-05,18.1498,61.1968
+2025 glycolytic cycle (ROI shares),300,reaction times of the Berlin finalists,2.5905,130.2343,0.4341,0.0,18.22,61.1968
+2025 glycolytic cycle (ROI shares),300,tailwind of +0.9 m/s,0.3858,23.6513,0.0788,0.19893,6.6728,61.1968
+2026 water-filling (one price),300,stride length and frequency for 9.58 s,0.7989,112.0524,0.3735,0.01763,22.9542,72.1882
+2026 water-filling (one price),300,energy systems by phase,2.0167,42.6587,0.1422,0.01763,17.9914,72.1882
+2026 water-filling (one price),300,reaction times of the Berlin finalists,2.5905,35.0982,0.117,0.01763,18.096,72.1882
+2026 water-filling (one price),300,tailwind of +0.9 m/s,0.3858,110.1907,0.3673,0.01763,13.1467,72.1882
+2025 glycolytic cycle (ROI shares),305,stride length and frequency for 9.58 s,0.7989,44.3117,0.1453,0.1768,18.2776,61.3861
+2025 glycolytic cycle (ROI shares),305,energy systems by phase,2.0167,104.2333,0.3417,2e-05,18.1498,61.3861
+2025 glycolytic cycle (ROI shares),305,reaction times of the Berlin finalists,2.5905,132.4707,0.4343,0.0,18.22,61.3861
+2025 glycolytic cycle (ROI shares),305,tailwind of +0.9 m/s,0.3858,23.9844,0.0786,0.19709,6.7387,61.3861
+2026 water-filling (one price),305,stride length and frequency for 9.58 s,0.7989,113.8633,0.3733,0.01657,22.9851,72.2737
+2026 water-filling (one price),305,energy systems by phase,2.0167,43.2134,0.1417,0.01657,18.0009,72.2737
+2026 water-filling (one price),305,reaction times of the Berlin finalists,2.5905,35.5317,0.1165,0.01657,18.1034,72.2737
+2026 water-filling (one price),305,tailwind of +0.9 m/s,0.3858,112.3915,0.3685,0.01657,13.1843,72.2737
+2025 glycolytic cycle (ROI shares),310,stride length and frequency for 9.58 s,0.7989,45.0013,0.1452,0.1727,18.3981,61.572
+2025 glycolytic cycle (ROI shares),310,energy systems by phase,2.0167,105.9742,0.3419,2e-05,18.1499,61.572
+2025 glycolytic cycle (ROI shares),310,reaction times of the Berlin finalists,2.5905,134.707,0.4345,0.0,18.22,61.572
+2025 glycolytic cycle (ROI shares),310,tailwind of +0.9 m/s,0.3858,24.3175,0.0784,0.19526,6.8041,61.572
+2026 water-filling (one price),310,stride length and frequency for 9.58 s,0.7989,115.6742,0.3731,0.01558,23.0142,72.354
+2026 water-filling (one price),310,energy systems by phase,2.0167,43.7681,0.1412,0.01558,18.0098,72.354
+2026 water-filling (one price),310,reaction times of the Berlin finalists,2.5905,35.9652,0.116,0.01558,18.1104,72.354
+2026 water-filling (one price),310,tailwind of +0.9 m/s,0.3858,114.5924,0.3697,0.01558,13.2196,72.354
+2025 glycolytic cycle (ROI shares),315,stride length and frequency for 9.58 s,0.7989,45.691,0.1451,0.16869,18.5158,61.7545
+2025 glycolytic cycle (ROI shares),315,energy systems by phase,2.0167,107.7151,0.342,1e-05,18.1499,61.7545
+2025 glycolytic cycle (ROI shares),315,reaction times of the Berlin finalists,2.5905,136.9433,0.4347,0.0,18.22,61.7545
+2025 glycolytic cycle (ROI shares),315,tailwind of +0.9 m/s,0.3858,24.6505,0.0783,0.19344,6.8688,61.7545
+2026 water-filling (one price),315,stride length and frequency for 9.58 s,0.7989,117.4851,0.373,0.01465,23.0416,72.4296
+2026 water-filling (one price),315,energy systems by phase,2.0167,44.3229,0.1407,0.01465,18.0182,72.4296
+2026 water-filling (one price),315,reaction times of the Berlin finalists,2.5905,36.3987,0.1156,0.01465,18.117,72.4296
+2026 water-filling (one price),315,tailwind of +0.9 m/s,0.3858,116.7933,0.3708,0.01465,13.2529,72.4296
+2025 glycolytic cycle (ROI shares),320,stride length and frequency for 9.58 s,0.7989,46.3807,0.1449,0.16478,18.6308,61.9336
+2025 glycolytic cycle (ROI shares),320,energy systems by phase,2.0167,109.4561,0.3421,1e-05,18.1499,61.9336
+2025 glycolytic cycle (ROI shares),320,reaction times of the Berlin finalists,2.5905,139.1797,0.4349,0.0,18.22,61.9336
+2025 glycolytic cycle (ROI shares),320,tailwind of +0.9 m/s,0.3858,24.9836,0.0781,0.19165,6.9329,61.9336
+2026 water-filling (one price),320,stride length and frequency for 9.58 s,0.7989,119.296,0.3728,0.01377,23.0673,72.5006
+2026 water-filling (one price),320,energy systems by phase,2.0167,44.8776,0.1402,0.01377,18.026,72.5006
+2026 water-filling (one price),320,reaction times of the Berlin finalists,2.5905,36.8323,0.1151,0.01377,18.1231,72.5006
+2026 water-filling (one price),320,tailwind of +0.9 m/s,0.3858,118.9941,0.3719,0.01377,13.2842,72.5006
+2025 glycolytic cycle (ROI shares),325,stride length and frequency for 9.58 s,0.7989,47.0704,0.1448,0.16096,18.7431,62.1095
+2025 glycolytic cycle (ROI shares),325,energy systems by phase,2.0167,111.197,0.3421,1e-05,18.1499,62.1095
+2025 glycolytic cycle (ROI shares),325,reaction times of the Berlin finalists,2.5905,141.416,0.4351,0.0,18.22,62.1095
+2025 glycolytic cycle (ROI shares),325,tailwind of +0.9 m/s,0.3858,25.3166,0.0779,0.18987,6.9965,62.1095
+2026 water-filling (one price),325,stride length and frequency for 9.58 s,0.7989,121.1069,0.3726,0.01295,23.0915,72.5674
+2026 water-filling (one price),325,energy systems by phase,2.0167,45.4323,0.1398,0.01295,18.0334,72.5674
+2026 water-filling (one price),325,reaction times of the Berlin finalists,2.5905,37.2658,0.1147,0.01295,18.1289,72.5674
+2026 water-filling (one price),325,tailwind of +0.9 m/s,0.3858,121.195,0.3729,0.01295,13.3136,72.5674
+2025 glycolytic cycle (ROI shares),330,stride length and frequency for 9.58 s,0.7989,47.7601,0.1447,0.15722,18.8529,62.2822
+2025 glycolytic cycle (ROI shares),330,energy systems by phase,2.0167,112.9379,0.3422,1e-05,18.1499,62.2822
+2025 glycolytic cycle (ROI shares),330,reaction times of the Berlin finalists,2.5905,143.6523,0.4353,0.0,18.22,62.2822
+2025 glycolytic cycle (ROI shares),330,tailwind of +0.9 m/s,0.3858,25.6497,0.0777,0.18811,7.0594,62.2822
+2026 water-filling (one price),330,stride length and frequency for 9.58 s,0.7989,122.9178,0.3725,0.01218,23.1142,72.6302
+2026 water-filling (one price),330,energy systems by phase,2.0167,45.9871,0.1394,0.01218,18.0404,72.6302
+2026 water-filling (one price),330,reaction times of the Berlin finalists,2.5905,37.6993,0.1142,0.01218,18.1344,72.6302
+2026 water-filling (one price),330,tailwind of +0.9 m/s,0.3858,123.3958,0.3739,0.01218,13.3412,72.6302
+2025 glycolytic cycle (ROI shares),335,stride length and frequency for 9.58 s,0.7989,48.4497,0.1446,0.15357,18.96,62.4517
+2025 glycolytic cycle (ROI shares),335,energy systems by phase,2.0167,114.6789,0.3423,1e-05,18.1499,62.4517
+2025 glycolytic cycle (ROI shares),335,reaction times of the Berlin finalists,2.5905,145.8886,0.4355,0.0,18.22,62.4517
+2025 glycolytic cycle (ROI shares),335,tailwind of +0.9 m/s,0.3858,25.9828,0.0776,0.18636,7.1218,62.4517
+2026 water-filling (one price),335,stride length and frequency for 9.58 s,0.7989,124.7287,0.3723,0.01145,23.1356,72.6893
+2026 water-filling (one price),335,energy systems by phase,2.0167,46.5418,0.1389,0.01145,18.047,72.6893
+2026 water-filling (one price),335,reaction times of the Berlin finalists,2.5905,38.1328,0.1138,0.01145,18.1395,72.6893
+2026 water-filling (one price),335,tailwind of +0.9 m/s,0.3858,125.5967,0.3749,0.01145,13.3672,72.6893
+2025 glycolytic cycle (ROI shares),340,stride length and frequency for 9.58 s,0.7989,49.1394,0.1445,0.15001,19.0647,62.6182
+2025 glycolytic cycle (ROI shares),340,energy systems by phase,2.0167,116.4198,0.3424,0.0,18.15,62.6182
+2025 glycolytic cycle (ROI shares),340,reaction times of the Berlin finalists,2.5905,148.125,0.4357,0.0,18.22,62.6182
+2025 glycolytic cycle (ROI shares),340,tailwind of +0.9 m/s,0.3858,26.3158,0.0774,0.18463,7.1835,62.6182
+2026 water-filling (one price),340,stride length and frequency for 9.58 s,0.7989,126.5396,0.3722,0.01076,23.1557,72.7448
+2026 water-filling (one price),340,energy systems by phase,2.0167,47.0965,0.1385,0.01076,18.0531,72.7448
+2026 water-filling (one price),340,reaction times of the Berlin finalists,2.5905,38.5663,0.1134,0.01076,18.1443,72.7448
+2026 water-filling (one price),340,tailwind of +0.9 m/s,0.3858,127.7975,0.3759,0.01076,13.3916,72.7448
+2025 glycolytic cycle (ROI shares),345,stride length and frequency for 9.58 s,0.7989,49.8291,0.1444,0.14653,19.167,62.7817
+2025 glycolytic cycle (ROI shares),345,energy systems by phase,2.0167,118.1607,0.3425,0.0,18.15,62.7817
+2025 glycolytic cycle (ROI shares),345,reaction times of the Berlin finalists,2.5905,150.3613,0.4358,0.0,18.22,62.7817
+2025 glycolytic cycle (ROI shares),345,tailwind of +0.9 m/s,0.3858,26.6489,0.0772,0.18291,7.2447,62.7817
+2026 water-filling (one price),345,stride length and frequency for 9.58 s,0.7989,128.3505,0.372,0.01012,23.1746,72.797
+2026 water-filling (one price),345,energy systems by phase,2.0167,47.6513,0.1381,0.01012,18.0589,72.797
+2026 water-filling (one price),345,reaction times of the Berlin finalists,2.5905,38.9998,0.113,0.01012,18.1488,72.797
+2026 water-filling (one price),345,tailwind of +0.9 m/s,0.3858,129.9984,0.3768,0.01012,13.4146,72.797
+2025 glycolytic cycle (ROI shares),350,stride length and frequency for 9.58 s,0.7989,50.5188,0.1443,0.14313,19.2668,62.9422
+2025 glycolytic cycle (ROI shares),350,energy systems by phase,2.0167,119.9017,0.3426,0.0,18.15,62.9422
+2025 glycolytic cycle (ROI shares),350,reaction times of the Berlin finalists,2.5905,152.5976,0.436,0.0,18.22,62.9422
+2025 glycolytic cycle (ROI shares),350,tailwind of +0.9 m/s,0.3858,26.9819,0.0771,0.18122,7.3054,62.9422
+2026 water-filling (one price),350,stride length and frequency for 9.58 s,0.7989,130.1614,0.3719,0.00952,23.1924,72.8461
+2026 water-filling (one price),350,energy systems by phase,2.0167,48.206,0.1377,0.00952,18.0644,72.8461
+2026 water-filling (one price),350,reaction times of the Berlin finalists,2.5905,39.4333,0.1127,0.00952,18.1531,72.8461
+2026 water-filling (one price),350,tailwind of +0.9 m/s,0.3858,132.1992,0.3777,0.00952,13.4362,72.8461
+2025 glycolytic cycle (ROI shares),355,stride length and frequency for 9.58 s,0.7989,51.2084,0.1442,0.13981,19.3644,63.0998
+2025 glycolytic cycle (ROI shares),355,energy systems by phase,2.0167,121.6426,0.3427,0.0,18.15,63.0998
+2025 glycolytic cycle (ROI shares),355,reaction times of the Berlin finalists,2.5905,154.834,0.4362,0.0,18.22,63.0998
+2025 glycolytic cycle (ROI shares),355,tailwind of +0.9 m/s,0.3858,27.315,0.0769,0.17953,7.3655,63.0998
+2026 water-filling (one price),355,stride length and frequency for 9.58 s,0.7989,131.9723,0.3718,0.00895,23.2091,72.8922
+2026 water-filling (one price),355,energy systems by phase,2.0167,48.7608,0.1374,0.00895,18.0695,72.8922
+2026 water-filling (one price),355,reaction times of the Berlin finalists,2.5905,39.8669,0.1123,0.00895,18.1571,72.8922
+2026 water-filling (one price),355,tailwind of +0.9 m/s,0.3858,134.4001,0.3786,0.00895,13.4565,72.8922
+2025 glycolytic cycle (ROI shares),360,stride length and frequency for 9.58 s,0.7989,51.8981,0.1442,0.13657,19.4597,63.2547
+2025 glycolytic cycle (ROI shares),360,energy systems by phase,2.0167,123.3835,0.3427,0.0,18.15,63.2547
+2025 glycolytic cycle (ROI shares),360,reaction times of the Berlin finalists,2.5905,157.0703,0.4363,0.0,18.22,63.2547
+2025 glycolytic cycle (ROI shares),360,tailwind of +0.9 m/s,0.3858,27.6481,0.0768,0.17787,7.425,63.2547
+2026 water-filling (one price),360,stride length and frequency for 9.58 s,0.7989,133.7832,0.3716,0.00841,23.2248,72.9356
+2026 water-filling (one price),360,energy systems by phase,2.0167,49.3155,0.137,0.00841,18.0743,72.9356
+2026 water-filling (one price),360,reaction times of the Berlin finalists,2.5905,40.3004,0.1119,0.00841,18.1608,72.9356
+2026 water-filling (one price),360,tailwind of +0.9 m/s,0.3858,136.601,0.3794,0.00841,13.4756,72.9356
+2025 glycolytic cycle (ROI shares),365,stride length and frequency for 9.58 s,0.7989,52.5878,0.1441,0.1334,19.5528,63.4067
+2025 glycolytic cycle (ROI shares),365,energy systems by phase,2.0167,125.1245,0.3428,0.0,18.15,63.4067
+2025 glycolytic cycle (ROI shares),365,reaction times of the Berlin finalists,2.5905,159.3066,0.4365,0.0,18.22,63.4067
+2025 glycolytic cycle (ROI shares),365,tailwind of +0.9 m/s,0.3858,27.9811,0.0767,0.17622,7.4839,63.4067
+2026 water-filling (one price),365,stride length and frequency for 9.58 s,0.7989,135.5941,0.3715,0.00791,23.2396,72.9764
+2026 water-filling (one price),365,energy systems by phase,2.0167,49.8702,0.1366,0.00791,18.0788,72.9764
+2026 water-filling (one price),365,reaction times of the Berlin finalists,2.5905,40.7339,0.1116,0.00791,18.1644,72.9764
+2026 water-filling (one price),365,tailwind of +0.9 m/s,0.3858,138.8018,0.3803,0.00791,13.4936,72.9764
+2025 glycolytic cycle (ROI shares),370,stride length and frequency for 9.58 s,0.7989,53.2775,0.144,0.1303,19.6437,63.5561
+2025 glycolytic cycle (ROI shares),370,energy systems by phase,2.0167,126.8654,0.3429,0.0,18.15,63.5561
+2025 glycolytic cycle (ROI shares),370,reaction times of the Berlin finalists,2.5905,161.5429,0.4366,0.0,18.22,63.5561
+2025 glycolytic cycle (ROI shares),370,tailwind of +0.9 m/s,0.3858,28.3142,0.0765,0.17458,7.5424,63.5561
+2026 water-filling (one price),370,stride length and frequency for 9.58 s,0.7989,137.405,0.3714,0.00744,23.2535,73.0147
+2026 water-filling (one price),370,energy systems by phase,2.0167,50.425,0.1363,0.00744,18.0831,73.0147
+2026 water-filling (one price),370,reaction times of the Berlin finalists,2.5905,41.1674,0.1113,0.00744,18.1677,73.0147
+2026 water-filling (one price),370,tailwind of +0.9 m/s,0.3858,141.0027,0.3811,0.00744,13.5105,73.0147
+2025 glycolytic cycle (ROI shares),375,stride length and frequency for 9.58 s,0.7989,53.9672,0.1439,0.12728,19.7325,63.7028
+2025 glycolytic cycle (ROI shares),375,energy systems by phase,2.0167,128.6063,0.343,0.0,18.15,63.7028
+2025 glycolytic cycle (ROI shares),375,reaction times of the Berlin finalists,2.5905,163.7793,0.4367,0.0,18.22,63.7028
+2025 glycolytic cycle (ROI shares),375,tailwind of +0.9 m/s,0.3858,28.6472,0.0764,0.17296,7.6002,63.7028
+2026 water-filling (one price),375,stride length and frequency for 9.58 s,0.7989,139.2159,0.3712,0.00699,23.2666,73.0508
+2026 water-filling (one price),375,energy systems by phase,2.0167,50.9797,0.1359,0.00699,18.0871,73.0508
+2026 water-filling (one price),375,reaction times of the Berlin finalists,2.5905,41.6009,0.1109,0.00699,18.1708,73.0508
+2026 water-filling (one price),375,tailwind of +0.9 m/s,0.3858,143.2035,0.3819,0.00699,13.5263,73.0508
+2025 glycolytic cycle (ROI shares),380,stride length and frequency for 9.58 s,0.7989,54.6568,0.1438,0.12433,19.8193,63.8469
+2025 glycolytic cycle (ROI shares),380,energy systems by phase,2.0167,130.3473,0.343,0.0,18.15,63.8469
+2025 glycolytic cycle (ROI shares),380,reaction times of the Berlin finalists,2.5905,166.0156,0.4369,0.0,18.22,63.8469
+2025 glycolytic cycle (ROI shares),380,tailwind of +0.9 m/s,0.3858,28.9803,0.0763,0.17135,7.6576,63.8469
+2026 water-filling (one price),380,stride length and frequency for 9.58 s,0.7989,141.0268,0.3711,0.00657,23.2788,73.0847
+2026 water-filling (one price),380,energy systems by phase,2.0167,51.5344,0.1356,0.00657,18.0908,73.0847
+2026 water-filling (one price),380,reaction times of the Berlin finalists,2.5905,42.0344,0.1106,0.00657,18.1738,73.0847
+2026 water-filling (one price),380,tailwind of +0.9 m/s,0.3858,145.4044,0.3826,0.00657,13.5413,73.0847
+2025 glycolytic cycle (ROI shares),385,stride length and frequency for 9.58 s,0.7989,55.3465,0.1438,0.12144,19.904,63.9884
+2025 glycolytic cycle (ROI shares),385,energy systems by phase,2.0167,132.0882,0.3431,0.0,18.15,63.9884
+2025 glycolytic cycle (ROI shares),385,reaction times of the Berlin finalists,2.5905,168.2519,0.437,0.0,18.22,63.9884
+2025 glycolytic cycle (ROI shares),385,tailwind of +0.9 m/s,0.3858,29.3134,0.0761,0.16976,7.7144,63.9884
+2026 water-filling (one price),385,stride length and frequency for 9.58 s,0.7989,142.8377,0.371,0.00618,23.2904,73.1166
+2026 water-filling (one price),385,energy systems by phase,2.0167,52.0892,0.1353,0.00618,18.0944,73.1166
+2026 water-filling (one price),385,reaction times of the Berlin finalists,2.5905,42.4679,0.1103,0.00618,18.1765,73.1166
+2026 water-filling (one price),385,tailwind of +0.9 m/s,0.3858,147.6052,0.3834,0.00618,13.5553,73.1166
+2025 glycolytic cycle (ROI shares),390,stride length and frequency for 9.58 s,0.7989,56.0362,0.1437,0.11862,19.9868,64.1275
+2025 glycolytic cycle (ROI shares),390,energy systems by phase,2.0167,133.8291,0.3432,0.0,18.15,64.1275
+2025 glycolytic cycle (ROI shares),390,reaction times of the Berlin finalists,2.5905,170.4882,0.4371,0.0,18.22,64.1275
+2025 glycolytic cycle (ROI shares),390,tailwind of +0.9 m/s,0.3858,29.6464,0.076,0.16819,7.7706,64.1275
+2026 water-filling (one price),390,stride length and frequency for 9.58 s,0.7989,144.6486,0.3709,0.00581,23.3013,73.1466
+2026 water-filling (one price),390,energy systems by phase,2.0167,52.6439,0.135,0.00581,18.0977,73.1466
+2026 water-filling (one price),390,reaction times of the Berlin finalists,2.5905,42.9015,0.11,0.00581,18.1791,73.1466
+2026 water-filling (one price),390,tailwind of +0.9 m/s,0.3858,149.8061,0.3841,0.00581,13.5685,73.1466
+2025 glycolytic cycle (ROI shares),395,stride length and frequency for 9.58 s,0.7989,56.7259,0.1436,0.11587,20.0677,64.2641
+2025 glycolytic cycle (ROI shares),395,energy systems by phase,2.0167,135.5701,0.3432,0.0,18.15,64.2641
+2025 glycolytic cycle (ROI shares),395,reaction times of the Berlin finalists,2.5905,172.7246,0.4373,0.0,18.22,64.2641
+2025 glycolytic cycle (ROI shares),395,tailwind of +0.9 m/s,0.3858,29.9795,0.0759,0.16662,7.8264,64.2641
+2026 water-filling (one price),395,stride length and frequency for 9.58 s,0.7989,146.4595,0.3708,0.00546,23.3115,73.1747
+2026 water-filling (one price),395,energy systems by phase,2.0167,53.1986,0.1347,0.00546,18.1008,73.1747
+2026 water-filling (one price),395,reaction times of the Berlin finalists,2.5905,43.335,0.1097,0.00546,18.1816,73.1747
+2026 water-filling (one price),395,tailwind of +0.9 m/s,0.3858,152.0069,0.3848,0.00546,13.5809,73.1747
+2025 glycolytic cycle (ROI shares),400,stride length and frequency for 9.58 s,0.7989,57.4156,0.1435,0.11318,20.1467,64.3983
+2025 glycolytic cycle (ROI shares),400,energy systems by phase,2.0167,137.311,0.3433,0.0,18.15,64.3983
+2025 glycolytic cycle (ROI shares),400,reaction times of the Berlin finalists,2.5905,174.9609,0.4374,0.0,18.22,64.3983
+2025 glycolytic cycle (ROI shares),400,tailwind of +0.9 m/s,0.3858,30.3125,0.0758,0.16508,7.8816,64.3983
+2026 water-filling (one price),400,stride length and frequency for 9.58 s,0.7989,148.2704,0.3707,0.00514,23.3211,73.2012
+2026 water-filling (one price),400,energy systems by phase,2.0167,53.7534,0.1344,0.00514,18.1038,73.2012
+2026 water-filling (one price),400,reaction times of the Berlin finalists,2.5905,43.7685,0.1094,0.00514,18.1839,73.2012
+2026 water-filling (one price),400,tailwind of +0.9 m/s,0.3858,154.2078,0.3855,0.00514,13.5925,73.2012

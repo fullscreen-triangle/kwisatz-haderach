@@ -1,0 +1,24 @@
+id,family,claim,outcome,key_number
+M1,medium,the medium transform transfers between conditions,holds,error 1.13x (interp.) and 1.88x (extrap.) replicate noise
+M2a,medium,more than 3 reactions get a direction,fails,2 answered
+M2b,medium,"concentrations, not the medium, block most of the rest",holds,156 of 199
+M3a,medium,crowding changes at most 5% of decided verdicts,fails,2 of 2 changed
+M3b,medium,dilute bound below 1e-2 for every metabolite at 10 mM,fails,worst 0.027
+K1,kinetics,protein descriptors do not improve Km prediction,holds,p = 0.94; positive control p = 0.007
+F2,folding,eigenvalue count equals number of elements,fails,"0 and 3 exact, against 23 for length"
+F3,folding,phase-lock groups beat contiguous blocks,fails,0.067 against 0.486
+F4a,folding,phosphosites have lower local order,holds,p = 0.012
+F4b,folding,no difference within pLDDT strata,holds (weak),p = 0.39 and 0.13
+E4a,extensions,NAD and NADP couples within 10 mV,holds,1.6 mV
+E4b,extensions,"NADPH reduces GSSG, dG' within -16 +/- 10 kJ",holds,-13.8 kJ
+E4c,extensions,ruler rate exceeds kcat,untestable,no kcat in SABIO-RK
+E5,extensions,EC labels split fewer classes than shuffled labels,holds,4 against 53.7; p = 0.005
+E6,extensions,signatures agree with EC classes above 60% and the null,holds,93.5% against 32.5%
+R1,databases,1 mM sign agrees with curated direction above 80%,fails,72.6%
+I1,databases,MetaNetX unblocks at least a quarter of 197 reactions,fails,34 (17%)
+L1,databases,at least 80% of catalysts have cytosol support,holds,95.1%
+S1,databases,at least 70% of slots on phospho-residues,holds,81.6%; 5 of 9
+C1,databases,catalytic residues have more contacts,holds,p = 2.7e-18; control p = 0.46
+A1,databases,median contact Jaccard at least 0.6; shifted control below 0.2,holds,0.90; 0.14
+D1,databases,"outside DisProt disorder, sites do not have lower order",fails,p = 0.0012
+G1,databases,Human-GEM coefficients agree in at least 90%,holds,324 of 324 (23 discriminating)

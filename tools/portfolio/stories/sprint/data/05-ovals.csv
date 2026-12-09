@@ -1,0 +1,670 @@
+outline,along_m,across_m,speed_ms,t_s
+Puchheim · Coros,61.274,-32.622,0.0,0.0
+Puchheim · Coros,62.533,-32.188,2.0,1.0
+Puchheim · Coros,63.791,-31.753,3.0,2.0
+Puchheim · Coros,65.747,-30.282,4.0,3.0
+Puchheim · Coros,67.702,-28.81,5.25,4.0
+Puchheim · Coros,70.804,-25.395,5.0,5.0
+Puchheim · Coros,73.905,-21.98,4.5,6.0
+Puchheim · Coros,76.093,-17.849,4.75,7.0
+Puchheim · Coros,78.281,-13.718,4.75,8.0
+Puchheim · Coros,79.522,-9.211,5.0,9.0
+Puchheim · Coros,80.764,-4.704,5.25,10.0
+Puchheim · Coros,80.91,0.391,5.25,11.0
+Puchheim · Coros,81.056,5.486,5.5,12.0
+Puchheim · Coros,79.741,10.819,5.25,13.0
+Puchheim · Coros,78.425,16.153,5.25,14.0
+Puchheim · Coros,75.956,20.807,5.25,15.0
+Puchheim · Coros,73.486,25.462,5.0,16.0
+Puchheim · Coros,70.343,29.142,5.0,17.0
+Puchheim · Coros,67.2,32.822,5.0,18.0
+Puchheim · Coros,63.053,35.612,5.0,19.0
+Puchheim · Coros,58.906,38.401,5.0,20.0
+Puchheim · Coros,53.965,39.905,4.75,21.0
+Puchheim · Coros,49.024,41.408,4.75,22.0
+Puchheim · Coros,44.159,41.648,4.5,23.0
+Puchheim · Coros,39.293,41.889,4.25,24.0
+Puchheim · Coros,34.986,41.434,4.25,25.0
+Puchheim · Coros,30.679,40.98,4.0,26.0
+Puchheim · Coros,26.834,40.353,4.25,27.0
+Puchheim · Coros,22.989,39.725,4.25,28.0
+Puchheim · Coros,18.922,39.123,4.5,29.0
+Puchheim · Coros,14.856,38.521,4.75,30.0
+Puchheim · Coros,10.263,38.182,4.75,31.0
+Puchheim · Coros,5.67,37.843,5.0,32.0
+Puchheim · Coros,0.593,37.708,5.25,33.0
+Puchheim · Coros,-4.484,37.572,5.25,34.0
+Puchheim · Coros,-9.863,37.768,5.25,35.0
+Puchheim · Coros,-15.241,37.964,5.5,36.0
+Puchheim · Coros,-20.681,38.343,5.25,37.0
+Puchheim · Coros,-26.122,38.722,5.25,38.0
+Puchheim · Coros,-31.367,38.921,5.0,39.0
+Puchheim · Coros,-36.612,39.121,4.75,40.0
+Puchheim · Coros,-41.379,38.932,4.25,41.0
+Puchheim · Coros,-46.145,38.743,4.0,42.0
+Puchheim · Coros,-50.124,38.112,4.0,43.0
+Puchheim · Coros,-54.102,37.481,3.5,44.0
+Puchheim · Coros,-57.252,36.255,3.5,45.0
+Puchheim · Coros,-60.402,35.03,3.0,46.0
+Puchheim · Coros,-62.852,33.391,3.0,47.0
+Puchheim · Coros,-65.302,31.752,3.0,48.0
+Puchheim · Coros,-67.014,29.454,3.25,49.0
+Puchheim · Coros,-68.727,27.156,3.75,50.0
+Puchheim · Coros,-69.897,23.607,4.0,51.0
+Puchheim · Coros,-71.066,20.059,4.5,52.0
+Puchheim · Coros,-71.728,15.598,4.75,53.0
+Puchheim · Coros,-72.39,11.137,5.0,54.0
+Puchheim · Coros,-72.405,5.953,5.0,55.0
+Puchheim · Coros,-72.42,0.77,5.0,56.0
+Puchheim · Coros,-71.963,-4.216,5.0,57.0
+Puchheim · Coros,-71.505,-9.203,4.75,58.0
+Puchheim · Coros,-70.115,-13.485,4.5,59.0
+Puchheim · Coros,-68.725,-17.767,4.5,60.0
+Puchheim · Coros,-66.114,-21.369,4.25,61.0
+Puchheim · Coros,-63.502,-24.971,4.25,62.0
+Puchheim · Coros,-60.183,-27.937,4.25,63.0
+Puchheim · Coros,-56.864,-30.903,4.0,64.0
+Puchheim · Coros,-53.281,-33.183,3.75,65.0
+Puchheim · Coros,-49.697,-35.463,3.75,66.0
+Puchheim · Coros,-46.384,-37.071,3.75,67.0
+Puchheim · Coros,-43.07,-38.68,3.5,68.0
+Puchheim · Coros,-39.939,-39.645,3.5,69.0
+Puchheim · Coros,-36.807,-40.611,3.25,70.0
+Puchheim · Coros,-33.633,-40.865,3.0,71.0
+Puchheim · Coros,-30.458,-41.12,3.25,72.0
+Puchheim · Coros,-27.092,-40.876,3.5,73.0
+Puchheim · Coros,-23.725,-40.631,3.5,74.0
+Puchheim · Coros,-20.353,-40.202,3.5,75.0
+Puchheim · Coros,-16.981,-39.773,3.5,76.0
+Puchheim · Coros,-13.63,-39.313,3.25,77.0
+Puchheim · Coros,-10.28,-38.853,3.25,78.0
+Puchheim · Coros,-6.994,-38.302,3.5,79.0
+Puchheim · Coros,-3.707,-37.752,3.5,80.0
+Puchheim · Coros,-0.266,-37.228,3.75,81.0
+Puchheim · Coros,3.176,-36.704,4.0,82.0
+Puchheim · Coros,6.954,-36.079,4.0,83.0
+Puchheim · Coros,10.732,-35.453,4.0,84.0
+Puchheim · Coros,14.777,-34.821,4.0,85.0
+Puchheim · Coros,18.822,-34.188,4.0,86.0
+Puchheim · Coros,23.023,-33.582,4.0,87.0
+Puchheim · Coros,27.223,-32.977,4.25,88.0
+Puchheim · Coros,31.399,-32.433,4.25,89.0
+Puchheim · Coros,35.575,-31.89,3.25,90.0
+Puchheim · Coros,45.004,-30.496,3.0,91.0
+Puchheim · Coros,54.433,-29.103,2.0,92.0
+Puchheim · Garmin,59.335,-34.45,0.056,0
+Puchheim · Garmin,60.045,-34.146,0.0,2
+Puchheim · Garmin,64.963,-32.385,0.0,4
+Puchheim · Garmin,69.277,-30.093,0.97,5
+Puchheim · Garmin,76.196,-23.701,3.06,7
+Puchheim · Garmin,79.167,-19.086,3.63,8
+Puchheim · Garmin,83.381,-8.846,5.02,9
+Puchheim · Garmin,85.126,2.466,5.412,12
+Puchheim · Garmin,83.601,13.933,5.598,14
+Puchheim · Garmin,82.21,19.524,5.589,15
+Puchheim · Garmin,79.63,24.648,5.589,16
+Puchheim · Garmin,69.864,36.557,5.412,19
+Puchheim · Garmin,66.146,39.82,5.309,20
+Puchheim · Garmin,56.796,43.998,5.113,21
+Puchheim · Garmin,56.796,43.998,5.113,22
+Puchheim · Garmin,46.046,45.795,5.057,23
+Puchheim · Garmin,46.046,45.795,5.057,24
+Puchheim · Garmin,34.404,46.043,5.151,25
+Puchheim · Garmin,12.763,45.62,5.188,30
+Puchheim · Garmin,2.014,45.493,4.899,31
+Puchheim · Garmin,2.014,45.493,4.899,32
+Puchheim · Garmin,-8.639,45.359,4.824,34
+Puchheim · Garmin,-18.806,45.346,4.731,36
+Puchheim · Garmin,-28.671,44.984,4.675,38
+Puchheim · Garmin,-33.458,44.784,4.647,39
+Puchheim · Garmin,-42.607,44.798,4.628,40
+Puchheim · Garmin,-42.607,44.798,4.628,41
+Puchheim · Garmin,-52.078,44.235,4.572,42
+Puchheim · Garmin,-52.078,44.235,4.572,43
+Puchheim · Garmin,-60.79,42.321,4.544,44
+Puchheim · Garmin,-64.623,40.429,4.525,45
+Puchheim · Garmin,-68.067,37.906,4.507,47
+Puchheim · Garmin,-76.278,27.834,4.479,50
+Puchheim · Garmin,-78.579,24.064,4.479,51
+Puchheim · Garmin,-81.293,16.564,4.488,52
+Puchheim · Garmin,-81.967,12.299,4.479,54
+Puchheim · Garmin,-82.402,-1.16,4.469,57
+Puchheim · Garmin,-81.466,-5.718,4.479,58
+Puchheim · Garmin,-78.464,-15.351,4.488,60
+Puchheim · Garmin,-76.282,-19.508,4.497,61
+Puchheim · Garmin,-67.16,-30.892,4.516,64
+Puchheim · Garmin,-45.395,-39.921,4.423,69
+Puchheim · Garmin,-27.387,-42.398,4.367,73
+Puchheim · Garmin,-6.398,-45.851,4.311,78
+Puchheim · Garmin,10.479,-48.344,4.273,82
+Puchheim · Garmin,32.511,-51.334,4.292,87
+Puchheim · Garmin,50.194,-49.781,4.292,91
+Puchheim · Garmin,62.609,-46.067,4.301,94
+Freising · Coros track mode,55.184,-35.491,0.0,0
+Freising · Coros track mode,56.977,-34.404,0.0,1
+Freising · Coros track mode,58.886,-32.948,2.45,2
+Freising · Coros track mode,61.126,-31.204,4.903,3
+Freising · Coros track mode,63.937,-29.096,4.9,4
+Freising · Coros track mode,66.969,-26.544,4.9,5
+Freising · Coros track mode,69.78,-23.699,4.9,6
+Freising · Coros track mode,72.374,-20.332,4.9,7
+Freising · Coros track mode,74.535,-16.52,4.6,8
+Freising · Coros track mode,76.368,-12.11,4.3,9
+Freising · Coros track mode,77.643,-7.545,4.389,10
+Freising · Coros track mode,78.372,-2.682,4.478,11
+Freising · Coros track mode,78.766,2.259,4.689,12
+Freising · Coros track mode,78.602,7.287,4.9,13
+Freising · Coros track mode,77.989,12.165,4.925,14
+Freising · Coros track mode,77.047,16.831,4.953,15
+Freising · Coros track mode,75.652,21.057,4.933,16
+Freising · Coros track mode,74.029,24.914,4.914,17
+Freising · Coros track mode,72.066,28.335,4.883,18
+Freising · Coros track mode,69.651,31.391,4.856,19
+Freising · Coros track mode,66.794,34.154,4.811,20
+Freising · Coros track mode,63.485,36.558,4.767,21
+Freising · Coros track mode,59.848,38.743,4.697,22
+Freising · Coros track mode,55.973,40.491,4.628,23
+Freising · Coros track mode,51.99,41.788,4.578,24
+Freising · Coros track mode,47.992,42.653,4.531,25
+Freising · Coros track mode,44.212,43.063,4.456,26
+Freising · Coros track mode,40.44,43.256,4.383,27
+Freising · Coros track mode,36.879,43.224,4.367,28
+Freising · Coros track mode,33.317,43.118,4.353,29
+Freising · Coros track mode,29.755,43.011,4.286,30
+Freising · Coros track mode,25.98,42.988,4.222,31
+Freising · Coros track mode,22.196,43.033,4.197,32
+Freising · Coros track mode,18.2,43.222,4.175,33
+Freising · Coros track mode,14.307,43.491,4.169,34
+Freising · Coros track mode,10.425,43.909,4.167,35
+Freising · Coros track mode,6.423,44.396,4.167,36
+Freising · Coros track mode,2.431,44.963,4.167,37
+Freising · Coros track mode,-1.572,45.45,4.167,38
+Freising · Coros track mode,-5.565,45.869,4.167,39
+Freising · Coros track mode,-9.681,46.215,4.167,40
+Freising · Coros track mode,-13.789,46.412,4.167,41
+Freising · Coros track mode,-17.906,46.684,4.161,42
+Freising · Coros track mode,-22.239,46.803,4.158,43
+Freising · Coros track mode,-26.683,46.93,4.158,44
+Freising · Coros track mode,-31.129,46.983,4.158,45
+Freising · Coros track mode,-35.695,47.037,4.161,46
+Freising · Coros track mode,-40.254,46.948,4.167,47
+Freising · Coros track mode,-44.705,46.556,4.167,48
+Freising · Coros track mode,-49.159,45.872,4.167,49
+Freising · Coros track mode,-53.292,44.739,4.172,50
+Freising · Coros track mode,-57.089,42.933,4.178,51
+Freising · Coros track mode,-60.342,40.539,4.178,52
+Freising · Coros track mode,-63.157,37.397,4.178,53
+Freising · Coros track mode,-65.653,33.657,4.178,54
+Freising · Coros track mode,-67.817,29.548,4.178,55
+Freising · Coros track mode,-69.863,25.215,4.167,56
+Freising · Coros track mode,-71.698,20.662,4.156,57
+Freising · Coros track mode,-73.529,16.326,4.156,58
+Freising · Coros track mode,-75.248,12.063,4.156,59
+Freising · Coros track mode,-76.52,7.795,4.139,60
+Freising · Coros track mode,-77.465,3.523,4.122,61
+Freising · Coros track mode,-77.849,-0.533,4.122,62
+Freising · Coros track mode,-77.893,-4.228,4.122,63
+Freising · Coros track mode,-77.488,-7.779,4.122,64
+Freising · Coros track mode,-76.967,-11.029,4.122,65
+Freising · Coros track mode,-76.008,-14.29,4.089,66
+Freising · Coros track mode,-74.713,-17.48,4.058,67
+Freising · Coros track mode,-73.082,-20.607,4.058,68
+Freising · Coros track mode,-71.338,-23.729,4.058,69
+Freising · Coros track mode,-69.37,-26.704,4.017,70
+Freising · Coros track mode,-67.071,-29.387,3.978,71
+Freising · Coros track mode,-64.425,-31.783,3.978,72
+Freising · Coros track mode,-61.447,-33.811,3.978,73
+Freising · Coros track mode,-58.13,-35.479,3.978,74
+Freising · Coros track mode,-54.698,-36.844,3.978,75
+Freising · Coros track mode,-51.158,-37.851,3.931,76
+Freising · Coros track mode,-47.495,-38.631,3.886,77
+Freising · Coros track mode,-43.717,-39.116,3.886,78
+Freising · Coros track mode,-39.724,-39.609,3.886,79
+Freising · Coros track mode,-35.496,-39.956,3.872,80
+Freising · Coros track mode,-31.391,-40.37,3.858,81
+Freising · Coros track mode,-27.172,-40.717,3.858,82
+Freising · Coros track mode,-23.057,-41.063,3.858,83
+Freising · Coros track mode,-19.174,-41.406,3.858,84
+Freising · Coros track mode,-15.283,-41.817,3.858,85
+Freising · Coros track mode,-11.391,-42.235,3.867,86
+Freising · Coros track mode,-7.62,-42.577,3.878,87
+Freising · Coros track mode,-3.727,-42.765,3.878,88
+Freising · Coros track mode,0.159,-42.885,3.878,89
+Freising · Coros track mode,4.054,-43.006,3.883,90
+Freising · Coros track mode,8.162,-43.203,3.889,91
+Freising · Coros track mode,12.279,-43.401,3.889,92
+Freising · Coros track mode,16.164,-43.595,3.889,93
+Freising · Coros track mode,19.946,-43.789,3.889,94
+Freising · Coros track mode,23.613,-44.197,3.889,95
+Freising · Coros track mode,27.271,-44.686,3.883,96
+Freising · Coros track mode,30.823,-45.391,3.881,97
+Freising · Coros track mode,34.374,-46.176,3.881,98
+Freising · Coros track mode,37.815,-46.879,3.881,99
+Freising · Coros track mode,41.256,-47.507,3.872,100
+Freising · Coros track mode,44.69,-47.92,,101
+Freising · Coros track mode,48.139,-47.96,,102
+Freising · Coros track mode,51.593,-47.488,,103
+"Standard track, lane 1",-42.195,-36.8,,
+"Standard track, lane 1",-40.195,-36.8,,
+"Standard track, lane 1",-38.195,-36.8,,
+"Standard track, lane 1",-36.195,-36.8,,
+"Standard track, lane 1",-34.195,-36.8,,
+"Standard track, lane 1",-32.195,-36.8,,
+"Standard track, lane 1",-30.195,-36.8,,
+"Standard track, lane 1",-28.195,-36.8,,
+"Standard track, lane 1",-26.195,-36.8,,
+"Standard track, lane 1",-24.195,-36.8,,
+"Standard track, lane 1",-22.195,-36.8,,
+"Standard track, lane 1",-20.195,-36.8,,
+"Standard track, lane 1",-18.195,-36.8,,
+"Standard track, lane 1",-16.195,-36.8,,
+"Standard track, lane 1",-14.195,-36.8,,
+"Standard track, lane 1",-12.195,-36.8,,
+"Standard track, lane 1",-10.195,-36.8,,
+"Standard track, lane 1",-8.195,-36.8,,
+"Standard track, lane 1",-6.195,-36.8,,
+"Standard track, lane 1",-4.195,-36.8,,
+"Standard track, lane 1",-2.195,-36.8,,
+"Standard track, lane 1",-0.195,-36.8,,
+"Standard track, lane 1",1.805,-36.8,,
+"Standard track, lane 1",3.805,-36.8,,
+"Standard track, lane 1",5.805,-36.8,,
+"Standard track, lane 1",7.805,-36.8,,
+"Standard track, lane 1",9.805,-36.8,,
+"Standard track, lane 1",11.805,-36.8,,
+"Standard track, lane 1",13.805,-36.8,,
+"Standard track, lane 1",15.805,-36.8,,
+"Standard track, lane 1",17.805,-36.8,,
+"Standard track, lane 1",19.805,-36.8,,
+"Standard track, lane 1",21.805,-36.8,,
+"Standard track, lane 1",23.805,-36.8,,
+"Standard track, lane 1",25.805,-36.8,,
+"Standard track, lane 1",27.805,-36.8,,
+"Standard track, lane 1",29.805,-36.8,,
+"Standard track, lane 1",31.805,-36.8,,
+"Standard track, lane 1",33.805,-36.8,,
+"Standard track, lane 1",35.805,-36.8,,
+"Standard track, lane 1",37.805,-36.8,,
+"Standard track, lane 1",39.805,-36.8,,
+"Standard track, lane 1",42.195,-36.8,,
+"Standard track, lane 1",44.222,-36.744,,
+"Standard track, lane 1",46.243,-36.577,,
+"Standard track, lane 1",48.252,-36.298,,
+"Standard track, lane 1",50.242,-35.909,,
+"Standard track, lane 1",52.208,-35.411,,
+"Standard track, lane 1",54.144,-34.806,,
+"Standard track, lane 1",56.043,-34.095,,
+"Standard track, lane 1",57.9,-33.28,,
+"Standard track, lane 1",59.71,-32.365,,
+"Standard track, lane 1",61.466,-31.351,,
+"Standard track, lane 1",63.164,-30.241,,
+"Standard track, lane 1",64.798,-29.04,,
+"Standard track, lane 1",66.363,-27.751,,
+"Standard track, lane 1",67.856,-26.378,,
+"Standard track, lane 1",69.27,-24.924,,
+"Standard track, lane 1",70.602,-23.395,,
+"Standard track, lane 1",71.847,-21.794,,
+"Standard track, lane 1",73.003,-20.128,,
+"Standard track, lane 1",74.065,-18.4,,
+"Standard track, lane 1",75.03,-16.616,,
+"Standard track, lane 1",75.895,-14.782,,
+"Standard track, lane 1",76.659,-12.903,,
+"Standard track, lane 1",77.317,-10.985,,
+"Standard track, lane 1",77.869,-9.034,,
+"Standard track, lane 1",78.312,-7.055,,
+"Standard track, lane 1",78.646,-5.055,,
+"Standard track, lane 1",78.869,-3.039,,
+"Standard track, lane 1",78.981,-1.014,,
+"Standard track, lane 1",78.981,1.014,,
+"Standard track, lane 1",78.869,3.039,,
+"Standard track, lane 1",78.646,5.055,,
+"Standard track, lane 1",78.312,7.055,,
+"Standard track, lane 1",77.869,9.034,,
+"Standard track, lane 1",77.317,10.985,,
+"Standard track, lane 1",76.659,12.903,,
+"Standard track, lane 1",75.895,14.782,,
+"Standard track, lane 1",75.03,16.616,,
+"Standard track, lane 1",74.065,18.4,,
+"Standard track, lane 1",73.003,20.128,,
+"Standard track, lane 1",71.847,21.794,,
+"Standard track, lane 1",70.602,23.395,,
+"Standard track, lane 1",69.27,24.924,,
+"Standard track, lane 1",67.856,26.378,,
+"Standard track, lane 1",66.363,27.751,,
+"Standard track, lane 1",64.798,29.04,,
+"Standard track, lane 1",63.164,30.241,,
+"Standard track, lane 1",61.466,31.351,,
+"Standard track, lane 1",59.71,32.365,,
+"Standard track, lane 1",57.9,33.28,,
+"Standard track, lane 1",56.043,34.095,,
+"Standard track, lane 1",54.144,34.806,,
+"Standard track, lane 1",52.208,35.411,,
+"Standard track, lane 1",50.242,35.909,,
+"Standard track, lane 1",48.252,36.298,,
+"Standard track, lane 1",46.243,36.577,,
+"Standard track, lane 1",44.222,36.744,,
+"Standard track, lane 1",42.195,36.8,,
+"Standard track, lane 1",40.195,36.8,,
+"Standard track, lane 1",38.195,36.8,,
+"Standard track, lane 1",36.195,36.8,,
+"Standard track, lane 1",34.195,36.8,,
+"Standard track, lane 1",32.195,36.8,,
+"Standard track, lane 1",30.195,36.8,,
+"Standard track, lane 1",28.195,36.8,,
+"Standard track, lane 1",26.195,36.8,,
+"Standard track, lane 1",24.195,36.8,,
+"Standard track, lane 1",22.195,36.8,,
+"Standard track, lane 1",20.195,36.8,,
+"Standard track, lane 1",18.195,36.8,,
+"Standard track, lane 1",16.195,36.8,,
+"Standard track, lane 1",14.195,36.8,,
+"Standard track, lane 1",12.195,36.8,,
+"Standard track, lane 1",10.195,36.8,,
+"Standard track, lane 1",8.195,36.8,,
+"Standard track, lane 1",6.195,36.8,,
+"Standard track, lane 1",4.195,36.8,,
+"Standard track, lane 1",2.195,36.8,,
+"Standard track, lane 1",0.195,36.8,,
+"Standard track, lane 1",-1.805,36.8,,
+"Standard track, lane 1",-3.805,36.8,,
+"Standard track, lane 1",-5.805,36.8,,
+"Standard track, lane 1",-7.805,36.8,,
+"Standard track, lane 1",-9.805,36.8,,
+"Standard track, lane 1",-11.805,36.8,,
+"Standard track, lane 1",-13.805,36.8,,
+"Standard track, lane 1",-15.805,36.8,,
+"Standard track, lane 1",-17.805,36.8,,
+"Standard track, lane 1",-19.805,36.8,,
+"Standard track, lane 1",-21.805,36.8,,
+"Standard track, lane 1",-23.805,36.8,,
+"Standard track, lane 1",-25.805,36.8,,
+"Standard track, lane 1",-27.805,36.8,,
+"Standard track, lane 1",-29.805,36.8,,
+"Standard track, lane 1",-31.805,36.8,,
+"Standard track, lane 1",-33.805,36.8,,
+"Standard track, lane 1",-35.805,36.8,,
+"Standard track, lane 1",-37.805,36.8,,
+"Standard track, lane 1",-39.805,36.8,,
+"Standard track, lane 1",-42.195,36.8,,
+"Standard track, lane 1",-44.222,36.744,,
+"Standard track, lane 1",-46.243,36.577,,
+"Standard track, lane 1",-48.252,36.298,,
+"Standard track, lane 1",-50.242,35.909,,
+"Standard track, lane 1",-52.208,35.411,,
+"Standard track, lane 1",-54.144,34.806,,
+"Standard track, lane 1",-56.043,34.095,,
+"Standard track, lane 1",-57.9,33.28,,
+"Standard track, lane 1",-59.71,32.365,,
+"Standard track, lane 1",-61.466,31.351,,
+"Standard track, lane 1",-63.164,30.241,,
+"Standard track, lane 1",-64.798,29.04,,
+"Standard track, lane 1",-66.363,27.751,,
+"Standard track, lane 1",-67.856,26.378,,
+"Standard track, lane 1",-69.27,24.924,,
+"Standard track, lane 1",-70.602,23.395,,
+"Standard track, lane 1",-71.847,21.794,,
+"Standard track, lane 1",-73.003,20.128,,
+"Standard track, lane 1",-74.065,18.4,,
+"Standard track, lane 1",-75.03,16.616,,
+"Standard track, lane 1",-75.895,14.782,,
+"Standard track, lane 1",-76.659,12.903,,
+"Standard track, lane 1",-77.317,10.985,,
+"Standard track, lane 1",-77.869,9.034,,
+"Standard track, lane 1",-78.312,7.055,,
+"Standard track, lane 1",-78.646,5.055,,
+"Standard track, lane 1",-78.869,3.039,,
+"Standard track, lane 1",-78.981,1.014,,
+"Standard track, lane 1",-78.981,-1.014,,
+"Standard track, lane 1",-78.869,-3.039,,
+"Standard track, lane 1",-78.646,-5.055,,
+"Standard track, lane 1",-78.312,-7.055,,
+"Standard track, lane 1",-77.869,-9.034,,
+"Standard track, lane 1",-77.317,-10.985,,
+"Standard track, lane 1",-76.659,-12.903,,
+"Standard track, lane 1",-75.895,-14.782,,
+"Standard track, lane 1",-75.03,-16.616,,
+"Standard track, lane 1",-74.065,-18.4,,
+"Standard track, lane 1",-73.003,-20.128,,
+"Standard track, lane 1",-71.847,-21.794,,
+"Standard track, lane 1",-70.602,-23.395,,
+"Standard track, lane 1",-69.27,-24.924,,
+"Standard track, lane 1",-67.856,-26.378,,
+"Standard track, lane 1",-66.363,-27.751,,
+"Standard track, lane 1",-64.798,-29.04,,
+"Standard track, lane 1",-63.164,-30.241,,
+"Standard track, lane 1",-61.466,-31.351,,
+"Standard track, lane 1",-59.71,-32.365,,
+"Standard track, lane 1",-57.9,-33.28,,
+"Standard track, lane 1",-56.043,-34.095,,
+"Standard track, lane 1",-54.144,-34.806,,
+"Standard track, lane 1",-52.208,-35.411,,
+"Standard track, lane 1",-50.242,-35.909,,
+"Standard track, lane 1",-48.252,-36.298,,
+"Standard track, lane 1",-46.243,-36.577,,
+"Standard track, lane 1",-44.222,-36.744,,
+"Standard track, lane 8",-42.195,-45.24,,
+"Standard track, lane 8",-40.195,-45.24,,
+"Standard track, lane 8",-38.195,-45.24,,
+"Standard track, lane 8",-36.195,-45.24,,
+"Standard track, lane 8",-34.195,-45.24,,
+"Standard track, lane 8",-32.195,-45.24,,
+"Standard track, lane 8",-30.195,-45.24,,
+"Standard track, lane 8",-28.195,-45.24,,
+"Standard track, lane 8",-26.195,-45.24,,
+"Standard track, lane 8",-24.195,-45.24,,
+"Standard track, lane 8",-22.195,-45.24,,
+"Standard track, lane 8",-20.195,-45.24,,
+"Standard track, lane 8",-18.195,-45.24,,
+"Standard track, lane 8",-16.195,-45.24,,
+"Standard track, lane 8",-14.195,-45.24,,
+"Standard track, lane 8",-12.195,-45.24,,
+"Standard track, lane 8",-10.195,-45.24,,
+"Standard track, lane 8",-8.195,-45.24,,
+"Standard track, lane 8",-6.195,-45.24,,
+"Standard track, lane 8",-4.195,-45.24,,
+"Standard track, lane 8",-2.195,-45.24,,
+"Standard track, lane 8",-0.195,-45.24,,
+"Standard track, lane 8",1.805,-45.24,,
+"Standard track, lane 8",3.805,-45.24,,
+"Standard track, lane 8",5.805,-45.24,,
+"Standard track, lane 8",7.805,-45.24,,
+"Standard track, lane 8",9.805,-45.24,,
+"Standard track, lane 8",11.805,-45.24,,
+"Standard track, lane 8",13.805,-45.24,,
+"Standard track, lane 8",15.805,-45.24,,
+"Standard track, lane 8",17.805,-45.24,,
+"Standard track, lane 8",19.805,-45.24,,
+"Standard track, lane 8",21.805,-45.24,,
+"Standard track, lane 8",23.805,-45.24,,
+"Standard track, lane 8",25.805,-45.24,,
+"Standard track, lane 8",27.805,-45.24,,
+"Standard track, lane 8",29.805,-45.24,,
+"Standard track, lane 8",31.805,-45.24,,
+"Standard track, lane 8",33.805,-45.24,,
+"Standard track, lane 8",35.805,-45.24,,
+"Standard track, lane 8",37.805,-45.24,,
+"Standard track, lane 8",39.805,-45.24,,
+"Standard track, lane 8",42.195,-45.24,,
+"Standard track, lane 8",44.196,-45.196,,
+"Standard track, lane 8",46.193,-45.063,,
+"Standard track, lane 8",48.183,-44.842,,
+"Standard track, lane 8",50.16,-44.533,,
+"Standard track, lane 8",52.122,-44.137,,
+"Standard track, lane 8",54.065,-43.655,,
+"Standard track, lane 8",55.984,-43.087,,
+"Standard track, lane 8",57.877,-42.435,,
+"Standard track, lane 8",59.739,-41.7,,
+"Standard track, lane 8",61.566,-40.883,,
+"Standard track, lane 8",63.355,-39.986,,
+"Standard track, lane 8",65.103,-39.011,,
+"Standard track, lane 8",66.806,-37.96,,
+"Standard track, lane 8",68.461,-36.834,,
+"Standard track, lane 8",70.065,-35.636,,
+"Standard track, lane 8",71.614,-34.368,,
+"Standard track, lane 8",73.105,-33.033,,
+"Standard track, lane 8",74.536,-31.634,,
+"Standard track, lane 8",75.904,-30.172,,
+"Standard track, lane 8",77.206,-28.652,,
+"Standard track, lane 8",78.439,-27.075,,
+"Standard track, lane 8",79.601,-25.445,,
+"Standard track, lane 8",80.69,-23.766,,
+"Standard track, lane 8",81.703,-22.04,,
+"Standard track, lane 8",82.64,-20.271,,
+"Standard track, lane 8",83.497,-18.462,,
+"Standard track, lane 8",84.273,-16.617,,
+"Standard track, lane 8",84.967,-14.739,,
+"Standard track, lane 8",85.577,-12.833,,
+"Standard track, lane 8",86.102,-10.901,,
+"Standard track, lane 8",86.541,-8.949,,
+"Standard track, lane 8",86.894,-6.978,,
+"Standard track, lane 8",87.158,-4.994,,
+"Standard track, lane 8",87.335,-3.0,,
+"Standard track, lane 8",87.424,-1.001,,
+"Standard track, lane 8",87.424,1.001,,
+"Standard track, lane 8",87.335,3.0,,
+"Standard track, lane 8",87.158,4.994,,
+"Standard track, lane 8",86.894,6.978,,
+"Standard track, lane 8",86.541,8.949,,
+"Standard track, lane 8",86.102,10.901,,
+"Standard track, lane 8",85.577,12.833,,
+"Standard track, lane 8",84.967,14.739,,
+"Standard track, lane 8",84.273,16.617,,
+"Standard track, lane 8",83.497,18.462,,
+"Standard track, lane 8",82.64,20.271,,
+"Standard track, lane 8",81.703,22.04,,
+"Standard track, lane 8",80.69,23.766,,
+"Standard track, lane 8",79.601,25.445,,
+"Standard track, lane 8",78.439,27.075,,
+"Standard track, lane 8",77.206,28.652,,
+"Standard track, lane 8",75.904,30.172,,
+"Standard track, lane 8",74.536,31.634,,
+"Standard track, lane 8",73.105,33.033,,
+"Standard track, lane 8",71.614,34.368,,
+"Standard track, lane 8",70.065,35.636,,
+"Standard track, lane 8",68.461,36.834,,
+"Standard track, lane 8",66.806,37.96,,
+"Standard track, lane 8",65.103,39.011,,
+"Standard track, lane 8",63.355,39.986,,
+"Standard track, lane 8",61.566,40.883,,
+"Standard track, lane 8",59.739,41.7,,
+"Standard track, lane 8",57.877,42.435,,
+"Standard track, lane 8",55.984,43.087,,
+"Standard track, lane 8",54.065,43.655,,
+"Standard track, lane 8",52.122,44.137,,
+"Standard track, lane 8",50.16,44.533,,
+"Standard track, lane 8",48.183,44.842,,
+"Standard track, lane 8",46.193,45.063,,
+"Standard track, lane 8",44.196,45.196,,
+"Standard track, lane 8",42.195,45.24,,
+"Standard track, lane 8",40.195,45.24,,
+"Standard track, lane 8",38.195,45.24,,
+"Standard track, lane 8",36.195,45.24,,
+"Standard track, lane 8",34.195,45.24,,
+"Standard track, lane 8",32.195,45.24,,
+"Standard track, lane 8",30.195,45.24,,
+"Standard track, lane 8",28.195,45.24,,
+"Standard track, lane 8",26.195,45.24,,
+"Standard track, lane 8",24.195,45.24,,
+"Standard track, lane 8",22.195,45.24,,
+"Standard track, lane 8",20.195,45.24,,
+"Standard track, lane 8",18.195,45.24,,
+"Standard track, lane 8",16.195,45.24,,
+"Standard track, lane 8",14.195,45.24,,
+"Standard track, lane 8",12.195,45.24,,
+"Standard track, lane 8",10.195,45.24,,
+"Standard track, lane 8",8.195,45.24,,
+"Standard track, lane 8",6.195,45.24,,
+"Standard track, lane 8",4.195,45.24,,
+"Standard track, lane 8",2.195,45.24,,
+"Standard track, lane 8",0.195,45.24,,
+"Standard track, lane 8",-1.805,45.24,,
+"Standard track, lane 8",-3.805,45.24,,
+"Standard track, lane 8",-5.805,45.24,,
+"Standard track, lane 8",-7.805,45.24,,
+"Standard track, lane 8",-9.805,45.24,,
+"Standard track, lane 8",-11.805,45.24,,
+"Standard track, lane 8",-13.805,45.24,,
+"Standard track, lane 8",-15.805,45.24,,
+"Standard track, lane 8",-17.805,45.24,,
+"Standard track, lane 8",-19.805,45.24,,
+"Standard track, lane 8",-21.805,45.24,,
+"Standard track, lane 8",-23.805,45.24,,
+"Standard track, lane 8",-25.805,45.24,,
+"Standard track, lane 8",-27.805,45.24,,
+"Standard track, lane 8",-29.805,45.24,,
+"Standard track, lane 8",-31.805,45.24,,
+"Standard track, lane 8",-33.805,45.24,,
+"Standard track, lane 8",-35.805,45.24,,
+"Standard track, lane 8",-37.805,45.24,,
+"Standard track, lane 8",-39.805,45.24,,
+"Standard track, lane 8",-42.195,45.24,,
+"Standard track, lane 8",-44.196,45.196,,
+"Standard track, lane 8",-46.193,45.063,,
+"Standard track, lane 8",-48.183,44.842,,
+"Standard track, lane 8",-50.16,44.533,,
+"Standard track, lane 8",-52.122,44.137,,
+"Standard track, lane 8",-54.065,43.655,,
+"Standard track, lane 8",-55.984,43.087,,
+"Standard track, lane 8",-57.877,42.435,,
+"Standard track, lane 8",-59.739,41.7,,
+"Standard track, lane 8",-61.566,40.883,,
+"Standard track, lane 8",-63.355,39.986,,
+"Standard track, lane 8",-65.103,39.011,,
+"Standard track, lane 8",-66.806,37.96,,
+"Standard track, lane 8",-68.461,36.834,,
+"Standard track, lane 8",-70.065,35.636,,
+"Standard track, lane 8",-71.614,34.368,,
+"Standard track, lane 8",-73.105,33.033,,
+"Standard track, lane 8",-74.536,31.634,,
+"Standard track, lane 8",-75.904,30.172,,
+"Standard track, lane 8",-77.206,28.652,,
+"Standard track, lane 8",-78.439,27.075,,
+"Standard track, lane 8",-79.601,25.445,,
+"Standard track, lane 8",-80.69,23.766,,
+"Standard track, lane 8",-81.703,22.04,,
+"Standard track, lane 8",-82.64,20.271,,
+"Standard track, lane 8",-83.497,18.462,,
+"Standard track, lane 8",-84.273,16.617,,
+"Standard track, lane 8",-84.967,14.739,,
+"Standard track, lane 8",-85.577,12.833,,
+"Standard track, lane 8",-86.102,10.901,,
+"Standard track, lane 8",-86.541,8.949,,
+"Standard track, lane 8",-86.894,6.978,,
+"Standard track, lane 8",-87.158,4.994,,
+"Standard track, lane 8",-87.335,3.0,,
+"Standard track, lane 8",-87.424,1.001,,
+"Standard track, lane 8",-87.424,-1.001,,
+"Standard track, lane 8",-87.335,-3.0,,
+"Standard track, lane 8",-87.158,-4.994,,
+"Standard track, lane 8",-86.894,-6.978,,
+"Standard track, lane 8",-86.541,-8.949,,
+"Standard track, lane 8",-86.102,-10.901,,
+"Standard track, lane 8",-85.577,-12.833,,
+"Standard track, lane 8",-84.967,-14.739,,
+"Standard track, lane 8",-84.273,-16.617,,
+"Standard track, lane 8",-83.497,-18.462,,
+"Standard track, lane 8",-82.64,-20.271,,
+"Standard track, lane 8",-81.703,-22.04,,
+"Standard track, lane 8",-80.69,-23.766,,
+"Standard track, lane 8",-79.601,-25.445,,
+"Standard track, lane 8",-78.439,-27.075,,
+"Standard track, lane 8",-77.206,-28.652,,
+"Standard track, lane 8",-75.904,-30.172,,
+"Standard track, lane 8",-74.536,-31.634,,
+"Standard track, lane 8",-73.105,-33.033,,
+"Standard track, lane 8",-71.614,-34.368,,
+"Standard track, lane 8",-70.065,-35.636,,
+"Standard track, lane 8",-68.461,-36.834,,
+"Standard track, lane 8",-66.806,-37.96,,
+"Standard track, lane 8",-65.103,-39.011,,
+"Standard track, lane 8",-63.355,-39.986,,
+"Standard track, lane 8",-61.566,-40.883,,
+"Standard track, lane 8",-59.739,-41.7,,
+"Standard track, lane 8",-57.877,-42.435,,
+"Standard track, lane 8",-55.984,-43.087,,
+"Standard track, lane 8",-54.065,-43.655,,
+"Standard track, lane 8",-52.122,-44.137,,
+"Standard track, lane 8",-50.16,-44.533,,
+"Standard track, lane 8",-48.183,-44.842,,
+"Standard track, lane 8",-46.193,-45.063,,
+"Standard track, lane 8",-44.196,-45.196,,

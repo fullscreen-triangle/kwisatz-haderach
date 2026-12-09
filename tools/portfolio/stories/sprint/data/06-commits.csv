@@ -1,0 +1,136 @@
+repo,commit,date,year,files,area
+sighthound,02fc02a,2025-01-05,2025.011,6,sighthound: public
+sighthound,31605cb,2025-01-05,2025.011,27,sighthound: sighthound
+sighthound,9c65831,2025-01-19,2025.0493,41,sighthound: sighthound
+sighthound,125a598,2025-01-20,2025.0521,4,sighthound: other
+sighthound,9d232d8,2025-01-24,2025.063,1,sighthound: (root files)
+sighthound,a18a7f2,2025-01-24,2025.063,1,sighthound: (root files)
+sighthound,4b14503,2025-01-24,2025.063,1,sighthound: (root files)
+sighthound,1892014,2025-01-24,2025.063,21,sighthound: utils
+sighthound,d81b17b,2025-02-17,2025.1288,1,sighthound: (root files)
+sighthound,bc284d5,2025-02-18,2025.1315,1,sighthound: (root files)
+sighthound,283bb69,2025-03-03,2025.1671,23,sighthound: other
+sighthound,e7c5cb5,2025-03-11,2025.189,0,sighthound: other
+gospel,818aacd,2025-04-25,2025.3123,1,gospel: (root files)
+gospel,7c76298,2025-04-25,2025.3123,56,gospel: gospel
+sighthound,0f02965,2025-04-25,2025.3123,1,sighthound: (root files)
+sighthound,50a867c,2025-04-25,2025.3123,22,sighthound: utils
+gospel,f93a9d4,2025-05-05,2025.3397,1,gospel: (root files)
+sighthound,fcdc23b,2025-05-12,2025.3589,1,sighthound: (root files)
+sighthound,71ff924,2025-05-12,2025.3589,3,sighthound: public
+gospel,64c6223,2025-05-15,2025.3671,8,gospel: gospel
+gospel,92c3976,2025-05-17,2025.3726,11,gospel: other
+gospel,f22520b,2025-05-17,2025.3726,1,gospel: (root files)
+gospel,f12afe4,2025-05-17,2025.3726,4,gospel: (root files)
+gospel,04d876e,2025-05-31,2025.411,14,gospel: docs
+gospel,939f188,2025-05-31,2025.411,9,gospel: docs
+gospel,ddc0f78,2025-06-12,2025.4438,22,gospel: gospel
+gospel,014bb4b,2025-06-20,2025.4658,7,gospel: gospel-rust
+gospel,3a7f977,2025-06-20,2025.4658,7,gospel: gospel
+gospel,3314d18,2025-06-20,2025.4658,1118,gospel: gospel-rust
+gospel,b9d7a86,2025-06-20,2025.4658,10,gospel: gospel-rust
+gospel,b647ad5,2025-06-20,2025.4658,10,gospel: gospel
+gospel,ca0cf91,2025-06-20,2025.4658,1,gospel: (root files)
+sighthound,16b39bf,2025-06-20,2025.4658,1,sighthound: (root files)
+sighthound,e82d3ed,2025-06-20,2025.4658,6,sighthound: (root files)
+sighthound,41d3740,2025-06-20,2025.4658,11,sighthound: (root files)
+sighthound,7b135c8,2025-06-20,2025.4658,7,sighthound: (root files)
+sighthound,0cd10d0,2025-06-20,2025.4658,4,sighthound: other
+gospel,320fe65,2025-06-21,2025.4685,2,gospel: (root files)
+gospel,d6f01df,2025-06-21,2025.4685,8,gospel: gospel
+gospel,3b2fb7f,2025-06-21,2025.4685,3,gospel: (root files)
+gospel,218dba6,2025-08-14,2025.6164,24,gospel: other
+gospel,6d8376a,2025-08-14,2025.6164,17,gospel: docs
+gospel,fc1df01,2025-08-19,2025.6301,7,gospel: docs
+gospel,14f830b,2025-08-24,2025.6438,1,gospel: docs
+gospel,585bf74,2025-09-10,2025.6904,17,gospel: docs
+gospel,c89a21b,2025-09-11,2025.6932,9,gospel: other
+gospel,beefce0,2025-09-11,2025.6932,7,gospel: other
+gospel,a19c2a1,2025-09-11,2025.6932,11,gospel: other
+gospel,88a286e,2025-09-12,2025.6959,1,gospel: (root files)
+sighthound,532ca72,2025-09-21,2025.7205,30,sighthound: other
+sighthound,48b7272,2025-09-21,2025.7205,46,sighthound: public
+sighthound,b79a328,2025-09-22,2025.7233,3,sighthound: (root files)
+gospel,87b03fe,2025-10-05,2025.7589,29,gospel: new_testament
+gospel,cb7eb40,2026-01-04,2026.0082,811,gospel: new_testament
+gospel,be25a0d,2026-02-24,2026.1479,26,gospel: new_testament
+gospel,88d7fdf,2026-02-24,2026.1479,1,gospel: new_testament
+gospel,6e4e3c5,2026-02-24,2026.1479,4,gospel: new_testament
+gospel,fc44055,2026-02-24,2026.1479,121,gospel: new_testament
+gospel,12603b8,2026-02-25,2026.1507,42,gospel: new_testament
+sighthound,056d812,2026-02-27,2026.1562,192,sighthound: cynegeticus
+gospel,dc21390,2026-03-11,2026.189,55,gospel: revelation
+gospel,77bf4a6,2026-03-14,2026.1973,159,gospel: new_testament
+gospel,f1182bb,2026-03-14,2026.1973,13,gospel: revelation
+gospel,9f264e7,2026-04-23,2026.3068,70,gospel: vivid-symbolism
+gospel,780f198,2026-04-23,2026.3068,5,gospel: vivid-symbolism
+gospel,faa4725,2026-04-23,2026.3068,30,gospel: vivid-symbolism
+gospel,45adf4c,2026-04-25,2026.3123,7,gospel: vivid-symbolism
+gospel,72ff064,2026-04-26,2026.3151,1,gospel: vivid-symbolism
+gospel,e2abba4,2026-04-26,2026.3151,12,gospel: vivid-symbolism
+gospel,5683882,2026-04-27,2026.3178,10,gospel: vivid-symbolism
+gospel,d848c2d,2026-04-27,2026.3178,8,gospel: vivid-symbolism
+gospel,71a0ce4,2026-04-27,2026.3178,29,gospel: vivid-symbolism
+gospel,35a953a,2026-04-27,2026.3178,9,gospel: vivid-symbolism
+gospel,c89a2b6,2026-04-29,2026.3233,5,gospel: vivid-symbolism
+gospel,07f1c06,2026-05-06,2026.3425,44,gospel: other
+gospel,3dde719,2026-05-06,2026.3425,235,gospel: new_testament
+sighthound,90dace3,2026-05-25,2026.3945,3,sighthound: moriarty
+sighthound,c6b9ed2,2026-05-25,2026.3945,15,sighthound: cynegeticus
+sighthound,1ece1a1,2026-05-26,2026.3973,73,sighthound: moriarty
+sighthound,20e906f,2026-05-26,2026.3973,13,sighthound: moriarty
+sighthound,7e95b1e,2026-05-27,2026.4,68,sighthound: moriarty
+sighthound,838c317,2026-05-28,2026.4027,7,sighthound: moriarty
+sighthound,343cb0e,2026-05-28,2026.4027,17,sighthound: moriarty
+sighthound,8bbfa0e,2026-05-30,2026.4082,16,sighthound: moriarty
+sighthound,d5df7d1,2026-05-30,2026.4082,1,sighthound: moriarty
+sighthound,3936282,2026-05-30,2026.4082,10,sighthound: moriarty
+sighthound,a3d38e4,2026-06-01,2026.4137,27,sighthound: moriarty
+sighthound,4f9043a,2026-06-01,2026.4137,12,sighthound: moriarty
+sighthound,2fd96ca,2026-06-05,2026.4247,18,sighthound: moriarty
+sighthound,e9a48fe,2026-06-05,2026.4247,12,sighthound: moriarty
+sighthound,d1219f3,2026-06-06,2026.4274,6,sighthound: moriarty
+sighthound,5a87b49,2026-06-07,2026.4301,11,sighthound: cynegeticus
+sighthound,46f2d8f,2026-06-07,2026.4301,2,sighthound: moriarty
+sighthound,b529d5c,2026-06-07,2026.4301,32,sighthound: moriarty
+sighthound,8df997f,2026-06-08,2026.4329,4,sighthound: moriarty
+sighthound,7488b7b,2026-06-09,2026.4356,1,sighthound: moriarty
+sighthound,fdc5cb1,2026-06-09,2026.4356,2,sighthound: moriarty
+sighthound,994952f,2026-06-09,2026.4356,1,sighthound: moriarty
+sighthound,0db310f,2026-06-09,2026.4356,15,sighthound: moriarty
+sighthound,b4f5c52,2026-06-26,2026.4822,14,sighthound: moriarty
+sighthound,0dcd852,2026-07-01,2026.4959,1,sighthound: moriarty
+sighthound,83932bb,2026-07-05,2026.5068,4,sighthound: moriarty
+sighthound,8e3db3a,2026-07-05,2026.5068,11,sighthound: moriarty
+sighthound,88970d4,2026-07-05,2026.5068,8,sighthound: moriarty
+sighthound,5580442,2026-07-05,2026.5068,2,sighthound: moriarty
+sighthound,6dfbada,2026-07-05,2026.5068,11,sighthound: moriarty
+sighthound,f8976ab,2026-07-06,2026.5096,1,sighthound: moriarty
+sighthound,f023eec,2026-07-06,2026.5096,7,sighthound: moriarty
+sighthound,a1bdc17,2026-07-06,2026.5096,22,sighthound: moriarty
+sighthound,718b5ef,2026-07-06,2026.5096,14,sighthound: moriarty
+sighthound,4fd1657,2026-07-08,2026.5151,1,sighthound: moriarty
+sighthound,cfa63b5,2026-07-16,2026.537,11,sighthound: moriarty
+sighthound,a98af4e,2026-07-16,2026.537,19,sighthound: moriarty
+sighthound,d5bfe41,2026-07-17,2026.5397,15,sighthound: moriarty
+sighthound,aff759c,2026-07-18,2026.5425,7,sighthound: moriarty
+sighthound,9489174,2026-07-20,2026.5479,5,sighthound: moriarty
+sighthound,d100dd5,2026-07-21,2026.5507,11,sighthound: moriarty
+sighthound,0d568b7,2026-07-22,2026.5534,3,sighthound: moriarty
+sighthound,e8b7b17,2026-07-22,2026.5534,1,sighthound: moriarty
+sighthound,d48790b,2026-07-26,2026.5644,1,sighthound: other
+sighthound,565588f,2026-07-26,2026.5644,2,sighthound: moriarty
+sighthound,2e274b5,2026-07-27,2026.5671,4,sighthound: (root files)
+sighthound,7c4ce93,2026-07-31,2026.5781,1,sighthound: silk
+gospel,997dacc,2026-08-15,2026.6192,31,gospel: vivid-symbolism
+gospel,0b4eeb2,2026-08-16,2026.6219,20,gospel: vivid-symbolism
+gospel,3e660db,2026-08-16,2026.6219,963,gospel: other
+gospel,9756635,2026-08-16,2026.6219,18,gospel: vivid-symbolism
+gospel,c5b9590,2026-08-16,2026.6219,38,gospel: vivid-symbolism
+gospel,e2f72a4,2026-08-16,2026.6219,16,gospel: vivid-symbolism
+gospel,38441fe,2026-08-19,2026.6301,5,gospel: vivid-symbolism
+gospel,77724ee,2026-08-19,2026.6301,5,gospel: vivid-symbolism
+gospel,6e6661a,2026-08-19,2026.6301,50,gospel: vivid-symbolism
+gospel,f4b695b,2026-08-20,2026.6329,1,gospel: vivid-symbolism
+gospel,8f9f79e,2026-09-29,2026.7425,2133,gospel: gospel-rust
+gospel,6a5c81d,2026-10-07,2026.7644,129,gospel: vivid-symbolism

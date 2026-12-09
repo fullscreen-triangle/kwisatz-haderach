@@ -1,0 +1,27 @@
+source,target,stage,dimension,threshold,critical_below,timeout_s,max_refinements,models
+the question,0 Query Processor,0 Query Processor,completeness,0.7,0.56,10,2,Phi-3-mini-4k-instruct; Mixtral-8x22B for hard queries
+the question,0 Query Processor,0 Query Processor,confidence,0.6,0.48,10,2,Phi-3-mini-4k-instruct; Mixtral-8x22B for hard queries
+the question,0 Query Processor,0 Query Processor,structure,0.8,0.64,10,2,Phi-3-mini-4k-instruct; Mixtral-8x22B for hard queries
+0 Query Processor,1 Semantic ATDB,1 Semantic ATDB,completeness,0.7,0.56,10,1,bge-reranker-base
+0 Query Processor,1 Semantic ATDB,1 Semantic ATDB,relevance,0.6,0.48,10,1,bge-reranker-base
+0 Query Processor,1 Semantic ATDB,1 Semantic ATDB,coverage,0.7,0.56,10,1,bge-reranker-base
+1 Semantic ATDB,2 Domain Knowledge,2 Domain Knowledge,completeness,0.8,0.64,20,2,sprint expert gpt2-enhanced + sprint-llm-distilled (PEFT)
+1 Semantic ATDB,2 Domain Knowledge,2 Domain Knowledge,accuracy,0.8,0.64,20,2,sprint expert gpt2-enhanced + sprint-llm-distilled (PEFT)
+1 Semantic ATDB,2 Domain Knowledge,2 Domain Knowledge,coverage,0.7,0.56,20,2,sprint expert gpt2-enhanced + sprint-llm-distilled (PEFT)
+1 Semantic ATDB,2 Domain Knowledge,2 Domain Knowledge,relevance,0.7,0.56,20,2,sprint expert gpt2-enhanced + sprint-llm-distilled (PEFT)
+2 Domain Knowledge,3 Reasoning Optimization,3 Reasoning Optimization,completeness,0.7,0.56,30,2,Qwen-2-7B-Instruct / deepseek-math-7b-rl
+2 Domain Knowledge,3 Reasoning Optimization,3 Reasoning Optimization,consistency,0.8,0.64,30,2,Qwen-2-7B-Instruct / deepseek-math-7b-rl
+2 Domain Knowledge,3 Reasoning Optimization,3 Reasoning Optimization,optimization,0.7,0.56,30,2,Qwen-2-7B-Instruct / deepseek-math-7b-rl
+3 Reasoning Optimization,4 Solution Generation,4 Solution Generation,completeness,0.8,0.64,45,2,phi3 / mixtral / biomedlm at T = 0.7 / 0.3 / 0.9
+3 Reasoning Optimization,4 Solution Generation,4 Solution Generation,relevance,0.8,0.64,45,2,phi3 / mixtral / biomedlm at T = 0.7 / 0.3 / 0.9
+3 Reasoning Optimization,4 Solution Generation,4 Solution Generation,informativeness,0.7,0.56,45,2,phi3 / mixtral / biomedlm at T = 0.7 / 0.3 / 0.9
+3 Reasoning Optimization,4 Solution Generation,4 Solution Generation,structure,0.7,0.56,45,2,phi3 / mixtral / biomedlm at T = 0.7 / 0.3 / 0.9
+4 Solution Generation,5 Response Scoring,5 Response Scoring,completeness,0.7,0.56,15,1,reward-model-deberta-v3-large-v2
+4 Solution Generation,5 Response Scoring,5 Response Scoring,accuracy,0.8,0.64,15,1,reward-model-deberta-v3-large-v2
+4 Solution Generation,5 Response Scoring,5 Response Scoring,objectivity,0.8,0.64,15,1,reward-model-deberta-v3-large-v2
+5 Response Scoring,6 Ensemble Diversification,6 Ensemble Diversification,completeness,0.7,0.56,15,1,bge-reranker-v2-m3 + DPP
+5 Response Scoring,6 Ensemble Diversification,6 Ensemble Diversification,comparison depth,0.7,0.56,15,1,bge-reranker-v2-m3 + DPP
+5 Response Scoring,6 Ensemble Diversification,6 Ensemble Diversification,objectivity,0.8,0.64,15,1,bge-reranker-v2-m3 + DPP
+6 Ensemble Diversification,7 Threshold Verification,7 Threshold Verification,completeness,0.8,0.64,10,1,bart-large-mnli
+6 Ensemble Diversification,7 Threshold Verification,7 Threshold Verification,accuracy,0.8,0.64,10,1,bart-large-mnli
+6 Ensemble Diversification,7 Threshold Verification,7 Threshold Verification,verification depth,0.7,0.56,10,1,bart-large-mnli

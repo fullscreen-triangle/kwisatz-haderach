@@ -1,0 +1,1081 @@
+lag_s,series,rms_change_mhz
+1,"grid, theory",1.632
+1,"grid, one realisation",1.648
+1,"hum track (4 s frames, 3 mHz noise)",4.362
+2,"grid, theory",2.306
+2,"grid, one realisation",2.333
+2,"hum track (4 s frames, 3 mHz noise)",4.614
+3,"grid, theory",2.821
+3,"grid, one realisation",2.86
+3,"hum track (4 s frames, 3 mHz noise)",4.901
+4,"grid, theory",3.255
+4,"grid, one realisation",3.311
+4,"hum track (4 s frames, 3 mHz noise)",5.181
+5,"grid, theory",3.636
+5,"grid, one realisation",3.707
+5,"hum track (4 s frames, 3 mHz noise)",5.427
+6,"grid, theory",3.98
+6,"grid, one realisation",4.064
+6,"hum track (4 s frames, 3 mHz noise)",5.684
+7,"grid, theory",4.295
+7,"grid, one realisation",4.398
+7,"hum track (4 s frames, 3 mHz noise)",5.937
+8,"grid, theory",4.588
+8,"grid, one realisation",4.703
+8,"hum track (4 s frames, 3 mHz noise)",6.164
+9,"grid, theory",4.862
+9,"grid, one realisation",4.995
+9,"hum track (4 s frames, 3 mHz noise)",6.384
+10,"grid, theory",5.121
+10,"grid, one realisation",5.273
+10,"hum track (4 s frames, 3 mHz noise)",6.621
+11,"grid, theory",5.367
+11,"grid, one realisation",5.54
+11,"hum track (4 s frames, 3 mHz noise)",6.828
+12,"grid, theory",5.601
+12,"grid, one realisation",5.796
+12,"hum track (4 s frames, 3 mHz noise)",7.042
+13,"grid, theory",5.825
+13,"grid, one realisation",6.039
+13,"hum track (4 s frames, 3 mHz noise)",7.243
+14,"grid, theory",6.04
+14,"grid, one realisation",6.269
+14,"hum track (4 s frames, 3 mHz noise)",7.44
+15,"grid, theory",6.246
+15,"grid, one realisation",6.489
+15,"hum track (4 s frames, 3 mHz noise)",7.629
+16,"grid, theory",6.446
+16,"grid, one realisation",6.699
+16,"hum track (4 s frames, 3 mHz noise)",7.792
+17,"grid, theory",6.639
+17,"grid, one realisation",6.901
+17,"hum track (4 s frames, 3 mHz noise)",7.976
+18,"grid, theory",6.826
+18,"grid, one realisation",7.1
+18,"hum track (4 s frames, 3 mHz noise)",8.145
+19,"grid, theory",7.007
+19,"grid, one realisation",7.294
+19,"hum track (4 s frames, 3 mHz noise)",8.32
+20,"grid, theory",7.183
+20,"grid, one realisation",7.482
+20,"hum track (4 s frames, 3 mHz noise)",8.47
+21,"grid, theory",7.354
+21,"grid, one realisation",7.662
+21,"hum track (4 s frames, 3 mHz noise)",8.631
+22,"grid, theory",7.521
+22,"grid, one realisation",7.835
+22,"hum track (4 s frames, 3 mHz noise)",8.783
+23,"grid, theory",7.684
+23,"grid, one realisation",8.004
+23,"hum track (4 s frames, 3 mHz noise)",8.929
+24,"grid, theory",7.843
+24,"grid, one realisation",8.169
+24,"hum track (4 s frames, 3 mHz noise)",9.075
+25,"grid, theory",7.998
+25,"grid, one realisation",8.33
+25,"hum track (4 s frames, 3 mHz noise)",9.225
+26,"grid, theory",8.149
+26,"grid, one realisation",8.487
+26,"hum track (4 s frames, 3 mHz noise)",9.362
+27,"grid, theory",8.298
+27,"grid, one realisation",8.642
+27,"hum track (4 s frames, 3 mHz noise)",9.504
+28,"grid, theory",8.443
+28,"grid, one realisation",8.795
+28,"hum track (4 s frames, 3 mHz noise)",9.638
+29,"grid, theory",8.586
+29,"grid, one realisation",8.945
+29,"hum track (4 s frames, 3 mHz noise)",9.784
+30,"grid, theory",8.725
+30,"grid, one realisation",9.093
+30,"hum track (4 s frames, 3 mHz noise)",9.92
+31,"grid, theory",8.862
+31,"grid, one realisation",9.238
+31,"hum track (4 s frames, 3 mHz noise)",10.06
+32,"grid, theory",8.997
+32,"grid, one realisation",9.38
+32,"hum track (4 s frames, 3 mHz noise)",10.19
+33,"grid, theory",9.129
+33,"grid, one realisation",9.518
+33,"hum track (4 s frames, 3 mHz noise)",10.328
+34,"grid, theory",9.258
+34,"grid, one realisation",9.653
+34,"hum track (4 s frames, 3 mHz noise)",10.453
+35,"grid, theory",9.386
+35,"grid, one realisation",9.789
+35,"hum track (4 s frames, 3 mHz noise)",10.569
+36,"grid, theory",9.511
+36,"grid, one realisation",9.923
+36,"hum track (4 s frames, 3 mHz noise)",10.684
+37,"grid, theory",9.635
+37,"grid, one realisation",10.052
+37,"hum track (4 s frames, 3 mHz noise)",10.797
+38,"grid, theory",9.756
+38,"grid, one realisation",10.181
+38,"hum track (4 s frames, 3 mHz noise)",10.921
+39,"grid, theory",9.875
+39,"grid, one realisation",10.308
+39,"hum track (4 s frames, 3 mHz noise)",11.041
+40,"grid, theory",9.993
+40,"grid, one realisation",10.433
+40,"hum track (4 s frames, 3 mHz noise)",11.162
+41,"grid, theory",10.109
+41,"grid, one realisation",10.557
+41,"hum track (4 s frames, 3 mHz noise)",11.273
+42,"grid, theory",10.223
+42,"grid, one realisation",10.678
+42,"hum track (4 s frames, 3 mHz noise)",11.39
+43,"grid, theory",10.336
+43,"grid, one realisation",10.795
+43,"hum track (4 s frames, 3 mHz noise)",11.5
+44,"grid, theory",10.447
+44,"grid, one realisation",10.911
+44,"hum track (4 s frames, 3 mHz noise)",11.601
+45,"grid, theory",10.556
+45,"grid, one realisation",11.024
+45,"hum track (4 s frames, 3 mHz noise)",11.713
+46,"grid, theory",10.664
+46,"grid, one realisation",11.139
+46,"hum track (4 s frames, 3 mHz noise)",11.824
+47,"grid, theory",10.771
+47,"grid, one realisation",11.253
+47,"hum track (4 s frames, 3 mHz noise)",11.929
+48,"grid, theory",10.876
+48,"grid, one realisation",11.365
+48,"hum track (4 s frames, 3 mHz noise)",12.034
+49,"grid, theory",10.98
+49,"grid, one realisation",11.478
+49,"hum track (4 s frames, 3 mHz noise)",12.127
+50,"grid, theory",11.082
+50,"grid, one realisation",11.589
+50,"hum track (4 s frames, 3 mHz noise)",12.247
+51,"grid, theory",11.183
+51,"grid, one realisation",11.698
+51,"hum track (4 s frames, 3 mHz noise)",12.351
+52,"grid, theory",11.283
+52,"grid, one realisation",11.806
+52,"hum track (4 s frames, 3 mHz noise)",12.452
+53,"grid, theory",11.382
+53,"grid, one realisation",11.912
+53,"hum track (4 s frames, 3 mHz noise)",12.552
+54,"grid, theory",11.48
+54,"grid, one realisation",12.018
+54,"hum track (4 s frames, 3 mHz noise)",12.65
+55,"grid, theory",11.576
+55,"grid, one realisation",12.124
+55,"hum track (4 s frames, 3 mHz noise)",12.752
+56,"grid, theory",11.671
+56,"grid, one realisation",12.229
+56,"hum track (4 s frames, 3 mHz noise)",12.858
+57,"grid, theory",11.766
+57,"grid, one realisation",12.334
+57,"hum track (4 s frames, 3 mHz noise)",12.949
+58,"grid, theory",11.859
+58,"grid, one realisation",12.44
+58,"hum track (4 s frames, 3 mHz noise)",13.055
+59,"grid, theory",11.951
+59,"grid, one realisation",12.546
+59,"hum track (4 s frames, 3 mHz noise)",13.153
+60,"grid, theory",12.042
+60,"grid, one realisation",12.65
+60,"hum track (4 s frames, 3 mHz noise)",13.26
+62,"grid, theory",12.222
+62,"grid, one realisation",12.856
+62,"hum track (4 s frames, 3 mHz noise)",13.452
+64,"grid, theory",12.397
+64,"grid, one realisation",13.053
+64,"hum track (4 s frames, 3 mHz noise)",13.642
+66,"grid, theory",12.569
+66,"grid, one realisation",13.247
+66,"hum track (4 s frames, 3 mHz noise)",13.829
+68,"grid, theory",12.738
+68,"grid, one realisation",13.437
+68,"hum track (4 s frames, 3 mHz noise)",14.005
+70,"grid, theory",12.903
+70,"grid, one realisation",13.617
+70,"hum track (4 s frames, 3 mHz noise)",14.178
+72,"grid, theory",13.065
+72,"grid, one realisation",13.79
+72,"hum track (4 s frames, 3 mHz noise)",14.337
+74,"grid, theory",13.224
+74,"grid, one realisation",13.959
+74,"hum track (4 s frames, 3 mHz noise)",14.5
+76,"grid, theory",13.38
+76,"grid, one realisation",14.124
+76,"hum track (4 s frames, 3 mHz noise)",14.655
+78,"grid, theory",13.534
+78,"grid, one realisation",14.286
+78,"hum track (4 s frames, 3 mHz noise)",14.816
+80,"grid, theory",13.684
+80,"grid, one realisation",14.446
+80,"hum track (4 s frames, 3 mHz noise)",14.976
+82,"grid, theory",13.832
+82,"grid, one realisation",14.601
+82,"hum track (4 s frames, 3 mHz noise)",15.118
+84,"grid, theory",13.978
+84,"grid, one realisation",14.753
+84,"hum track (4 s frames, 3 mHz noise)",15.272
+86,"grid, theory",14.121
+86,"grid, one realisation",14.9
+86,"hum track (4 s frames, 3 mHz noise)",15.417
+88,"grid, theory",14.261
+88,"grid, one realisation",15.047
+88,"hum track (4 s frames, 3 mHz noise)",15.557
+90,"grid, theory",14.399
+90,"grid, one realisation",15.195
+90,"hum track (4 s frames, 3 mHz noise)",15.696
+92,"grid, theory",14.536
+92,"grid, one realisation",15.34
+92,"hum track (4 s frames, 3 mHz noise)",15.84
+94,"grid, theory",14.67
+94,"grid, one realisation",15.485
+94,"hum track (4 s frames, 3 mHz noise)",15.976
+96,"grid, theory",14.801
+96,"grid, one realisation",15.632
+96,"hum track (4 s frames, 3 mHz noise)",16.118
+98,"grid, theory",14.931
+98,"grid, one realisation",15.777
+98,"hum track (4 s frames, 3 mHz noise)",16.258
+100,"grid, theory",15.059
+100,"grid, one realisation",15.923
+100,"hum track (4 s frames, 3 mHz noise)",16.402
+102,"grid, theory",15.185
+102,"grid, one realisation",16.07
+102,"hum track (4 s frames, 3 mHz noise)",16.537
+104,"grid, theory",15.309
+104,"grid, one realisation",16.218
+104,"hum track (4 s frames, 3 mHz noise)",16.677
+106,"grid, theory",15.431
+106,"grid, one realisation",16.362
+106,"hum track (4 s frames, 3 mHz noise)",16.815
+108,"grid, theory",15.552
+108,"grid, one realisation",16.504
+108,"hum track (4 s frames, 3 mHz noise)",16.955
+110,"grid, theory",15.671
+110,"grid, one realisation",16.644
+110,"hum track (4 s frames, 3 mHz noise)",17.095
+112,"grid, theory",15.788
+112,"grid, one realisation",16.78
+112,"hum track (4 s frames, 3 mHz noise)",17.231
+114,"grid, theory",15.903
+114,"grid, one realisation",16.913
+114,"hum track (4 s frames, 3 mHz noise)",17.355
+116,"grid, theory",16.017
+116,"grid, one realisation",17.042
+116,"hum track (4 s frames, 3 mHz noise)",17.487
+118,"grid, theory",16.129
+118,"grid, one realisation",17.171
+118,"hum track (4 s frames, 3 mHz noise)",17.615
+120,"grid, theory",16.24
+120,"grid, one realisation",17.296
+120,"hum track (4 s frames, 3 mHz noise)",17.738
+122,"grid, theory",16.35
+122,"grid, one realisation",17.419
+122,"hum track (4 s frames, 3 mHz noise)",17.862
+124,"grid, theory",16.457
+124,"grid, one realisation",17.54
+124,"hum track (4 s frames, 3 mHz noise)",17.977
+126,"grid, theory",16.564
+126,"grid, one realisation",17.658
+126,"hum track (4 s frames, 3 mHz noise)",18.086
+128,"grid, theory",16.669
+128,"grid, one realisation",17.771
+128,"hum track (4 s frames, 3 mHz noise)",18.198
+130,"grid, theory",16.773
+130,"grid, one realisation",17.881
+130,"hum track (4 s frames, 3 mHz noise)",18.303
+132,"grid, theory",16.875
+132,"grid, one realisation",17.99
+132,"hum track (4 s frames, 3 mHz noise)",18.408
+134,"grid, theory",16.976
+134,"grid, one realisation",18.099
+134,"hum track (4 s frames, 3 mHz noise)",18.507
+136,"grid, theory",17.076
+136,"grid, one realisation",18.207
+136,"hum track (4 s frames, 3 mHz noise)",18.619
+138,"grid, theory",17.175
+138,"grid, one realisation",18.309
+138,"hum track (4 s frames, 3 mHz noise)",18.717
+140,"grid, theory",17.272
+140,"grid, one realisation",18.411
+140,"hum track (4 s frames, 3 mHz noise)",18.817
+142,"grid, theory",17.368
+142,"grid, one realisation",18.512
+142,"hum track (4 s frames, 3 mHz noise)",18.916
+144,"grid, theory",17.463
+144,"grid, one realisation",18.613
+144,"hum track (4 s frames, 3 mHz noise)",19.01
+146,"grid, theory",17.557
+146,"grid, one realisation",18.717
+146,"hum track (4 s frames, 3 mHz noise)",19.106
+148,"grid, theory",17.65
+148,"grid, one realisation",18.821
+148,"hum track (4 s frames, 3 mHz noise)",19.211
+150,"grid, theory",17.742
+150,"grid, one realisation",18.925
+150,"hum track (4 s frames, 3 mHz noise)",19.313
+152,"grid, theory",17.833
+152,"grid, one realisation",19.03
+152,"hum track (4 s frames, 3 mHz noise)",19.414
+154,"grid, theory",17.922
+154,"grid, one realisation",19.135
+154,"hum track (4 s frames, 3 mHz noise)",19.519
+156,"grid, theory",18.011
+156,"grid, one realisation",19.241
+156,"hum track (4 s frames, 3 mHz noise)",19.627
+158,"grid, theory",18.098
+158,"grid, one realisation",19.34
+158,"hum track (4 s frames, 3 mHz noise)",19.726
+160,"grid, theory",18.185
+160,"grid, one realisation",19.438
+160,"hum track (4 s frames, 3 mHz noise)",19.823
+162,"grid, theory",18.27
+162,"grid, one realisation",19.536
+162,"hum track (4 s frames, 3 mHz noise)",19.922
+164,"grid, theory",18.355
+164,"grid, one realisation",19.635
+164,"hum track (4 s frames, 3 mHz noise)",20.017
+166,"grid, theory",18.438
+166,"grid, one realisation",19.73
+166,"hum track (4 s frames, 3 mHz noise)",20.109
+168,"grid, theory",18.521
+168,"grid, one realisation",19.823
+168,"hum track (4 s frames, 3 mHz noise)",20.201
+170,"grid, theory",18.603
+170,"grid, one realisation",19.917
+170,"hum track (4 s frames, 3 mHz noise)",20.296
+172,"grid, theory",18.684
+172,"grid, one realisation",20.013
+172,"hum track (4 s frames, 3 mHz noise)",20.386
+174,"grid, theory",18.764
+174,"grid, one realisation",20.105
+174,"hum track (4 s frames, 3 mHz noise)",20.476
+176,"grid, theory",18.843
+176,"grid, one realisation",20.196
+176,"hum track (4 s frames, 3 mHz noise)",20.563
+178,"grid, theory",18.921
+178,"grid, one realisation",20.283
+178,"hum track (4 s frames, 3 mHz noise)",20.648
+180,"grid, theory",18.999
+180,"grid, one realisation",20.367
+180,"hum track (4 s frames, 3 mHz noise)",20.723
+182,"grid, theory",19.075
+182,"grid, one realisation",20.453
+182,"hum track (4 s frames, 3 mHz noise)",20.812
+184,"grid, theory",19.151
+184,"grid, one realisation",20.537
+184,"hum track (4 s frames, 3 mHz noise)",20.894
+186,"grid, theory",19.226
+186,"grid, one realisation",20.622
+186,"hum track (4 s frames, 3 mHz noise)",20.979
+188,"grid, theory",19.3
+188,"grid, one realisation",20.703
+188,"hum track (4 s frames, 3 mHz noise)",21.061
+190,"grid, theory",19.374
+190,"grid, one realisation",20.784
+190,"hum track (4 s frames, 3 mHz noise)",21.146
+192,"grid, theory",19.446
+192,"grid, one realisation",20.862
+192,"hum track (4 s frames, 3 mHz noise)",21.221
+194,"grid, theory",19.518
+194,"grid, one realisation",20.943
+194,"hum track (4 s frames, 3 mHz noise)",21.303
+196,"grid, theory",19.59
+196,"grid, one realisation",21.025
+196,"hum track (4 s frames, 3 mHz noise)",21.386
+198,"grid, theory",19.66
+198,"grid, one realisation",21.107
+198,"hum track (4 s frames, 3 mHz noise)",21.466
+200,"grid, theory",19.73
+200,"grid, one realisation",21.191
+200,"hum track (4 s frames, 3 mHz noise)",21.549
+202,"grid, theory",19.799
+202,"grid, one realisation",21.274
+202,"hum track (4 s frames, 3 mHz noise)",21.627
+204,"grid, theory",19.867
+204,"grid, one realisation",21.356
+204,"hum track (4 s frames, 3 mHz noise)",21.709
+206,"grid, theory",19.935
+206,"grid, one realisation",21.438
+206,"hum track (4 s frames, 3 mHz noise)",21.794
+208,"grid, theory",20.002
+208,"grid, one realisation",21.521
+208,"hum track (4 s frames, 3 mHz noise)",21.871
+210,"grid, theory",20.068
+210,"grid, one realisation",21.603
+210,"hum track (4 s frames, 3 mHz noise)",21.948
+212,"grid, theory",20.134
+212,"grid, one realisation",21.681
+212,"hum track (4 s frames, 3 mHz noise)",22.032
+214,"grid, theory",20.199
+214,"grid, one realisation",21.756
+214,"hum track (4 s frames, 3 mHz noise)",22.109
+216,"grid, theory",20.263
+216,"grid, one realisation",21.829
+216,"hum track (4 s frames, 3 mHz noise)",22.179
+218,"grid, theory",20.327
+218,"grid, one realisation",21.903
+218,"hum track (4 s frames, 3 mHz noise)",22.251
+220,"grid, theory",20.39
+220,"grid, one realisation",21.979
+220,"hum track (4 s frames, 3 mHz noise)",22.326
+222,"grid, theory",20.453
+222,"grid, one realisation",22.054
+222,"hum track (4 s frames, 3 mHz noise)",22.4
+224,"grid, theory",20.515
+224,"grid, one realisation",22.128
+224,"hum track (4 s frames, 3 mHz noise)",22.474
+226,"grid, theory",20.576
+226,"grid, one realisation",22.201
+226,"hum track (4 s frames, 3 mHz noise)",22.545
+228,"grid, theory",20.637
+228,"grid, one realisation",22.271
+228,"hum track (4 s frames, 3 mHz noise)",22.617
+230,"grid, theory",20.697
+230,"grid, one realisation",22.338
+230,"hum track (4 s frames, 3 mHz noise)",22.685
+232,"grid, theory",20.756
+232,"grid, one realisation",22.404
+232,"hum track (4 s frames, 3 mHz noise)",22.755
+234,"grid, theory",20.815
+234,"grid, one realisation",22.469
+234,"hum track (4 s frames, 3 mHz noise)",22.816
+236,"grid, theory",20.874
+236,"grid, one realisation",22.532
+236,"hum track (4 s frames, 3 mHz noise)",22.879
+238,"grid, theory",20.932
+238,"grid, one realisation",22.595
+238,"hum track (4 s frames, 3 mHz noise)",22.945
+240,"grid, theory",20.989
+240,"grid, one realisation",22.657
+240,"hum track (4 s frames, 3 mHz noise)",23.006
+242,"grid, theory",21.046
+242,"grid, one realisation",22.717
+242,"hum track (4 s frames, 3 mHz noise)",23.064
+244,"grid, theory",21.102
+244,"grid, one realisation",22.776
+244,"hum track (4 s frames, 3 mHz noise)",23.124
+246,"grid, theory",21.158
+246,"grid, one realisation",22.835
+246,"hum track (4 s frames, 3 mHz noise)",23.182
+248,"grid, theory",21.213
+248,"grid, one realisation",22.892
+248,"hum track (4 s frames, 3 mHz noise)",23.24
+250,"grid, theory",21.268
+250,"grid, one realisation",22.949
+250,"hum track (4 s frames, 3 mHz noise)",23.297
+252,"grid, theory",21.322
+252,"grid, one realisation",23.005
+252,"hum track (4 s frames, 3 mHz noise)",23.35
+254,"grid, theory",21.376
+254,"grid, one realisation",23.062
+254,"hum track (4 s frames, 3 mHz noise)",23.407
+256,"grid, theory",21.429
+256,"grid, one realisation",23.119
+256,"hum track (4 s frames, 3 mHz noise)",23.474
+258,"grid, theory",21.482
+258,"grid, one realisation",23.177
+258,"hum track (4 s frames, 3 mHz noise)",23.531
+260,"grid, theory",21.534
+260,"grid, one realisation",23.232
+260,"hum track (4 s frames, 3 mHz noise)",23.578
+262,"grid, theory",21.586
+262,"grid, one realisation",23.285
+262,"hum track (4 s frames, 3 mHz noise)",23.633
+264,"grid, theory",21.637
+264,"grid, one realisation",23.335
+264,"hum track (4 s frames, 3 mHz noise)",23.686
+266,"grid, theory",21.688
+266,"grid, one realisation",23.384
+266,"hum track (4 s frames, 3 mHz noise)",23.733
+268,"grid, theory",21.739
+268,"grid, one realisation",23.43
+268,"hum track (4 s frames, 3 mHz noise)",23.778
+270,"grid, theory",21.789
+270,"grid, one realisation",23.477
+270,"hum track (4 s frames, 3 mHz noise)",23.823
+272,"grid, theory",21.838
+272,"grid, one realisation",23.522
+272,"hum track (4 s frames, 3 mHz noise)",23.869
+274,"grid, theory",21.887
+274,"grid, one realisation",23.569
+274,"hum track (4 s frames, 3 mHz noise)",23.918
+276,"grid, theory",21.936
+276,"grid, one realisation",23.615
+276,"hum track (4 s frames, 3 mHz noise)",23.965
+278,"grid, theory",21.984
+278,"grid, one realisation",23.662
+278,"hum track (4 s frames, 3 mHz noise)",24.005
+280,"grid, theory",22.032
+280,"grid, one realisation",23.708
+280,"hum track (4 s frames, 3 mHz noise)",24.054
+282,"grid, theory",22.079
+282,"grid, one realisation",23.754
+282,"hum track (4 s frames, 3 mHz noise)",24.099
+284,"grid, theory",22.126
+284,"grid, one realisation",23.799
+284,"hum track (4 s frames, 3 mHz noise)",24.143
+286,"grid, theory",22.173
+286,"grid, one realisation",23.844
+286,"hum track (4 s frames, 3 mHz noise)",24.186
+288,"grid, theory",22.219
+288,"grid, one realisation",23.888
+288,"hum track (4 s frames, 3 mHz noise)",24.229
+290,"grid, theory",22.265
+290,"grid, one realisation",23.933
+290,"hum track (4 s frames, 3 mHz noise)",24.272
+292,"grid, theory",22.31
+292,"grid, one realisation",23.977
+292,"hum track (4 s frames, 3 mHz noise)",24.316
+294,"grid, theory",22.355
+294,"grid, one realisation",24.02
+294,"hum track (4 s frames, 3 mHz noise)",24.359
+296,"grid, theory",22.4
+296,"grid, one realisation",24.064
+296,"hum track (4 s frames, 3 mHz noise)",24.401
+298,"grid, theory",22.444
+298,"grid, one realisation",24.107
+298,"hum track (4 s frames, 3 mHz noise)",24.45
+300,"grid, theory",22.488
+300,"grid, one realisation",24.148
+300,"hum track (4 s frames, 3 mHz noise)",24.488
+305,"grid, theory",22.596
+305,"grid, one realisation",24.252
+305,"hum track (4 s frames, 3 mHz noise)",24.595
+310,"grid, theory",22.701
+310,"grid, one realisation",24.355
+310,"hum track (4 s frames, 3 mHz noise)",24.704
+315,"grid, theory",22.805
+315,"grid, one realisation",24.455
+315,"hum track (4 s frames, 3 mHz noise)",24.802
+320,"grid, theory",22.906
+320,"grid, one realisation",24.557
+320,"hum track (4 s frames, 3 mHz noise)",24.897
+325,"grid, theory",23.005
+325,"grid, one realisation",24.658
+325,"hum track (4 s frames, 3 mHz noise)",24.994
+330,"grid, theory",23.102
+330,"grid, one realisation",24.745
+330,"hum track (4 s frames, 3 mHz noise)",25.083
+335,"grid, theory",23.197
+335,"grid, one realisation",24.827
+335,"hum track (4 s frames, 3 mHz noise)",25.168
+340,"grid, theory",23.29
+340,"grid, one realisation",24.904
+340,"hum track (4 s frames, 3 mHz noise)",25.248
+345,"grid, theory",23.381
+345,"grid, one realisation",24.982
+345,"hum track (4 s frames, 3 mHz noise)",25.328
+350,"grid, theory",23.471
+350,"grid, one realisation",25.059
+350,"hum track (4 s frames, 3 mHz noise)",25.407
+355,"grid, theory",23.558
+355,"grid, one realisation",25.135
+355,"hum track (4 s frames, 3 mHz noise)",25.481
+360,"grid, theory",23.644
+360,"grid, one realisation",25.215
+360,"hum track (4 s frames, 3 mHz noise)",25.558
+365,"grid, theory",23.728
+365,"grid, one realisation",25.288
+365,"hum track (4 s frames, 3 mHz noise)",25.623
+370,"grid, theory",23.811
+370,"grid, one realisation",25.359
+370,"hum track (4 s frames, 3 mHz noise)",25.695
+375,"grid, theory",23.891
+375,"grid, one realisation",25.428
+375,"hum track (4 s frames, 3 mHz noise)",25.769
+380,"grid, theory",23.97
+380,"grid, one realisation",25.501
+380,"hum track (4 s frames, 3 mHz noise)",25.853
+385,"grid, theory",24.048
+385,"grid, one realisation",25.571
+385,"hum track (4 s frames, 3 mHz noise)",25.923
+390,"grid, theory",24.124
+390,"grid, one realisation",25.635
+390,"hum track (4 s frames, 3 mHz noise)",25.992
+395,"grid, theory",24.199
+395,"grid, one realisation",25.704
+395,"hum track (4 s frames, 3 mHz noise)",26.057
+400,"grid, theory",24.272
+400,"grid, one realisation",25.774
+400,"hum track (4 s frames, 3 mHz noise)",26.126
+405,"grid, theory",24.344
+405,"grid, one realisation",25.85
+405,"hum track (4 s frames, 3 mHz noise)",26.2
+410,"grid, theory",24.414
+410,"grid, one realisation",25.927
+410,"hum track (4 s frames, 3 mHz noise)",26.279
+415,"grid, theory",24.483
+415,"grid, one realisation",26.006
+415,"hum track (4 s frames, 3 mHz noise)",26.358
+420,"grid, theory",24.55
+420,"grid, one realisation",26.078
+420,"hum track (4 s frames, 3 mHz noise)",26.426
+425,"grid, theory",24.617
+425,"grid, one realisation",26.138
+425,"hum track (4 s frames, 3 mHz noise)",26.481
+430,"grid, theory",24.682
+430,"grid, one realisation",26.196
+430,"hum track (4 s frames, 3 mHz noise)",26.544
+435,"grid, theory",24.746
+435,"grid, one realisation",26.251
+435,"hum track (4 s frames, 3 mHz noise)",26.591
+440,"grid, theory",24.808
+440,"grid, one realisation",26.301
+440,"hum track (4 s frames, 3 mHz noise)",26.637
+445,"grid, theory",24.87
+445,"grid, one realisation",26.351
+445,"hum track (4 s frames, 3 mHz noise)",26.687
+450,"grid, theory",24.93
+450,"grid, one realisation",26.404
+450,"hum track (4 s frames, 3 mHz noise)",26.74
+455,"grid, theory",24.989
+455,"grid, one realisation",26.456
+455,"hum track (4 s frames, 3 mHz noise)",26.79
+460,"grid, theory",25.047
+460,"grid, one realisation",26.514
+460,"hum track (4 s frames, 3 mHz noise)",26.848
+465,"grid, theory",25.104
+465,"grid, one realisation",26.569
+465,"hum track (4 s frames, 3 mHz noise)",26.901
+470,"grid, theory",25.16
+470,"grid, one realisation",26.623
+470,"hum track (4 s frames, 3 mHz noise)",26.948
+475,"grid, theory",25.214
+475,"grid, one realisation",26.675
+475,"hum track (4 s frames, 3 mHz noise)",27.004
+480,"grid, theory",25.268
+480,"grid, one realisation",26.728
+480,"hum track (4 s frames, 3 mHz noise)",27.052
+485,"grid, theory",25.321
+485,"grid, one realisation",26.778
+485,"hum track (4 s frames, 3 mHz noise)",27.098
+490,"grid, theory",25.373
+490,"grid, one realisation",26.823
+490,"hum track (4 s frames, 3 mHz noise)",27.143
+495,"grid, theory",25.424
+495,"grid, one realisation",26.86
+495,"hum track (4 s frames, 3 mHz noise)",27.178
+500,"grid, theory",25.474
+500,"grid, one realisation",26.894
+500,"hum track (4 s frames, 3 mHz noise)",27.213
+505,"grid, theory",25.522
+505,"grid, one realisation",26.929
+505,"hum track (4 s frames, 3 mHz noise)",27.251
+510,"grid, theory",25.571
+510,"grid, one realisation",26.965
+510,"hum track (4 s frames, 3 mHz noise)",27.283
+515,"grid, theory",25.618
+515,"grid, one realisation",27.003
+515,"hum track (4 s frames, 3 mHz noise)",27.314
+520,"grid, theory",25.664
+520,"grid, one realisation",27.039
+520,"hum track (4 s frames, 3 mHz noise)",27.349
+525,"grid, theory",25.71
+525,"grid, one realisation",27.067
+525,"hum track (4 s frames, 3 mHz noise)",27.375
+530,"grid, theory",25.754
+530,"grid, one realisation",27.088
+530,"hum track (4 s frames, 3 mHz noise)",27.397
+535,"grid, theory",25.798
+535,"grid, one realisation",27.1
+535,"hum track (4 s frames, 3 mHz noise)",27.406
+540,"grid, theory",25.841
+540,"grid, one realisation",27.111
+540,"hum track (4 s frames, 3 mHz noise)",27.417
+545,"grid, theory",25.883
+545,"grid, one realisation",27.133
+545,"hum track (4 s frames, 3 mHz noise)",27.444
+550,"grid, theory",25.925
+550,"grid, one realisation",27.153
+550,"hum track (4 s frames, 3 mHz noise)",27.457
+555,"grid, theory",25.966
+555,"grid, one realisation",27.172
+555,"hum track (4 s frames, 3 mHz noise)",27.484
+560,"grid, theory",26.006
+560,"grid, one realisation",27.19
+560,"hum track (4 s frames, 3 mHz noise)",27.502
+565,"grid, theory",26.045
+565,"grid, one realisation",27.208
+565,"hum track (4 s frames, 3 mHz noise)",27.513
+570,"grid, theory",26.083
+570,"grid, one realisation",27.23
+570,"hum track (4 s frames, 3 mHz noise)",27.535
+575,"grid, theory",26.121
+575,"grid, one realisation",27.247
+575,"hum track (4 s frames, 3 mHz noise)",27.548
+580,"grid, theory",26.159
+580,"grid, one realisation",27.259
+580,"hum track (4 s frames, 3 mHz noise)",27.564
+585,"grid, theory",26.195
+585,"grid, one realisation",27.269
+585,"hum track (4 s frames, 3 mHz noise)",27.572
+590,"grid, theory",26.231
+590,"grid, one realisation",27.283
+590,"hum track (4 s frames, 3 mHz noise)",27.589
+595,"grid, theory",26.266
+595,"grid, one realisation",27.29
+595,"hum track (4 s frames, 3 mHz noise)",27.593
+600,"grid, theory",26.301
+600,"grid, one realisation",27.292
+600,"hum track (4 s frames, 3 mHz noise)",27.592
+605,"grid, theory",26.335
+605,"grid, one realisation",27.298
+605,"hum track (4 s frames, 3 mHz noise)",27.601
+610,"grid, theory",26.368
+610,"grid, one realisation",27.305
+610,"hum track (4 s frames, 3 mHz noise)",27.607
+615,"grid, theory",26.401
+615,"grid, one realisation",27.306
+615,"hum track (4 s frames, 3 mHz noise)",27.608
+620,"grid, theory",26.433
+620,"grid, one realisation",27.303
+620,"hum track (4 s frames, 3 mHz noise)",27.612
+625,"grid, theory",26.465
+625,"grid, one realisation",27.308
+625,"hum track (4 s frames, 3 mHz noise)",27.613
+630,"grid, theory",26.496
+630,"grid, one realisation",27.308
+630,"hum track (4 s frames, 3 mHz noise)",27.618
+635,"grid, theory",26.526
+635,"grid, one realisation",27.305
+635,"hum track (4 s frames, 3 mHz noise)",27.613
+640,"grid, theory",26.556
+640,"grid, one realisation",27.302
+640,"hum track (4 s frames, 3 mHz noise)",27.61
+645,"grid, theory",26.586
+645,"grid, one realisation",27.301
+645,"hum track (4 s frames, 3 mHz noise)",27.61
+650,"grid, theory",26.615
+650,"grid, one realisation",27.298
+650,"hum track (4 s frames, 3 mHz noise)",27.61
+655,"grid, theory",26.643
+655,"grid, one realisation",27.308
+655,"hum track (4 s frames, 3 mHz noise)",27.619
+660,"grid, theory",26.671
+660,"grid, one realisation",27.328
+660,"hum track (4 s frames, 3 mHz noise)",27.642
+665,"grid, theory",26.699
+665,"grid, one realisation",27.353
+665,"hum track (4 s frames, 3 mHz noise)",27.668
+670,"grid, theory",26.726
+670,"grid, one realisation",27.377
+670,"hum track (4 s frames, 3 mHz noise)",27.701
+675,"grid, theory",26.752
+675,"grid, one realisation",27.404
+675,"hum track (4 s frames, 3 mHz noise)",27.728
+680,"grid, theory",26.778
+680,"grid, one realisation",27.434
+680,"hum track (4 s frames, 3 mHz noise)",27.761
+685,"grid, theory",26.804
+685,"grid, one realisation",27.47
+685,"hum track (4 s frames, 3 mHz noise)",27.786
+690,"grid, theory",26.829
+690,"grid, one realisation",27.499
+690,"hum track (4 s frames, 3 mHz noise)",27.814
+695,"grid, theory",26.854
+695,"grid, one realisation",27.533
+695,"hum track (4 s frames, 3 mHz noise)",27.849
+700,"grid, theory",26.878
+700,"grid, one realisation",27.575
+700,"hum track (4 s frames, 3 mHz noise)",27.883
+705,"grid, theory",26.902
+705,"grid, one realisation",27.62
+705,"hum track (4 s frames, 3 mHz noise)",27.934
+710,"grid, theory",26.925
+710,"grid, one realisation",27.671
+710,"hum track (4 s frames, 3 mHz noise)",27.984
+715,"grid, theory",26.948
+715,"grid, one realisation",27.726
+715,"hum track (4 s frames, 3 mHz noise)",28.039
+720,"grid, theory",26.971
+720,"grid, one realisation",27.776
+720,"hum track (4 s frames, 3 mHz noise)",28.086
+725,"grid, theory",26.993
+725,"grid, one realisation",27.825
+725,"hum track (4 s frames, 3 mHz noise)",28.133
+730,"grid, theory",27.015
+730,"grid, one realisation",27.865
+730,"hum track (4 s frames, 3 mHz noise)",28.168
+735,"grid, theory",27.036
+735,"grid, one realisation",27.905
+735,"hum track (4 s frames, 3 mHz noise)",28.209
+740,"grid, theory",27.057
+740,"grid, one realisation",27.946
+740,"hum track (4 s frames, 3 mHz noise)",28.247
+745,"grid, theory",27.078
+745,"grid, one realisation",27.981
+745,"hum track (4 s frames, 3 mHz noise)",28.281
+750,"grid, theory",27.099
+750,"grid, one realisation",28.016
+750,"hum track (4 s frames, 3 mHz noise)",28.314
+755,"grid, theory",27.119
+755,"grid, one realisation",28.055
+755,"hum track (4 s frames, 3 mHz noise)",28.357
+760,"grid, theory",27.138
+760,"grid, one realisation",28.096
+760,"hum track (4 s frames, 3 mHz noise)",28.401
+765,"grid, theory",27.158
+765,"grid, one realisation",28.138
+765,"hum track (4 s frames, 3 mHz noise)",28.437
+770,"grid, theory",27.177
+770,"grid, one realisation",28.184
+770,"hum track (4 s frames, 3 mHz noise)",28.487
+775,"grid, theory",27.195
+775,"grid, one realisation",28.229
+775,"hum track (4 s frames, 3 mHz noise)",28.531
+780,"grid, theory",27.214
+780,"grid, one realisation",28.273
+780,"hum track (4 s frames, 3 mHz noise)",28.582
+785,"grid, theory",27.232
+785,"grid, one realisation",28.314
+785,"hum track (4 s frames, 3 mHz noise)",28.616
+790,"grid, theory",27.249
+790,"grid, one realisation",28.35
+790,"hum track (4 s frames, 3 mHz noise)",28.654
+795,"grid, theory",27.267
+795,"grid, one realisation",28.382
+795,"hum track (4 s frames, 3 mHz noise)",28.687
+800,"grid, theory",27.284
+800,"grid, one realisation",28.421
+800,"hum track (4 s frames, 3 mHz noise)",28.723
+805,"grid, theory",27.301
+805,"grid, one realisation",28.472
+805,"hum track (4 s frames, 3 mHz noise)",28.776
+810,"grid, theory",27.317
+810,"grid, one realisation",28.53
+810,"hum track (4 s frames, 3 mHz noise)",28.834
+815,"grid, theory",27.334
+815,"grid, one realisation",28.588
+815,"hum track (4 s frames, 3 mHz noise)",28.889
+820,"grid, theory",27.35
+820,"grid, one realisation",28.645
+820,"hum track (4 s frames, 3 mHz noise)",28.948
+825,"grid, theory",27.365
+825,"grid, one realisation",28.696
+825,"hum track (4 s frames, 3 mHz noise)",28.997
+830,"grid, theory",27.381
+830,"grid, one realisation",28.748
+830,"hum track (4 s frames, 3 mHz noise)",29.047
+835,"grid, theory",27.396
+835,"grid, one realisation",28.798
+835,"hum track (4 s frames, 3 mHz noise)",29.103
+840,"grid, theory",27.411
+840,"grid, one realisation",28.846
+840,"hum track (4 s frames, 3 mHz noise)",29.152
+845,"grid, theory",27.425
+845,"grid, one realisation",28.9
+845,"hum track (4 s frames, 3 mHz noise)",29.208
+850,"grid, theory",27.44
+850,"grid, one realisation",28.965
+850,"hum track (4 s frames, 3 mHz noise)",29.276
+855,"grid, theory",27.454
+855,"grid, one realisation",29.042
+855,"hum track (4 s frames, 3 mHz noise)",29.352
+860,"grid, theory",27.468
+860,"grid, one realisation",29.121
+860,"hum track (4 s frames, 3 mHz noise)",29.425
+865,"grid, theory",27.482
+865,"grid, one realisation",29.198
+865,"hum track (4 s frames, 3 mHz noise)",29.499
+870,"grid, theory",27.495
+870,"grid, one realisation",29.27
+870,"hum track (4 s frames, 3 mHz noise)",29.574
+875,"grid, theory",27.508
+875,"grid, one realisation",29.348
+875,"hum track (4 s frames, 3 mHz noise)",29.648
+880,"grid, theory",27.521
+880,"grid, one realisation",29.424
+880,"hum track (4 s frames, 3 mHz noise)",29.719
+885,"grid, theory",27.534
+885,"grid, one realisation",29.489
+885,"hum track (4 s frames, 3 mHz noise)",29.783
+890,"grid, theory",27.547
+890,"grid, one realisation",29.548
+890,"hum track (4 s frames, 3 mHz noise)",29.843
+895,"grid, theory",27.559
+895,"grid, one realisation",29.598
+895,"hum track (4 s frames, 3 mHz noise)",29.893
+900,"grid, theory",27.571
+900,"grid, one realisation",29.643
+900,"hum track (4 s frames, 3 mHz noise)",29.94
+905,"grid, theory",27.583
+905,"grid, one realisation",29.688
+905,"hum track (4 s frames, 3 mHz noise)",29.984
+910,"grid, theory",27.595
+910,"grid, one realisation",29.732
+910,"hum track (4 s frames, 3 mHz noise)",30.026
+915,"grid, theory",27.606
+915,"grid, one realisation",29.773
+915,"hum track (4 s frames, 3 mHz noise)",30.069
+920,"grid, theory",27.618
+920,"grid, one realisation",29.813
+920,"hum track (4 s frames, 3 mHz noise)",30.111
+925,"grid, theory",27.629
+925,"grid, one realisation",29.848
+925,"hum track (4 s frames, 3 mHz noise)",30.142
+930,"grid, theory",27.64
+930,"grid, one realisation",29.878
+930,"hum track (4 s frames, 3 mHz noise)",30.169
+935,"grid, theory",27.651
+935,"grid, one realisation",29.911
+935,"hum track (4 s frames, 3 mHz noise)",30.207
+940,"grid, theory",27.661
+940,"grid, one realisation",29.948
+940,"hum track (4 s frames, 3 mHz noise)",30.247
+945,"grid, theory",27.672
+945,"grid, one realisation",29.989
+945,"hum track (4 s frames, 3 mHz noise)",30.287
+950,"grid, theory",27.682
+950,"grid, one realisation",30.04
+950,"hum track (4 s frames, 3 mHz noise)",30.343
+955,"grid, theory",27.692
+955,"grid, one realisation",30.094
+955,"hum track (4 s frames, 3 mHz noise)",30.397
+960,"grid, theory",27.702
+960,"grid, one realisation",30.144
+960,"hum track (4 s frames, 3 mHz noise)",30.443
+965,"grid, theory",27.712
+965,"grid, one realisation",30.191
+965,"hum track (4 s frames, 3 mHz noise)",30.492
+970,"grid, theory",27.721
+970,"grid, one realisation",30.237
+970,"hum track (4 s frames, 3 mHz noise)",30.54
+975,"grid, theory",27.731
+975,"grid, one realisation",30.285
+975,"hum track (4 s frames, 3 mHz noise)",30.588
+980,"grid, theory",27.74
+980,"grid, one realisation",30.331
+980,"hum track (4 s frames, 3 mHz noise)",30.634
+985,"grid, theory",27.749
+985,"grid, one realisation",30.373
+985,"hum track (4 s frames, 3 mHz noise)",30.671
+990,"grid, theory",27.758
+990,"grid, one realisation",30.411
+990,"hum track (4 s frames, 3 mHz noise)",30.713
+995,"grid, theory",27.767
+995,"grid, one realisation",30.455
+995,"hum track (4 s frames, 3 mHz noise)",30.756
+1000,"grid, theory",27.775
+1000,"grid, one realisation",30.495
+1000,"hum track (4 s frames, 3 mHz noise)",30.794
+1005,"grid, theory",27.784
+1005,"grid, one realisation",30.532
+1005,"hum track (4 s frames, 3 mHz noise)",30.83
+1010,"grid, theory",27.792
+1010,"grid, one realisation",30.562
+1010,"hum track (4 s frames, 3 mHz noise)",30.86
+1015,"grid, theory",27.8
+1015,"grid, one realisation",30.591
+1015,"hum track (4 s frames, 3 mHz noise)",30.886
+1020,"grid, theory",27.808
+1020,"grid, one realisation",30.617
+1020,"hum track (4 s frames, 3 mHz noise)",30.92
+1025,"grid, theory",27.816
+1025,"grid, one realisation",30.644
+1025,"hum track (4 s frames, 3 mHz noise)",30.951
+1030,"grid, theory",27.824
+1030,"grid, one realisation",30.662
+1030,"hum track (4 s frames, 3 mHz noise)",30.968
+1035,"grid, theory",27.832
+1035,"grid, one realisation",30.679
+1035,"hum track (4 s frames, 3 mHz noise)",30.986
+1040,"grid, theory",27.839
+1040,"grid, one realisation",30.695
+1040,"hum track (4 s frames, 3 mHz noise)",31.002
+1045,"grid, theory",27.847
+1045,"grid, one realisation",30.706
+1045,"hum track (4 s frames, 3 mHz noise)",31.014
+1050,"grid, theory",27.854
+1050,"grid, one realisation",30.716
+1050,"hum track (4 s frames, 3 mHz noise)",31.027
+1055,"grid, theory",27.861
+1055,"grid, one realisation",30.736
+1055,"hum track (4 s frames, 3 mHz noise)",31.046
+1060,"grid, theory",27.868
+1060,"grid, one realisation",30.756
+1060,"hum track (4 s frames, 3 mHz noise)",31.067
+1065,"grid, theory",27.875
+1065,"grid, one realisation",30.775
+1065,"hum track (4 s frames, 3 mHz noise)",31.08
+1070,"grid, theory",27.882
+1070,"grid, one realisation",30.795
+1070,"hum track (4 s frames, 3 mHz noise)",31.103
+1075,"grid, theory",27.889
+1075,"grid, one realisation",30.817
+1075,"hum track (4 s frames, 3 mHz noise)",31.125
+1080,"grid, theory",27.895
+1080,"grid, one realisation",30.847
+1080,"hum track (4 s frames, 3 mHz noise)",31.156
+1085,"grid, theory",27.902
+1085,"grid, one realisation",30.879
+1085,"hum track (4 s frames, 3 mHz noise)",31.188
+1090,"grid, theory",27.908
+1090,"grid, one realisation",30.915
+1090,"hum track (4 s frames, 3 mHz noise)",31.223
+1095,"grid, theory",27.914
+1095,"grid, one realisation",30.945
+1095,"hum track (4 s frames, 3 mHz noise)",31.254
+1100,"grid, theory",27.92
+1100,"grid, one realisation",30.974
+1100,"hum track (4 s frames, 3 mHz noise)",31.285
+1105,"grid, theory",27.926
+1105,"grid, one realisation",31.002
+1105,"hum track (4 s frames, 3 mHz noise)",31.314
+1110,"grid, theory",27.932
+1110,"grid, one realisation",31.032
+1110,"hum track (4 s frames, 3 mHz noise)",31.344
+1115,"grid, theory",27.938
+1115,"grid, one realisation",31.064
+1115,"hum track (4 s frames, 3 mHz noise)",31.375
+1120,"grid, theory",27.944
+1120,"grid, one realisation",31.093
+1120,"hum track (4 s frames, 3 mHz noise)",31.403
+1125,"grid, theory",27.95
+1125,"grid, one realisation",31.12
+1125,"hum track (4 s frames, 3 mHz noise)",31.425
+1130,"grid, theory",27.955
+1130,"grid, one realisation",31.156
+1130,"hum track (4 s frames, 3 mHz noise)",31.464
+1135,"grid, theory",27.961
+1135,"grid, one realisation",31.19
+1135,"hum track (4 s frames, 3 mHz noise)",31.497
+1140,"grid, theory",27.966
+1140,"grid, one realisation",31.224
+1140,"hum track (4 s frames, 3 mHz noise)",31.53
+1145,"grid, theory",27.971
+1145,"grid, one realisation",31.257
+1145,"hum track (4 s frames, 3 mHz noise)",31.556
+1150,"grid, theory",27.977
+1150,"grid, one realisation",31.287
+1150,"hum track (4 s frames, 3 mHz noise)",31.585
+1155,"grid, theory",27.982
+1155,"grid, one realisation",31.317
+1155,"hum track (4 s frames, 3 mHz noise)",31.613
+1160,"grid, theory",27.987
+1160,"grid, one realisation",31.348
+1160,"hum track (4 s frames, 3 mHz noise)",31.64
+1165,"grid, theory",27.992
+1165,"grid, one realisation",31.372
+1165,"hum track (4 s frames, 3 mHz noise)",31.662
+1170,"grid, theory",27.997
+1170,"grid, one realisation",31.4
+1170,"hum track (4 s frames, 3 mHz noise)",31.689
+1175,"grid, theory",28.001
+1175,"grid, one realisation",31.43
+1175,"hum track (4 s frames, 3 mHz noise)",31.721
+1180,"grid, theory",28.006
+1180,"grid, one realisation",31.467
+1180,"hum track (4 s frames, 3 mHz noise)",31.758
+1185,"grid, theory",28.011
+1185,"grid, one realisation",31.507
+1185,"hum track (4 s frames, 3 mHz noise)",31.799
+1190,"grid, theory",28.015
+1190,"grid, one realisation",31.536
+1190,"hum track (4 s frames, 3 mHz noise)",31.828
+1195,"grid, theory",28.02
+1195,"grid, one realisation",31.562
+1195,"hum track (4 s frames, 3 mHz noise)",31.853
+1200,"grid, theory",28.024
+1200,"grid, one realisation",31.587
+1200,"hum track (4 s frames, 3 mHz noise)",31.879

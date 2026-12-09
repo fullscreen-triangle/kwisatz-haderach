@@ -1,0 +1,14 @@
+source,target,status
+imprint,chain_imprint,declared
+chain_imprint,noise_floor,read
+chain_imprint,bandwidth,read
+imprint,environment_imprint,declared
+environment_imprint,periodic_tonal,declared
+periodic_tonal,mains_hum,read
+periodic_tonal,blade_passing,declared
+blade_passing,tonal_doppler,declared
+environment_imprint,spatial_field,read
+environment_imprint,reverberation,declared
+environment_imprint,propagated_impulse,declared
+environment_imprint,known_recording_content,declared
+environment_imprint,enf_flicker (image),declared

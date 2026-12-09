@@ -1,0 +1,604 @@
+evidence,cadd,log2fc,phylop,membership
+pathogenicity (CADD),0.0,,,0.0
+expression (log2 FC),,-1.0,,0.0
+conservation (PhyloP),,,-2.0,0.0
+pathogenicity (CADD),0.2,,,0.0
+expression (log2 FC),,-0.97,,0.0
+conservation (PhyloP),,,-1.95,0.0001
+pathogenicity (CADD),0.4,,,0.0
+expression (log2 FC),,-0.94,,0.0
+conservation (PhyloP),,,-1.9,0.0001
+pathogenicity (CADD),0.6,,,0.0
+expression (log2 FC),,-0.91,,0.0
+conservation (PhyloP),,,-1.85,0.0001
+pathogenicity (CADD),0.8,,,0.0
+expression (log2 FC),,-0.88,,0.0
+conservation (PhyloP),,,-1.8,0.0001
+pathogenicity (CADD),1.0,,,0.0
+expression (log2 FC),,-0.85,,0.0
+conservation (PhyloP),,,-1.75,0.0001
+pathogenicity (CADD),1.2,,,0.0
+expression (log2 FC),,-0.82,,0.0
+conservation (PhyloP),,,-1.7,0.0001
+pathogenicity (CADD),1.4,,,0.0
+expression (log2 FC),,-0.79,,0.0
+conservation (PhyloP),,,-1.65,0.0001
+pathogenicity (CADD),1.6,,,0.0
+expression (log2 FC),,-0.76,,0.0
+conservation (PhyloP),,,-1.6,0.0001
+pathogenicity (CADD),1.8,,,0.0
+expression (log2 FC),,-0.73,,0.0
+conservation (PhyloP),,,-1.55,0.0001
+pathogenicity (CADD),2.0,,,0.0
+expression (log2 FC),,-0.7,,0.0
+conservation (PhyloP),,,-1.5,0.0001
+pathogenicity (CADD),2.2,,,0.0
+expression (log2 FC),,-0.67,,0.0
+conservation (PhyloP),,,-1.45,0.0001
+pathogenicity (CADD),2.4,,,0.0
+expression (log2 FC),,-0.64,,0.0
+conservation (PhyloP),,,-1.4,0.0002
+pathogenicity (CADD),2.6,,,0.0
+expression (log2 FC),,-0.61,,0.0
+conservation (PhyloP),,,-1.35,0.0002
+pathogenicity (CADD),2.8,,,0.0
+expression (log2 FC),,-0.58,,0.0
+conservation (PhyloP),,,-1.3,0.0002
+pathogenicity (CADD),3.0,,,0.0
+expression (log2 FC),,-0.55,,0.0
+conservation (PhyloP),,,-1.25,0.0002
+pathogenicity (CADD),3.2,,,0.0
+expression (log2 FC),,-0.52,,0.0
+conservation (PhyloP),,,-1.2,0.0002
+pathogenicity (CADD),3.4,,,0.0
+expression (log2 FC),,-0.49,,0.0
+conservation (PhyloP),,,-1.15,0.0002
+pathogenicity (CADD),3.6,,,0.0
+expression (log2 FC),,-0.46,,0.0
+conservation (PhyloP),,,-1.1,0.0003
+pathogenicity (CADD),3.8,,,0.0
+expression (log2 FC),,-0.43,,0.0
+conservation (PhyloP),,,-1.05,0.0003
+pathogenicity (CADD),4.0,,,0.0
+expression (log2 FC),,-0.4,,0.0
+conservation (PhyloP),,,-1.0,0.0003
+pathogenicity (CADD),4.2,,,0.0
+expression (log2 FC),,-0.37,,0.0
+conservation (PhyloP),,,-0.95,0.0004
+pathogenicity (CADD),4.4,,,0.0
+expression (log2 FC),,-0.34,,0.0
+conservation (PhyloP),,,-0.9,0.0004
+pathogenicity (CADD),4.6,,,0.0
+expression (log2 FC),,-0.31,,0.0
+conservation (PhyloP),,,-0.85,0.0005
+pathogenicity (CADD),4.8,,,0.0
+expression (log2 FC),,-0.28,,0.0
+conservation (PhyloP),,,-0.8,0.0005
+pathogenicity (CADD),5.0,,,0.0
+expression (log2 FC),,-0.25,,0.0
+conservation (PhyloP),,,-0.75,0.0006
+pathogenicity (CADD),5.2,,,0.0
+expression (log2 FC),,-0.22,,0.0001
+conservation (PhyloP),,,-0.7,0.0006
+pathogenicity (CADD),5.4,,,0.0
+expression (log2 FC),,-0.19,,0.0001
+conservation (PhyloP),,,-0.65,0.0007
+pathogenicity (CADD),5.6,,,0.0
+expression (log2 FC),,-0.16,,0.0001
+conservation (PhyloP),,,-0.6,0.0007
+pathogenicity (CADD),5.8,,,0.0
+expression (log2 FC),,-0.13,,0.0001
+conservation (PhyloP),,,-0.55,0.0008
+pathogenicity (CADD),6.0,,,0.0
+expression (log2 FC),,-0.1,,0.0001
+conservation (PhyloP),,,-0.5,0.0009
+pathogenicity (CADD),6.2,,,0.0
+expression (log2 FC),,-0.07,,0.0002
+conservation (PhyloP),,,-0.45,0.001
+pathogenicity (CADD),6.4,,,0.0
+expression (log2 FC),,-0.04,,0.0002
+conservation (PhyloP),,,-0.4,0.0011
+pathogenicity (CADD),6.6,,,0.0
+expression (log2 FC),,-0.01,,0.0003
+conservation (PhyloP),,,-0.35,0.0012
+pathogenicity (CADD),6.8,,,0.0
+expression (log2 FC),,0.02,,0.0004
+conservation (PhyloP),,,-0.3,0.0014
+pathogenicity (CADD),7.0,,,0.0
+expression (log2 FC),,0.05,,0.0005
+conservation (PhyloP),,,-0.25,0.0015
+pathogenicity (CADD),7.2,,,0.0
+expression (log2 FC),,0.08,,0.0006
+conservation (PhyloP),,,-0.2,0.0017
+pathogenicity (CADD),7.4,,,0.0
+expression (log2 FC),,0.11,,0.0008
+conservation (PhyloP),,,-0.15,0.0018
+pathogenicity (CADD),7.6,,,0.0
+expression (log2 FC),,0.14,,0.001
+conservation (PhyloP),,,-0.1,0.002
+pathogenicity (CADD),7.8,,,0.0
+expression (log2 FC),,0.17,,0.0012
+conservation (PhyloP),,,-0.05,0.0022
+pathogenicity (CADD),8.0,,,0.0
+expression (log2 FC),,0.2,,0.0015
+conservation (PhyloP),,,0.0,0.0025
+pathogenicity (CADD),8.2,,,0.0
+expression (log2 FC),,0.23,,0.0019
+conservation (PhyloP),,,0.05,0.0027
+pathogenicity (CADD),8.4,,,0.0
+expression (log2 FC),,0.26,,0.0023
+conservation (PhyloP),,,0.1,0.003
+pathogenicity (CADD),8.6,,,0.0
+expression (log2 FC),,0.29,,0.0029
+conservation (PhyloP),,,0.15,0.0033
+pathogenicity (CADD),8.8,,,0.0
+expression (log2 FC),,0.32,,0.0035
+conservation (PhyloP),,,0.2,0.0037
+pathogenicity (CADD),9.0,,,0.0
+expression (log2 FC),,0.35,,0.0043
+conservation (PhyloP),,,0.25,0.0041
+pathogenicity (CADD),9.2,,,0.0
+expression (log2 FC),,0.38,,0.0053
+conservation (PhyloP),,,0.3,0.0045
+pathogenicity (CADD),9.4,,,0.0
+expression (log2 FC),,0.41,,0.0064
+conservation (PhyloP),,,0.35,0.005
+pathogenicity (CADD),9.6,,,0.0
+expression (log2 FC),,0.44,,0.0077
+conservation (PhyloP),,,0.4,0.0055
+pathogenicity (CADD),9.8,,,0.0
+expression (log2 FC),,0.47,,0.0093
+conservation (PhyloP),,,0.45,0.0061
+pathogenicity (CADD),10.0,,,0.0
+expression (log2 FC),,0.5,,0.0111
+conservation (PhyloP),,,0.5,0.0067
+pathogenicity (CADD),10.2,,,0.04
+expression (log2 FC),,0.53,,0.0133
+conservation (PhyloP),,,0.55,0.0074
+pathogenicity (CADD),10.4,,,0.08
+expression (log2 FC),,0.56,,0.0158
+conservation (PhyloP),,,0.6,0.0082
+pathogenicity (CADD),10.6,,,0.12
+expression (log2 FC),,0.59,,0.0188
+conservation (PhyloP),,,0.65,0.009
+pathogenicity (CADD),10.8,,,0.16
+expression (log2 FC),,0.62,,0.0222
+conservation (PhyloP),,,0.7,0.01
+pathogenicity (CADD),11.0,,,0.2
+expression (log2 FC),,0.65,,0.0261
+conservation (PhyloP),,,0.75,0.011
+pathogenicity (CADD),11.2,,,0.24
+expression (log2 FC),,0.68,,0.0307
+conservation (PhyloP),,,0.8,0.0121
+pathogenicity (CADD),11.4,,,0.28
+expression (log2 FC),,0.71,,0.0359
+conservation (PhyloP),,,0.85,0.0134
+pathogenicity (CADD),11.6,,,0.32
+expression (log2 FC),,0.74,,0.0418
+conservation (PhyloP),,,0.9,0.0148
+pathogenicity (CADD),11.8,,,0.36
+expression (log2 FC),,0.77,,0.0485
+conservation (PhyloP),,,0.95,0.0163
+pathogenicity (CADD),12.0,,,0.4
+expression (log2 FC),,0.8,,0.0561
+conservation (PhyloP),,,1.0,0.018
+pathogenicity (CADD),12.2,,,0.44
+expression (log2 FC),,0.83,,0.0647
+conservation (PhyloP),,,1.05,0.0198
+pathogenicity (CADD),12.4,,,0.48
+expression (log2 FC),,0.86,,0.0743
+conservation (PhyloP),,,1.1,0.0219
+pathogenicity (CADD),12.6,,,0.52
+expression (log2 FC),,0.89,,0.0851
+conservation (PhyloP),,,1.15,0.0241
+pathogenicity (CADD),12.8,,,0.56
+expression (log2 FC),,0.92,,0.097
+conservation (PhyloP),,,1.2,0.0266
+pathogenicity (CADD),13.0,,,0.6
+expression (log2 FC),,0.95,,0.1103
+conservation (PhyloP),,,1.25,0.0293
+pathogenicity (CADD),13.2,,,0.64
+expression (log2 FC),,0.98,,0.1248
+conservation (PhyloP),,,1.3,0.0323
+pathogenicity (CADD),13.4,,,0.68
+expression (log2 FC),,1.01,,0.1408
+conservation (PhyloP),,,1.35,0.0356
+pathogenicity (CADD),13.6,,,0.72
+expression (log2 FC),,1.04,,0.1583
+conservation (PhyloP),,,1.4,0.0392
+pathogenicity (CADD),13.8,,,0.76
+expression (log2 FC),,1.07,,0.1773
+conservation (PhyloP),,,1.45,0.0431
+pathogenicity (CADD),14.0,,,0.8
+expression (log2 FC),,1.1,,0.1979
+conservation (PhyloP),,,1.5,0.0474
+pathogenicity (CADD),14.2,,,0.84
+expression (log2 FC),,1.13,,0.2201
+conservation (PhyloP),,,1.55,0.0522
+pathogenicity (CADD),14.4,,,0.88
+expression (log2 FC),,1.16,,0.2439
+conservation (PhyloP),,,1.6,0.0573
+pathogenicity (CADD),14.6,,,0.92
+expression (log2 FC),,1.19,,0.2692
+conservation (PhyloP),,,1.65,0.063
+pathogenicity (CADD),14.8,,,0.96
+expression (log2 FC),,1.22,,0.2962
+conservation (PhyloP),,,1.7,0.0691
+pathogenicity (CADD),15.0,,,1.0
+expression (log2 FC),,1.25,,0.3247
+conservation (PhyloP),,,1.75,0.0759
+pathogenicity (CADD),15.2,,,1.0
+expression (log2 FC),,1.28,,0.3546
+conservation (PhyloP),,,1.8,0.0832
+pathogenicity (CADD),15.4,,,1.0
+expression (log2 FC),,1.31,,0.3859
+conservation (PhyloP),,,1.85,0.0911
+pathogenicity (CADD),15.6,,,1.0
+expression (log2 FC),,1.34,,0.4184
+conservation (PhyloP),,,1.9,0.0998
+pathogenicity (CADD),15.8,,,1.0
+expression (log2 FC),,1.37,,0.4521
+conservation (PhyloP),,,1.95,0.1091
+pathogenicity (CADD),16.0,,,1.0
+expression (log2 FC),,1.4,,0.4868
+conservation (PhyloP),,,2.0,0.1192
+pathogenicity (CADD),16.2,,,1.0
+expression (log2 FC),,1.43,,0.5222
+conservation (PhyloP),,,2.05,0.1301
+pathogenicity (CADD),16.4,,,1.0
+expression (log2 FC),,1.46,,0.5581
+conservation (PhyloP),,,2.1,0.1419
+pathogenicity (CADD),16.6,,,1.0
+expression (log2 FC),,1.49,,0.5944
+conservation (PhyloP),,,2.15,0.1545
+pathogenicity (CADD),16.8,,,1.0
+expression (log2 FC),,1.52,,0.6308
+conservation (PhyloP),,,2.2,0.168
+pathogenicity (CADD),17.0,,,1.0
+expression (log2 FC),,1.55,,0.667
+conservation (PhyloP),,,2.25,0.1824
+pathogenicity (CADD),17.2,,,1.0
+expression (log2 FC),,1.58,,0.7027
+conservation (PhyloP),,,2.3,0.1978
+pathogenicity (CADD),17.4,,,1.0
+expression (log2 FC),,1.61,,0.7377
+conservation (PhyloP),,,2.35,0.2142
+pathogenicity (CADD),17.6,,,1.0
+expression (log2 FC),,1.64,,0.7717
+conservation (PhyloP),,,2.4,0.2315
+pathogenicity (CADD),17.8,,,1.0
+expression (log2 FC),,1.67,,0.8043
+conservation (PhyloP),,,2.45,0.2497
+pathogenicity (CADD),18.0,,,1.0
+expression (log2 FC),,1.7,,0.8353
+conservation (PhyloP),,,2.5,0.2689
+pathogenicity (CADD),18.2,,,1.0
+expression (log2 FC),,1.73,,0.8643
+conservation (PhyloP),,,2.55,0.2891
+pathogenicity (CADD),18.4,,,1.0
+expression (log2 FC),,1.76,,0.8912
+conservation (PhyloP),,,2.6,0.31
+pathogenicity (CADD),18.6,,,1.0
+expression (log2 FC),,1.79,,0.9156
+conservation (PhyloP),,,2.65,0.3318
+pathogenicity (CADD),18.8,,,1.0
+expression (log2 FC),,1.82,,0.9373
+conservation (PhyloP),,,2.7,0.3543
+pathogenicity (CADD),19.0,,,1.0
+expression (log2 FC),,1.85,,0.956
+conservation (PhyloP),,,2.75,0.3775
+pathogenicity (CADD),19.2,,,1.0
+expression (log2 FC),,1.88,,0.9716
+conservation (PhyloP),,,2.8,0.4013
+pathogenicity (CADD),19.4,,,1.0
+expression (log2 FC),,1.91,,0.9839
+conservation (PhyloP),,,2.85,0.4256
+pathogenicity (CADD),19.6,,,1.0
+expression (log2 FC),,1.94,,0.9928
+conservation (PhyloP),,,2.9,0.4502
+pathogenicity (CADD),19.8,,,1.0
+expression (log2 FC),,1.97,,0.9982
+conservation (PhyloP),,,2.95,0.475
+pathogenicity (CADD),20.0,,,1.0
+expression (log2 FC),,2.0,,1.0
+conservation (PhyloP),,,3.0,0.5
+pathogenicity (CADD),20.2,,,1.0
+expression (log2 FC),,2.03,,0.9982
+conservation (PhyloP),,,3.05,0.525
+pathogenicity (CADD),20.4,,,1.0
+expression (log2 FC),,2.06,,0.9928
+conservation (PhyloP),,,3.1,0.5498
+pathogenicity (CADD),20.6,,,1.0
+expression (log2 FC),,2.09,,0.9839
+conservation (PhyloP),,,3.15,0.5744
+pathogenicity (CADD),20.8,,,1.0
+expression (log2 FC),,2.12,,0.9716
+conservation (PhyloP),,,3.2,0.5987
+pathogenicity (CADD),21.0,,,1.0
+expression (log2 FC),,2.15,,0.956
+conservation (PhyloP),,,3.25,0.6225
+pathogenicity (CADD),21.2,,,1.0
+expression (log2 FC),,2.18,,0.9373
+conservation (PhyloP),,,3.3,0.6457
+pathogenicity (CADD),21.4,,,1.0
+expression (log2 FC),,2.21,,0.9156
+conservation (PhyloP),,,3.35,0.6682
+pathogenicity (CADD),21.6,,,1.0
+expression (log2 FC),,2.24,,0.8912
+conservation (PhyloP),,,3.4,0.69
+pathogenicity (CADD),21.8,,,1.0
+expression (log2 FC),,2.27,,0.8643
+conservation (PhyloP),,,3.45,0.7109
+pathogenicity (CADD),22.0,,,1.0
+expression (log2 FC),,2.3,,0.8353
+conservation (PhyloP),,,3.5,0.7311
+pathogenicity (CADD),22.2,,,1.0
+expression (log2 FC),,2.33,,0.8043
+conservation (PhyloP),,,3.55,0.7503
+pathogenicity (CADD),22.4,,,1.0
+expression (log2 FC),,2.36,,0.7717
+conservation (PhyloP),,,3.6,0.7685
+pathogenicity (CADD),22.6,,,1.0
+expression (log2 FC),,2.39,,0.7377
+conservation (PhyloP),,,3.65,0.7858
+pathogenicity (CADD),22.8,,,1.0
+expression (log2 FC),,2.42,,0.7027
+conservation (PhyloP),,,3.7,0.8022
+pathogenicity (CADD),23.0,,,1.0
+expression (log2 FC),,2.45,,0.667
+conservation (PhyloP),,,3.75,0.8176
+pathogenicity (CADD),23.2,,,1.0
+expression (log2 FC),,2.48,,0.6308
+conservation (PhyloP),,,3.8,0.832
+pathogenicity (CADD),23.4,,,1.0
+expression (log2 FC),,2.51,,0.5944
+conservation (PhyloP),,,3.85,0.8455
+pathogenicity (CADD),23.6,,,1.0
+expression (log2 FC),,2.54,,0.5581
+conservation (PhyloP),,,3.9,0.8581
+pathogenicity (CADD),23.8,,,1.0
+expression (log2 FC),,2.57,,0.5222
+conservation (PhyloP),,,3.95,0.8699
+pathogenicity (CADD),24.0,,,1.0
+expression (log2 FC),,2.6,,0.4868
+conservation (PhyloP),,,4.0,0.8808
+pathogenicity (CADD),24.2,,,1.0
+expression (log2 FC),,2.63,,0.4521
+conservation (PhyloP),,,4.05,0.8909
+pathogenicity (CADD),24.4,,,1.0
+expression (log2 FC),,2.66,,0.4184
+conservation (PhyloP),,,4.1,0.9002
+pathogenicity (CADD),24.6,,,1.0
+expression (log2 FC),,2.69,,0.3859
+conservation (PhyloP),,,4.15,0.9089
+pathogenicity (CADD),24.8,,,1.0
+expression (log2 FC),,2.72,,0.3546
+conservation (PhyloP),,,4.2,0.9168
+pathogenicity (CADD),25.0,,,1.0
+expression (log2 FC),,2.75,,0.3247
+conservation (PhyloP),,,4.25,0.9241
+pathogenicity (CADD),25.2,,,0.96
+expression (log2 FC),,2.78,,0.2962
+conservation (PhyloP),,,4.3,0.9309
+pathogenicity (CADD),25.4,,,0.92
+expression (log2 FC),,2.81,,0.2692
+conservation (PhyloP),,,4.35,0.937
+pathogenicity (CADD),25.6,,,0.88
+expression (log2 FC),,2.84,,0.2439
+conservation (PhyloP),,,4.4,0.9427
+pathogenicity (CADD),25.8,,,0.84
+expression (log2 FC),,2.87,,0.2201
+conservation (PhyloP),,,4.45,0.9478
+pathogenicity (CADD),26.0,,,0.8
+expression (log2 FC),,2.9,,0.1979
+conservation (PhyloP),,,4.5,0.9526
+pathogenicity (CADD),26.2,,,0.76
+expression (log2 FC),,2.93,,0.1773
+conservation (PhyloP),,,4.55,0.9569
+pathogenicity (CADD),26.4,,,0.72
+expression (log2 FC),,2.96,,0.1583
+conservation (PhyloP),,,4.6,0.9608
+pathogenicity (CADD),26.6,,,0.68
+expression (log2 FC),,2.99,,0.1408
+conservation (PhyloP),,,4.65,0.9644
+pathogenicity (CADD),26.8,,,0.64
+expression (log2 FC),,3.02,,0.1248
+conservation (PhyloP),,,4.7,0.9677
+pathogenicity (CADD),27.0,,,0.6
+expression (log2 FC),,3.05,,0.1103
+conservation (PhyloP),,,4.75,0.9707
+pathogenicity (CADD),27.2,,,0.56
+expression (log2 FC),,3.08,,0.097
+conservation (PhyloP),,,4.8,0.9734
+pathogenicity (CADD),27.4,,,0.52
+expression (log2 FC),,3.11,,0.0851
+conservation (PhyloP),,,4.85,0.9759
+pathogenicity (CADD),27.6,,,0.48
+expression (log2 FC),,3.14,,0.0743
+conservation (PhyloP),,,4.9,0.9781
+pathogenicity (CADD),27.8,,,0.44
+expression (log2 FC),,3.17,,0.0647
+conservation (PhyloP),,,4.95,0.9802
+pathogenicity (CADD),28.0,,,0.4
+expression (log2 FC),,3.2,,0.0561
+conservation (PhyloP),,,5.0,0.982
+pathogenicity (CADD),28.2,,,0.36
+expression (log2 FC),,3.23,,0.0485
+conservation (PhyloP),,,5.05,0.9837
+pathogenicity (CADD),28.4,,,0.32
+expression (log2 FC),,3.26,,0.0418
+conservation (PhyloP),,,5.1,0.9852
+pathogenicity (CADD),28.6,,,0.28
+expression (log2 FC),,3.29,,0.0359
+conservation (PhyloP),,,5.15,0.9866
+pathogenicity (CADD),28.8,,,0.24
+expression (log2 FC),,3.32,,0.0307
+conservation (PhyloP),,,5.2,0.9879
+pathogenicity (CADD),29.0,,,0.2
+expression (log2 FC),,3.35,,0.0261
+conservation (PhyloP),,,5.25,0.989
+pathogenicity (CADD),29.2,,,0.16
+expression (log2 FC),,3.38,,0.0222
+conservation (PhyloP),,,5.3,0.99
+pathogenicity (CADD),29.4,,,0.12
+expression (log2 FC),,3.41,,0.0188
+conservation (PhyloP),,,5.35,0.991
+pathogenicity (CADD),29.6,,,0.08
+expression (log2 FC),,3.44,,0.0158
+conservation (PhyloP),,,5.4,0.9918
+pathogenicity (CADD),29.8,,,0.04
+expression (log2 FC),,3.47,,0.0133
+conservation (PhyloP),,,5.45,0.9926
+pathogenicity (CADD),30.0,,,0.0
+expression (log2 FC),,3.5,,0.0111
+conservation (PhyloP),,,5.5,0.9933
+pathogenicity (CADD),30.2,,,0.0
+expression (log2 FC),,3.53,,0.0093
+conservation (PhyloP),,,5.55,0.9939
+pathogenicity (CADD),30.4,,,0.0
+expression (log2 FC),,3.56,,0.0077
+conservation (PhyloP),,,5.6,0.9945
+pathogenicity (CADD),30.6,,,0.0
+expression (log2 FC),,3.59,,0.0064
+conservation (PhyloP),,,5.65,0.995
+pathogenicity (CADD),30.8,,,0.0
+expression (log2 FC),,3.62,,0.0053
+conservation (PhyloP),,,5.7,0.9955
+pathogenicity (CADD),31.0,,,0.0
+expression (log2 FC),,3.65,,0.0043
+conservation (PhyloP),,,5.75,0.9959
+pathogenicity (CADD),31.2,,,0.0
+expression (log2 FC),,3.68,,0.0035
+conservation (PhyloP),,,5.8,0.9963
+pathogenicity (CADD),31.4,,,0.0
+expression (log2 FC),,3.71,,0.0029
+conservation (PhyloP),,,5.85,0.9967
+pathogenicity (CADD),31.6,,,0.0
+expression (log2 FC),,3.74,,0.0023
+conservation (PhyloP),,,5.9,0.997
+pathogenicity (CADD),31.8,,,0.0
+expression (log2 FC),,3.77,,0.0019
+conservation (PhyloP),,,5.95,0.9973
+pathogenicity (CADD),32.0,,,0.0
+expression (log2 FC),,3.8,,0.0015
+conservation (PhyloP),,,6.0,0.9975
+pathogenicity (CADD),32.2,,,0.0
+expression (log2 FC),,3.83,,0.0012
+conservation (PhyloP),,,6.05,0.9978
+pathogenicity (CADD),32.4,,,0.0
+expression (log2 FC),,3.86,,0.001
+conservation (PhyloP),,,6.1,0.998
+pathogenicity (CADD),32.6,,,0.0
+expression (log2 FC),,3.89,,0.0008
+conservation (PhyloP),,,6.15,0.9982
+pathogenicity (CADD),32.8,,,0.0
+expression (log2 FC),,3.92,,0.0006
+conservation (PhyloP),,,6.2,0.9983
+pathogenicity (CADD),33.0,,,0.0
+expression (log2 FC),,3.95,,0.0005
+conservation (PhyloP),,,6.25,0.9985
+pathogenicity (CADD),33.2,,,0.0
+expression (log2 FC),,3.98,,0.0004
+conservation (PhyloP),,,6.3,0.9986
+pathogenicity (CADD),33.4,,,0.0
+expression (log2 FC),,4.01,,0.0003
+conservation (PhyloP),,,6.35,0.9988
+pathogenicity (CADD),33.6,,,0.0
+expression (log2 FC),,4.04,,0.0002
+conservation (PhyloP),,,6.4,0.9989
+pathogenicity (CADD),33.8,,,0.0
+expression (log2 FC),,4.07,,0.0002
+conservation (PhyloP),,,6.45,0.999
+pathogenicity (CADD),34.0,,,0.0
+expression (log2 FC),,4.1,,0.0001
+conservation (PhyloP),,,6.5,0.9991
+pathogenicity (CADD),34.2,,,0.0
+expression (log2 FC),,4.13,,0.0001
+conservation (PhyloP),,,6.55,0.9992
+pathogenicity (CADD),34.4,,,0.0
+expression (log2 FC),,4.16,,0.0001
+conservation (PhyloP),,,6.6,0.9993
+pathogenicity (CADD),34.6,,,0.0
+expression (log2 FC),,4.19,,0.0001
+conservation (PhyloP),,,6.65,0.9993
+pathogenicity (CADD),34.8,,,0.0
+expression (log2 FC),,4.22,,0.0001
+conservation (PhyloP),,,6.7,0.9994
+pathogenicity (CADD),35.0,,,0.0
+expression (log2 FC),,4.25,,0.0
+conservation (PhyloP),,,6.75,0.9994
+pathogenicity (CADD),35.2,,,0.0
+expression (log2 FC),,4.28,,0.0
+conservation (PhyloP),,,6.8,0.9995
+pathogenicity (CADD),35.4,,,0.0
+expression (log2 FC),,4.31,,0.0
+conservation (PhyloP),,,6.85,0.9995
+pathogenicity (CADD),35.6,,,0.0
+expression (log2 FC),,4.34,,0.0
+conservation (PhyloP),,,6.9,0.9996
+pathogenicity (CADD),35.8,,,0.0
+expression (log2 FC),,4.37,,0.0
+conservation (PhyloP),,,6.95,0.9996
+pathogenicity (CADD),36.0,,,0.0
+expression (log2 FC),,4.4,,0.0
+conservation (PhyloP),,,7.0,0.9997
+pathogenicity (CADD),36.2,,,0.0
+expression (log2 FC),,4.43,,0.0
+conservation (PhyloP),,,7.05,0.9997
+pathogenicity (CADD),36.4,,,0.0
+expression (log2 FC),,4.46,,0.0
+conservation (PhyloP),,,7.1,0.9997
+pathogenicity (CADD),36.6,,,0.0
+expression (log2 FC),,4.49,,0.0
+conservation (PhyloP),,,7.15,0.9998
+pathogenicity (CADD),36.8,,,0.0
+expression (log2 FC),,4.52,,0.0
+conservation (PhyloP),,,7.2,0.9998
+pathogenicity (CADD),37.0,,,0.0
+expression (log2 FC),,4.55,,0.0
+conservation (PhyloP),,,7.25,0.9998
+pathogenicity (CADD),37.2,,,0.0
+expression (log2 FC),,4.58,,0.0
+conservation (PhyloP),,,7.3,0.9998
+pathogenicity (CADD),37.4,,,0.0
+expression (log2 FC),,4.61,,0.0
+conservation (PhyloP),,,7.35,0.9998
+pathogenicity (CADD),37.6,,,0.0
+expression (log2 FC),,4.64,,0.0
+conservation (PhyloP),,,7.4,0.9998
+pathogenicity (CADD),37.8,,,0.0
+expression (log2 FC),,4.67,,0.0
+conservation (PhyloP),,,7.45,0.9999
+pathogenicity (CADD),38.0,,,0.0
+expression (log2 FC),,4.7,,0.0
+conservation (PhyloP),,,7.5,0.9999
+pathogenicity (CADD),38.2,,,0.0
+expression (log2 FC),,4.73,,0.0
+conservation (PhyloP),,,7.55,0.9999
+pathogenicity (CADD),38.4,,,0.0
+expression (log2 FC),,4.76,,0.0
+conservation (PhyloP),,,7.6,0.9999
+pathogenicity (CADD),38.6,,,0.0
+expression (log2 FC),,4.79,,0.0
+conservation (PhyloP),,,7.65,0.9999
+pathogenicity (CADD),38.8,,,0.0
+expression (log2 FC),,4.82,,0.0
+conservation (PhyloP),,,7.7,0.9999
+pathogenicity (CADD),39.0,,,0.0
+expression (log2 FC),,4.85,,0.0
+conservation (PhyloP),,,7.75,0.9999
+pathogenicity (CADD),39.2,,,0.0
+expression (log2 FC),,4.88,,0.0
+conservation (PhyloP),,,7.8,0.9999
+pathogenicity (CADD),39.4,,,0.0
+expression (log2 FC),,4.91,,0.0
+conservation (PhyloP),,,7.85,0.9999
+pathogenicity (CADD),39.6,,,0.0
+expression (log2 FC),,4.94,,0.0
+conservation (PhyloP),,,7.9,0.9999
+pathogenicity (CADD),39.8,,,0.0
+expression (log2 FC),,4.97,,0.0
+conservation (PhyloP),,,7.95,0.9999
+pathogenicity (CADD),40.0,,,0.0
+expression (log2 FC),,5.0,,0.0
+conservation (PhyloP),,,8.0,1.0

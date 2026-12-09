@@ -1,0 +1,2885 @@
+scenario,t_h,ATP,biomass,window
+normal (repository),0.0,1.0,0.5,first 24 h (the repository's window)
+normal (repository),0.1,1.0493,0.5466,first 24 h (the repository's window)
+normal (repository),0.2,1.0972,0.5963,first 24 h (the repository's window)
+normal (repository),0.3,1.144,0.6491,first 24 h (the repository's window)
+normal (repository),0.4,1.1897,0.7047,first 24 h (the repository's window)
+normal (repository),0.5,1.2346,0.7632,first 24 h (the repository's window)
+normal (repository),0.6,1.2788,0.8243,first 24 h (the repository's window)
+normal (repository),0.7,1.3223,0.8881,first 24 h (the repository's window)
+normal (repository),0.8,1.3653,0.9545,first 24 h (the repository's window)
+normal (repository),0.9,1.408,1.0232,first 24 h (the repository's window)
+normal (repository),1.0,1.4505,1.0942,first 24 h (the repository's window)
+normal (repository),1.1,1.4928,1.1675,first 24 h (the repository's window)
+normal (repository),1.2,1.535,1.243,first 24 h (the repository's window)
+normal (repository),1.3,1.5772,1.3204,first 24 h (the repository's window)
+normal (repository),1.4,1.6195,1.3998,first 24 h (the repository's window)
+normal (repository),1.5,1.6619,1.4811,first 24 h (the repository's window)
+normal (repository),1.6,1.7045,1.5641,first 24 h (the repository's window)
+normal (repository),1.7,1.7472,1.6487,first 24 h (the repository's window)
+normal (repository),1.8,1.7903,1.735,first 24 h (the repository's window)
+normal (repository),1.9,1.8336,1.8227,first 24 h (the repository's window)
+normal (repository),2.0,1.8771,1.9117,first 24 h (the repository's window)
+normal (repository),2.1,1.9209,2.0021,first 24 h (the repository's window)
+normal (repository),2.2,1.965,2.0937,first 24 h (the repository's window)
+normal (repository),2.3,2.0093,2.1863,first 24 h (the repository's window)
+normal (repository),2.4,2.0538,2.28,first 24 h (the repository's window)
+normal (repository),2.5,2.0984,2.3746,first 24 h (the repository's window)
+normal (repository),2.6,2.1432,2.47,first 24 h (the repository's window)
+normal (repository),2.7,2.188,2.5662,first 24 h (the repository's window)
+normal (repository),2.8,2.2328,2.6631,first 24 h (the repository's window)
+normal (repository),2.9,2.2775,2.7605,first 24 h (the repository's window)
+normal (repository),3.0,2.3221,2.8584,first 24 h (the repository's window)
+normal (repository),3.1,2.3664,2.9567,first 24 h (the repository's window)
+normal (repository),3.2,2.4105,3.0554,first 24 h (the repository's window)
+normal (repository),3.3,2.4541,3.1543,first 24 h (the repository's window)
+normal (repository),3.4,2.4973,3.2533,first 24 h (the repository's window)
+normal (repository),3.5,2.5399,3.3525,first 24 h (the repository's window)
+normal (repository),3.6,2.5818,3.4517,first 24 h (the repository's window)
+normal (repository),3.7,2.623,3.5509,first 24 h (the repository's window)
+normal (repository),3.8,2.6633,3.65,first 24 h (the repository's window)
+normal (repository),3.9,2.7027,3.7489,first 24 h (the repository's window)
+normal (repository),4.0,2.741,3.8476,first 24 h (the repository's window)
+normal (repository),4.1,2.7782,3.946,first 24 h (the repository's window)
+normal (repository),4.2,2.8142,4.0441,first 24 h (the repository's window)
+normal (repository),4.3,2.8488,4.1419,first 24 h (the repository's window)
+normal (repository),4.4,2.8821,4.2392,first 24 h (the repository's window)
+normal (repository),4.5,2.9139,4.336,first 24 h (the repository's window)
+normal (repository),4.6,2.9442,4.4323,first 24 h (the repository's window)
+normal (repository),4.7,2.9729,4.5282,first 24 h (the repository's window)
+normal (repository),4.8,2.9999,4.6234,first 24 h (the repository's window)
+normal (repository),4.9,3.0252,4.718,first 24 h (the repository's window)
+normal (repository),5.0,3.0488,4.8121,first 24 h (the repository's window)
+normal (repository),5.1,3.0706,4.9055,first 24 h (the repository's window)
+normal (repository),5.2,3.0905,4.9982,first 24 h (the repository's window)
+normal (repository),5.3,3.1086,5.0903,first 24 h (the repository's window)
+normal (repository),5.4,3.1249,5.1817,first 24 h (the repository's window)
+normal (repository),5.5,3.1393,5.2724,first 24 h (the repository's window)
+normal (repository),5.6,3.1519,5.3624,first 24 h (the repository's window)
+normal (repository),5.7,3.1626,5.4518,first 24 h (the repository's window)
+normal (repository),5.8,3.1715,5.5405,first 24 h (the repository's window)
+normal (repository),5.9,3.1785,5.6285,first 24 h (the repository's window)
+normal (repository),6.0,3.1839,5.7159,first 24 h (the repository's window)
+normal (repository),6.1,3.1875,5.8026,first 24 h (the repository's window)
+normal (repository),6.2,3.1895,5.8887,first 24 h (the repository's window)
+normal (repository),6.3,3.1899,5.9741,first 24 h (the repository's window)
+normal (repository),6.4,3.1888,6.059,first 24 h (the repository's window)
+normal (repository),6.5,3.1863,6.1433,first 24 h (the repository's window)
+normal (repository),6.6,3.1824,6.2271,first 24 h (the repository's window)
+normal (repository),6.7,3.1772,6.3103,first 24 h (the repository's window)
+normal (repository),6.8,3.1709,6.393,first 24 h (the repository's window)
+normal (repository),6.9,3.1635,6.4753,first 24 h (the repository's window)
+normal (repository),7.0,3.1551,6.557,first 24 h (the repository's window)
+normal (repository),7.1,3.1459,6.6384,first 24 h (the repository's window)
+normal (repository),7.2,3.136,6.7194,first 24 h (the repository's window)
+normal (repository),7.3,3.1254,6.8,first 24 h (the repository's window)
+normal (repository),7.4,3.1144,6.8803,first 24 h (the repository's window)
+normal (repository),7.5,3.103,6.9602,first 24 h (the repository's window)
+normal (repository),7.6,3.0913,7.0399,first 24 h (the repository's window)
+normal (repository),7.7,3.0795,7.1193,first 24 h (the repository's window)
+normal (repository),7.8,3.0677,7.1985,first 24 h (the repository's window)
+normal (repository),7.9,3.056,7.2774,first 24 h (the repository's window)
+normal (repository),8.0,3.0445,7.3562,first 24 h (the repository's window)
+normal (repository),8.1,3.0333,7.4347,first 24 h (the repository's window)
+normal (repository),8.2,3.0226,7.5132,first 24 h (the repository's window)
+normal (repository),8.3,3.0125,7.5914,first 24 h (the repository's window)
+normal (repository),8.4,3.003,7.6696,first 24 h (the repository's window)
+normal (repository),8.5,2.9943,7.7476,first 24 h (the repository's window)
+normal (repository),8.6,2.9864,7.8255,first 24 h (the repository's window)
+normal (repository),8.7,2.9795,7.9034,first 24 h (the repository's window)
+normal (repository),8.8,2.9736,7.9811,first 24 h (the repository's window)
+normal (repository),8.9,2.9688,8.0587,first 24 h (the repository's window)
+normal (repository),9.0,2.9651,8.1363,first 24 h (the repository's window)
+normal (repository),9.1,2.9626,8.2137,first 24 h (the repository's window)
+normal (repository),9.2,2.9613,8.2911,first 24 h (the repository's window)
+normal (repository),9.3,2.9614,8.3683,first 24 h (the repository's window)
+normal (repository),9.4,2.9628,8.4454,first 24 h (the repository's window)
+normal (repository),9.5,2.9655,8.5224,first 24 h (the repository's window)
+normal (repository),9.6,2.9695,8.5992,first 24 h (the repository's window)
+normal (repository),9.7,2.9749,8.6759,first 24 h (the repository's window)
+normal (repository),9.8,2.9817,8.7524,first 24 h (the repository's window)
+normal (repository),9.9,2.9898,8.8287,first 24 h (the repository's window)
+normal (repository),10.0,2.9992,8.9047,first 24 h (the repository's window)
+normal (repository),10.1,3.0098,8.9805,first 24 h (the repository's window)
+normal (repository),10.2,3.0217,9.056,first 24 h (the repository's window)
+normal (repository),10.3,3.0348,9.1311,first 24 h (the repository's window)
+normal (repository),10.4,3.0489,9.206,first 24 h (the repository's window)
+normal (repository),10.5,3.0642,9.2804,first 24 h (the repository's window)
+normal (repository),10.6,3.0804,9.3545,first 24 h (the repository's window)
+normal (repository),10.7,3.0975,9.4281,first 24 h (the repository's window)
+normal (repository),10.8,3.1154,9.5012,first 24 h (the repository's window)
+normal (repository),10.9,3.134,9.5739,first 24 h (the repository's window)
+normal (repository),11.0,3.1533,9.646,first 24 h (the repository's window)
+normal (repository),11.1,3.1731,9.7175,first 24 h (the repository's window)
+normal (repository),11.2,3.1933,9.7884,first 24 h (the repository's window)
+normal (repository),11.3,3.2138,9.8587,first 24 h (the repository's window)
+normal (repository),11.4,3.2345,9.9283,first 24 h (the repository's window)
+normal (repository),11.5,3.2553,9.9972,first 24 h (the repository's window)
+normal (repository),11.6,3.2761,10.0653,first 24 h (the repository's window)
+normal (repository),11.7,3.2968,10.1327,first 24 h (the repository's window)
+normal (repository),11.8,3.3172,10.1993,first 24 h (the repository's window)
+normal (repository),11.9,3.3372,10.2651,first 24 h (the repository's window)
+normal (repository),12.0,3.3568,10.3301,first 24 h (the repository's window)
+normal (repository),12.1,3.3758,10.3942,first 24 h (the repository's window)
+normal (repository),12.2,3.3941,10.4574,first 24 h (the repository's window)
+normal (repository),12.3,3.4116,10.5198,first 24 h (the repository's window)
+normal (repository),12.4,3.4282,10.5812,first 24 h (the repository's window)
+normal (repository),12.5,3.4439,10.6417,first 24 h (the repository's window)
+normal (repository),12.6,3.4585,10.7013,first 24 h (the repository's window)
+normal (repository),12.7,3.472,10.7599,first 24 h (the repository's window)
+normal (repository),12.8,3.4843,10.8176,first 24 h (the repository's window)
+normal (repository),12.9,3.4953,10.8744,first 24 h (the repository's window)
+normal (repository),13.0,3.505,10.9302,first 24 h (the repository's window)
+normal (repository),13.1,3.5133,10.985,first 24 h (the repository's window)
+normal (repository),13.2,3.5201,11.039,first 24 h (the repository's window)
+normal (repository),13.3,3.5256,11.092,first 24 h (the repository's window)
+normal (repository),13.4,3.5295,11.1441,first 24 h (the repository's window)
+normal (repository),13.5,3.532,11.1953,first 24 h (the repository's window)
+normal (repository),13.6,3.5329,11.2457,first 24 h (the repository's window)
+normal (repository),13.7,3.5323,11.2952,first 24 h (the repository's window)
+normal (repository),13.8,3.5303,11.3439,first 24 h (the repository's window)
+normal (repository),13.9,3.5268,11.3917,first 24 h (the repository's window)
+normal (repository),14.0,3.5218,11.4388,first 24 h (the repository's window)
+normal (repository),14.1,3.5155,11.4851,first 24 h (the repository's window)
+normal (repository),14.2,3.5078,11.5308,first 24 h (the repository's window)
+normal (repository),14.3,3.4988,11.5757,first 24 h (the repository's window)
+normal (repository),14.4,3.4885,11.62,first 24 h (the repository's window)
+normal (repository),14.5,3.4771,11.6636,first 24 h (the repository's window)
+normal (repository),14.6,3.4646,11.7067,first 24 h (the repository's window)
+normal (repository),14.7,3.4511,11.7492,first 24 h (the repository's window)
+normal (repository),14.8,3.4367,11.7913,first 24 h (the repository's window)
+normal (repository),14.9,3.4214,11.8328,first 24 h (the repository's window)
+normal (repository),15.0,3.4055,11.874,first 24 h (the repository's window)
+normal (repository),15.1,3.3889,11.9147,first 24 h (the repository's window)
+normal (repository),15.2,3.3718,11.9551,first 24 h (the repository's window)
+normal (repository),15.3,3.3542,11.9951,first 24 h (the repository's window)
+normal (repository),15.4,3.3364,12.0349,first 24 h (the repository's window)
+normal (repository),15.5,3.3185,12.0745,first 24 h (the repository's window)
+normal (repository),15.6,3.3004,12.1138,first 24 h (the repository's window)
+normal (repository),15.7,3.2824,12.153,first 24 h (the repository's window)
+normal (repository),15.8,3.2646,12.192,first 24 h (the repository's window)
+normal (repository),15.9,3.2471,12.2309,first 24 h (the repository's window)
+normal (repository),16.0,3.2299,12.2698,first 24 h (the repository's window)
+normal (repository),16.1,3.2133,12.3085,first 24 h (the repository's window)
+normal (repository),16.2,3.1973,12.3473,first 24 h (the repository's window)
+normal (repository),16.3,3.182,12.386,first 24 h (the repository's window)
+normal (repository),16.4,3.1675,12.4248,first 24 h (the repository's window)
+normal (repository),16.5,3.1539,12.4636,first 24 h (the repository's window)
+normal (repository),16.6,3.1414,12.5024,first 24 h (the repository's window)
+normal (repository),16.7,3.1298,12.5413,first 24 h (the repository's window)
+normal (repository),16.8,3.1195,12.5802,first 24 h (the repository's window)
+normal (repository),16.9,3.1103,12.6192,first 24 h (the repository's window)
+normal (repository),17.0,3.1025,12.6583,first 24 h (the repository's window)
+normal (repository),17.1,3.0959,12.6975,first 24 h (the repository's window)
+normal (repository),17.2,3.0907,12.7368,first 24 h (the repository's window)
+normal (repository),17.3,3.087,12.7761,first 24 h (the repository's window)
+normal (repository),17.4,3.0846,12.8156,first 24 h (the repository's window)
+normal (repository),17.5,3.0837,12.855,first 24 h (the repository's window)
+normal (repository),17.6,3.0843,12.8945,first 24 h (the repository's window)
+normal (repository),17.7,3.0863,12.9341,first 24 h (the repository's window)
+normal (repository),17.8,3.0898,12.9737,first 24 h (the repository's window)
+normal (repository),17.9,3.0947,13.0132,first 24 h (the repository's window)
+normal (repository),18.0,3.101,13.0528,first 24 h (the repository's window)
+normal (repository),18.1,3.1086,13.0923,first 24 h (the repository's window)
+normal (repository),18.2,3.1176,13.1317,first 24 h (the repository's window)
+normal (repository),18.3,3.1278,13.171,first 24 h (the repository's window)
+normal (repository),18.4,3.1392,13.2102,first 24 h (the repository's window)
+normal (repository),18.5,3.1518,13.2492,first 24 h (the repository's window)
+normal (repository),18.6,3.1654,13.2881,first 24 h (the repository's window)
+normal (repository),18.7,3.18,13.3267,first 24 h (the repository's window)
+normal (repository),18.8,3.1955,13.3651,first 24 h (the repository's window)
+normal (repository),18.9,3.2117,13.4032,first 24 h (the repository's window)
+normal (repository),19.0,3.2287,13.441,first 24 h (the repository's window)
+normal (repository),19.1,3.2463,13.4785,first 24 h (the repository's window)
+normal (repository),19.2,3.2643,13.5156,first 24 h (the repository's window)
+normal (repository),19.3,3.2827,13.5522,first 24 h (the repository's window)
+normal (repository),19.4,3.3014,13.5885,first 24 h (the repository's window)
+normal (repository),19.5,3.3202,13.6242,first 24 h (the repository's window)
+normal (repository),19.6,3.3391,13.6595,first 24 h (the repository's window)
+normal (repository),19.7,3.3579,13.6942,first 24 h (the repository's window)
+normal (repository),19.8,3.3765,13.7284,first 24 h (the repository's window)
+normal (repository),19.9,3.3948,13.762,first 24 h (the repository's window)
+normal (repository),20.0,3.4126,13.7949,first 24 h (the repository's window)
+normal (repository),20.1,3.43,13.8273,first 24 h (the repository's window)
+normal (repository),20.2,3.4467,13.859,first 24 h (the repository's window)
+normal (repository),20.3,3.4627,13.8901,first 24 h (the repository's window)
+normal (repository),20.4,3.4778,13.9205,first 24 h (the repository's window)
+normal (repository),20.5,3.492,13.9502,first 24 h (the repository's window)
+normal (repository),20.6,3.5052,13.9792,first 24 h (the repository's window)
+normal (repository),20.7,3.5173,14.0075,first 24 h (the repository's window)
+normal (repository),20.8,3.5282,14.0351,first 24 h (the repository's window)
+normal (repository),20.9,3.5379,14.062,first 24 h (the repository's window)
+normal (repository),21.0,3.5464,14.0882,first 24 h (the repository's window)
+normal (repository),21.1,3.5534,14.1137,first 24 h (the repository's window)
+normal (repository),21.2,3.5591,14.1384,first 24 h (the repository's window)
+normal (repository),21.3,3.5634,14.1625,first 24 h (the repository's window)
+normal (repository),21.4,3.5662,14.186,first 24 h (the repository's window)
+normal (repository),21.5,3.5676,14.2087,first 24 h (the repository's window)
+normal (repository),21.6,3.5675,14.2308,first 24 h (the repository's window)
+normal (repository),21.7,3.5659,14.2523,first 24 h (the repository's window)
+normal (repository),21.8,3.5629,14.2732,first 24 h (the repository's window)
+normal (repository),21.9,3.5584,14.2935,first 24 h (the repository's window)
+normal (repository),22.0,3.5525,14.3133,first 24 h (the repository's window)
+normal (repository),22.1,3.5452,14.3325,first 24 h (the repository's window)
+normal (repository),22.2,3.5367,14.3513,first 24 h (the repository's window)
+normal (repository),22.3,3.5268,14.3695,first 24 h (the repository's window)
+normal (repository),22.4,3.5157,14.3874,first 24 h (the repository's window)
+normal (repository),22.5,3.5035,14.4048,first 24 h (the repository's window)
+normal (repository),22.6,3.4902,14.4219,first 24 h (the repository's window)
+normal (repository),22.7,3.476,14.4387,first 24 h (the repository's window)
+normal (repository),22.8,3.4608,14.4552,first 24 h (the repository's window)
+normal (repository),22.9,3.4449,14.4714,first 24 h (the repository's window)
+normal (repository),23.0,3.4282,14.4875,first 24 h (the repository's window)
+normal (repository),23.1,3.4109,14.5033,first 24 h (the repository's window)
+normal (repository),23.2,3.3931,14.519,first 24 h (the repository's window)
+normal (repository),23.3,3.375,14.5346,first 24 h (the repository's window)
+normal (repository),23.4,3.3566,14.5501,first 24 h (the repository's window)
+normal (repository),23.5,3.338,14.5657,first 24 h (the repository's window)
+normal (repository),23.6,3.3194,14.5812,first 24 h (the repository's window)
+normal (repository),23.7,3.3008,14.5967,first 24 h (the repository's window)
+normal (repository),23.8,3.2825,14.6123,first 24 h (the repository's window)
+normal (repository),23.9,3.2644,14.628,first 24 h (the repository's window)
+normal (repository),24.0,3.2468,14.6439,first 24 h (the repository's window)
+normal (repository),24.1,3.2296,14.6598,24 to 72 h
+normal (repository),24.2,3.2132,14.676,24 to 72 h
+normal (repository),24.3,3.1974,14.6923,24 to 72 h
+normal (repository),24.4,3.1824,14.7089,24 to 72 h
+normal (repository),24.5,3.1684,14.7257,24 to 72 h
+normal (repository),24.6,3.1554,14.7427,24 to 72 h
+normal (repository),24.7,3.1435,14.76,24 to 72 h
+normal (repository),24.8,3.1327,14.7775,24 to 72 h
+normal (repository),24.9,3.1232,14.7953,24 to 72 h
+normal (repository),25.0,3.1149,14.8134,24 to 72 h
+normal (repository),25.1,3.108,14.8318,24 to 72 h
+normal (repository),25.2,3.1025,14.8504,24 to 72 h
+normal (repository),25.3,3.0984,14.8693,24 to 72 h
+normal (repository),25.4,3.0957,14.8884,24 to 72 h
+normal (repository),25.5,3.0945,14.9078,24 to 72 h
+normal (repository),25.6,3.0947,14.9274,24 to 72 h
+normal (repository),25.7,3.0964,14.9473,24 to 72 h
+normal (repository),25.8,3.0996,14.9673,24 to 72 h
+normal (repository),25.9,3.1042,14.9875,24 to 72 h
+normal (repository),26.0,3.1102,15.0079,24 to 72 h
+normal (repository),26.1,3.1176,15.0284,24 to 72 h
+normal (repository),26.2,3.1263,15.0489,24 to 72 h
+normal (repository),26.3,3.1362,15.0696,24 to 72 h
+normal (repository),26.4,3.1474,15.0903,24 to 72 h
+normal (repository),26.5,3.1597,15.1111,24 to 72 h
+normal (repository),26.6,3.1731,15.1318,24 to 72 h
+normal (repository),26.7,3.1875,15.1525,24 to 72 h
+normal (repository),26.8,3.2027,15.1731,24 to 72 h
+normal (repository),26.9,3.2188,15.1935,24 to 72 h
+normal (repository),27.0,3.2355,15.2139,24 to 72 h
+normal (repository),27.1,3.2529,15.234,24 to 72 h
+normal (repository),27.2,3.2707,15.2539,24 to 72 h
+normal (repository),27.3,3.289,15.2736,24 to 72 h
+normal (repository),27.4,3.3075,15.293,24 to 72 h
+normal (repository),27.5,3.3261,15.3121,24 to 72 h
+normal (repository),27.6,3.3448,15.3309,24 to 72 h
+normal (repository),27.7,3.3634,15.3493,24 to 72 h
+normal (repository),27.8,3.3819,15.3672,24 to 72 h
+normal (repository),27.9,3.4,15.3848,24 to 72 h
+normal (repository),28.0,3.4177,15.4019,24 to 72 h
+normal (repository),28.1,3.4349,15.4185,24 to 72 h
+normal (repository),28.2,3.4515,15.4346,24 to 72 h
+normal (repository),28.3,3.4673,15.4503,24 to 72 h
+normal (repository),28.4,3.4823,15.4654,24 to 72 h
+normal (repository),28.5,3.4964,15.4799,24 to 72 h
+normal (repository),28.6,3.5094,15.4939,24 to 72 h
+normal (repository),28.7,3.5214,15.5074,24 to 72 h
+normal (repository),28.8,3.5322,15.5202,24 to 72 h
+normal (repository),28.9,3.5418,15.5325,24 to 72 h
+normal (repository),29.0,3.5501,15.5443,24 to 72 h
+normal (repository),29.1,3.5571,15.5555,24 to 72 h
+normal (repository),29.2,3.5627,15.5661,24 to 72 h
+normal (repository),29.3,3.5668,15.5761,24 to 72 h
+normal (repository),29.4,3.5695,15.5857,24 to 72 h
+normal (repository),29.5,3.5708,15.5946,24 to 72 h
+normal (repository),29.6,3.5706,15.6031,24 to 72 h
+normal (repository),29.7,3.5689,15.6111,24 to 72 h
+normal (repository),29.8,3.5658,15.6186,24 to 72 h
+normal (repository),29.9,3.5612,15.6257,24 to 72 h
+normal (repository),30.0,3.5553,15.6323,24 to 72 h
+normal (repository),30.1,3.5479,15.6386,24 to 72 h
+normal (repository),30.2,3.5393,15.6445,24 to 72 h
+normal (repository),30.3,3.5293,15.65,24 to 72 h
+normal (repository),30.4,3.5182,15.6552,24 to 72 h
+normal (repository),30.5,3.5059,15.6602,24 to 72 h
+normal (repository),30.6,3.4926,15.6649,24 to 72 h
+normal (repository),30.7,3.4782,15.6694,24 to 72 h
+normal (repository),30.8,3.463,15.6738,24 to 72 h
+normal (repository),30.9,3.447,15.678,24 to 72 h
+normal (repository),31.0,3.4302,15.6821,24 to 72 h
+normal (repository),31.1,3.4129,15.6862,24 to 72 h
+normal (repository),31.2,3.3951,15.6902,24 to 72 h
+normal (repository),31.3,3.3769,15.6943,24 to 72 h
+normal (repository),31.4,3.3584,15.6984,24 to 72 h
+normal (repository),31.5,3.3398,15.7025,24 to 72 h
+normal (repository),31.6,3.3211,15.7068,24 to 72 h
+normal (repository),31.7,3.3025,15.7113,24 to 72 h
+normal (repository),31.8,3.2841,15.7159,24 to 72 h
+normal (repository),31.9,3.266,15.7207,24 to 72 h
+normal (repository),32.0,3.2483,15.7257,24 to 72 h
+normal (repository),32.1,3.2311,15.731,24 to 72 h
+normal (repository),32.2,3.2146,15.7366,24 to 72 h
+normal (repository),32.3,3.1988,15.7424,24 to 72 h
+normal (repository),32.4,3.1838,15.7486,24 to 72 h
+normal (repository),32.5,3.1697,15.7551,24 to 72 h
+normal (repository),32.6,3.1567,15.7619,24 to 72 h
+normal (repository),32.7,3.1447,15.7691,24 to 72 h
+normal (repository),32.8,3.1339,15.7767,24 to 72 h
+normal (repository),32.9,3.1243,15.7846,24 to 72 h
+normal (repository),33.0,3.1161,15.7929,24 to 72 h
+normal (repository),33.1,3.1091,15.8016,24 to 72 h
+normal (repository),33.2,3.1036,15.8106,24 to 72 h
+normal (repository),33.3,3.0994,15.82,24 to 72 h
+normal (repository),33.4,3.0967,15.8297,24 to 72 h
+normal (repository),33.5,3.0954,15.8398,24 to 72 h
+normal (repository),33.6,3.0957,15.8502,24 to 72 h
+normal (repository),33.7,3.0973,15.8609,24 to 72 h
+normal (repository),33.8,3.1005,15.8719,24 to 72 h
+normal (repository),33.9,3.105,15.8831,24 to 72 h
+normal (repository),34.0,3.111,15.8946,24 to 72 h
+normal (repository),34.1,3.1184,15.9063,24 to 72 h
+normal (repository),34.2,3.127,15.9182,24 to 72 h
+normal (repository),34.3,3.137,15.9303,24 to 72 h
+normal (repository),34.4,3.1481,15.9425,24 to 72 h
+normal (repository),34.5,3.1604,15.9548,24 to 72 h
+normal (repository),34.6,3.1738,15.9671,24 to 72 h
+normal (repository),34.7,3.1881,15.9795,24 to 72 h
+normal (repository),34.8,3.2034,15.9919,24 to 72 h
+normal (repository),34.9,3.2194,16.0043,24 to 72 h
+normal (repository),35.0,3.2362,16.0166,24 to 72 h
+normal (repository),35.1,3.2535,16.0288,24 to 72 h
+normal (repository),35.2,3.2713,16.0408,24 to 72 h
+normal (repository),35.3,3.2895,16.0527,24 to 72 h
+normal (repository),35.4,3.308,16.0644,24 to 72 h
+normal (repository),35.5,3.3267,16.0758,24 to 72 h
+normal (repository),35.6,3.3453,16.087,24 to 72 h
+normal (repository),35.7,3.3639,16.0979,24 to 72 h
+normal (repository),35.8,3.3824,16.1084,24 to 72 h
+normal (repository),35.9,3.4005,16.1186,24 to 72 h
+normal (repository),36.0,3.4182,16.1285,24 to 72 h
+normal (repository),36.1,3.4353,16.1379,24 to 72 h
+normal (repository),36.2,3.4519,16.1469,24 to 72 h
+normal (repository),36.3,3.4677,16.1554,24 to 72 h
+normal (repository),36.4,3.4827,16.1635,24 to 72 h
+normal (repository),36.5,3.4968,16.1712,24 to 72 h
+normal (repository),36.6,3.5098,16.1783,24 to 72 h
+normal (repository),36.7,3.5218,16.185,24 to 72 h
+normal (repository),36.8,3.5326,16.1911,24 to 72 h
+normal (repository),36.9,3.5422,16.1968,24 to 72 h
+normal (repository),37.0,3.5505,16.2019,24 to 72 h
+normal (repository),37.1,3.5574,16.2066,24 to 72 h
+normal (repository),37.2,3.563,16.2107,24 to 72 h
+normal (repository),37.3,3.5671,16.2144,24 to 72 h
+normal (repository),37.4,3.5698,16.2176,24 to 72 h
+normal (repository),37.5,3.5711,16.2203,24 to 72 h
+normal (repository),37.6,3.5709,16.2226,24 to 72 h
+normal (repository),37.7,3.5692,16.2244,24 to 72 h
+normal (repository),37.8,3.5661,16.2258,24 to 72 h
+normal (repository),37.9,3.5615,16.2269,24 to 72 h
+normal (repository),38.0,3.5555,16.2275,24 to 72 h
+normal (repository),38.1,3.5482,16.2279,24 to 72 h
+normal (repository),38.2,3.5395,16.2279,24 to 72 h
+normal (repository),38.3,3.5296,16.2276,24 to 72 h
+normal (repository),38.4,3.5184,16.2271,24 to 72 h
+normal (repository),38.5,3.5061,16.2264,24 to 72 h
+normal (repository),38.6,3.4928,16.2255,24 to 72 h
+normal (repository),38.7,3.4784,16.2245,24 to 72 h
+normal (repository),38.8,3.4632,16.2233,24 to 72 h
+normal (repository),38.9,3.4472,16.2221,24 to 72 h
+normal (repository),39.0,3.4304,16.2208,24 to 72 h
+normal (repository),39.1,3.4131,16.2195,24 to 72 h
+normal (repository),39.2,3.3953,16.2182,24 to 72 h
+normal (repository),39.3,3.3771,16.217,24 to 72 h
+normal (repository),39.4,3.3586,16.2159,24 to 72 h
+normal (repository),39.5,3.3399,16.215,24 to 72 h
+normal (repository),39.6,3.3213,16.2142,24 to 72 h
+normal (repository),39.7,3.3027,16.2135,24 to 72 h
+normal (repository),39.8,3.2842,16.2132,24 to 72 h
+normal (repository),39.9,3.2661,16.213,24 to 72 h
+normal (repository),40.0,3.2484,16.2132,24 to 72 h
+normal (repository),40.1,3.2313,16.2136,24 to 72 h
+normal (repository),40.2,3.2147,16.2144,24 to 72 h
+normal (repository),40.3,3.1989,16.2155,24 to 72 h
+normal (repository),40.4,3.1839,16.217,24 to 72 h
+normal (repository),40.5,3.1699,16.2188,24 to 72 h
+normal (repository),40.6,3.1568,16.2211,24 to 72 h
+normal (repository),40.7,3.1448,16.2237,24 to 72 h
+normal (repository),40.8,3.134,16.2268,24 to 72 h
+normal (repository),40.9,3.1245,16.2302,24 to 72 h
+normal (repository),41.0,3.1162,16.2341,24 to 72 h
+normal (repository),41.1,3.1092,16.2384,24 to 72 h
+normal (repository),41.2,3.1036,16.243,24 to 72 h
+normal (repository),41.3,3.0995,16.2481,24 to 72 h
+normal (repository),41.4,3.0968,16.2536,24 to 72 h
+normal (repository),41.5,3.0955,16.2595,24 to 72 h
+normal (repository),41.6,3.0957,16.2657,24 to 72 h
+normal (repository),41.7,3.0974,16.2722,24 to 72 h
+normal (repository),41.8,3.1006,16.2791,24 to 72 h
+normal (repository),41.9,3.1051,16.2863,24 to 72 h
+normal (repository),42.0,3.1111,16.2938,24 to 72 h
+normal (repository),42.1,3.1184,16.3016,24 to 72 h
+normal (repository),42.2,3.1271,16.3095,24 to 72 h
+normal (repository),42.3,3.1371,16.3177,24 to 72 h
+normal (repository),42.4,3.1482,16.326,24 to 72 h
+normal (repository),42.5,3.1605,16.3345,24 to 72 h
+normal (repository),42.6,3.1739,16.3431,24 to 72 h
+normal (repository),42.7,3.1882,16.3518,24 to 72 h
+normal (repository),42.8,3.2034,16.3605,24 to 72 h
+normal (repository),42.9,3.2195,16.3692,24 to 72 h
+normal (repository),43.0,3.2362,16.3778,24 to 72 h
+normal (repository),43.1,3.2536,16.3864,24 to 72 h
+normal (repository),43.2,3.2714,16.3949,24 to 72 h
+normal (repository),43.3,3.2896,16.4033,24 to 72 h
+normal (repository),43.4,3.3081,16.4115,24 to 72 h
+normal (repository),43.5,3.3267,16.4195,24 to 72 h
+normal (repository),43.6,3.3454,16.4272,24 to 72 h
+normal (repository),43.7,3.364,16.4347,24 to 72 h
+normal (repository),43.8,3.3824,16.4419,24 to 72 h
+normal (repository),43.9,3.4005,16.4488,24 to 72 h
+normal (repository),44.0,3.4182,16.4554,24 to 72 h
+normal (repository),44.1,3.4354,16.4615,24 to 72 h
+normal (repository),44.2,3.4519,16.4673,24 to 72 h
+normal (repository),44.3,3.4677,16.4727,24 to 72 h
+normal (repository),44.4,3.4827,16.4776,24 to 72 h
+normal (repository),44.5,3.4968,16.4821,24 to 72 h
+normal (repository),44.6,3.5098,16.4862,24 to 72 h
+normal (repository),44.7,3.5218,16.4898,24 to 72 h
+normal (repository),44.8,3.5326,16.4929,24 to 72 h
+normal (repository),44.9,3.5422,16.4955,24 to 72 h
+normal (repository),45.0,3.5505,16.4977,24 to 72 h
+normal (repository),45.1,3.5574,16.4994,24 to 72 h
+normal (repository),45.2,3.563,16.5007,24 to 72 h
+normal (repository),45.3,3.5672,16.5014,24 to 72 h
+normal (repository),45.4,3.5699,16.5018,24 to 72 h
+normal (repository),45.5,3.5711,16.5017,24 to 72 h
+normal (repository),45.6,3.5709,16.5011,24 to 72 h
+normal (repository),45.7,3.5692,16.5002,24 to 72 h
+normal (repository),45.8,3.5661,16.4989,24 to 72 h
+normal (repository),45.9,3.5615,16.4972,24 to 72 h
+normal (repository),46.0,3.5556,16.4952,24 to 72 h
+normal (repository),46.1,3.5482,16.4929,24 to 72 h
+normal (repository),46.2,3.5395,16.4903,24 to 72 h
+normal (repository),46.3,3.5296,16.4874,24 to 72 h
+normal (repository),46.4,3.5184,16.4843,24 to 72 h
+normal (repository),46.5,3.5062,16.481,24 to 72 h
+normal (repository),46.6,3.4928,16.4776,24 to 72 h
+normal (repository),46.7,3.4785,16.474,24 to 72 h
+normal (repository),46.8,3.4632,16.4704,24 to 72 h
+normal (repository),46.9,3.4472,16.4667,24 to 72 h
+normal (repository),47.0,3.4304,16.463,24 to 72 h
+normal (repository),47.1,3.4131,16.4593,24 to 72 h
+normal (repository),47.2,3.3953,16.4556,24 to 72 h
+normal (repository),47.3,3.3771,16.4521,24 to 72 h
+normal (repository),47.4,3.3586,16.4486,24 to 72 h
+normal (repository),47.5,3.34,16.4454,24 to 72 h
+normal (repository),47.6,3.3213,16.4423,24 to 72 h
+normal (repository),47.7,3.3027,16.4394,24 to 72 h
+normal (repository),47.8,3.2843,16.4367,24 to 72 h
+normal (repository),47.9,3.2661,16.4344,24 to 72 h
+normal (repository),48.0,3.2484,16.4323,24 to 72 h
+normal (repository),48.1,3.2313,16.4306,24 to 72 h
+normal (repository),48.2,3.2147,16.4292,24 to 72 h
+normal (repository),48.3,3.1989,16.4282,24 to 72 h
+normal (repository),48.4,3.1839,16.4275,24 to 72 h
+normal (repository),48.5,3.1699,16.4273,24 to 72 h
+normal (repository),48.6,3.1568,16.4275,24 to 72 h
+normal (repository),48.7,3.1448,16.428,24 to 72 h
+normal (repository),48.8,3.134,16.4291,24 to 72 h
+normal (repository),48.9,3.1245,16.4305,24 to 72 h
+normal (repository),49.0,3.1162,16.4324,24 to 72 h
+normal (repository),49.1,3.1092,16.4347,24 to 72 h
+normal (repository),49.2,3.1037,16.4374,24 to 72 h
+normal (repository),49.3,3.0995,16.4406,24 to 72 h
+normal (repository),49.4,3.0968,16.4441,24 to 72 h
+normal (repository),49.5,3.0955,16.4481,24 to 72 h
+normal (repository),49.6,3.0958,16.4524,24 to 72 h
+normal (repository),49.7,3.0974,16.4571,24 to 72 h
+normal (repository),49.8,3.1006,16.4622,24 to 72 h
+normal (repository),49.9,3.1051,16.4676,24 to 72 h
+normal (repository),50.0,3.1111,16.4733,24 to 72 h
+normal (repository),50.1,3.1185,16.4792,24 to 72 h
+normal (repository),50.2,3.1271,16.4854,24 to 72 h
+normal (repository),50.3,3.1371,16.4918,24 to 72 h
+normal (repository),50.4,3.1482,16.4985,24 to 72 h
+normal (repository),50.5,3.1605,16.5052,24 to 72 h
+normal (repository),50.6,3.1739,16.5121,24 to 72 h
+normal (repository),50.7,3.1882,16.5191,24 to 72 h
+normal (repository),50.8,3.2034,16.5261,24 to 72 h
+normal (repository),50.9,3.2195,16.5332,24 to 72 h
+normal (repository),51.0,3.2362,16.5402,24 to 72 h
+normal (repository),51.1,3.2536,16.5472,24 to 72 h
+normal (repository),51.2,3.2714,16.5541,24 to 72 h
+normal (repository),51.3,3.2896,16.5609,24 to 72 h
+normal (repository),51.4,3.3081,16.5675,24 to 72 h
+normal (repository),51.5,3.3267,16.5739,24 to 72 h
+normal (repository),51.6,3.3454,16.5801,24 to 72 h
+normal (repository),51.7,3.364,16.5861,24 to 72 h
+normal (repository),51.8,3.3824,16.5918,24 to 72 h
+normal (repository),51.9,3.4005,16.5972,24 to 72 h
+normal (repository),52.0,3.4182,16.6023,24 to 72 h
+normal (repository),52.1,3.4354,16.607,24 to 72 h
+normal (repository),52.2,3.4519,16.6113,24 to 72 h
+normal (repository),52.3,3.4677,16.6152,24 to 72 h
+normal (repository),52.4,3.4827,16.6188,24 to 72 h
+normal (repository),52.5,3.4968,16.6219,24 to 72 h
+normal (repository),52.6,3.5099,16.6245,24 to 72 h
+normal (repository),52.7,3.5218,16.6267,24 to 72 h
+normal (repository),52.8,3.5326,16.6285,24 to 72 h
+normal (repository),52.9,3.5422,16.6298,24 to 72 h
+normal (repository),53.0,3.5505,16.6306,24 to 72 h
+normal (repository),53.1,3.5574,16.631,24 to 72 h
+normal (repository),53.2,3.563,16.631,24 to 72 h
+normal (repository),53.3,3.5672,16.6304,24 to 72 h
+normal (repository),53.4,3.5699,16.6295,24 to 72 h
+normal (repository),53.5,3.5711,16.6281,24 to 72 h
+normal (repository),53.6,3.5709,16.6263,24 to 72 h
+normal (repository),53.7,3.5692,16.6242,24 to 72 h
+normal (repository),53.8,3.5661,16.6216,24 to 72 h
+normal (repository),53.9,3.5615,16.6187,24 to 72 h
+normal (repository),54.0,3.5556,16.6155,24 to 72 h
+normal (repository),54.1,3.5482,16.612,24 to 72 h
+normal (repository),54.2,3.5395,16.6082,24 to 72 h
+normal (repository),54.3,3.5296,16.6041,24 to 72 h
+normal (repository),54.4,3.5185,16.5999,24 to 72 h
+normal (repository),54.5,3.5062,16.5955,24 to 72 h
+normal (repository),54.6,3.4928,16.5909,24 to 72 h
+normal (repository),54.7,3.4785,16.5862,24 to 72 h
+normal (repository),54.8,3.4632,16.5814,24 to 72 h
+normal (repository),54.9,3.4472,16.5766,24 to 72 h
+normal (repository),55.0,3.4304,16.5718,24 to 72 h
+normal (repository),55.1,3.4131,16.567,24 to 72 h
+normal (repository),55.2,3.3953,16.5623,24 to 72 h
+normal (repository),55.3,3.3771,16.5577,24 to 72 h
+normal (repository),55.4,3.3586,16.5532,24 to 72 h
+normal (repository),55.5,3.34,16.5489,24 to 72 h
+normal (repository),55.6,3.3213,16.5448,24 to 72 h
+normal (repository),55.7,3.3027,16.5409,24 to 72 h
+normal (repository),55.8,3.2843,16.5372,24 to 72 h
+normal (repository),55.9,3.2661,16.5339,24 to 72 h
+normal (repository),56.0,3.2484,16.5308,24 to 72 h
+normal (repository),56.1,3.2313,16.5281,24 to 72 h
+normal (repository),56.2,3.2147,16.5257,24 to 72 h
+normal (repository),56.3,3.1989,16.5238,24 to 72 h
+normal (repository),56.4,3.1839,16.5222,24 to 72 h
+normal (repository),56.5,3.1699,16.521,24 to 72 h
+normal (repository),56.6,3.1568,16.5202,24 to 72 h
+normal (repository),56.7,3.1448,16.5199,24 to 72 h
+normal (repository),56.8,3.134,16.52,24 to 72 h
+normal (repository),56.9,3.1245,16.5205,24 to 72 h
+normal (repository),57.0,3.1162,16.5215,24 to 72 h
+normal (repository),57.1,3.1092,16.5229,24 to 72 h
+normal (repository),57.2,3.1037,16.5248,24 to 72 h
+normal (repository),57.3,3.0995,16.5271,24 to 72 h
+normal (repository),57.4,3.0968,16.5298,24 to 72 h
+normal (repository),57.5,3.0955,16.5329,24 to 72 h
+normal (repository),57.6,3.0958,16.5364,24 to 72 h
+normal (repository),57.7,3.0974,16.5402,24 to 72 h
+normal (repository),57.8,3.1006,16.5445,24 to 72 h
+normal (repository),57.9,3.1051,16.549,24 to 72 h
+normal (repository),58.0,3.1111,16.5539,24 to 72 h
+normal (repository),58.1,3.1185,16.5591,24 to 72 h
+normal (repository),58.2,3.1271,16.5645,24 to 72 h
+normal (repository),58.3,3.1371,16.5701,24 to 72 h
+normal (repository),58.4,3.1482,16.5759,24 to 72 h
+normal (repository),58.5,3.1605,16.5819,24 to 72 h
+normal (repository),58.6,3.1739,16.588,24 to 72 h
+normal (repository),58.7,3.1882,16.5943,24 to 72 h
+normal (repository),58.8,3.2034,16.6005,24 to 72 h
+normal (repository),58.9,3.2195,16.6069,24 to 72 h
+normal (repository),59.0,3.2362,16.6132,24 to 72 h
+normal (repository),59.1,3.2536,16.6194,24 to 72 h
+normal (repository),59.2,3.2714,16.6256,24 to 72 h
+normal (repository),59.3,3.2896,16.6317,24 to 72 h
+normal (repository),59.4,3.3081,16.6376,24 to 72 h
+normal (repository),59.5,3.3267,16.6433,24 to 72 h
+normal (repository),59.6,3.3454,16.6489,24 to 72 h
+normal (repository),59.7,3.364,16.6542,24 to 72 h
+normal (repository),59.8,3.3824,16.6592,24 to 72 h
+normal (repository),59.9,3.4005,16.6639,24 to 72 h
+normal (repository),60.0,3.4182,16.6683,24 to 72 h
+normal (repository),60.1,3.4354,16.6723,24 to 72 h
+normal (repository),60.2,3.4519,16.676,24 to 72 h
+normal (repository),60.3,3.4677,16.6793,24 to 72 h
+normal (repository),60.4,3.4827,16.6822,24 to 72 h
+normal (repository),60.5,3.4968,16.6847,24 to 72 h
+normal (repository),60.6,3.5099,16.6867,24 to 72 h
+normal (repository),60.7,3.5218,16.6883,24 to 72 h
+normal (repository),60.8,3.5326,16.6894,24 to 72 h
+normal (repository),60.9,3.5422,16.6901,24 to 72 h
+normal (repository),61.0,3.5505,16.6904,24 to 72 h
+normal (repository),61.1,3.5574,16.6902,24 to 72 h
+normal (repository),61.2,3.563,16.6895,24 to 72 h
+normal (repository),61.3,3.5672,16.6884,24 to 72 h
+normal (repository),61.4,3.5699,16.6869,24 to 72 h
+normal (repository),61.5,3.5711,16.6849,24 to 72 h
+normal (repository),61.6,3.5709,16.6826,24 to 72 h
+normal (repository),61.7,3.5692,16.6798,24 to 72 h
+normal (repository),61.8,3.5661,16.6767,24 to 72 h
+normal (repository),61.9,3.5615,16.6733,24 to 72 h
+normal (repository),62.0,3.5556,16.6695,24 to 72 h
+normal (repository),62.1,3.5482,16.6655,24 to 72 h
+normal (repository),62.2,3.5395,16.6611,24 to 72 h
+normal (repository),62.3,3.5296,16.6566,24 to 72 h
+normal (repository),62.4,3.5185,16.6518,24 to 72 h
+normal (repository),62.5,3.5062,16.6469,24 to 72 h
+normal (repository),62.6,3.4928,16.6418,24 to 72 h
+normal (repository),62.7,3.4785,16.6366,24 to 72 h
+normal (repository),62.8,3.4632,16.6313,24 to 72 h
+normal (repository),62.9,3.4472,16.626,24 to 72 h
+normal (repository),63.0,3.4304,16.6207,24 to 72 h
+normal (repository),63.1,3.4131,16.6155,24 to 72 h
+normal (repository),63.2,3.3953,16.6103,24 to 72 h
+normal (repository),63.3,3.3771,16.6052,24 to 72 h
+normal (repository),63.4,3.3586,16.6002,24 to 72 h
+normal (repository),63.5,3.34,16.5954,24 to 72 h
+normal (repository),63.6,3.3213,16.5908,24 to 72 h
+normal (repository),63.7,3.3027,16.5865,24 to 72 h
+normal (repository),63.8,3.2843,16.5824,24 to 72 h
+normal (repository),63.9,3.2661,16.5786,24 to 72 h
+normal (repository),64.0,3.2484,16.5751,24 to 72 h
+normal (repository),64.1,3.2313,16.5719,24 to 72 h
+normal (repository),64.2,3.2147,16.5691,24 to 72 h
+normal (repository),64.3,3.1989,16.5667,24 to 72 h
+normal (repository),64.4,3.1839,16.5647,24 to 72 h
+normal (repository),64.5,3.1699,16.5631,24 to 72 h
+normal (repository),64.6,3.1568,16.5619,24 to 72 h
+normal (repository),64.7,3.1448,16.5611,24 to 72 h
+normal (repository),64.8,3.134,16.5608,24 to 72 h
+normal (repository),64.9,3.1245,16.561,24 to 72 h
+normal (repository),65.0,3.1162,16.5615,24 to 72 h
+normal (repository),65.1,3.1092,16.5626,24 to 72 h
+normal (repository),65.2,3.1037,16.564,24 to 72 h
+normal (repository),65.3,3.0995,16.5659,24 to 72 h
+normal (repository),65.4,3.0968,16.5682,24 to 72 h
+normal (repository),65.5,3.0955,16.571,24 to 72 h
+normal (repository),65.6,3.0958,16.5741,24 to 72 h
+normal (repository),65.7,3.0974,16.5776,24 to 72 h
+normal (repository),65.8,3.1006,16.5814,24 to 72 h
+normal (repository),65.9,3.1051,16.5856,24 to 72 h
+normal (repository),66.0,3.1111,16.5901,24 to 72 h
+normal (repository),66.1,3.1185,16.5949,24 to 72 h
+normal (repository),66.2,3.1271,16.6,24 to 72 h
+normal (repository),66.3,3.1371,16.6053,24 to 72 h
+normal (repository),66.4,3.1482,16.6107,24 to 72 h
+normal (repository),66.5,3.1605,16.6164,24 to 72 h
+normal (repository),66.6,3.1739,16.6222,24 to 72 h
+normal (repository),66.7,3.1882,16.628,24 to 72 h
+normal (repository),66.8,3.2034,16.634,24 to 72 h
+normal (repository),66.9,3.2195,16.64,24 to 72 h
+normal (repository),67.0,3.2362,16.6459,24 to 72 h
+normal (repository),67.1,3.2536,16.6519,24 to 72 h
+normal (repository),67.2,3.2714,16.6577,24 to 72 h
+normal (repository),67.3,3.2896,16.6635,24 to 72 h
+normal (repository),67.4,3.3081,16.6691,24 to 72 h
+normal (repository),67.5,3.3267,16.6745,24 to 72 h
+normal (repository),67.6,3.3454,16.6797,24 to 72 h
+normal (repository),67.7,3.364,16.6847,24 to 72 h
+normal (repository),67.8,3.3824,16.6894,24 to 72 h
+normal (repository),67.9,3.4005,16.6939,24 to 72 h
+normal (repository),68.0,3.4182,16.698,24 to 72 h
+normal (repository),68.1,3.4354,16.7017,24 to 72 h
+normal (repository),68.2,3.4519,16.7051,24 to 72 h
+normal (repository),68.3,3.4677,16.7081,24 to 72 h
+normal (repository),68.4,3.4827,16.7107,24 to 72 h
+normal (repository),68.5,3.4968,16.7129,24 to 72 h
+normal (repository),68.6,3.5099,16.7146,24 to 72 h
+normal (repository),68.7,3.5218,16.716,24 to 72 h
+normal (repository),68.8,3.5326,16.7168,24 to 72 h
+normal (repository),68.9,3.5422,16.7172,24 to 72 h
+normal (repository),69.0,3.5505,16.7172,24 to 72 h
+normal (repository),69.1,3.5574,16.7167,24 to 72 h
+normal (repository),69.2,3.563,16.7158,24 to 72 h
+normal (repository),69.3,3.5672,16.7145,24 to 72 h
+normal (repository),69.4,3.5699,16.7127,24 to 72 h
+normal (repository),69.5,3.5711,16.7105,24 to 72 h
+normal (repository),69.6,3.5709,16.7079,24 to 72 h
+normal (repository),69.7,3.5692,16.7049,24 to 72 h
+normal (repository),69.8,3.5661,16.7015,24 to 72 h
+normal (repository),69.9,3.5615,16.6978,24 to 72 h
+normal (repository),70.0,3.5556,16.6938,24 to 72 h
+normal (repository),70.1,3.5482,16.6895,24 to 72 h
+normal (repository),70.2,3.5395,16.685,24 to 72 h
+normal (repository),70.3,3.5296,16.6802,24 to 72 h
+normal (repository),70.4,3.5185,16.6752,24 to 72 h
+normal (repository),70.5,3.5062,16.67,24 to 72 h
+normal (repository),70.6,3.4928,16.6647,24 to 72 h
+normal (repository),70.7,3.4785,16.6592,24 to 72 h
+normal (repository),70.8,3.4632,16.6538,24 to 72 h
+normal (repository),70.9,3.4472,16.6482,24 to 72 h
+normal (repository),71.0,3.4304,16.6427,24 to 72 h
+normal (repository),71.1,3.4131,16.6372,24 to 72 h
+normal (repository),71.2,3.3953,16.6318,24 to 72 h
+normal (repository),71.3,3.3771,16.6265,24 to 72 h
+normal (repository),71.4,3.3586,16.6213,24 to 72 h
+normal (repository),71.5,3.34,16.6163,24 to 72 h
+normal (repository),71.6,3.3213,16.6115,24 to 72 h
+normal (repository),71.7,3.3027,16.607,24 to 72 h
+normal (repository),71.8,3.2843,16.6027,24 to 72 h
+normal (repository),71.9,3.2661,16.5986,24 to 72 h
+normal (repository),72.0,3.2484,16.5949,24 to 72 h
+nutrient stress,0.0,1.0,0.5,first 24 h (the repository's window)
+nutrient stress,0.1,0.9902,0.5451,first 24 h (the repository's window)
+nutrient stress,0.2,0.9809,0.5905,first 24 h (the repository's window)
+nutrient stress,0.3,0.9724,0.6361,first 24 h (the repository's window)
+nutrient stress,0.4,0.9648,0.682,first 24 h (the repository's window)
+nutrient stress,0.5,0.9585,0.7282,first 24 h (the repository's window)
+nutrient stress,0.6,0.9535,0.7748,first 24 h (the repository's window)
+nutrient stress,0.7,0.9501,0.8217,first 24 h (the repository's window)
+nutrient stress,0.8,0.9483,0.869,first 24 h (the repository's window)
+nutrient stress,0.9,0.9485,0.9168,first 24 h (the repository's window)
+nutrient stress,1.0,0.9506,0.965,first 24 h (the repository's window)
+nutrient stress,1.1,0.9549,1.0138,first 24 h (the repository's window)
+nutrient stress,1.2,0.9614,1.0631,first 24 h (the repository's window)
+nutrient stress,1.3,0.9702,1.113,first 24 h (the repository's window)
+nutrient stress,1.4,0.9814,1.1634,first 24 h (the repository's window)
+nutrient stress,1.5,0.995,1.2146,first 24 h (the repository's window)
+nutrient stress,1.6,1.0111,1.2664,first 24 h (the repository's window)
+nutrient stress,1.7,1.0296,1.3189,first 24 h (the repository's window)
+nutrient stress,1.8,1.0506,1.3721,first 24 h (the repository's window)
+nutrient stress,1.9,1.0741,1.4262,first 24 h (the repository's window)
+nutrient stress,2.0,1.0999,1.4809,first 24 h (the repository's window)
+nutrient stress,2.1,1.1281,1.5365,first 24 h (the repository's window)
+nutrient stress,2.2,1.1585,1.5929,first 24 h (the repository's window)
+nutrient stress,2.3,1.191,1.6502,first 24 h (the repository's window)
+nutrient stress,2.4,1.2256,1.7082,first 24 h (the repository's window)
+nutrient stress,2.5,1.2622,1.7671,first 24 h (the repository's window)
+nutrient stress,2.6,1.3005,1.8268,first 24 h (the repository's window)
+nutrient stress,2.7,1.3404,1.8873,first 24 h (the repository's window)
+nutrient stress,2.8,1.3818,1.9487,first 24 h (the repository's window)
+nutrient stress,2.9,1.4245,2.0108,first 24 h (the repository's window)
+nutrient stress,3.0,1.4682,2.0737,first 24 h (the repository's window)
+nutrient stress,3.1,1.5129,2.1373,first 24 h (the repository's window)
+nutrient stress,3.2,1.5582,2.2017,first 24 h (the repository's window)
+nutrient stress,3.3,1.604,2.2668,first 24 h (the repository's window)
+nutrient stress,3.4,1.6501,2.3324,first 24 h (the repository's window)
+nutrient stress,3.5,1.6962,2.3987,first 24 h (the repository's window)
+nutrient stress,3.6,1.7422,2.4656,first 24 h (the repository's window)
+nutrient stress,3.7,1.7877,2.5329,first 24 h (the repository's window)
+nutrient stress,3.8,1.8326,2.6006,first 24 h (the repository's window)
+nutrient stress,3.9,1.8767,2.6688,first 24 h (the repository's window)
+nutrient stress,4.0,1.9197,2.7373,first 24 h (the repository's window)
+nutrient stress,4.1,1.9614,2.806,first 24 h (the repository's window)
+nutrient stress,4.2,2.0017,2.8749,first 24 h (the repository's window)
+nutrient stress,4.3,2.0403,2.944,first 24 h (the repository's window)
+nutrient stress,4.4,2.077,3.013,first 24 h (the repository's window)
+nutrient stress,4.5,2.1117,3.0821,first 24 h (the repository's window)
+nutrient stress,4.6,2.1442,3.1511,first 24 h (the repository's window)
+nutrient stress,4.7,2.1743,3.2199,first 24 h (the repository's window)
+nutrient stress,4.8,2.2019,3.2884,first 24 h (the repository's window)
+nutrient stress,4.9,2.2268,3.3566,first 24 h (the repository's window)
+nutrient stress,5.0,2.2491,3.4244,first 24 h (the repository's window)
+nutrient stress,5.1,2.2684,3.4918,first 24 h (the repository's window)
+nutrient stress,5.2,2.2849,3.5586,first 24 h (the repository's window)
+nutrient stress,5.3,2.2984,3.6248,first 24 h (the repository's window)
+nutrient stress,5.4,2.3088,3.6904,first 24 h (the repository's window)
+nutrient stress,5.5,2.3161,3.7551,first 24 h (the repository's window)
+nutrient stress,5.6,2.3204,3.8191,first 24 h (the repository's window)
+nutrient stress,5.7,2.3216,3.8823,first 24 h (the repository's window)
+nutrient stress,5.8,2.3198,3.9445,first 24 h (the repository's window)
+nutrient stress,5.9,2.315,4.0057,first 24 h (the repository's window)
+nutrient stress,6.0,2.3072,4.0659,first 24 h (the repository's window)
+nutrient stress,6.1,2.2966,4.1251,first 24 h (the repository's window)
+nutrient stress,6.2,2.2832,4.1832,first 24 h (the repository's window)
+nutrient stress,6.3,2.2671,4.2401,first 24 h (the repository's window)
+nutrient stress,6.4,2.2485,4.2959,first 24 h (the repository's window)
+nutrient stress,6.5,2.2275,4.3505,first 24 h (the repository's window)
+nutrient stress,6.6,2.2043,4.4039,first 24 h (the repository's window)
+nutrient stress,6.7,2.179,4.4561,first 24 h (the repository's window)
+nutrient stress,6.8,2.1518,4.5071,first 24 h (the repository's window)
+nutrient stress,6.9,2.1229,4.5569,first 24 h (the repository's window)
+nutrient stress,7.0,2.0926,4.6055,first 24 h (the repository's window)
+nutrient stress,7.1,2.0609,4.6528,first 24 h (the repository's window)
+nutrient stress,7.2,2.0281,4.699,first 24 h (the repository's window)
+nutrient stress,7.3,1.9946,4.744,first 24 h (the repository's window)
+nutrient stress,7.4,1.9603,4.7879,first 24 h (the repository's window)
+nutrient stress,7.5,1.9257,4.8307,first 24 h (the repository's window)
+nutrient stress,7.6,1.891,4.8724,first 24 h (the repository's window)
+nutrient stress,7.7,1.8563,4.9131,first 24 h (the repository's window)
+nutrient stress,7.8,1.8219,4.9528,first 24 h (the repository's window)
+nutrient stress,7.9,1.788,4.9915,first 24 h (the repository's window)
+nutrient stress,8.0,1.7549,5.0294,first 24 h (the repository's window)
+nutrient stress,8.1,1.7228,5.0665,first 24 h (the repository's window)
+nutrient stress,8.2,1.6919,5.1027,first 24 h (the repository's window)
+nutrient stress,8.3,1.6623,5.1383,first 24 h (the repository's window)
+nutrient stress,8.4,1.6344,5.1732,first 24 h (the repository's window)
+nutrient stress,8.5,1.6082,5.2076,first 24 h (the repository's window)
+nutrient stress,8.6,1.5841,5.2414,first 24 h (the repository's window)
+nutrient stress,8.7,1.562,5.2748,first 24 h (the repository's window)
+nutrient stress,8.8,1.5422,5.3078,first 24 h (the repository's window)
+nutrient stress,8.9,1.5248,5.3405,first 24 h (the repository's window)
+nutrient stress,9.0,1.5099,5.373,first 24 h (the repository's window)
+nutrient stress,9.1,1.4976,5.4053,first 24 h (the repository's window)
+nutrient stress,9.2,1.4881,5.4375,first 24 h (the repository's window)
+nutrient stress,9.3,1.4813,5.4696,first 24 h (the repository's window)
+nutrient stress,9.4,1.4774,5.5018,first 24 h (the repository's window)
+nutrient stress,9.5,1.4764,5.5341,first 24 h (the repository's window)
+nutrient stress,9.6,1.4782,5.5665,first 24 h (the repository's window)
+nutrient stress,9.7,1.483,5.5991,first 24 h (the repository's window)
+nutrient stress,9.8,1.4906,5.632,first 24 h (the repository's window)
+nutrient stress,9.9,1.501,5.6652,first 24 h (the repository's window)
+nutrient stress,10.0,1.5142,5.6987,first 24 h (the repository's window)
+nutrient stress,10.1,1.5301,5.7327,first 24 h (the repository's window)
+nutrient stress,10.2,1.5487,5.767,first 24 h (the repository's window)
+nutrient stress,10.3,1.5697,5.8018,first 24 h (the repository's window)
+nutrient stress,10.4,1.5931,5.8371,first 24 h (the repository's window)
+nutrient stress,10.5,1.6188,5.8729,first 24 h (the repository's window)
+nutrient stress,10.6,1.6465,5.9093,first 24 h (the repository's window)
+nutrient stress,10.7,1.6762,5.9461,first 24 h (the repository's window)
+nutrient stress,10.8,1.7077,5.9835,first 24 h (the repository's window)
+nutrient stress,10.9,1.7407,6.0215,first 24 h (the repository's window)
+nutrient stress,11.0,1.7751,6.06,first 24 h (the repository's window)
+nutrient stress,11.1,1.8107,6.099,first 24 h (the repository's window)
+nutrient stress,11.2,1.8473,6.1386,first 24 h (the repository's window)
+nutrient stress,11.3,1.8845,6.1786,first 24 h (the repository's window)
+nutrient stress,11.4,1.9223,6.2191,first 24 h (the repository's window)
+nutrient stress,11.5,1.9604,6.2601,first 24 h (the repository's window)
+nutrient stress,11.6,1.9985,6.3014,first 24 h (the repository's window)
+nutrient stress,11.7,2.0365,6.3432,first 24 h (the repository's window)
+nutrient stress,11.8,2.0741,6.3852,first 24 h (the repository's window)
+nutrient stress,11.9,2.111,6.4275,first 24 h (the repository's window)
+nutrient stress,12.0,2.1471,6.4701,first 24 h (the repository's window)
+nutrient stress,12.1,2.1821,6.5128,first 24 h (the repository's window)
+nutrient stress,12.2,2.2158,6.5557,first 24 h (the repository's window)
+nutrient stress,12.3,2.2481,6.5986,first 24 h (the repository's window)
+nutrient stress,12.4,2.2787,6.6415,first 24 h (the repository's window)
+nutrient stress,12.5,2.3074,6.6843,first 24 h (the repository's window)
+nutrient stress,12.6,2.3341,6.727,first 24 h (the repository's window)
+nutrient stress,12.7,2.3586,6.7695,first 24 h (the repository's window)
+nutrient stress,12.8,2.3807,6.8118,first 24 h (the repository's window)
+nutrient stress,12.9,2.4004,6.8537,first 24 h (the repository's window)
+nutrient stress,13.0,2.4175,6.8953,first 24 h (the repository's window)
+nutrient stress,13.1,2.4319,6.9363,first 24 h (the repository's window)
+nutrient stress,13.2,2.4435,6.9769,first 24 h (the repository's window)
+nutrient stress,13.3,2.4523,7.0169,first 24 h (the repository's window)
+nutrient stress,13.4,2.4582,7.0562,first 24 h (the repository's window)
+nutrient stress,13.5,2.4611,7.0948,first 24 h (the repository's window)
+nutrient stress,13.6,2.4611,7.1327,first 24 h (the repository's window)
+nutrient stress,13.7,2.4582,7.1697,first 24 h (the repository's window)
+nutrient stress,13.8,2.4523,7.2059,first 24 h (the repository's window)
+nutrient stress,13.9,2.4436,7.2412,first 24 h (the repository's window)
+nutrient stress,14.0,2.432,7.2755,first 24 h (the repository's window)
+nutrient stress,14.1,2.4177,7.3089,first 24 h (the repository's window)
+nutrient stress,14.2,2.4007,7.3412,first 24 h (the repository's window)
+nutrient stress,14.3,2.3812,7.3725,first 24 h (the repository's window)
+nutrient stress,14.4,2.3592,7.4027,first 24 h (the repository's window)
+nutrient stress,14.5,2.3349,7.4318,first 24 h (the repository's window)
+nutrient stress,14.6,2.3085,7.4598,first 24 h (the repository's window)
+nutrient stress,14.7,2.2802,7.4867,first 24 h (the repository's window)
+nutrient stress,14.8,2.25,7.5125,first 24 h (the repository's window)
+nutrient stress,14.9,2.2182,7.5372,first 24 h (the repository's window)
+nutrient stress,15.0,2.185,7.5608,first 24 h (the repository's window)
+nutrient stress,15.1,2.1506,7.5833,first 24 h (the repository's window)
+nutrient stress,15.2,2.1152,7.6047,first 24 h (the repository's window)
+nutrient stress,15.3,2.079,7.6251,first 24 h (the repository's window)
+nutrient stress,15.4,2.0423,7.6444,first 24 h (the repository's window)
+nutrient stress,15.5,2.0053,7.6628,first 24 h (the repository's window)
+nutrient stress,15.6,1.9682,7.6803,first 24 h (the repository's window)
+nutrient stress,15.7,1.9312,7.6968,first 24 h (the repository's window)
+nutrient stress,15.8,1.8946,7.7124,first 24 h (the repository's window)
+nutrient stress,15.9,1.8586,7.7273,first 24 h (the repository's window)
+nutrient stress,16.0,1.8234,7.7414,first 24 h (the repository's window)
+nutrient stress,16.1,1.7893,7.7548,first 24 h (the repository's window)
+nutrient stress,16.2,1.7564,7.7676,first 24 h (the repository's window)
+nutrient stress,16.3,1.7249,7.7798,first 24 h (the repository's window)
+nutrient stress,16.4,1.6951,7.7916,first 24 h (the repository's window)
+nutrient stress,16.5,1.6672,7.8028,first 24 h (the repository's window)
+nutrient stress,16.6,1.6413,7.8137,first 24 h (the repository's window)
+nutrient stress,16.7,1.6175,7.8243,first 24 h (the repository's window)
+nutrient stress,16.8,1.596,7.8347,first 24 h (the repository's window)
+nutrient stress,16.9,1.577,7.8449,first 24 h (the repository's window)
+nutrient stress,17.0,1.5606,7.855,first 24 h (the repository's window)
+nutrient stress,17.1,1.5469,7.8651,first 24 h (the repository's window)
+nutrient stress,17.2,1.5359,7.8752,first 24 h (the repository's window)
+nutrient stress,17.3,1.5277,7.8855,first 24 h (the repository's window)
+nutrient stress,17.4,1.5224,7.8959,first 24 h (the repository's window)
+nutrient stress,17.5,1.5201,7.9065,first 24 h (the repository's window)
+nutrient stress,17.6,1.5206,7.9175,first 24 h (the repository's window)
+nutrient stress,17.7,1.5241,7.9288,first 24 h (the repository's window)
+nutrient stress,17.8,1.5305,7.9405,first 24 h (the repository's window)
+nutrient stress,17.9,1.5397,7.9527,first 24 h (the repository's window)
+nutrient stress,18.0,1.5518,7.9653,first 24 h (the repository's window)
+nutrient stress,18.1,1.5666,7.9786,first 24 h (the repository's window)
+nutrient stress,18.2,1.584,7.9924,first 24 h (the repository's window)
+nutrient stress,18.3,1.604,8.0068,first 24 h (the repository's window)
+nutrient stress,18.4,1.6264,8.0218,first 24 h (the repository's window)
+nutrient stress,18.5,1.6511,8.0375,first 24 h (the repository's window)
+nutrient stress,18.6,1.6779,8.0539,first 24 h (the repository's window)
+nutrient stress,18.7,1.7067,8.071,first 24 h (the repository's window)
+nutrient stress,18.8,1.7373,8.0887,first 24 h (the repository's window)
+nutrient stress,18.9,1.7694,8.1072,first 24 h (the repository's window)
+nutrient stress,19.0,1.803,8.1263,first 24 h (the repository's window)
+nutrient stress,19.1,1.8377,8.1462,first 24 h (the repository's window)
+nutrient stress,19.2,1.8735,8.1667,first 24 h (the repository's window)
+nutrient stress,19.3,1.91,8.1878,first 24 h (the repository's window)
+nutrient stress,19.4,1.947,8.2096,first 24 h (the repository's window)
+nutrient stress,19.5,1.9844,8.2319,first 24 h (the repository's window)
+nutrient stress,19.6,2.0218,8.2548,first 24 h (the repository's window)
+nutrient stress,19.7,2.0591,8.2783,first 24 h (the repository's window)
+nutrient stress,19.8,2.096,8.3022,first 24 h (the repository's window)
+nutrient stress,19.9,2.1323,8.3265,first 24 h (the repository's window)
+nutrient stress,20.0,2.1677,8.3512,first 24 h (the repository's window)
+nutrient stress,20.1,2.2021,8.3762,first 24 h (the repository's window)
+nutrient stress,20.2,2.2353,8.4015,first 24 h (the repository's window)
+nutrient stress,20.3,2.267,8.427,first 24 h (the repository's window)
+nutrient stress,20.4,2.297,8.4526,first 24 h (the repository's window)
+nutrient stress,20.5,2.3252,8.4784,first 24 h (the repository's window)
+nutrient stress,20.6,2.3513,8.5041,first 24 h (the repository's window)
+nutrient stress,20.7,2.3753,8.5298,first 24 h (the repository's window)
+nutrient stress,20.8,2.397,8.5553,first 24 h (the repository's window)
+nutrient stress,20.9,2.4162,8.5807,first 24 h (the repository's window)
+nutrient stress,21.0,2.4328,8.6058,first 24 h (the repository's window)
+nutrient stress,21.1,2.4467,8.6306,first 24 h (the repository's window)
+nutrient stress,21.2,2.4579,8.655,first 24 h (the repository's window)
+nutrient stress,21.3,2.4663,8.679,first 24 h (the repository's window)
+nutrient stress,21.4,2.4717,8.7025,first 24 h (the repository's window)
+nutrient stress,21.5,2.4743,8.7254,first 24 h (the repository's window)
+nutrient stress,21.6,2.4739,8.7477,first 24 h (the repository's window)
+nutrient stress,21.7,2.4706,8.7693,first 24 h (the repository's window)
+nutrient stress,21.8,2.4643,8.7902,first 24 h (the repository's window)
+nutrient stress,21.9,2.4552,8.8103,first 24 h (the repository's window)
+nutrient stress,22.0,2.4433,8.8296,first 24 h (the repository's window)
+nutrient stress,22.1,2.4287,8.848,first 24 h (the repository's window)
+nutrient stress,22.2,2.4114,8.8655,first 24 h (the repository's window)
+nutrient stress,22.3,2.3915,8.8822,first 24 h (the repository's window)
+nutrient stress,22.4,2.3692,8.8979,first 24 h (the repository's window)
+nutrient stress,22.5,2.3447,8.9126,first 24 h (the repository's window)
+nutrient stress,22.6,2.318,8.9264,first 24 h (the repository's window)
+nutrient stress,22.7,2.2893,8.9392,first 24 h (the repository's window)
+nutrient stress,22.8,2.2589,8.9509,first 24 h (the repository's window)
+nutrient stress,22.9,2.2268,8.9618,first 24 h (the repository's window)
+nutrient stress,23.0,2.1934,8.9716,first 24 h (the repository's window)
+nutrient stress,23.1,2.1587,8.9805,first 24 h (the repository's window)
+nutrient stress,23.2,2.1231,8.9884,first 24 h (the repository's window)
+nutrient stress,23.3,2.0867,8.9954,first 24 h (the repository's window)
+nutrient stress,23.4,2.0498,9.0015,first 24 h (the repository's window)
+nutrient stress,23.5,2.0125,9.0067,first 24 h (the repository's window)
+nutrient stress,23.6,1.9752,9.0111,first 24 h (the repository's window)
+nutrient stress,23.7,1.938,9.0148,first 24 h (the repository's window)
+nutrient stress,23.8,1.9012,9.0176,first 24 h (the repository's window)
+nutrient stress,23.9,1.865,9.0198,first 24 h (the repository's window)
+nutrient stress,24.0,1.8296,9.0214,first 24 h (the repository's window)
+nutrient stress,24.1,1.7953,9.0224,24 to 72 h
+nutrient stress,24.2,1.7622,9.0229,24 to 72 h
+nutrient stress,24.3,1.7306,9.0229,24 to 72 h
+nutrient stress,24.4,1.7006,9.0225,24 to 72 h
+nutrient stress,24.5,1.6725,9.0218,24 to 72 h
+nutrient stress,24.6,1.6464,9.0208,24 to 72 h
+nutrient stress,24.7,1.6225,9.0197,24 to 72 h
+nutrient stress,24.8,1.6009,9.0184,24 to 72 h
+nutrient stress,24.9,1.5818,9.017,24 to 72 h
+nutrient stress,25.0,1.5652,9.0157,24 to 72 h
+nutrient stress,25.1,1.5513,9.0145,24 to 72 h
+nutrient stress,25.2,1.5402,9.0134,24 to 72 h
+nutrient stress,25.3,1.5319,9.0125,24 to 72 h
+nutrient stress,25.4,1.5265,9.0119,24 to 72 h
+nutrient stress,25.5,1.524,9.0117,24 to 72 h
+nutrient stress,25.6,1.5245,9.0118,24 to 72 h
+nutrient stress,25.7,1.5278,9.0124,24 to 72 h
+nutrient stress,25.8,1.5341,9.0136,24 to 72 h
+nutrient stress,25.9,1.5433,9.0152,24 to 72 h
+nutrient stress,26.0,1.5552,9.0175,24 to 72 h
+nutrient stress,26.1,1.5699,9.0204,24 to 72 h
+nutrient stress,26.2,1.5873,9.024,24 to 72 h
+nutrient stress,26.3,1.6072,9.0283,24 to 72 h
+nutrient stress,26.4,1.6295,9.0333,24 to 72 h
+nutrient stress,26.5,1.6541,9.0391,24 to 72 h
+nutrient stress,26.6,1.6808,9.0457,24 to 72 h
+nutrient stress,26.7,1.7095,9.053,24 to 72 h
+nutrient stress,26.8,1.74,9.0611,24 to 72 h
+nutrient stress,26.9,1.772,9.0701,24 to 72 h
+nutrient stress,27.0,1.8055,9.0798,24 to 72 h
+nutrient stress,27.1,1.8402,9.0902,24 to 72 h
+nutrient stress,27.2,1.8759,9.1014,24 to 72 h
+nutrient stress,27.3,1.9123,9.1134,24 to 72 h
+nutrient stress,27.4,1.9493,9.1261,24 to 72 h
+nutrient stress,27.5,1.9865,9.1394,24 to 72 h
+nutrient stress,27.6,2.0239,9.1534,24 to 72 h
+nutrient stress,27.7,2.0611,9.168,24 to 72 h
+nutrient stress,27.8,2.098,9.1831,24 to 72 h
+nutrient stress,27.9,2.1342,9.1988,24 to 72 h
+nutrient stress,28.0,2.1696,9.2149,24 to 72 h
+nutrient stress,28.1,2.2039,9.2314,24 to 72 h
+nutrient stress,28.2,2.237,9.2483,24 to 72 h
+nutrient stress,28.3,2.2687,9.2655,24 to 72 h
+nutrient stress,28.4,2.2986,9.2828,24 to 72 h
+nutrient stress,28.5,2.3268,9.3004,24 to 72 h
+nutrient stress,28.6,2.3529,9.318,24 to 72 h
+nutrient stress,28.7,2.3768,9.3357,24 to 72 h
+nutrient stress,28.8,2.3984,9.3533,24 to 72 h
+nutrient stress,28.9,2.4176,9.3708,24 to 72 h
+nutrient stress,29.0,2.4342,9.3881,24 to 72 h
+nutrient stress,29.1,2.4481,9.4052,24 to 72 h
+nutrient stress,29.2,2.4592,9.422,24 to 72 h
+nutrient stress,29.3,2.4675,9.4384,24 to 72 h
+nutrient stress,29.4,2.473,9.4544,24 to 72 h
+nutrient stress,29.5,2.4755,9.4699,24 to 72 h
+nutrient stress,29.6,2.475,9.4848,24 to 72 h
+nutrient stress,29.7,2.4717,9.4991,24 to 72 h
+nutrient stress,29.8,2.4654,9.5128,24 to 72 h
+nutrient stress,29.9,2.4563,9.5258,24 to 72 h
+nutrient stress,30.0,2.4443,9.538,24 to 72 h
+nutrient stress,30.1,2.4297,9.5494,24 to 72 h
+nutrient stress,30.2,2.4123,9.56,24 to 72 h
+nutrient stress,30.3,2.3924,9.5698,24 to 72 h
+nutrient stress,30.4,2.3701,9.5787,24 to 72 h
+nutrient stress,30.5,2.3456,9.5867,24 to 72 h
+nutrient stress,30.6,2.3188,9.5938,24 to 72 h
+nutrient stress,30.7,2.2902,9.6,24 to 72 h
+nutrient stress,30.8,2.2597,9.6053,24 to 72 h
+nutrient stress,30.9,2.2276,9.6096,24 to 72 h
+nutrient stress,31.0,2.1942,9.613,24 to 72 h
+nutrient stress,31.1,2.1595,9.6155,24 to 72 h
+nutrient stress,31.2,2.1238,9.6172,24 to 72 h
+nutrient stress,31.3,2.0874,9.618,24 to 72 h
+nutrient stress,31.4,2.0504,9.6179,24 to 72 h
+nutrient stress,31.5,2.0132,9.617,24 to 72 h
+nutrient stress,31.6,1.9758,9.6154,24 to 72 h
+nutrient stress,31.7,1.9386,9.613,24 to 72 h
+nutrient stress,31.8,1.9018,9.61,24 to 72 h
+nutrient stress,31.9,1.8656,9.6064,24 to 72 h
+nutrient stress,32.0,1.8302,9.6021,24 to 72 h
+nutrient stress,32.1,1.7958,9.5973,24 to 72 h
+nutrient stress,32.2,1.7627,9.5921,24 to 72 h
+nutrient stress,32.3,1.7311,9.5865,24 to 72 h
+nutrient stress,32.4,1.7011,9.5805,24 to 72 h
+nutrient stress,32.5,1.673,9.5743,24 to 72 h
+nutrient stress,32.6,1.6469,9.5678,24 to 72 h
+nutrient stress,32.7,1.623,9.5613,24 to 72 h
+nutrient stress,32.8,1.6014,9.5546,24 to 72 h
+nutrient stress,32.9,1.5822,9.548,24 to 72 h
+nutrient stress,33.0,1.5656,9.5414,24 to 72 h
+nutrient stress,33.1,1.5517,9.5349,24 to 72 h
+nutrient stress,33.2,1.5406,9.5287,24 to 72 h
+nutrient stress,33.3,1.5323,9.5227,24 to 72 h
+nutrient stress,33.4,1.5269,9.5171,24 to 72 h
+nutrient stress,33.5,1.5244,9.5118,24 to 72 h
+nutrient stress,33.6,1.5248,9.507,24 to 72 h
+nutrient stress,33.7,1.5282,9.5027,24 to 72 h
+nutrient stress,33.8,1.5344,9.499,24 to 72 h
+nutrient stress,33.9,1.5436,9.4958,24 to 72 h
+nutrient stress,34.0,1.5555,9.4933,24 to 72 h
+nutrient stress,34.1,1.5702,9.4915,24 to 72 h
+nutrient stress,34.2,1.5876,9.4904,24 to 72 h
+nutrient stress,34.3,1.6074,9.4901,24 to 72 h
+nutrient stress,34.4,1.6297,9.4905,24 to 72 h
+nutrient stress,34.5,1.6543,9.4918,24 to 72 h
+nutrient stress,34.6,1.681,9.4939,24 to 72 h
+nutrient stress,34.7,1.7097,9.4968,24 to 72 h
+nutrient stress,34.8,1.7402,9.5005,24 to 72 h
+nutrient stress,34.9,1.7723,9.505,24 to 72 h
+nutrient stress,35.0,1.8057,9.5104,24 to 72 h
+nutrient stress,35.1,1.8404,9.5166,24 to 72 h
+nutrient stress,35.2,1.8761,9.5236,24 to 72 h
+nutrient stress,35.3,1.9125,9.5314,24 to 72 h
+nutrient stress,35.4,1.9495,9.5399,24 to 72 h
+nutrient stress,35.5,1.9867,9.5491,24 to 72 h
+nutrient stress,35.6,2.0241,9.5591,24 to 72 h
+nutrient stress,35.7,2.0613,9.5696,24 to 72 h
+nutrient stress,35.8,2.0981,9.5808,24 to 72 h
+nutrient stress,35.9,2.1344,9.5925,24 to 72 h
+nutrient stress,36.0,2.1698,9.6047,24 to 72 h
+nutrient stress,36.1,2.2041,9.6174,24 to 72 h
+nutrient stress,36.2,2.2372,9.6304,24 to 72 h
+nutrient stress,36.3,2.2688,9.6438,24 to 72 h
+nutrient stress,36.4,2.2988,9.6574,24 to 72 h
+nutrient stress,36.5,2.3269,9.6712,24 to 72 h
+nutrient stress,36.6,2.353,9.6851,24 to 72 h
+nutrient stress,36.7,2.377,9.6991,24 to 72 h
+nutrient stress,36.8,2.3986,9.7132,24 to 72 h
+nutrient stress,36.9,2.4177,9.7271,24 to 72 h
+nutrient stress,37.0,2.4343,9.7409,24 to 72 h
+nutrient stress,37.1,2.4482,9.7545,24 to 72 h
+nutrient stress,37.2,2.4593,9.7678,24 to 72 h
+nutrient stress,37.3,2.4676,9.7807,24 to 72 h
+nutrient stress,37.4,2.4731,9.7933,24 to 72 h
+nutrient stress,37.5,2.4756,9.8054,24 to 72 h
+nutrient stress,37.6,2.4751,9.817,24 to 72 h
+nutrient stress,37.7,2.4718,9.8281,24 to 72 h
+nutrient stress,37.8,2.4655,9.8385,24 to 72 h
+nutrient stress,37.9,2.4564,9.8482,24 to 72 h
+nutrient stress,38.0,2.4444,9.8572,24 to 72 h
+nutrient stress,38.1,2.4298,9.8655,24 to 72 h
+nutrient stress,38.2,2.4124,9.873,24 to 72 h
+nutrient stress,38.3,2.3925,9.8796,24 to 72 h
+nutrient stress,38.4,2.3702,9.8855,24 to 72 h
+nutrient stress,38.5,2.3456,9.8904,24 to 72 h
+nutrient stress,38.6,2.3189,9.8945,24 to 72 h
+nutrient stress,38.7,2.2902,9.8977,24 to 72 h
+nutrient stress,38.8,2.2598,9.9,24 to 72 h
+nutrient stress,38.9,2.2277,9.9014,24 to 72 h
+nutrient stress,39.0,2.1942,9.9019,24 to 72 h
+nutrient stress,39.1,2.1595,9.9016,24 to 72 h
+nutrient stress,39.2,2.1239,9.9004,24 to 72 h
+nutrient stress,39.3,2.0875,9.8983,24 to 72 h
+nutrient stress,39.4,2.0505,9.8955,24 to 72 h
+nutrient stress,39.5,2.0132,9.8919,24 to 72 h
+nutrient stress,39.6,1.9759,9.8875,24 to 72 h
+nutrient stress,39.7,1.9387,9.8824,24 to 72 h
+nutrient stress,39.8,1.9018,9.8767,24 to 72 h
+nutrient stress,39.9,1.8656,9.8704,24 to 72 h
+nutrient stress,40.0,1.8302,9.8635,24 to 72 h
+nutrient stress,40.1,1.7959,9.8562,24 to 72 h
+nutrient stress,40.2,1.7628,9.8484,24 to 72 h
+nutrient stress,40.3,1.7312,9.8402,24 to 72 h
+nutrient stress,40.4,1.7012,9.8317,24 to 72 h
+nutrient stress,40.5,1.6731,9.823,24 to 72 h
+nutrient stress,40.6,1.647,9.8141,24 to 72 h
+nutrient stress,40.7,1.623,9.805,24 to 72 h
+nutrient stress,40.8,1.6014,9.796,24 to 72 h
+nutrient stress,40.9,1.5823,9.7869,24 to 72 h
+nutrient stress,41.0,1.5657,9.778,24 to 72 h
+nutrient stress,41.1,1.5518,9.7692,24 to 72 h
+nutrient stress,41.2,1.5406,9.7606,24 to 72 h
+nutrient stress,41.3,1.5323,9.7523,24 to 72 h
+nutrient stress,41.4,1.5269,9.7444,24 to 72 h
+nutrient stress,41.5,1.5244,9.7369,24 to 72 h
+nutrient stress,41.6,1.5248,9.7298,24 to 72 h
+nutrient stress,41.7,1.5282,9.7233,24 to 72 h
+nutrient stress,41.8,1.5345,9.7174,24 to 72 h
+nutrient stress,41.9,1.5436,9.712,24 to 72 h
+nutrient stress,42.0,1.5555,9.7074,24 to 72 h
+nutrient stress,42.1,1.5702,9.7035,24 to 72 h
+nutrient stress,42.2,1.5876,9.7003,24 to 72 h
+nutrient stress,42.3,1.6075,9.6979,24 to 72 h
+nutrient stress,42.4,1.6298,9.6962,24 to 72 h
+nutrient stress,42.5,1.6543,9.6954,24 to 72 h
+nutrient stress,42.6,1.6811,9.6955,24 to 72 h
+nutrient stress,42.7,1.7097,9.6964,24 to 72 h
+nutrient stress,42.8,1.7402,9.6981,24 to 72 h
+nutrient stress,42.9,1.7723,9.7007,24 to 72 h
+nutrient stress,43.0,1.8058,9.7041,24 to 72 h
+nutrient stress,43.1,1.8404,9.7084,24 to 72 h
+nutrient stress,43.2,1.8761,9.7135,24 to 72 h
+nutrient stress,43.3,1.9125,9.7194,24 to 72 h
+nutrient stress,43.4,1.9495,9.726,24 to 72 h
+nutrient stress,43.5,1.9868,9.7334,24 to 72 h
+nutrient stress,43.6,2.0241,9.7415,24 to 72 h
+nutrient stress,43.7,2.0613,9.7502,24 to 72 h
+nutrient stress,43.8,2.0981,9.7596,24 to 72 h
+nutrient stress,43.9,2.1344,9.7695,24 to 72 h
+nutrient stress,44.0,2.1698,9.78,24 to 72 h
+nutrient stress,44.1,2.2041,9.7909,24 to 72 h
+nutrient stress,44.2,2.2372,9.8022,24 to 72 h
+nutrient stress,44.3,2.2688,9.8139,24 to 72 h
+nutrient stress,44.4,2.2988,9.8258,24 to 72 h
+nutrient stress,44.5,2.3269,9.8379,24 to 72 h
+nutrient stress,44.6,2.353,9.8502,24 to 72 h
+nutrient stress,44.7,2.377,9.8626,24 to 72 h
+nutrient stress,44.8,2.3986,9.875,24 to 72 h
+nutrient stress,44.9,2.4177,9.8873,24 to 72 h
+nutrient stress,45.0,2.4343,9.8995,24 to 72 h
+nutrient stress,45.1,2.4482,9.9115,24 to 72 h
+nutrient stress,45.2,2.4594,9.9233,24 to 72 h
+nutrient stress,45.3,2.4677,9.9347,24 to 72 h
+nutrient stress,45.4,2.4731,9.9457,24 to 72 h
+nutrient stress,45.5,2.4756,9.9563,24 to 72 h
+nutrient stress,45.6,2.4752,9.9664,24 to 72 h
+nutrient stress,45.7,2.4718,9.976,24 to 72 h
+nutrient stress,45.8,2.4655,9.9849,24 to 72 h
+nutrient stress,45.9,2.4564,9.9932,24 to 72 h
+nutrient stress,46.0,2.4444,10.0007,24 to 72 h
+nutrient stress,46.1,2.4298,10.0076,24 to 72 h
+nutrient stress,46.2,2.4124,10.0137,24 to 72 h
+nutrient stress,46.3,2.3925,10.0189,24 to 72 h
+nutrient stress,46.4,2.3702,10.0234,24 to 72 h
+nutrient stress,46.5,2.3456,10.0269,24 to 72 h
+nutrient stress,46.6,2.3189,10.0297,24 to 72 h
+nutrient stress,46.7,2.2903,10.0315,24 to 72 h
+nutrient stress,46.8,2.2598,10.0325,24 to 72 h
+nutrient stress,46.9,2.2277,10.0326,24 to 72 h
+nutrient stress,47.0,2.1942,10.0318,24 to 72 h
+nutrient stress,47.1,2.1596,10.0301,24 to 72 h
+nutrient stress,47.2,2.1239,10.0277,24 to 72 h
+nutrient stress,47.3,2.0875,10.0244,24 to 72 h
+nutrient stress,47.4,2.0505,10.0203,24 to 72 h
+nutrient stress,47.5,2.0132,10.0154,24 to 72 h
+nutrient stress,47.6,1.9759,10.0098,24 to 72 h
+nutrient stress,47.7,1.9387,10.0035,24 to 72 h
+nutrient stress,47.8,1.9018,9.9966,24 to 72 h
+nutrient stress,47.9,1.8656,9.9891,24 to 72 h
+nutrient stress,48.0,1.8302,9.9811,24 to 72 h
+nutrient stress,48.1,1.7959,9.9725,24 to 72 h
+nutrient stress,48.2,1.7628,9.9636,24 to 72 h
+nutrient stress,48.3,1.7312,9.9542,24 to 72 h
+nutrient stress,48.4,1.7012,9.9446,24 to 72 h
+nutrient stress,48.5,1.6731,9.9348,24 to 72 h
+nutrient stress,48.6,1.647,9.9247,24 to 72 h
+nutrient stress,48.7,1.623,9.9146,24 to 72 h
+nutrient stress,48.8,1.6014,9.9044,24 to 72 h
+nutrient stress,48.9,1.5823,9.8943,24 to 72 h
+nutrient stress,49.0,1.5657,9.8843,24 to 72 h
+nutrient stress,49.1,1.5518,9.8744,24 to 72 h
+nutrient stress,49.2,1.5406,9.8648,24 to 72 h
+nutrient stress,49.3,1.5323,9.8555,24 to 72 h
+nutrient stress,49.4,1.5269,9.8465,24 to 72 h
+nutrient stress,49.5,1.5244,9.838,24 to 72 h
+nutrient stress,49.6,1.5248,9.83,24 to 72 h
+nutrient stress,49.7,1.5282,9.8224,24 to 72 h
+nutrient stress,49.8,1.5345,9.8155,24 to 72 h
+nutrient stress,49.9,1.5436,9.8092,24 to 72 h
+nutrient stress,50.0,1.5556,9.8036,24 to 72 h
+nutrient stress,50.1,1.5702,9.7987,24 to 72 h
+nutrient stress,50.2,1.5876,9.7946,24 to 72 h
+nutrient stress,50.3,1.6075,9.7912,24 to 72 h
+nutrient stress,50.4,1.6298,9.7887,24 to 72 h
+nutrient stress,50.5,1.6543,9.787,24 to 72 h
+nutrient stress,50.6,1.6811,9.7861,24 to 72 h
+nutrient stress,50.7,1.7097,9.7861,24 to 72 h
+nutrient stress,50.8,1.7402,9.7869,24 to 72 h
+nutrient stress,50.9,1.7723,9.7886,24 to 72 h
+nutrient stress,51.0,1.8058,9.7912,24 to 72 h
+nutrient stress,51.1,1.8404,9.7946,24 to 72 h
+nutrient stress,51.2,1.8761,9.7988,24 to 72 h
+nutrient stress,51.3,1.9125,9.8039,24 to 72 h
+nutrient stress,51.4,1.9495,9.8097,24 to 72 h
+nutrient stress,51.5,1.9868,9.8162,24 to 72 h
+nutrient stress,51.6,2.0241,9.8235,24 to 72 h
+nutrient stress,51.7,2.0613,9.8314,24 to 72 h
+nutrient stress,51.8,2.0981,9.84,24 to 72 h
+nutrient stress,51.9,2.1344,9.8491,24 to 72 h
+nutrient stress,52.0,2.1698,9.8588,24 to 72 h
+nutrient stress,52.1,2.2041,9.8689,24 to 72 h
+nutrient stress,52.2,2.2372,9.8794,24 to 72 h
+nutrient stress,52.3,2.2688,9.8903,24 to 72 h
+nutrient stress,52.4,2.2988,9.9015,24 to 72 h
+nutrient stress,52.5,2.3269,9.9129,24 to 72 h
+nutrient stress,52.6,2.353,9.9244,24 to 72 h
+nutrient stress,52.7,2.377,9.936,24 to 72 h
+nutrient stress,52.8,2.3986,9.9477,24 to 72 h
+nutrient stress,52.9,2.4177,9.9593,24 to 72 h
+nutrient stress,53.0,2.4343,9.9708,24 to 72 h
+nutrient stress,53.1,2.4482,9.9821,24 to 72 h
+nutrient stress,53.2,2.4594,9.9931,24 to 72 h
+nutrient stress,53.3,2.4677,10.0039,24 to 72 h
+nutrient stress,53.4,2.4731,10.0142,24 to 72 h
+nutrient stress,53.5,2.4756,10.0241,24 to 72 h
+nutrient stress,53.6,2.4752,10.0335,24 to 72 h
+nutrient stress,53.7,2.4718,10.0424,24 to 72 h
+nutrient stress,53.8,2.4655,10.0507,24 to 72 h
+nutrient stress,53.9,2.4564,10.0583,24 to 72 h
+nutrient stress,54.0,2.4444,10.0652,24 to 72 h
+nutrient stress,54.1,2.4298,10.0714,24 to 72 h
+nutrient stress,54.2,2.4124,10.0769,24 to 72 h
+nutrient stress,54.3,2.3925,10.0815,24 to 72 h
+nutrient stress,54.4,2.3702,10.0853,24 to 72 h
+nutrient stress,54.5,2.3457,10.0883,24 to 72 h
+nutrient stress,54.6,2.3189,10.0904,24 to 72 h
+nutrient stress,54.7,2.2903,10.0916,24 to 72 h
+nutrient stress,54.8,2.2598,10.092,24 to 72 h
+nutrient stress,54.9,2.2277,10.0915,24 to 72 h
+nutrient stress,55.0,2.1942,10.0901,24 to 72 h
+nutrient stress,55.1,2.1596,10.0879,24 to 72 h
+nutrient stress,55.2,2.1239,10.0849,24 to 72 h
+nutrient stress,55.3,2.0875,10.081,24 to 72 h
+nutrient stress,55.4,2.0505,10.0763,24 to 72 h
+nutrient stress,55.5,2.0132,10.0709,24 to 72 h
+nutrient stress,55.6,1.9759,10.0648,24 to 72 h
+nutrient stress,55.7,1.9387,10.0579,24 to 72 h
+nutrient stress,55.8,1.9019,10.0505,24 to 72 h
+nutrient stress,55.9,1.8656,10.0424,24 to 72 h
+nutrient stress,56.0,1.8302,10.0339,24 to 72 h
+nutrient stress,56.1,1.7959,10.0248,24 to 72 h
+nutrient stress,56.2,1.7628,10.0153,24 to 72 h
+nutrient stress,56.3,1.7312,10.0055,24 to 72 h
+nutrient stress,56.4,1.7012,9.9954,24 to 72 h
+nutrient stress,56.5,1.6731,9.985,24 to 72 h
+nutrient stress,56.6,1.647,9.9745,24 to 72 h
+nutrient stress,56.7,1.623,9.9638,24 to 72 h
+nutrient stress,56.8,1.6014,9.9532,24 to 72 h
+nutrient stress,56.9,1.5823,9.9426,24 to 72 h
+nutrient stress,57.0,1.5657,9.9321,24 to 72 h
+nutrient stress,57.1,1.5518,9.9217,24 to 72 h
+nutrient stress,57.2,1.5406,9.9117,24 to 72 h
+nutrient stress,57.3,1.5323,9.9019,24 to 72 h
+nutrient stress,57.4,1.5269,9.8924,24 to 72 h
+nutrient stress,57.5,1.5244,9.8835,24 to 72 h
+nutrient stress,57.6,1.5248,9.875,24 to 72 h
+nutrient stress,57.7,1.5282,9.867,24 to 72 h
+nutrient stress,57.8,1.5345,9.8596,24 to 72 h
+nutrient stress,57.9,1.5436,9.8529,24 to 72 h
+nutrient stress,58.0,1.5556,9.8468,24 to 72 h
+nutrient stress,58.1,1.5702,9.8415,24 to 72 h
+nutrient stress,58.2,1.5876,9.837,24 to 72 h
+nutrient stress,58.3,1.6075,9.8332,24 to 72 h
+nutrient stress,58.4,1.6298,9.8302,24 to 72 h
+nutrient stress,58.5,1.6543,9.8281,24 to 72 h
+nutrient stress,58.6,1.6811,9.8268,24 to 72 h
+nutrient stress,58.7,1.7097,9.8264,24 to 72 h
+nutrient stress,58.8,1.7402,9.8268,24 to 72 h
+nutrient stress,58.9,1.7723,9.8281,24 to 72 h
+nutrient stress,59.0,1.8058,9.8303,24 to 72 h
+nutrient stress,59.1,1.8404,9.8333,24 to 72 h
+nutrient stress,59.2,1.8761,9.8372,24 to 72 h
+nutrient stress,59.3,1.9125,9.8418,24 to 72 h
+nutrient stress,59.4,1.9495,9.8473,24 to 72 h
+nutrient stress,59.5,1.9868,9.8534,24 to 72 h
+nutrient stress,59.6,2.0241,9.8603,24 to 72 h
+nutrient stress,59.7,2.0613,9.8679,24 to 72 h
+nutrient stress,59.8,2.0981,9.8761,24 to 72 h
+nutrient stress,59.9,2.1344,9.8849,24 to 72 h
+nutrient stress,60.0,2.1698,9.8942,24 to 72 h
+nutrient stress,60.1,2.2041,9.9039,24 to 72 h
+nutrient stress,60.2,2.2372,9.9141,24 to 72 h
+nutrient stress,60.3,2.2688,9.9247,24 to 72 h
+nutrient stress,60.4,2.2988,9.9355,24 to 72 h
+nutrient stress,60.5,2.3269,9.9465,24 to 72 h
+nutrient stress,60.6,2.353,9.9577,24 to 72 h
+nutrient stress,60.7,2.377,9.969,24 to 72 h
+nutrient stress,60.8,2.3986,9.9804,24 to 72 h
+nutrient stress,60.9,2.4177,9.9916,24 to 72 h
+nutrient stress,61.0,2.4343,10.0028,24 to 72 h
+nutrient stress,61.1,2.4482,10.0138,24 to 72 h
+nutrient stress,61.2,2.4594,10.0245,24 to 72 h
+nutrient stress,61.3,2.4677,10.0349,24 to 72 h
+nutrient stress,61.4,2.4731,10.045,24 to 72 h
+nutrient stress,61.5,2.4756,10.0546,24 to 72 h
+nutrient stress,61.6,2.4752,10.0637,24 to 72 h
+nutrient stress,61.7,2.4718,10.0723,24 to 72 h
+nutrient stress,61.8,2.4655,10.0803,24 to 72 h
+nutrient stress,61.9,2.4564,10.0876,24 to 72 h
+nutrient stress,62.0,2.4444,10.0942,24 to 72 h
+nutrient stress,62.1,2.4298,10.1001,24 to 72 h
+nutrient stress,62.2,2.4124,10.1053,24 to 72 h
+nutrient stress,62.3,2.3925,10.1096,24 to 72 h
+nutrient stress,62.4,2.3702,10.1132,24 to 72 h
+nutrient stress,62.5,2.3457,10.1159,24 to 72 h
+nutrient stress,62.6,2.3189,10.1177,24 to 72 h
+nutrient stress,62.7,2.2903,10.1187,24 to 72 h
+nutrient stress,62.8,2.2598,10.1188,24 to 72 h
+nutrient stress,62.9,2.2277,10.118,24 to 72 h
+nutrient stress,63.0,2.1942,10.1164,24 to 72 h
+nutrient stress,63.1,2.1596,10.1139,24 to 72 h
+nutrient stress,63.2,2.1239,10.1106,24 to 72 h
+nutrient stress,63.3,2.0875,10.1064,24 to 72 h
+nutrient stress,63.4,2.0505,10.1015,24 to 72 h
+nutrient stress,63.5,2.0132,10.0958,24 to 72 h
+nutrient stress,63.6,1.9759,10.0895,24 to 72 h
+nutrient stress,63.7,1.9387,10.0824,24 to 72 h
+nutrient stress,63.8,1.9019,10.0747,24 to 72 h
+nutrient stress,63.9,1.8656,10.0664,24 to 72 h
+nutrient stress,64.0,1.8302,10.0576,24 to 72 h
+nutrient stress,64.1,1.7959,10.0483,24 to 72 h
+nutrient stress,64.2,1.7628,10.0386,24 to 72 h
+nutrient stress,64.3,1.7312,10.0285,24 to 72 h
+nutrient stress,64.4,1.7012,10.0182,24 to 72 h
+nutrient stress,64.5,1.6731,10.0076,24 to 72 h
+nutrient stress,64.6,1.647,9.9968,24 to 72 h
+nutrient stress,64.7,1.623,9.986,24 to 72 h
+nutrient stress,64.8,1.6014,9.9751,24 to 72 h
+nutrient stress,64.9,1.5823,9.9643,24 to 72 h
+nutrient stress,65.0,1.5657,9.9535,24 to 72 h
+nutrient stress,65.1,1.5518,9.943,24 to 72 h
+nutrient stress,65.2,1.5406,9.9327,24 to 72 h
+nutrient stress,65.3,1.5323,9.9227,24 to 72 h
+nutrient stress,65.4,1.5269,9.9131,24 to 72 h
+nutrient stress,65.5,1.5244,9.9039,24 to 72 h
+nutrient stress,65.6,1.5248,9.8952,24 to 72 h
+nutrient stress,65.7,1.5282,9.887,24 to 72 h
+nutrient stress,65.8,1.5345,9.8794,24 to 72 h
+nutrient stress,65.9,1.5436,9.8725,24 to 72 h
+nutrient stress,66.0,1.5556,9.8663,24 to 72 h
+nutrient stress,66.1,1.5702,9.8608,24 to 72 h
+nutrient stress,66.2,1.5876,9.856,24 to 72 h
+nutrient stress,66.3,1.6075,9.852,24 to 72 h
+nutrient stress,66.4,1.6298,9.8489,24 to 72 h
+nutrient stress,66.5,1.6543,9.8466,24 to 72 h
+nutrient stress,66.6,1.6811,9.8451,24 to 72 h
+nutrient stress,66.7,1.7097,9.8445,24 to 72 h
+nutrient stress,66.8,1.7402,9.8448,24 to 72 h
+nutrient stress,66.9,1.7723,9.8459,24 to 72 h
+nutrient stress,67.0,1.8058,9.8479,24 to 72 h
+nutrient stress,67.1,1.8404,9.8507,24 to 72 h
+nutrient stress,67.2,1.8761,9.8544,24 to 72 h
+nutrient stress,67.3,1.9125,9.8589,24 to 72 h
+nutrient stress,67.4,1.9495,9.8641,24 to 72 h
+nutrient stress,67.5,1.9868,9.8702,24 to 72 h
+nutrient stress,67.6,2.0241,9.8769,24 to 72 h
+nutrient stress,67.7,2.0613,9.8843,24 to 72 h
+nutrient stress,67.8,2.0981,9.8923,24 to 72 h
+nutrient stress,67.9,2.1344,9.9009,24 to 72 h
+nutrient stress,68.0,2.1698,9.9101,24 to 72 h
+nutrient stress,68.1,2.2041,9.9197,24 to 72 h
+nutrient stress,68.2,2.2372,9.9297,24 to 72 h
+nutrient stress,68.3,2.2688,9.9401,24 to 72 h
+nutrient stress,68.4,2.2988,9.9508,24 to 72 h
+nutrient stress,68.5,2.3269,9.9617,24 to 72 h
+nutrient stress,68.6,2.353,9.9727,24 to 72 h
+nutrient stress,68.7,2.377,9.9839,24 to 72 h
+nutrient stress,68.8,2.3986,9.995,24 to 72 h
+nutrient stress,68.9,2.4177,10.0062,24 to 72 h
+nutrient stress,69.0,2.4343,10.0172,24 to 72 h
+nutrient stress,69.1,2.4482,10.028,24 to 72 h
+nutrient stress,69.2,2.4594,10.0386,24 to 72 h
+nutrient stress,69.3,2.4677,10.0489,24 to 72 h
+nutrient stress,69.4,2.4731,10.0588,24 to 72 h
+nutrient stress,69.5,2.4756,10.0683,24 to 72 h
+nutrient stress,69.6,2.4752,10.0773,24 to 72 h
+nutrient stress,69.7,2.4718,10.0857,24 to 72 h
+nutrient stress,69.8,2.4655,10.0935,24 to 72 h
+nutrient stress,69.9,2.4564,10.1007,24 to 72 h
+nutrient stress,70.0,2.4444,10.1072,24 to 72 h
+nutrient stress,70.1,2.4298,10.113,24 to 72 h
+nutrient stress,70.2,2.4124,10.118,24 to 72 h
+nutrient stress,70.3,2.3925,10.1223,24 to 72 h
+nutrient stress,70.4,2.3702,10.1257,24 to 72 h
+nutrient stress,70.5,2.3457,10.1282,24 to 72 h
+nutrient stress,70.6,2.3189,10.13,24 to 72 h
+nutrient stress,70.7,2.2903,10.1308,24 to 72 h
+nutrient stress,70.8,2.2598,10.1308,24 to 72 h
+nutrient stress,70.9,2.2277,10.1299,24 to 72 h
+nutrient stress,71.0,2.1942,10.1281,24 to 72 h
+nutrient stress,71.1,2.1596,10.1255,24 to 72 h
+nutrient stress,71.2,2.1239,10.1221,24 to 72 h
+nutrient stress,71.3,2.0875,10.1179,24 to 72 h
+nutrient stress,71.4,2.0505,10.1128,24 to 72 h
+nutrient stress,71.5,2.0132,10.1071,24 to 72 h
+nutrient stress,71.6,1.9759,10.1006,24 to 72 h
+nutrient stress,71.7,1.9387,10.0934,24 to 72 h
+nutrient stress,71.8,1.9019,10.0856,24 to 72 h
+nutrient stress,71.9,1.8656,10.0772,24 to 72 h
+nutrient stress,72.0,1.8302,10.0683,24 to 72 h
+high energy,0.0,1.0,0.5,first 24 h (the repository's window)
+high energy,0.1,1.1084,0.5481,first 24 h (the repository's window)
+high energy,0.2,1.2136,0.6022,first 24 h (the repository's window)
+high energy,0.3,1.3159,0.662,first 24 h (the repository's window)
+high energy,0.4,1.4153,0.7274,first 24 h (the repository's window)
+high energy,0.5,1.512,0.7982,first 24 h (the repository's window)
+high energy,0.6,1.6061,0.8741,first 24 h (the repository's window)
+high energy,0.7,1.6978,0.9549,first 24 h (the repository's window)
+high energy,0.8,1.7872,1.0404,first 24 h (the repository's window)
+high energy,0.9,1.8744,1.1303,first 24 h (the repository's window)
+high energy,1.0,1.9596,1.2246,first 24 h (the repository's window)
+high energy,1.1,2.0428,1.323,first 24 h (the repository's window)
+high energy,1.2,2.1241,1.4252,first 24 h (the repository's window)
+high energy,1.3,2.2036,1.5311,first 24 h (the repository's window)
+high energy,1.4,2.2814,1.6404,first 24 h (the repository's window)
+high energy,1.5,2.3577,1.7531,first 24 h (the repository's window)
+high energy,1.6,2.4323,1.8688,first 24 h (the repository's window)
+high energy,1.7,2.5056,1.9874,first 24 h (the repository's window)
+high energy,1.8,2.5774,2.1087,first 24 h (the repository's window)
+high energy,1.9,2.6478,2.2325,first 24 h (the repository's window)
+high energy,2.0,2.7169,2.3587,first 24 h (the repository's window)
+high energy,2.1,2.7848,2.487,first 24 h (the repository's window)
+high energy,2.2,2.8514,2.6173,first 24 h (the repository's window)
+high energy,2.3,2.9168,2.7494,first 24 h (the repository's window)
+high energy,2.4,2.9811,2.8831,first 24 h (the repository's window)
+high energy,2.5,3.0442,3.0183,first 24 h (the repository's window)
+high energy,2.6,3.1061,3.1548,first 24 h (the repository's window)
+high energy,2.7,3.1669,3.2925,first 24 h (the repository's window)
+high energy,2.8,3.2265,3.4312,first 24 h (the repository's window)
+high energy,2.9,3.285,3.5707,first 24 h (the repository's window)
+high energy,3.0,3.3424,3.711,first 24 h (the repository's window)
+high energy,3.1,3.3986,3.8519,first 24 h (the repository's window)
+high energy,3.2,3.4537,3.9933,first 24 h (the repository's window)
+high energy,3.3,3.5076,4.135,first 24 h (the repository's window)
+high energy,3.4,3.5603,4.277,first 24 h (the repository's window)
+high energy,3.5,3.6118,4.4191,first 24 h (the repository's window)
+high energy,3.6,3.6621,4.5612,first 24 h (the repository's window)
+high energy,3.7,3.7111,4.7033,first 24 h (the repository's window)
+high energy,3.8,3.7588,4.8453,first 24 h (the repository's window)
+high energy,3.9,3.8053,4.987,first 24 h (the repository's window)
+high energy,4.0,3.8504,5.1284,first 24 h (the repository's window)
+high energy,4.1,3.8943,5.2694,first 24 h (the repository's window)
+high energy,4.2,3.9367,5.41,first 24 h (the repository's window)
+high energy,4.3,3.9778,5.5502,first 24 h (the repository's window)
+high energy,4.4,4.0175,5.6898,first 24 h (the repository's window)
+high energy,4.5,4.0558,5.8289,first 24 h (the repository's window)
+high energy,4.6,4.0926,5.9673,first 24 h (the repository's window)
+high energy,4.7,4.128,6.1051,first 24 h (the repository's window)
+high energy,4.8,4.162,6.2423,first 24 h (the repository's window)
+high energy,4.9,4.1945,6.3789,first 24 h (the repository's window)
+high energy,5.0,4.2255,6.5147,first 24 h (the repository's window)
+high energy,5.1,4.2551,6.6499,first 24 h (the repository's window)
+high energy,5.2,4.2832,6.7844,first 24 h (the repository's window)
+high energy,5.3,4.3099,6.9183,first 24 h (the repository's window)
+high energy,5.4,4.3351,7.0515,first 24 h (the repository's window)
+high energy,5.5,4.3588,7.184,first 24 h (the repository's window)
+high energy,5.6,4.3812,7.316,first 24 h (the repository's window)
+high energy,5.7,4.4022,7.4473,first 24 h (the repository's window)
+high energy,5.8,4.4218,7.5781,first 24 h (the repository's window)
+high energy,5.9,4.44,7.7083,first 24 h (the repository's window)
+high energy,6.0,4.4569,7.838,first 24 h (the repository's window)
+high energy,6.1,4.4726,7.9672,first 24 h (the repository's window)
+high energy,6.2,4.487,8.096,first 24 h (the repository's window)
+high energy,6.3,4.5003,8.2244,first 24 h (the repository's window)
+high energy,6.4,4.5124,8.3524,first 24 h (the repository's window)
+high energy,6.5,4.5234,8.4801,first 24 h (the repository's window)
+high energy,6.6,4.5333,8.6074,first 24 h (the repository's window)
+high energy,6.7,4.5423,8.7345,first 24 h (the repository's window)
+high energy,6.8,4.5503,8.8614,first 24 h (the repository's window)
+high energy,6.9,4.5575,8.9881,first 24 h (the repository's window)
+high energy,7.0,4.5639,9.1146,first 24 h (the repository's window)
+high energy,7.1,4.5696,9.241,first 24 h (the repository's window)
+high energy,7.2,4.5746,9.3673,first 24 h (the repository's window)
+high energy,7.3,4.579,9.4935,first 24 h (the repository's window)
+high energy,7.4,4.5828,9.6196,first 24 h (the repository's window)
+high energy,7.5,4.5862,9.7457,first 24 h (the repository's window)
+high energy,7.6,4.5892,9.8718,first 24 h (the repository's window)
+high energy,7.7,4.5918,9.9979,first 24 h (the repository's window)
+high energy,7.8,4.5942,10.1241,first 24 h (the repository's window)
+high energy,7.9,4.5965,10.2502,first 24 h (the repository's window)
+high energy,8.0,4.5985,10.3764,first 24 h (the repository's window)
+high energy,8.1,4.6006,10.5025,first 24 h (the repository's window)
+high energy,8.2,4.6026,10.6287,first 24 h (the repository's window)
+high energy,8.3,4.6047,10.7549,first 24 h (the repository's window)
+high energy,8.4,4.6069,10.8811,first 24 h (the repository's window)
+high energy,8.5,4.6093,11.0072,first 24 h (the repository's window)
+high energy,8.6,4.6119,11.1333,first 24 h (the repository's window)
+high energy,8.7,4.6147,11.2594,first 24 h (the repository's window)
+high energy,8.8,4.6179,11.3853,first 24 h (the repository's window)
+high energy,8.9,4.6215,11.5111,first 24 h (the repository's window)
+high energy,9.0,4.6255,11.6367,first 24 h (the repository's window)
+high energy,9.1,4.6298,11.7621,first 24 h (the repository's window)
+high energy,9.2,4.6347,11.8872,first 24 h (the repository's window)
+high energy,9.3,4.64,12.0121,first 24 h (the repository's window)
+high energy,9.4,4.6458,12.1365,first 24 h (the repository's window)
+high energy,9.5,4.6522,12.2606,first 24 h (the repository's window)
+high energy,9.6,4.6591,12.3842,first 24 h (the repository's window)
+high energy,9.7,4.6665,12.5074,first 24 h (the repository's window)
+high energy,9.8,4.6744,12.6299,first 24 h (the repository's window)
+high energy,9.9,4.6829,12.7518,first 24 h (the repository's window)
+high energy,10.0,4.6919,12.873,first 24 h (the repository's window)
+high energy,10.1,4.7013,12.9935,first 24 h (the repository's window)
+high energy,10.2,4.7113,13.1132,first 24 h (the repository's window)
+high energy,10.3,4.7218,13.232,first 24 h (the repository's window)
+high energy,10.4,4.7327,13.3499,first 24 h (the repository's window)
+high energy,10.5,4.744,13.4668,first 24 h (the repository's window)
+high energy,10.6,4.7557,13.5826,first 24 h (the repository's window)
+high energy,10.7,4.7677,13.6974,first 24 h (the repository's window)
+high energy,10.8,4.7801,13.811,first 24 h (the repository's window)
+high energy,10.9,4.7927,13.9234,first 24 h (the repository's window)
+high energy,11.0,4.8055,14.0346,first 24 h (the repository's window)
+high energy,11.1,4.8185,14.1445,first 24 h (the repository's window)
+high energy,11.2,4.8316,14.253,first 24 h (the repository's window)
+high energy,11.3,4.8447,14.3602,first 24 h (the repository's window)
+high energy,11.4,4.8579,14.466,first 24 h (the repository's window)
+high energy,11.5,4.8711,14.5703,first 24 h (the repository's window)
+high energy,11.6,4.8841,14.6731,first 24 h (the repository's window)
+high energy,11.7,4.897,14.7745,first 24 h (the repository's window)
+high energy,11.8,4.9097,14.8744,first 24 h (the repository's window)
+high energy,11.9,4.9222,14.9727,first 24 h (the repository's window)
+high energy,12.0,4.9343,15.0695,first 24 h (the repository's window)
+high energy,12.1,4.9461,15.1647,first 24 h (the repository's window)
+high energy,12.2,4.9575,15.2584,first 24 h (the repository's window)
+high energy,12.3,4.9684,15.3506,first 24 h (the repository's window)
+high energy,12.4,4.9788,15.4413,first 24 h (the repository's window)
+high energy,12.5,4.9887,15.5304,first 24 h (the repository's window)
+high energy,12.6,4.9979,15.618,first 24 h (the repository's window)
+high energy,12.7,5.0066,15.7042,first 24 h (the repository's window)
+high energy,12.8,5.0146,15.789,first 24 h (the repository's window)
+high energy,12.9,5.0219,15.8723,first 24 h (the repository's window)
+high energy,13.0,5.0285,15.9542,first 24 h (the repository's window)
+high energy,13.1,5.0343,16.0348,first 24 h (the repository's window)
+high energy,13.2,5.0394,16.1142,first 24 h (the repository's window)
+high energy,13.3,5.0437,16.1922,first 24 h (the repository's window)
+high energy,13.4,5.0472,16.2691,first 24 h (the repository's window)
+high energy,13.5,5.0499,16.3449,first 24 h (the repository's window)
+high energy,13.6,5.0519,16.4195,first 24 h (the repository's window)
+high energy,13.7,5.053,16.4932,first 24 h (the repository's window)
+high energy,13.8,5.0534,16.5658,first 24 h (the repository's window)
+high energy,13.9,5.0529,16.6376,first 24 h (the repository's window)
+high energy,14.0,5.0518,16.7085,first 24 h (the repository's window)
+high energy,14.1,5.0498,16.7786,first 24 h (the repository's window)
+high energy,14.2,5.0472,16.848,first 24 h (the repository's window)
+high energy,14.3,5.0439,16.9167,first 24 h (the repository's window)
+high energy,14.4,5.0399,16.9849,first 24 h (the repository's window)
+high energy,14.5,5.0353,17.0525,first 24 h (the repository's window)
+high energy,14.6,5.0302,17.1197,first 24 h (the repository's window)
+high energy,14.7,5.0245,17.1864,first 24 h (the repository's window)
+high energy,14.8,5.0183,17.2528,first 24 h (the repository's window)
+high energy,14.9,5.0116,17.319,first 24 h (the repository's window)
+high energy,15.0,5.0046,17.3848,first 24 h (the repository's window)
+high energy,15.1,4.9972,17.4505,first 24 h (the repository's window)
+high energy,15.2,4.9896,17.5161,first 24 h (the repository's window)
+high energy,15.3,4.9817,17.5815,first 24 h (the repository's window)
+high energy,15.4,4.9736,17.647,first 24 h (the repository's window)
+high energy,15.5,4.9655,17.7124,first 24 h (the repository's window)
+high energy,15.6,4.9572,17.7778,first 24 h (the repository's window)
+high energy,15.7,4.949,17.8433,first 24 h (the repository's window)
+high energy,15.8,4.9409,17.9088,first 24 h (the repository's window)
+high energy,15.9,4.9328,17.9745,first 24 h (the repository's window)
+high energy,16.0,4.925,18.0403,first 24 h (the repository's window)
+high energy,16.1,4.9174,18.1062,first 24 h (the repository's window)
+high energy,16.2,4.91,18.1722,first 24 h (the repository's window)
+high energy,16.3,4.903,18.2384,first 24 h (the repository's window)
+high energy,16.4,4.8964,18.3048,first 24 h (the repository's window)
+high energy,16.5,4.8902,18.3713,first 24 h (the repository's window)
+high energy,16.6,4.8845,18.4379,first 24 h (the repository's window)
+high energy,16.7,4.8794,18.5046,first 24 h (the repository's window)
+high energy,16.8,4.8747,18.5714,first 24 h (the repository's window)
+high energy,16.9,4.8707,18.6382,first 24 h (the repository's window)
+high energy,17.0,4.8673,18.7051,first 24 h (the repository's window)
+high energy,17.1,4.8645,18.7721,first 24 h (the repository's window)
+high energy,17.2,4.8624,18.839,first 24 h (the repository's window)
+high energy,17.3,4.861,18.9058,first 24 h (the repository's window)
+high energy,17.4,4.8603,18.9725,first 24 h (the repository's window)
+high energy,17.5,4.8603,19.0391,first 24 h (the repository's window)
+high energy,17.6,4.8611,19.1055,first 24 h (the repository's window)
+high energy,17.7,4.8625,19.1716,first 24 h (the repository's window)
+high energy,17.8,4.8646,19.2374,first 24 h (the repository's window)
+high energy,17.9,4.8675,19.3029,first 24 h (the repository's window)
+high energy,18.0,4.871,19.368,first 24 h (the repository's window)
+high energy,18.1,4.8752,19.4326,first 24 h (the repository's window)
+high energy,18.2,4.8801,19.4968,first 24 h (the repository's window)
+high energy,18.3,4.8855,19.5603,first 24 h (the repository's window)
+high energy,18.4,4.8916,19.6233,first 24 h (the repository's window)
+high energy,18.5,4.8982,19.6855,first 24 h (the repository's window)
+high energy,18.6,4.9053,19.7471,first 24 h (the repository's window)
+high energy,18.7,4.9129,19.8078,first 24 h (the repository's window)
+high energy,18.8,4.921,19.8678,first 24 h (the repository's window)
+high energy,18.9,4.9294,19.9268,first 24 h (the repository's window)
+high energy,19.0,4.9382,19.985,first 24 h (the repository's window)
+high energy,19.1,4.9473,20.0422,first 24 h (the repository's window)
+high energy,19.2,4.9566,20.0983,first 24 h (the repository's window)
+high energy,19.3,4.966,20.1535,first 24 h (the repository's window)
+high energy,19.4,4.9756,20.2075,first 24 h (the repository's window)
+high energy,19.5,4.9853,20.2605,first 24 h (the repository's window)
+high energy,19.6,4.995,20.3123,first 24 h (the repository's window)
+high energy,19.7,5.0046,20.363,first 24 h (the repository's window)
+high energy,19.8,5.0141,20.4125,first 24 h (the repository's window)
+high energy,19.9,5.0235,20.4609,first 24 h (the repository's window)
+high energy,20.0,5.0326,20.508,first 24 h (the repository's window)
+high energy,20.1,5.0415,20.554,first 24 h (the repository's window)
+high energy,20.2,5.0501,20.5987,first 24 h (the repository's window)
+high energy,20.3,5.0582,20.6423,first 24 h (the repository's window)
+high energy,20.4,5.066,20.6847,first 24 h (the repository's window)
+high energy,20.5,5.0733,20.7259,first 24 h (the repository's window)
+high energy,20.6,5.0801,20.766,first 24 h (the repository's window)
+high energy,20.7,5.0863,20.805,first 24 h (the repository's window)
+high energy,20.8,5.0919,20.8429,first 24 h (the repository's window)
+high energy,20.9,5.0969,20.8797,first 24 h (the repository's window)
+high energy,21.0,5.1013,20.9155,first 24 h (the repository's window)
+high energy,21.1,5.105,20.9504,first 24 h (the repository's window)
+high energy,21.2,5.108,20.9842,first 24 h (the repository's window)
+high energy,21.3,5.1103,21.0172,first 24 h (the repository's window)
+high energy,21.4,5.1118,21.0494,first 24 h (the repository's window)
+high energy,21.5,5.1126,21.0807,first 24 h (the repository's window)
+high energy,21.6,5.1127,21.1113,first 24 h (the repository's window)
+high energy,21.7,5.1121,21.1412,first 24 h (the repository's window)
+high energy,21.8,5.1107,21.1705,first 24 h (the repository's window)
+high energy,21.9,5.1086,21.1993,first 24 h (the repository's window)
+high energy,22.0,5.1057,21.2275,first 24 h (the repository's window)
+high energy,22.1,5.1022,21.2553,first 24 h (the repository's window)
+high energy,22.2,5.098,21.2827,first 24 h (the repository's window)
+high energy,22.3,5.0932,21.3099,first 24 h (the repository's window)
+high energy,22.4,5.0878,21.3367,first 24 h (the repository's window)
+high energy,22.5,5.0818,21.3634,first 24 h (the repository's window)
+high energy,22.6,5.0752,21.3899,first 24 h (the repository's window)
+high energy,22.7,5.0682,21.4164,first 24 h (the repository's window)
+high energy,22.8,5.0607,21.4429,first 24 h (the repository's window)
+high energy,22.9,5.0528,21.4694,first 24 h (the repository's window)
+high energy,23.0,5.0446,21.496,first 24 h (the repository's window)
+high energy,23.1,5.036,21.5227,first 24 h (the repository's window)
+high energy,23.2,5.0272,21.5496,first 24 h (the repository's window)
+high energy,23.3,5.0182,21.5768,first 24 h (the repository's window)
+high energy,23.4,5.0091,21.6043,first 24 h (the repository's window)
+high energy,23.5,4.9999,21.632,first 24 h (the repository's window)
+high energy,23.6,4.9906,21.6601,first 24 h (the repository's window)
+high energy,23.7,4.9814,21.6886,first 24 h (the repository's window)
+high energy,23.8,4.9723,21.7175,first 24 h (the repository's window)
+high energy,23.9,4.9634,21.7468,first 24 h (the repository's window)
+high energy,24.0,4.9546,21.7766,first 24 h (the repository's window)
+high energy,24.1,4.9461,21.8068,24 to 72 h
+high energy,24.2,4.9379,21.8374,24 to 72 h
+high energy,24.3,4.9301,21.8685,24 to 72 h
+high energy,24.4,4.9227,21.9,24 to 72 h
+high energy,24.5,4.9157,21.932,24 to 72 h
+high energy,24.6,4.9093,21.9644,24 to 72 h
+high energy,24.7,4.9034,21.9973,24 to 72 h
+high energy,24.8,4.898,22.0305,24 to 72 h
+high energy,24.9,4.8933,22.0641,24 to 72 h
+high energy,25.0,4.8892,22.098,24 to 72 h
+high energy,25.1,4.8858,22.1323,24 to 72 h
+high energy,25.2,4.8831,22.1668,24 to 72 h
+high energy,25.3,4.8811,22.2015,24 to 72 h
+high energy,25.4,4.8798,22.2364,24 to 72 h
+high energy,25.5,4.8792,22.2715,24 to 72 h
+high energy,25.6,4.8794,22.3066,24 to 72 h
+high energy,25.7,4.8803,22.3418,24 to 72 h
+high energy,25.8,4.8819,22.3769,24 to 72 h
+high energy,25.9,4.8842,22.412,24 to 72 h
+high energy,26.0,4.8873,22.447,24 to 72 h
+high energy,26.1,4.891,22.4818,24 to 72 h
+high energy,26.2,4.8954,22.5164,24 to 72 h
+high energy,26.3,4.9004,22.5506,24 to 72 h
+high energy,26.4,4.906,22.5845,24 to 72 h
+high energy,26.5,4.9122,22.6181,24 to 72 h
+high energy,26.6,4.9189,22.6511,24 to 72 h
+high energy,26.7,4.9261,22.6836,24 to 72 h
+high energy,26.8,4.9338,22.7156,24 to 72 h
+high energy,26.9,4.9418,22.747,24 to 72 h
+high energy,27.0,4.9502,22.7776,24 to 72 h
+high energy,27.1,4.9589,22.8076,24 to 72 h
+high energy,27.2,4.9679,22.8369,24 to 72 h
+high energy,27.3,4.977,22.8653,24 to 72 h
+high energy,27.4,4.9863,22.8929,24 to 72 h
+high energy,27.5,4.9957,22.9197,24 to 72 h
+high energy,27.6,5.005,22.9456,24 to 72 h
+high energy,27.7,5.0144,22.9705,24 to 72 h
+high energy,27.8,5.0236,22.9946,24 to 72 h
+high energy,27.9,5.0327,23.0177,24 to 72 h
+high energy,28.0,5.0416,23.0398,24 to 72 h
+high energy,28.1,5.0502,23.061,24 to 72 h
+high energy,28.2,5.0585,23.0813,24 to 72 h
+high energy,28.3,5.0664,23.1006,24 to 72 h
+high energy,28.4,5.0739,23.1189,24 to 72 h
+high energy,28.5,5.081,23.1363,24 to 72 h
+high energy,28.6,5.0875,23.1528,24 to 72 h
+high energy,28.7,5.0935,23.1684,24 to 72 h
+high energy,28.8,5.0989,23.1831,24 to 72 h
+high energy,28.9,5.1038,23.197,24 to 72 h
+high energy,29.0,5.1079,23.2101,24 to 72 h
+high energy,29.1,5.1114,23.2224,24 to 72 h
+high energy,29.2,5.1142,23.234,24 to 72 h
+high energy,29.3,5.1163,23.2449,24 to 72 h
+high energy,29.4,5.1177,23.2552,24 to 72 h
+high energy,29.5,5.1183,23.2648,24 to 72 h
+high energy,29.6,5.1182,23.274,24 to 72 h
+high energy,29.7,5.1174,23.2827,24 to 72 h
+high energy,29.8,5.1159,23.2909,24 to 72 h
+high energy,29.9,5.1136,23.2988,24 to 72 h
+high energy,30.0,5.1106,23.3064,24 to 72 h
+high energy,30.1,5.107,23.3138,24 to 72 h
+high energy,30.2,5.1026,23.321,24 to 72 h
+high energy,30.3,5.0977,23.328,24 to 72 h
+high energy,30.4,5.0921,23.335,24 to 72 h
+high energy,30.5,5.086,23.342,24 to 72 h
+high energy,30.6,5.0793,23.3491,24 to 72 h
+high energy,30.7,5.0722,23.3563,24 to 72 h
+high energy,30.8,5.0646,23.3636,24 to 72 h
+high energy,30.9,5.0566,23.3712,24 to 72 h
+high energy,31.0,5.0482,23.3791,24 to 72 h
+high energy,31.1,5.0395,23.3872,24 to 72 h
+high energy,31.2,5.0306,23.3958,24 to 72 h
+high energy,31.3,5.0215,23.4048,24 to 72 h
+high energy,31.4,5.0123,23.4142,24 to 72 h
+high energy,31.5,5.003,23.4241,24 to 72 h
+high energy,31.6,4.9937,23.4345,24 to 72 h
+high energy,31.7,4.9844,23.4455,24 to 72 h
+high energy,31.8,4.9752,23.4571,24 to 72 h
+high energy,31.9,4.9661,23.4692,24 to 72 h
+high energy,32.0,4.9573,23.4819,24 to 72 h
+high energy,32.1,4.9487,23.4953,24 to 72 h
+high energy,32.2,4.9404,23.5093,24 to 72 h
+high energy,32.3,4.9325,23.5238,24 to 72 h
+high energy,32.4,4.9251,23.539,24 to 72 h
+high energy,32.5,4.918,23.5548,24 to 72 h
+high energy,32.6,4.9115,23.5712,24 to 72 h
+high energy,32.7,4.9055,23.5882,24 to 72 h
+high energy,32.8,4.9001,23.6057,24 to 72 h
+high energy,32.9,4.8954,23.6237,24 to 72 h
+high energy,33.0,4.8912,23.6422,24 to 72 h
+high energy,33.1,4.8878,23.6612,24 to 72 h
+high energy,33.2,4.885,23.6806,24 to 72 h
+high energy,33.3,4.8829,23.7003,24 to 72 h
+high energy,33.4,4.8816,23.7204,24 to 72 h
+high energy,33.5,4.8809,23.7408,24 to 72 h
+high energy,33.6,4.881,23.7614,24 to 72 h
+high energy,33.7,4.8819,23.7822,24 to 72 h
+high energy,33.8,4.8835,23.8031,24 to 72 h
+high energy,33.9,4.8857,23.8241,24 to 72 h
+high energy,34.0,4.8887,23.8451,24 to 72 h
+high energy,34.1,4.8924,23.866,24 to 72 h
+high energy,34.2,4.8968,23.8869,24 to 72 h
+high energy,34.3,4.9017,23.9076,24 to 72 h
+high energy,34.4,4.9073,23.9281,24 to 72 h
+high energy,34.5,4.9135,23.9483,24 to 72 h
+high energy,34.6,4.9201,23.9681,24 to 72 h
+high energy,34.7,4.9273,23.9876,24 to 72 h
+high energy,34.8,4.9349,24.0067,24 to 72 h
+high energy,34.9,4.943,24.0252,24 to 72 h
+high energy,35.0,4.9513,24.0433,24 to 72 h
+high energy,35.1,4.96,24.0607,24 to 72 h
+high energy,35.2,4.9689,24.0775,24 to 72 h
+high energy,35.3,4.978,24.0937,24 to 72 h
+high energy,35.4,4.9873,24.1091,24 to 72 h
+high energy,35.5,4.9966,24.1238,24 to 72 h
+high energy,35.6,5.0059,24.1378,24 to 72 h
+high energy,35.7,5.0152,24.1509,24 to 72 h
+high energy,35.8,5.0245,24.1633,24 to 72 h
+high energy,35.9,5.0335,24.1748,24 to 72 h
+high energy,36.0,5.0424,24.1855,24 to 72 h
+high energy,36.1,5.051,24.1953,24 to 72 h
+high energy,36.2,5.0592,24.2043,24 to 72 h
+high energy,36.3,5.0671,24.2125,24 to 72 h
+high energy,36.4,5.0746,24.2198,24 to 72 h
+high energy,36.5,5.0817,24.2263,24 to 72 h
+high energy,36.6,5.0882,24.2319,24 to 72 h
+high energy,36.7,5.0942,24.2368,24 to 72 h
+high energy,36.8,5.0996,24.241,24 to 72 h
+high energy,36.9,5.1044,24.2443,24 to 72 h
+high energy,37.0,5.1085,24.247,24 to 72 h
+high energy,37.1,5.112,24.2491,24 to 72 h
+high energy,37.2,5.1148,24.2505,24 to 72 h
+high energy,37.3,5.1169,24.2513,24 to 72 h
+high energy,37.4,5.1182,24.2516,24 to 72 h
+high energy,37.5,5.1188,24.2513,24 to 72 h
+high energy,37.6,5.1187,24.2507,24 to 72 h
+high energy,37.7,5.1179,24.2497,24 to 72 h
+high energy,37.8,5.1163,24.2484,24 to 72 h
+high energy,37.9,5.1141,24.2467,24 to 72 h
+high energy,38.0,5.1111,24.2449,24 to 72 h
+high energy,38.1,5.1074,24.243,24 to 72 h
+high energy,38.2,5.1031,24.2409,24 to 72 h
+high energy,38.3,5.0981,24.2389,24 to 72 h
+high energy,38.4,5.0925,24.2368,24 to 72 h
+high energy,38.5,5.0864,24.2349,24 to 72 h
+high energy,38.6,5.0797,24.2331,24 to 72 h
+high energy,38.7,5.0725,24.2315,24 to 72 h
+high energy,38.8,5.0649,24.2301,24 to 72 h
+high energy,38.9,5.0569,24.2291,24 to 72 h
+high energy,39.0,5.0485,24.2284,24 to 72 h
+high energy,39.1,5.0399,24.2282,24 to 72 h
+high energy,39.2,5.0309,24.2284,24 to 72 h
+high energy,39.3,5.0218,24.2291,24 to 72 h
+high energy,39.4,5.0126,24.2303,24 to 72 h
+high energy,39.5,5.0033,24.2321,24 to 72 h
+high energy,39.6,4.9939,24.2345,24 to 72 h
+high energy,39.7,4.9846,24.2376,24 to 72 h
+high energy,39.8,4.9754,24.2413,24 to 72 h
+high energy,39.9,4.9664,24.2456,24 to 72 h
+high energy,40.0,4.9575,24.2506,24 to 72 h
+high energy,40.1,4.9489,24.2563,24 to 72 h
+high energy,40.2,4.9407,24.2627,24 to 72 h
+high energy,40.3,4.9328,24.2698,24 to 72 h
+high energy,40.4,4.9253,24.2776,24 to 72 h
+high energy,40.5,4.9182,24.2861,24 to 72 h
+high energy,40.6,4.9117,24.2952,24 to 72 h
+high energy,40.7,4.9057,24.305,24 to 72 h
+high energy,40.8,4.9003,24.3153,24 to 72 h
+high energy,40.9,4.8955,24.3263,24 to 72 h
+high energy,41.0,4.8914,24.3378,24 to 72 h
+high energy,41.1,4.8879,24.3499,24 to 72 h
+high energy,41.2,4.8851,24.3624,24 to 72 h
+high energy,41.3,4.8831,24.3754,24 to 72 h
+high energy,41.4,4.8817,24.3888,24 to 72 h
+high energy,41.5,4.8811,24.4025,24 to 72 h
+high energy,41.6,4.8812,24.4166,24 to 72 h
+high energy,41.7,4.882,24.4308,24 to 72 h
+high energy,41.8,4.8836,24.4453,24 to 72 h
+high energy,41.9,4.8859,24.4599,24 to 72 h
+high energy,42.0,4.8889,24.4746,24 to 72 h
+high energy,42.1,4.8925,24.4893,24 to 72 h
+high energy,42.2,4.8969,24.5039,24 to 72 h
+high energy,42.3,4.9019,24.5185,24 to 72 h
+high energy,42.4,4.9074,24.5329,24 to 72 h
+high energy,42.5,4.9136,24.5471,24 to 72 h
+high energy,42.6,4.9203,24.561,24 to 72 h
+high energy,42.7,4.9274,24.5746,24 to 72 h
+high energy,42.8,4.935,24.5878,24 to 72 h
+high energy,42.9,4.9431,24.6006,24 to 72 h
+high energy,43.0,4.9514,24.6129,24 to 72 h
+high energy,43.1,4.9601,24.6247,24 to 72 h
+high energy,43.2,4.969,24.6359,24 to 72 h
+high energy,43.3,4.9781,24.6465,24 to 72 h
+high energy,43.4,4.9874,24.6565,24 to 72 h
+high energy,43.5,4.9967,24.6657,24 to 72 h
+high energy,43.6,5.006,24.6743,24 to 72 h
+high energy,43.7,5.0153,24.6821,24 to 72 h
+high energy,43.8,5.0245,24.6892,24 to 72 h
+high energy,43.9,5.0336,24.6955,24 to 72 h
+high energy,44.0,5.0424,24.701,24 to 72 h
+high energy,44.1,5.051,24.7057,24 to 72 h
+high energy,44.2,5.0593,24.7096,24 to 72 h
+high energy,44.3,5.0672,24.7127,24 to 72 h
+high energy,44.4,5.0747,24.7151,24 to 72 h
+high energy,44.5,5.0817,24.7166,24 to 72 h
+high energy,44.6,5.0883,24.7174,24 to 72 h
+high energy,44.7,5.0942,24.7175,24 to 72 h
+high energy,44.8,5.0996,24.7168,24 to 72 h
+high energy,44.9,5.1044,24.7155,24 to 72 h
+high energy,45.0,5.1086,24.7135,24 to 72 h
+high energy,45.1,5.112,24.7109,24 to 72 h
+high energy,45.2,5.1148,24.7077,24 to 72 h
+high energy,45.3,5.1169,24.704,24 to 72 h
+high energy,45.4,5.1183,24.6997,24 to 72 h
+high energy,45.5,5.1189,24.6951,24 to 72 h
+high energy,45.6,5.1188,24.69,24 to 72 h
+high energy,45.7,5.1179,24.6846,24 to 72 h
+high energy,45.8,5.1164,24.679,24 to 72 h
+high energy,45.9,5.1141,24.6731,24 to 72 h
+high energy,46.0,5.1111,24.667,24 to 72 h
+high energy,46.1,5.1074,24.6609,24 to 72 h
+high energy,46.2,5.1031,24.6547,24 to 72 h
+high energy,46.3,5.0981,24.6485,24 to 72 h
+high energy,46.4,5.0926,24.6424,24 to 72 h
+high energy,46.5,5.0864,24.6364,24 to 72 h
+high energy,46.6,5.0797,24.6306,24 to 72 h
+high energy,46.7,5.0726,24.625,24 to 72 h
+high energy,46.8,5.0649,24.6198,24 to 72 h
+high energy,46.9,5.0569,24.6149,24 to 72 h
+high energy,47.0,5.0486,24.6104,24 to 72 h
+high energy,47.1,5.0399,24.6063,24 to 72 h
+high energy,47.2,5.031,24.6028,24 to 72 h
+high energy,47.3,5.0219,24.5997,24 to 72 h
+high energy,47.4,5.0126,24.5973,24 to 72 h
+high energy,47.5,5.0033,24.5955,24 to 72 h
+high energy,47.6,4.994,24.5942,24 to 72 h
+high energy,47.7,4.9847,24.5937,24 to 72 h
+high energy,47.8,4.9755,24.5938,24 to 72 h
+high energy,47.9,4.9664,24.5947,24 to 72 h
+high energy,48.0,4.9576,24.5962,24 to 72 h
+high energy,48.1,4.949,24.5985,24 to 72 h
+high energy,48.2,4.9407,24.6015,24 to 72 h
+high energy,48.3,4.9328,24.6052,24 to 72 h
+high energy,48.4,4.9253,24.6097,24 to 72 h
+high energy,48.5,4.9183,24.6148,24 to 72 h
+high energy,48.6,4.9117,24.6207,24 to 72 h
+high energy,48.7,4.9058,24.6272,24 to 72 h
+high energy,48.8,4.9004,24.6344,24 to 72 h
+high energy,48.9,4.8956,24.6422,24 to 72 h
+high energy,49.0,4.8914,24.6506,24 to 72 h
+high energy,49.1,4.8879,24.6595,24 to 72 h
+high energy,49.2,4.8852,24.669,24 to 72 h
+high energy,49.3,4.8831,24.6789,24 to 72 h
+high energy,49.4,4.8817,24.6893,24 to 72 h
+high energy,49.5,4.8811,24.7,24 to 72 h
+high energy,49.6,4.8812,24.7111,24 to 72 h
+high energy,49.7,4.882,24.7224,24 to 72 h
+high energy,49.8,4.8836,24.734,24 to 72 h
+high energy,49.9,4.8859,24.7457,24 to 72 h
+high energy,50.0,4.8889,24.7576,24 to 72 h
+high energy,50.1,4.8926,24.7694,24 to 72 h
+high energy,50.2,4.8969,24.7813,24 to 72 h
+high energy,50.3,4.9019,24.7931,24 to 72 h
+high energy,50.4,4.9074,24.8048,24 to 72 h
+high energy,50.5,4.9136,24.8163,24 to 72 h
+high energy,50.6,4.9203,24.8275,24 to 72 h
+high energy,50.7,4.9274,24.8385,24 to 72 h
+high energy,50.8,4.9351,24.8491,24 to 72 h
+high energy,50.9,4.9431,24.8592,24 to 72 h
+high energy,51.0,4.9514,24.869,24 to 72 h
+high energy,51.1,4.9601,24.8782,24 to 72 h
+high energy,51.2,4.969,24.8869,24 to 72 h
+high energy,51.3,4.9781,24.895,24 to 72 h
+high energy,51.4,4.9874,24.9025,24 to 72 h
+high energy,51.5,4.9967,24.9093,24 to 72 h
+high energy,51.6,5.006,24.9154,24 to 72 h
+high energy,51.7,5.0153,24.9208,24 to 72 h
+high energy,51.8,5.0245,24.9255,24 to 72 h
+high energy,51.9,5.0336,24.9295,24 to 72 h
+high energy,52.0,5.0424,24.9327,24 to 72 h
+high energy,52.1,5.051,24.9351,24 to 72 h
+high energy,52.2,5.0593,24.9367,24 to 72 h
+high energy,52.3,5.0672,24.9376,24 to 72 h
+high energy,52.4,5.0747,24.9377,24 to 72 h
+high energy,52.5,5.0817,24.937,24 to 72 h
+high energy,52.6,5.0883,24.9356,24 to 72 h
+high energy,52.7,5.0942,24.9335,24 to 72 h
+high energy,52.8,5.0996,24.9307,24 to 72 h
+high energy,52.9,5.1044,24.9272,24 to 72 h
+high energy,53.0,5.1086,24.9231,24 to 72 h
+high energy,53.1,5.1121,24.9184,24 to 72 h
+high energy,53.2,5.1148,24.9132,24 to 72 h
+high energy,53.3,5.1169,24.9074,24 to 72 h
+high energy,53.4,5.1183,24.9012,24 to 72 h
+high energy,53.5,5.1189,24.8945,24 to 72 h
+high energy,53.6,5.1188,24.8875,24 to 72 h
+high energy,53.7,5.1179,24.8801,24 to 72 h
+high energy,53.8,5.1164,24.8725,24 to 72 h
+high energy,53.9,5.1141,24.8647,24 to 72 h
+high energy,54.0,5.1111,24.8567,24 to 72 h
+high energy,54.1,5.1074,24.8487,24 to 72 h
+high energy,54.2,5.1031,24.8406,24 to 72 h
+high energy,54.3,5.0981,24.8326,24 to 72 h
+high energy,54.4,5.0926,24.8246,24 to 72 h
+high energy,54.5,5.0864,24.8168,24 to 72 h
+high energy,54.6,5.0797,24.8092,24 to 72 h
+high energy,54.7,5.0726,24.8019,24 to 72 h
+high energy,54.8,5.0649,24.7949,24 to 72 h
+high energy,54.9,5.0569,24.7882,24 to 72 h
+high energy,55.0,5.0486,24.782,24 to 72 h
+high energy,55.1,5.0399,24.7763,24 to 72 h
+high energy,55.2,5.031,24.771,24 to 72 h
+high energy,55.3,5.0219,24.7663,24 to 72 h
+high energy,55.4,5.0126,24.7622,24 to 72 h
+high energy,55.5,5.0033,24.7587,24 to 72 h
+high energy,55.6,4.994,24.7559,24 to 72 h
+high energy,55.7,4.9847,24.7537,24 to 72 h
+high energy,55.8,4.9755,24.7523,24 to 72 h
+high energy,55.9,4.9664,24.7516,24 to 72 h
+high energy,56.0,4.9576,24.7516,24 to 72 h
+high energy,56.1,4.949,24.7523,24 to 72 h
+high energy,56.2,4.9407,24.7538,24 to 72 h
+high energy,56.3,4.9328,24.756,24 to 72 h
+high energy,56.4,4.9253,24.7589,24 to 72 h
+high energy,56.5,4.9183,24.7626,24 to 72 h
+high energy,56.6,4.9117,24.767,24 to 72 h
+high energy,56.7,4.9058,24.772,24 to 72 h
+high energy,56.8,4.9004,24.7778,24 to 72 h
+high energy,56.9,4.8956,24.7841,24 to 72 h
+high energy,57.0,4.8914,24.7911,24 to 72 h
+high energy,57.1,4.8879,24.7987,24 to 72 h
+high energy,57.2,4.8852,24.8067,24 to 72 h
+high energy,57.3,4.8831,24.8153,24 to 72 h
+high energy,57.4,4.8817,24.8243,24 to 72 h
+high energy,57.5,4.8811,24.8337,24 to 72 h
+high energy,57.6,4.8812,24.8434,24 to 72 h
+high energy,57.7,4.882,24.8535,24 to 72 h
+high energy,57.8,4.8836,24.8637,24 to 72 h
+high energy,57.9,4.8859,24.8742,24 to 72 h
+high energy,58.0,4.8889,24.8847,24 to 72 h
+high energy,58.1,4.8926,24.8953,24 to 72 h
+high energy,58.2,4.8969,24.906,24 to 72 h
+high energy,58.3,4.9019,24.9165,24 to 72 h
+high energy,58.4,4.9074,24.927,24 to 72 h
+high energy,58.5,4.9136,24.9372,24 to 72 h
+high energy,58.6,4.9203,24.9473,24 to 72 h
+high energy,58.7,4.9274,24.957,24 to 72 h
+high energy,58.8,4.9351,24.9664,24 to 72 h
+high energy,58.9,4.9431,24.9755,24 to 72 h
+high energy,59.0,4.9514,24.984,24 to 72 h
+high energy,59.1,4.9601,24.9921,24 to 72 h
+high energy,59.2,4.969,24.9997,24 to 72 h
+high energy,59.3,4.9781,25.0066,24 to 72 h
+high energy,59.4,4.9874,25.013,24 to 72 h
+high energy,59.5,4.9967,25.0187,24 to 72 h
+high energy,59.6,5.006,25.0238,24 to 72 h
+high energy,59.7,5.0153,25.0281,24 to 72 h
+high energy,59.8,5.0245,25.0317,24 to 72 h
+high energy,59.9,5.0336,25.0346,24 to 72 h
+high energy,60.0,5.0424,25.0368,24 to 72 h
+high energy,60.1,5.051,25.0381,24 to 72 h
+high energy,60.2,5.0593,25.0388,24 to 72 h
+high energy,60.3,5.0672,25.0386,24 to 72 h
+high energy,60.4,5.0747,25.0377,24 to 72 h
+high energy,60.5,5.0817,25.0361,24 to 72 h
+high energy,60.6,5.0883,25.0337,24 to 72 h
+high energy,60.7,5.0942,25.0306,24 to 72 h
+high energy,60.8,5.0996,25.0268,24 to 72 h
+high energy,60.9,5.1044,25.0224,24 to 72 h
+high energy,61.0,5.1086,25.0173,24 to 72 h
+high energy,61.1,5.1121,25.0117,24 to 72 h
+high energy,61.2,5.1148,25.0055,24 to 72 h
+high energy,61.3,5.1169,24.9988,24 to 72 h
+high energy,61.4,5.1183,24.9917,24 to 72 h
+high energy,61.5,5.1189,24.9841,24 to 72 h
+high energy,61.6,5.1188,24.9762,24 to 72 h
+high energy,61.7,5.118,24.9679,24 to 72 h
+high energy,61.8,5.1164,24.9595,24 to 72 h
+high energy,61.9,5.1141,24.9508,24 to 72 h
+high energy,62.0,5.1111,24.942,24 to 72 h
+high energy,62.1,5.1074,24.9331,24 to 72 h
+high energy,62.2,5.1031,24.9242,24 to 72 h
+high energy,62.3,5.0981,24.9153,24 to 72 h
+high energy,62.4,5.0926,24.9065,24 to 72 h
+high energy,62.5,5.0864,24.8979,24 to 72 h
+high energy,62.6,5.0797,24.8895,24 to 72 h
+high energy,62.7,5.0726,24.8814,24 to 72 h
+high energy,62.8,5.0649,24.8736,24 to 72 h
+high energy,62.9,5.0569,24.8661,24 to 72 h
+high energy,63.0,5.0486,24.8591,24 to 72 h
+high energy,63.1,5.0399,24.8526,24 to 72 h
+high energy,63.2,5.031,24.8466,24 to 72 h
+high energy,63.3,5.0219,24.8412,24 to 72 h
+high energy,63.4,5.0126,24.8363,24 to 72 h
+high energy,63.5,5.0033,24.8321,24 to 72 h
+high energy,63.6,4.994,24.8285,24 to 72 h
+high energy,63.7,4.9847,24.8257,24 to 72 h
+high energy,63.8,4.9755,24.8235,24 to 72 h
+high energy,63.9,4.9664,24.822,24 to 72 h
+high energy,64.0,4.9576,24.8213,24 to 72 h
+high energy,64.1,4.949,24.8214,24 to 72 h
+high energy,64.2,4.9407,24.8222,24 to 72 h
+high energy,64.3,4.9328,24.8237,24 to 72 h
+high energy,64.4,4.9253,24.826,24 to 72 h
+high energy,64.5,4.9183,24.829,24 to 72 h
+high energy,64.6,4.9117,24.8327,24 to 72 h
+high energy,64.7,4.9058,24.8371,24 to 72 h
+high energy,64.8,4.9004,24.8422,24 to 72 h
+high energy,64.9,4.8956,24.8479,24 to 72 h
+high energy,65.0,4.8914,24.8543,24 to 72 h
+high energy,65.1,4.8879,24.8612,24 to 72 h
+high energy,65.2,4.8852,24.8686,24 to 72 h
+high energy,65.3,4.8831,24.8766,24 to 72 h
+high energy,65.4,4.8817,24.885,24 to 72 h
+high energy,65.5,4.8811,24.8938,24 to 72 h
+high energy,65.6,4.8812,24.9029,24 to 72 h
+high energy,65.7,4.882,24.9123,24 to 72 h
+high energy,65.8,4.8836,24.922,24 to 72 h
+high energy,65.9,4.8859,24.9319,24 to 72 h
+high energy,66.0,4.8889,24.9419,24 to 72 h
+high energy,66.1,4.8926,24.9519,24 to 72 h
+high energy,66.2,4.8969,24.962,24 to 72 h
+high energy,66.3,4.9019,24.972,24 to 72 h
+high energy,66.4,4.9074,24.9819,24 to 72 h
+high energy,66.5,4.9136,24.9916,24 to 72 h
+high energy,66.6,4.9203,25.0011,24 to 72 h
+high energy,66.7,4.9274,25.0103,24 to 72 h
+high energy,66.8,4.9351,25.0192,24 to 72 h
+high energy,66.9,4.9431,25.0277,24 to 72 h
+high energy,67.0,4.9514,25.0357,24 to 72 h
+high energy,67.1,4.9601,25.0433,24 to 72 h
+high energy,67.2,4.969,25.0503,24 to 72 h
+high energy,67.3,4.9781,25.0568,24 to 72 h
+high energy,67.4,4.9874,25.0627,24 to 72 h
+high energy,67.5,4.9967,25.0679,24 to 72 h
+high energy,67.6,5.006,25.0725,24 to 72 h
+high energy,67.7,5.0153,25.0763,24 to 72 h
+high energy,67.8,5.0245,25.0795,24 to 72 h
+high energy,67.9,5.0336,25.0819,24 to 72 h
+high energy,68.0,5.0424,25.0835,24 to 72 h
+high energy,68.1,5.051,25.0845,24 to 72 h
+high energy,68.2,5.0593,25.0846,24 to 72 h
+high energy,68.3,5.0672,25.084,24 to 72 h
+high energy,68.4,5.0747,25.0826,24 to 72 h
+high energy,68.5,5.0817,25.0806,24 to 72 h
+high energy,68.6,5.0883,25.0777,24 to 72 h
+high energy,68.7,5.0942,25.0742,24 to 72 h
+high energy,68.8,5.0996,25.07,24 to 72 h
+high energy,68.9,5.1044,25.0652,24 to 72 h
+high energy,69.0,5.1086,25.0597,24 to 72 h
+high energy,69.1,5.1121,25.0536,24 to 72 h
+high energy,69.2,5.1148,25.047,24 to 72 h
+high energy,69.3,5.1169,25.0399,24 to 72 h
+high energy,69.4,5.1183,25.0323,24 to 72 h
+high energy,69.5,5.1189,25.0244,24 to 72 h
+high energy,69.6,5.1188,25.016,24 to 72 h
+high energy,69.7,5.118,25.0074,24 to 72 h
+high energy,69.8,5.1164,24.9985,24 to 72 h
+high energy,69.9,5.1141,24.9895,24 to 72 h
+high energy,70.0,5.1111,24.9803,24 to 72 h
+high energy,70.1,5.1074,24.971,24 to 72 h
+high energy,70.2,5.1031,24.9617,24 to 72 h
+high energy,70.3,5.0981,24.9525,24 to 72 h
+high energy,70.4,5.0926,24.9433,24 to 72 h
+high energy,70.5,5.0864,24.9343,24 to 72 h
+high energy,70.6,5.0797,24.9256,24 to 72 h
+high energy,70.7,5.0726,24.9171,24 to 72 h
+high energy,70.8,5.0649,24.9089,24 to 72 h
+high energy,70.9,5.0569,24.9012,24 to 72 h
+high energy,71.0,5.0486,24.8938,24 to 72 h
+high energy,71.1,5.0399,24.8869,24 to 72 h
+high energy,71.2,5.031,24.8806,24 to 72 h
+high energy,71.3,5.0219,24.8748,24 to 72 h
+high energy,71.4,5.0126,24.8696,24 to 72 h
+high energy,71.5,5.0033,24.8651,24 to 72 h
+high energy,71.6,4.994,24.8612,24 to 72 h
+high energy,71.7,4.9847,24.858,24 to 72 h
+high energy,71.8,4.9755,24.8555,24 to 72 h
+high energy,71.9,4.9664,24.8537,24 to 72 h
+high energy,72.0,4.9576,24.8527,24 to 72 h
+"normal, started at steady state",0.0,3.3333,16.6667,first 24 h (the repository's window)
+"normal, started at steady state",0.1,3.3137,16.6668,first 24 h (the repository's window)
+"normal, started at steady state",0.2,3.2947,16.6671,first 24 h (the repository's window)
+"normal, started at steady state",0.3,3.2765,16.6676,first 24 h (the repository's window)
+"normal, started at steady state",0.4,3.2592,16.6684,first 24 h (the repository's window)
+"normal, started at steady state",0.5,3.2429,16.6694,first 24 h (the repository's window)
+"normal, started at steady state",0.6,3.2277,16.6708,first 24 h (the repository's window)
+"normal, started at steady state",0.7,3.2137,16.6724,first 24 h (the repository's window)
+"normal, started at steady state",0.8,3.2008,16.6744,first 24 h (the repository's window)
+"normal, started at steady state",0.9,3.1893,16.6766,first 24 h (the repository's window)
+"normal, started at steady state",1.0,3.1791,16.6792,first 24 h (the repository's window)
+"normal, started at steady state",1.1,3.1702,16.6822,first 24 h (the repository's window)
+"normal, started at steady state",1.2,3.1629,16.6854,first 24 h (the repository's window)
+"normal, started at steady state",1.3,3.157,16.689,first 24 h (the repository's window)
+"normal, started at steady state",1.4,3.1526,16.6929,first 24 h (the repository's window)
+"normal, started at steady state",1.5,3.1497,16.6971,first 24 h (the repository's window)
+"normal, started at steady state",1.6,3.1483,16.7017,first 24 h (the repository's window)
+"normal, started at steady state",1.7,3.1484,16.7065,first 24 h (the repository's window)
+"normal, started at steady state",1.8,3.15,16.7115,first 24 h (the repository's window)
+"normal, started at steady state",1.9,3.1531,16.7169,first 24 h (the repository's window)
+"normal, started at steady state",2.0,3.1577,16.7224,first 24 h (the repository's window)
+"normal, started at steady state",2.1,3.1637,16.7282,first 24 h (the repository's window)
+"normal, started at steady state",2.2,3.171,16.7341,first 24 h (the repository's window)
+"normal, started at steady state",2.3,3.1796,16.7402,first 24 h (the repository's window)
+"normal, started at steady state",2.4,3.1895,16.7464,first 24 h (the repository's window)
+"normal, started at steady state",2.5,3.2006,16.7528,first 24 h (the repository's window)
+"normal, started at steady state",2.6,3.2128,16.7591,first 24 h (the repository's window)
+"normal, started at steady state",2.7,3.226,16.7656,first 24 h (the repository's window)
+"normal, started at steady state",2.8,3.2401,16.772,first 24 h (the repository's window)
+"normal, started at steady state",2.9,3.255,16.7784,first 24 h (the repository's window)
+"normal, started at steady state",3.0,3.2707,16.7847,first 24 h (the repository's window)
+"normal, started at steady state",3.1,3.287,16.791,first 24 h (the repository's window)
+"normal, started at steady state",3.2,3.3039,16.7971,first 24 h (the repository's window)
+"normal, started at steady state",3.3,3.3211,16.803,first 24 h (the repository's window)
+"normal, started at steady state",3.4,3.3387,16.8088,first 24 h (the repository's window)
+"normal, started at steady state",3.5,3.3564,16.8143,first 24 h (the repository's window)
+"normal, started at steady state",3.6,3.3742,16.8196,first 24 h (the repository's window)
+"normal, started at steady state",3.7,3.392,16.8246,first 24 h (the repository's window)
+"normal, started at steady state",3.8,3.4096,16.8293,first 24 h (the repository's window)
+"normal, started at steady state",3.9,3.4269,16.8337,first 24 h (the repository's window)
+"normal, started at steady state",4.0,3.4438,16.8377,first 24 h (the repository's window)
+"normal, started at steady state",4.1,3.4602,16.8413,first 24 h (the repository's window)
+"normal, started at steady state",4.2,3.476,16.8445,first 24 h (the repository's window)
+"normal, started at steady state",4.3,3.4911,16.8473,first 24 h (the repository's window)
+"normal, started at steady state",4.4,3.5054,16.8497,first 24 h (the repository's window)
+"normal, started at steady state",4.5,3.5188,16.8516,first 24 h (the repository's window)
+"normal, started at steady state",4.6,3.5312,16.853,first 24 h (the repository's window)
+"normal, started at steady state",4.7,3.5425,16.854,first 24 h (the repository's window)
+"normal, started at steady state",4.8,3.5527,16.8545,first 24 h (the repository's window)
+"normal, started at steady state",4.9,3.5617,16.8546,first 24 h (the repository's window)
+"normal, started at steady state",5.0,3.5694,16.8541,first 24 h (the repository's window)
+"normal, started at steady state",5.1,3.5758,16.8532,first 24 h (the repository's window)
+"normal, started at steady state",5.2,3.5808,16.8518,first 24 h (the repository's window)
+"normal, started at steady state",5.3,3.5845,16.85,first 24 h (the repository's window)
+"normal, started at steady state",5.4,3.5867,16.8477,first 24 h (the repository's window)
+"normal, started at steady state",5.5,3.5874,16.845,first 24 h (the repository's window)
+"normal, started at steady state",5.6,3.5867,16.8419,first 24 h (the repository's window)
+"normal, started at steady state",5.7,3.5846,16.8383,first 24 h (the repository's window)
+"normal, started at steady state",5.8,3.581,16.8344,first 24 h (the repository's window)
+"normal, started at steady state",5.9,3.576,16.8301,first 24 h (the repository's window)
+"normal, started at steady state",6.0,3.5696,16.8255,first 24 h (the repository's window)
+"normal, started at steady state",6.1,3.5618,16.8206,first 24 h (the repository's window)
+"normal, started at steady state",6.2,3.5528,16.8154,first 24 h (the repository's window)
+"normal, started at steady state",6.3,3.5424,16.8099,first 24 h (the repository's window)
+"normal, started at steady state",6.4,3.5309,16.8042,first 24 h (the repository's window)
+"normal, started at steady state",6.5,3.5182,16.7984,first 24 h (the repository's window)
+"normal, started at steady state",6.6,3.5045,16.7924,first 24 h (the repository's window)
+"normal, started at steady state",6.7,3.4898,16.7863,first 24 h (the repository's window)
+"normal, started at steady state",6.8,3.4743,16.7801,first 24 h (the repository's window)
+"normal, started at steady state",6.9,3.4579,16.7738,first 24 h (the repository's window)
+"normal, started at steady state",7.0,3.4408,16.7676,first 24 h (the repository's window)
+"normal, started at steady state",7.1,3.4232,16.7614,first 24 h (the repository's window)
+"normal, started at steady state",7.2,3.4051,16.7552,first 24 h (the repository's window)
+"normal, started at steady state",7.3,3.3866,16.7492,first 24 h (the repository's window)
+"normal, started at steady state",7.4,3.3678,16.7432,first 24 h (the repository's window)
+"normal, started at steady state",7.5,3.3489,16.7375,first 24 h (the repository's window)
+"normal, started at steady state",7.6,3.33,16.7319,first 24 h (the repository's window)
+"normal, started at steady state",7.7,3.3111,16.7266,first 24 h (the repository's window)
+"normal, started at steady state",7.8,3.2924,16.7215,first 24 h (the repository's window)
+"normal, started at steady state",7.9,3.2741,16.7167,first 24 h (the repository's window)
+"normal, started at steady state",8.0,3.2562,16.7122,first 24 h (the repository's window)
+"normal, started at steady state",8.1,3.2387,16.7081,first 24 h (the repository's window)
+"normal, started at steady state",8.2,3.222,16.7043,first 24 h (the repository's window)
+"normal, started at steady state",8.3,3.206,16.7009,first 24 h (the repository's window)
+"normal, started at steady state",8.4,3.1908,16.6979,first 24 h (the repository's window)
+"normal, started at steady state",8.5,3.1765,16.6953,first 24 h (the repository's window)
+"normal, started at steady state",8.6,3.1632,16.6931,first 24 h (the repository's window)
+"normal, started at steady state",8.7,3.1511,16.6914,first 24 h (the repository's window)
+"normal, started at steady state",8.8,3.1401,16.6901,first 24 h (the repository's window)
+"normal, started at steady state",8.9,3.1303,16.6892,first 24 h (the repository's window)
+"normal, started at steady state",9.0,3.1219,16.6888,first 24 h (the repository's window)
+"normal, started at steady state",9.1,3.1148,16.6888,first 24 h (the repository's window)
+"normal, started at steady state",9.2,3.109,16.6893,first 24 h (the repository's window)
+"normal, started at steady state",9.3,3.1047,16.6902,first 24 h (the repository's window)
+"normal, started at steady state",9.4,3.1019,16.6915,first 24 h (the repository's window)
+"normal, started at steady state",9.5,3.1005,16.6933,first 24 h (the repository's window)
+"normal, started at steady state",9.6,3.1005,16.6954,first 24 h (the repository's window)
+"normal, started at steady state",9.7,3.1021,16.698,first 24 h (the repository's window)
+"normal, started at steady state",9.8,3.1051,16.7008,first 24 h (the repository's window)
+"normal, started at steady state",9.9,3.1095,16.7041,first 24 h (the repository's window)
+"normal, started at steady state",10.0,3.1153,16.7076,first 24 h (the repository's window)
+"normal, started at steady state",10.1,3.1226,16.7114,first 24 h (the repository's window)
+"normal, started at steady state",10.2,3.1311,16.7155,first 24 h (the repository's window)
+"normal, started at steady state",10.3,3.1409,16.7199,first 24 h (the repository's window)
+"normal, started at steady state",10.4,3.152,16.7244,first 24 h (the repository's window)
+"normal, started at steady state",10.5,3.1641,16.7291,first 24 h (the repository's window)
+"normal, started at steady state",10.6,3.1774,16.7339,first 24 h (the repository's window)
+"normal, started at steady state",10.7,3.1916,16.7389,first 24 h (the repository's window)
+"normal, started at steady state",10.8,3.2068,16.7439,first 24 h (the repository's window)
+"normal, started at steady state",10.9,3.2227,16.7489,first 24 h (the repository's window)
+"normal, started at steady state",11.0,3.2393,16.754,first 24 h (the repository's window)
+"normal, started at steady state",11.1,3.2566,16.759,first 24 h (the repository's window)
+"normal, started at steady state",11.2,3.2743,16.7639,first 24 h (the repository's window)
+"normal, started at steady state",11.3,3.2925,16.7688,first 24 h (the repository's window)
+"normal, started at steady state",11.4,3.3109,16.7735,first 24 h (the repository's window)
+"normal, started at steady state",11.5,3.3294,16.778,first 24 h (the repository's window)
+"normal, started at steady state",11.6,3.348,16.7823,first 24 h (the repository's window)
+"normal, started at steady state",11.7,3.3665,16.7864,first 24 h (the repository's window)
+"normal, started at steady state",11.8,3.3849,16.7902,first 24 h (the repository's window)
+"normal, started at steady state",11.9,3.4029,16.7938,first 24 h (the repository's window)
+"normal, started at steady state",12.0,3.4205,16.797,first 24 h (the repository's window)
+"normal, started at steady state",12.1,3.4376,16.7999,first 24 h (the repository's window)
+"normal, started at steady state",12.2,3.4541,16.8024,first 24 h (the repository's window)
+"normal, started at steady state",12.3,3.4699,16.8045,first 24 h (the repository's window)
+"normal, started at steady state",12.4,3.4848,16.8063,first 24 h (the repository's window)
+"normal, started at steady state",12.5,3.4988,16.8076,first 24 h (the repository's window)
+"normal, started at steady state",12.6,3.5118,16.8085,first 24 h (the repository's window)
+"normal, started at steady state",12.7,3.5237,16.809,first 24 h (the repository's window)
+"normal, started at steady state",12.8,3.5345,16.809,first 24 h (the repository's window)
+"normal, started at steady state",12.9,3.544,16.8086,first 24 h (the repository's window)
+"normal, started at steady state",13.0,3.5522,16.8078,first 24 h (the repository's window)
+"normal, started at steady state",13.1,3.5591,16.8065,first 24 h (the repository's window)
+"normal, started at steady state",13.2,3.5646,16.8048,first 24 h (the repository's window)
+"normal, started at steady state",13.3,3.5687,16.8026,first 24 h (the repository's window)
+"normal, started at steady state",13.4,3.5714,16.8,first 24 h (the repository's window)
+"normal, started at steady state",13.5,3.5726,16.797,first 24 h (the repository's window)
+"normal, started at steady state",13.6,3.5723,16.7936,first 24 h (the repository's window)
+"normal, started at steady state",13.7,3.5706,16.7898,first 24 h (the repository's window)
+"normal, started at steady state",13.8,3.5675,16.7857,first 24 h (the repository's window)
+"normal, started at steady state",13.9,3.5628,16.7812,first 24 h (the repository's window)
+"normal, started at steady state",14.0,3.5568,16.7765,first 24 h (the repository's window)
+"normal, started at steady state",14.1,3.5494,16.7714,first 24 h (the repository's window)
+"normal, started at steady state",14.2,3.5407,16.7661,first 24 h (the repository's window)
+"normal, started at steady state",14.3,3.5308,16.7605,first 24 h (the repository's window)
+"normal, started at steady state",14.4,3.5196,16.7548,first 24 h (the repository's window)
+"normal, started at steady state",14.5,3.5073,16.7489,first 24 h (the repository's window)
+"normal, started at steady state",14.6,3.4939,16.7428,first 24 h (the repository's window)
+"normal, started at steady state",14.7,3.4795,16.7367,first 24 h (the repository's window)
+"normal, started at steady state",14.8,3.4642,16.7305,first 24 h (the repository's window)
+"normal, started at steady state",14.9,3.4482,16.7242,first 24 h (the repository's window)
+"normal, started at steady state",15.0,3.4314,16.718,first 24 h (the repository's window)
+"normal, started at steady state",15.1,3.414,16.7118,first 24 h (the repository's window)
+"normal, started at steady state",15.2,3.3962,16.7057,first 24 h (the repository's window)
+"normal, started at steady state",15.3,3.3779,16.6997,first 24 h (the repository's window)
+"normal, started at steady state",15.4,3.3594,16.6938,first 24 h (the repository's window)
+"normal, started at steady state",15.5,3.3408,16.6882,first 24 h (the repository's window)
+"normal, started at steady state",15.6,3.3221,16.6827,first 24 h (the repository's window)
+"normal, started at steady state",15.7,3.3034,16.6775,first 24 h (the repository's window)
+"normal, started at steady state",15.8,3.285,16.6725,first 24 h (the repository's window)
+"normal, started at steady state",15.9,3.2669,16.6678,first 24 h (the repository's window)
+"normal, started at steady state",16.0,3.2491,16.6635,first 24 h (the repository's window)
+"normal, started at steady state",16.1,3.232,16.6595,first 24 h (the repository's window)
+"normal, started at steady state",16.2,3.2154,16.6558,first 24 h (the repository's window)
+"normal, started at steady state",16.3,3.1996,16.6526,first 24 h (the repository's window)
+"normal, started at steady state",16.4,3.1846,16.6498,first 24 h (the repository's window)
+"normal, started at steady state",16.5,3.1705,16.6473,first 24 h (the repository's window)
+"normal, started at steady state",16.6,3.1574,16.6453,first 24 h (the repository's window)
+"normal, started at steady state",16.7,3.1454,16.6438,first 24 h (the repository's window)
+"normal, started at steady state",16.8,3.1346,16.6427,first 24 h (the repository's window)
+"normal, started at steady state",16.9,3.125,16.642,first 24 h (the repository's window)
+"normal, started at steady state",17.0,3.1167,16.6418,first 24 h (the repository's window)
+"normal, started at steady state",17.1,3.1097,16.6421,first 24 h (the repository's window)
+"normal, started at steady state",17.2,3.1041,16.6428,first 24 h (the repository's window)
+"normal, started at steady state",17.3,3.1,16.6439,first 24 h (the repository's window)
+"normal, started at steady state",17.4,3.0973,16.6455,first 24 h (the repository's window)
+"normal, started at steady state",17.5,3.096,16.6474,first 24 h (the repository's window)
+"normal, started at steady state",17.6,3.0962,16.6498,first 24 h (the repository's window)
+"normal, started at steady state",17.7,3.0979,16.6526,first 24 h (the repository's window)
+"normal, started at steady state",17.8,3.101,16.6557,first 24 h (the repository's window)
+"normal, started at steady state",17.9,3.1055,16.6592,first 24 h (the repository's window)
+"normal, started at steady state",18.0,3.1115,16.663,first 24 h (the repository's window)
+"normal, started at steady state",18.1,3.1188,16.6671,first 24 h (the repository's window)
+"normal, started at steady state",18.2,3.1275,16.6714,first 24 h (the repository's window)
+"normal, started at steady state",18.3,3.1374,16.676,first 24 h (the repository's window)
+"normal, started at steady state",18.4,3.1486,16.6808,first 24 h (the repository's window)
+"normal, started at steady state",18.5,3.1608,16.6858,first 24 h (the repository's window)
+"normal, started at steady state",18.6,3.1742,16.6909,first 24 h (the repository's window)
+"normal, started at steady state",18.7,3.1885,16.6961,first 24 h (the repository's window)
+"normal, started at steady state",18.8,3.2037,16.7014,first 24 h (the repository's window)
+"normal, started at steady state",18.9,3.2198,16.7067,first 24 h (the repository's window)
+"normal, started at steady state",19.0,3.2365,16.712,first 24 h (the repository's window)
+"normal, started at steady state",19.1,3.2538,16.7173,first 24 h (the repository's window)
+"normal, started at steady state",19.2,3.2717,16.7225,first 24 h (the repository's window)
+"normal, started at steady state",19.3,3.2899,16.7276,first 24 h (the repository's window)
+"normal, started at steady state",19.4,3.3083,16.7326,first 24 h (the repository's window)
+"normal, started at steady state",19.5,3.327,16.7374,first 24 h (the repository's window)
+"normal, started at steady state",19.6,3.3456,16.742,first 24 h (the repository's window)
+"normal, started at steady state",19.7,3.3642,16.7464,first 24 h (the repository's window)
+"normal, started at steady state",19.8,3.3826,16.7505,first 24 h (the repository's window)
+"normal, started at steady state",19.9,3.4007,16.7544,first 24 h (the repository's window)
+"normal, started at steady state",20.0,3.4184,16.7579,first 24 h (the repository's window)
+"normal, started at steady state",20.1,3.4356,16.761,first 24 h (the repository's window)
+"normal, started at steady state",20.2,3.4521,16.7638,first 24 h (the repository's window)
+"normal, started at steady state",20.3,3.4679,16.7663,first 24 h (the repository's window)
+"normal, started at steady state",20.4,3.4829,16.7683,first 24 h (the repository's window)
+"normal, started at steady state",20.5,3.497,16.7699,first 24 h (the repository's window)
+"normal, started at steady state",20.6,3.51,16.7711,first 24 h (the repository's window)
+"normal, started at steady state",20.7,3.522,16.7719,first 24 h (the repository's window)
+"normal, started at steady state",20.8,3.5328,16.7722,first 24 h (the repository's window)
+"normal, started at steady state",20.9,3.5424,16.7721,first 24 h (the repository's window)
+"normal, started at steady state",21.0,3.5506,16.7715,first 24 h (the repository's window)
+"normal, started at steady state",21.1,3.5576,16.7705,first 24 h (the repository's window)
+"normal, started at steady state",21.2,3.5632,16.7691,first 24 h (the repository's window)
+"normal, started at steady state",21.3,3.5673,16.7672,first 24 h (the repository's window)
+"normal, started at steady state",21.4,3.57,16.7649,first 24 h (the repository's window)
+"normal, started at steady state",21.5,3.5713,16.7621,first 24 h (the repository's window)
+"normal, started at steady state",21.6,3.571,16.759,first 24 h (the repository's window)
+"normal, started at steady state",21.7,3.5694,16.7555,first 24 h (the repository's window)
+"normal, started at steady state",21.8,3.5662,16.7517,first 24 h (the repository's window)
+"normal, started at steady state",21.9,3.5617,16.7475,first 24 h (the repository's window)
+"normal, started at steady state",22.0,3.5557,16.743,first 24 h (the repository's window)
+"normal, started at steady state",22.1,3.5483,16.7382,first 24 h (the repository's window)
+"normal, started at steady state",22.2,3.5397,16.7332,first 24 h (the repository's window)
+"normal, started at steady state",22.3,3.5297,16.7279,first 24 h (the repository's window)
+"normal, started at steady state",22.4,3.5186,16.7224,first 24 h (the repository's window)
+"normal, started at steady state",22.5,3.5063,16.7168,first 24 h (the repository's window)
+"normal, started at steady state",22.6,3.4929,16.711,first 24 h (the repository's window)
+"normal, started at steady state",22.7,3.4786,16.7051,first 24 h (the repository's window)
+"normal, started at steady state",22.8,3.4633,16.6992,first 24 h (the repository's window)
+"normal, started at steady state",22.9,3.4473,16.6932,first 24 h (the repository's window)
+"normal, started at steady state",23.0,3.4305,16.6873,first 24 h (the repository's window)
+"normal, started at steady state",23.1,3.4132,16.6813,first 24 h (the repository's window)
+"normal, started at steady state",23.2,3.3954,16.6755,first 24 h (the repository's window)
+"normal, started at steady state",23.3,3.3771,16.6697,first 24 h (the repository's window)
+"normal, started at steady state",23.4,3.3587,16.6641,first 24 h (the repository's window)
+"normal, started at steady state",23.5,3.34,16.6587,first 24 h (the repository's window)
+"normal, started at steady state",23.6,3.3213,16.6535,first 24 h (the repository's window)
+"normal, started at steady state",23.7,3.3027,16.6485,first 24 h (the repository's window)
+"normal, started at steady state",23.8,3.2843,16.6438,first 24 h (the repository's window)
+"normal, started at steady state",23.9,3.2662,16.6394,first 24 h (the repository's window)
+"normal, started at steady state",24.0,3.2485,16.6353,first 24 h (the repository's window)
+"normal, started at steady state",24.1,3.2313,16.6315,24 to 72 h
+"normal, started at steady state",24.2,3.2148,16.6282,24 to 72 h
+"normal, started at steady state",24.3,3.199,16.6252,24 to 72 h
+"normal, started at steady state",24.4,3.184,16.6226,24 to 72 h
+"normal, started at steady state",24.5,3.1699,16.6204,24 to 72 h
+"normal, started at steady state",24.6,3.1569,16.6186,24 to 72 h
+"normal, started at steady state",24.7,3.1449,16.6173,24 to 72 h
+"normal, started at steady state",24.8,3.1341,16.6165,24 to 72 h
+"normal, started at steady state",24.9,3.1245,16.616,24 to 72 h
+"normal, started at steady state",25.0,3.1162,16.6161,24 to 72 h
+"normal, started at steady state",25.1,3.1093,16.6165,24 to 72 h
+"normal, started at steady state",25.2,3.1037,16.6175,24 to 72 h
+"normal, started at steady state",25.3,3.0995,16.6188,24 to 72 h
+"normal, started at steady state",25.4,3.0968,16.6206,24 to 72 h
+"normal, started at steady state",25.5,3.0956,16.6228,24 to 72 h
+"normal, started at steady state",25.6,3.0958,16.6254,24 to 72 h
+"normal, started at steady state",25.7,3.0975,16.6284,24 to 72 h
+"normal, started at steady state",25.8,3.1006,16.6318,24 to 72 h
+"normal, started at steady state",25.9,3.1052,16.6355,24 to 72 h
+"normal, started at steady state",26.0,3.1111,16.6395,24 to 72 h
+"normal, started at steady state",26.1,3.1185,16.6438,24 to 72 h
+"normal, started at steady state",26.2,3.1272,16.6484,24 to 72 h
+"normal, started at steady state",26.3,3.1371,16.6532,24 to 72 h
+"normal, started at steady state",26.4,3.1482,16.6582,24 to 72 h
+"normal, started at steady state",26.5,3.1605,16.6633,24 to 72 h
+"normal, started at steady state",26.6,3.1739,16.6687,24 to 72 h
+"normal, started at steady state",26.7,3.1882,16.6741,24 to 72 h
+"normal, started at steady state",26.8,3.2035,16.6796,24 to 72 h
+"normal, started at steady state",26.9,3.2195,16.6851,24 to 72 h
+"normal, started at steady state",27.0,3.2362,16.6906,24 to 72 h
+"normal, started at steady state",27.1,3.2536,16.6961,24 to 72 h
+"normal, started at steady state",27.2,3.2714,16.7015,24 to 72 h
+"normal, started at steady state",27.3,3.2896,16.7068,24 to 72 h
+"normal, started at steady state",27.4,3.3081,16.712,24 to 72 h
+"normal, started at steady state",27.5,3.3267,16.717,24 to 72 h
+"normal, started at steady state",27.6,3.3454,16.7218,24 to 72 h
+"normal, started at steady state",27.7,3.364,16.7264,24 to 72 h
+"normal, started at steady state",27.8,3.3824,16.7307,24 to 72 h
+"normal, started at steady state",27.9,3.4005,16.7347,24 to 72 h
+"normal, started at steady state",28.0,3.4182,16.7384,24 to 72 h
+"normal, started at steady state",28.1,3.4354,16.7417,24 to 72 h
+"normal, started at steady state",28.2,3.452,16.7447,24 to 72 h
+"normal, started at steady state",28.3,3.4678,16.7473,24 to 72 h
+"normal, started at steady state",28.4,3.4828,16.7496,24 to 72 h
+"normal, started at steady state",28.5,3.4968,16.7514,24 to 72 h
+"normal, started at steady state",28.6,3.5099,16.7527,24 to 72 h
+"normal, started at steady state",28.7,3.5218,16.7537,24 to 72 h
+"normal, started at steady state",28.8,3.5326,16.7542,24 to 72 h
+"normal, started at steady state",28.9,3.5422,16.7542,24 to 72 h
+"normal, started at steady state",29.0,3.5505,16.7538,24 to 72 h
+"normal, started at steady state",29.1,3.5575,16.753,24 to 72 h
+"normal, started at steady state",29.2,3.563,16.7517,24 to 72 h
+"normal, started at steady state",29.3,3.5672,16.75,24 to 72 h
+"normal, started at steady state",29.4,3.5699,16.7478,24 to 72 h
+"normal, started at steady state",29.5,3.5711,16.7453,24 to 72 h
+"normal, started at steady state",29.6,3.5709,16.7423,24 to 72 h
+"normal, started at steady state",29.7,3.5692,16.739,24 to 72 h
+"normal, started at steady state",29.8,3.5661,16.7353,24 to 72 h
+"normal, started at steady state",29.9,3.5615,16.7313,24 to 72 h
+"normal, started at steady state",30.0,3.5556,16.7269,24 to 72 h
+"normal, started at steady state",30.1,3.5482,16.7223,24 to 72 h
+"normal, started at steady state",30.2,3.5396,16.7174,24 to 72 h
+"normal, started at steady state",30.3,3.5296,16.7123,24 to 72 h
+"normal, started at steady state",30.4,3.5185,16.707,24 to 72 h
+"normal, started at steady state",30.5,3.5062,16.7015,24 to 72 h
+"normal, started at steady state",30.6,3.4928,16.6959,24 to 72 h
+"normal, started at steady state",30.7,3.4785,16.6901,24 to 72 h
+"normal, started at steady state",30.8,3.4632,16.6843,24 to 72 h
+"normal, started at steady state",30.9,3.4472,16.6785,24 to 72 h
+"normal, started at steady state",31.0,3.4305,16.6727,24 to 72 h
+"normal, started at steady state",31.1,3.4131,16.6669,24 to 72 h
+"normal, started at steady state",31.2,3.3953,16.6612,24 to 72 h
+"normal, started at steady state",31.3,3.3771,16.6556,24 to 72 h
+"normal, started at steady state",31.4,3.3586,16.6501,24 to 72 h
+"normal, started at steady state",31.5,3.34,16.6448,24 to 72 h
+"normal, started at steady state",31.6,3.3213,16.6397,24 to 72 h
+"normal, started at steady state",31.7,3.3027,16.6349,24 to 72 h
+"normal, started at steady state",31.8,3.2843,16.6303,24 to 72 h
+"normal, started at steady state",31.9,3.2662,16.626,24 to 72 h
+"normal, started at steady state",32.0,3.2485,16.6221,24 to 72 h
+"normal, started at steady state",32.1,3.2313,16.6184,24 to 72 h
+"normal, started at steady state",32.2,3.2147,16.6152,24 to 72 h
+"normal, started at steady state",32.3,3.1989,16.6123,24 to 72 h
+"normal, started at steady state",32.4,3.1839,16.6098,24 to 72 h
+"normal, started at steady state",32.5,3.1699,16.6078,24 to 72 h
+"normal, started at steady state",32.6,3.1568,16.6062,24 to 72 h
+"normal, started at steady state",32.7,3.1449,16.605,24 to 72 h
+"normal, started at steady state",32.8,3.134,16.6042,24 to 72 h
+"normal, started at steady state",32.9,3.1245,16.6039,24 to 72 h
+"normal, started at steady state",33.0,3.1162,16.6041,24 to 72 h
+"normal, started at steady state",33.1,3.1092,16.6047,24 to 72 h
+"normal, started at steady state",33.2,3.1037,16.6057,24 to 72 h
+"normal, started at steady state",33.3,3.0995,16.6072,24 to 72 h
+"normal, started at steady state",33.4,3.0968,16.6091,24 to 72 h
+"normal, started at steady state",33.5,3.0955,16.6114,24 to 72 h
+"normal, started at steady state",33.6,3.0958,16.6141,24 to 72 h
+"normal, started at steady state",33.7,3.0974,16.6172,24 to 72 h
+"normal, started at steady state",33.8,3.1006,16.6207,24 to 72 h
+"normal, started at steady state",33.9,3.1051,16.6245,24 to 72 h
+"normal, started at steady state",34.0,3.1111,16.6286,24 to 72 h
+"normal, started at steady state",34.1,3.1185,16.633,24 to 72 h
+"normal, started at steady state",34.2,3.1271,16.6377,24 to 72 h
+"normal, started at steady state",34.3,3.1371,16.6426,24 to 72 h
+"normal, started at steady state",34.4,3.1482,16.6477,24 to 72 h
+"normal, started at steady state",34.5,3.1605,16.653,24 to 72 h
+"normal, started at steady state",34.6,3.1739,16.6584,24 to 72 h
+"normal, started at steady state",34.7,3.1882,16.6639,24 to 72 h
+"normal, started at steady state",34.8,3.2034,16.6695,24 to 72 h
+"normal, started at steady state",34.9,3.2195,16.6751,24 to 72 h
+"normal, started at steady state",35.0,3.2362,16.6808,24 to 72 h
+"normal, started at steady state",35.1,3.2536,16.6864,24 to 72 h
+"normal, started at steady state",35.2,3.2714,16.6919,24 to 72 h
+"normal, started at steady state",35.3,3.2896,16.6973,24 to 72 h
+"normal, started at steady state",35.4,3.3081,16.7025,24 to 72 h
+"normal, started at steady state",35.5,3.3267,16.7076,24 to 72 h
+"normal, started at steady state",35.6,3.3454,16.7125,24 to 72 h
+"normal, started at steady state",35.7,3.364,16.7172,24 to 72 h
+"normal, started at steady state",35.8,3.3824,16.7216,24 to 72 h
+"normal, started at steady state",35.9,3.4005,16.7257,24 to 72 h
+"normal, started at steady state",36.0,3.4182,16.7295,24 to 72 h
+"normal, started at steady state",36.1,3.4354,16.7329,24 to 72 h
+"normal, started at steady state",36.2,3.4519,16.736,24 to 72 h
+"normal, started at steady state",36.3,3.4678,16.7387,24 to 72 h
+"normal, started at steady state",36.4,3.4827,16.741,24 to 72 h
+"normal, started at steady state",36.5,3.4968,16.7429,24 to 72 h
+"normal, started at steady state",36.6,3.5099,16.7443,24 to 72 h
+"normal, started at steady state",36.7,3.5218,16.7453,24 to 72 h
+"normal, started at steady state",36.8,3.5326,16.7459,24 to 72 h
+"normal, started at steady state",36.9,3.5422,16.7461,24 to 72 h
+"normal, started at steady state",37.0,3.5505,16.7457,24 to 72 h
+"normal, started at steady state",37.1,3.5574,16.745,24 to 72 h
+"normal, started at steady state",37.2,3.563,16.7438,24 to 72 h
+"normal, started at steady state",37.3,3.5672,16.7421,24 to 72 h
+"normal, started at steady state",37.4,3.5699,16.7401,24 to 72 h
+"normal, started at steady state",37.5,3.5711,16.7376,24 to 72 h
+"normal, started at steady state",37.6,3.5709,16.7347,24 to 72 h
+"normal, started at steady state",37.7,3.5692,16.7315,24 to 72 h
+"normal, started at steady state",37.8,3.5661,16.7278,24 to 72 h
+"normal, started at steady state",37.9,3.5615,16.7239,24 to 72 h
+"normal, started at steady state",38.0,3.5556,16.7196,24 to 72 h
+"normal, started at steady state",38.1,3.5482,16.7151,24 to 72 h
+"normal, started at steady state",38.2,3.5395,16.7102,24 to 72 h
+"normal, started at steady state",38.3,3.5296,16.7052,24 to 72 h
+"normal, started at steady state",38.4,3.5185,16.6999,24 to 72 h
+"normal, started at steady state",38.5,3.5062,16.6945,24 to 72 h
+"normal, started at steady state",38.6,3.4928,16.689,24 to 72 h
+"normal, started at steady state",38.7,3.4785,16.6833,24 to 72 h
+"normal, started at steady state",38.8,3.4632,16.6776,24 to 72 h
+"normal, started at steady state",38.9,3.4472,16.6718,24 to 72 h
+"normal, started at steady state",39.0,3.4304,16.6661,24 to 72 h
+"normal, started at steady state",39.1,3.4131,16.6603,24 to 72 h
+"normal, started at steady state",39.2,3.3953,16.6547,24 to 72 h
+"normal, started at steady state",39.3,3.3771,16.6492,24 to 72 h
+"normal, started at steady state",39.4,3.3586,16.6438,24 to 72 h
+"normal, started at steady state",39.5,3.34,16.6385,24 to 72 h
+"normal, started at steady state",39.6,3.3213,16.6335,24 to 72 h
+"normal, started at steady state",39.7,3.3027,16.6287,24 to 72 h
+"normal, started at steady state",39.8,3.2843,16.6242,24 to 72 h
+"normal, started at steady state",39.9,3.2661,16.62,24 to 72 h
+"normal, started at steady state",40.0,3.2485,16.6161,24 to 72 h
+"normal, started at steady state",40.1,3.2313,16.6125,24 to 72 h
+"normal, started at steady state",40.2,3.2147,16.6093,24 to 72 h
+"normal, started at steady state",40.3,3.1989,16.6065,24 to 72 h
+"normal, started at steady state",40.4,3.1839,16.6041,24 to 72 h
+"normal, started at steady state",40.5,3.1699,16.6021,24 to 72 h
+"normal, started at steady state",40.6,3.1568,16.6005,24 to 72 h
+"normal, started at steady state",40.7,3.1448,16.5994,24 to 72 h
+"normal, started at steady state",40.8,3.134,16.5987,24 to 72 h
+"normal, started at steady state",40.9,3.1245,16.5984,24 to 72 h
+"normal, started at steady state",41.0,3.1162,16.5986,24 to 72 h
+"normal, started at steady state",41.1,3.1092,16.5993,24 to 72 h
+"normal, started at steady state",41.2,3.1037,16.6004,24 to 72 h
+"normal, started at steady state",41.3,3.0995,16.6019,24 to 72 h
+"normal, started at steady state",41.4,3.0968,16.6039,24 to 72 h
+"normal, started at steady state",41.5,3.0955,16.6063,24 to 72 h
+"normal, started at steady state",41.6,3.0958,16.609,24 to 72 h
+"normal, started at steady state",41.7,3.0974,16.6122,24 to 72 h
+"normal, started at steady state",41.8,3.1006,16.6157,24 to 72 h
+"normal, started at steady state",41.9,3.1051,16.6195,24 to 72 h
+"normal, started at steady state",42.0,3.1111,16.6237,24 to 72 h
+"normal, started at steady state",42.1,3.1185,16.6282,24 to 72 h
+"normal, started at steady state",42.2,3.1271,16.6329,24 to 72 h
+"normal, started at steady state",42.3,3.1371,16.6378,24 to 72 h
+"normal, started at steady state",42.4,3.1482,16.643,24 to 72 h
+"normal, started at steady state",42.5,3.1605,16.6483,24 to 72 h
+"normal, started at steady state",42.6,3.1739,16.6538,24 to 72 h
+"normal, started at steady state",42.7,3.1882,16.6594,24 to 72 h
+"normal, started at steady state",42.8,3.2034,16.665,24 to 72 h
+"normal, started at steady state",42.9,3.2195,16.6707,24 to 72 h
+"normal, started at steady state",43.0,3.2362,16.6763,24 to 72 h
+"normal, started at steady state",43.1,3.2536,16.682,24 to 72 h
+"normal, started at steady state",43.2,3.2714,16.6875,24 to 72 h
+"normal, started at steady state",43.3,3.2896,16.693,24 to 72 h
+"normal, started at steady state",43.4,3.3081,16.6983,24 to 72 h
+"normal, started at steady state",43.5,3.3267,16.7034,24 to 72 h
+"normal, started at steady state",43.6,3.3454,16.7083,24 to 72 h
+"normal, started at steady state",43.7,3.364,16.713,24 to 72 h
+"normal, started at steady state",43.8,3.3824,16.7175,24 to 72 h
+"normal, started at steady state",43.9,3.4005,16.7216,24 to 72 h
+"normal, started at steady state",44.0,3.4182,16.7254,24 to 72 h
+"normal, started at steady state",44.1,3.4354,16.7289,24 to 72 h
+"normal, started at steady state",44.2,3.4519,16.732,24 to 72 h
+"normal, started at steady state",44.3,3.4677,16.7348,24 to 72 h
+"normal, started at steady state",44.4,3.4827,16.7371,24 to 72 h
+"normal, started at steady state",44.5,3.4968,16.739,24 to 72 h
+"normal, started at steady state",44.6,3.5099,16.7405,24 to 72 h
+"normal, started at steady state",44.7,3.5218,16.7416,24 to 72 h
+"normal, started at steady state",44.8,3.5326,16.7422,24 to 72 h
+"normal, started at steady state",44.9,3.5422,16.7424,24 to 72 h
+"normal, started at steady state",45.0,3.5505,16.7421,24 to 72 h
+"normal, started at steady state",45.1,3.5574,16.7414,24 to 72 h
+"normal, started at steady state",45.2,3.563,16.7402,24 to 72 h
+"normal, started at steady state",45.3,3.5672,16.7386,24 to 72 h
+"normal, started at steady state",45.4,3.5699,16.7366,24 to 72 h
+"normal, started at steady state",45.5,3.5711,16.7341,24 to 72 h
+"normal, started at steady state",45.6,3.5709,16.7313,24 to 72 h
+"normal, started at steady state",45.7,3.5692,16.7281,24 to 72 h
+"normal, started at steady state",45.8,3.5661,16.7245,24 to 72 h
+"normal, started at steady state",45.9,3.5615,16.7206,24 to 72 h
+"normal, started at steady state",46.0,3.5556,16.7163,24 to 72 h
+"normal, started at steady state",46.1,3.5482,16.7118,24 to 72 h
+"normal, started at steady state",46.2,3.5395,16.707,24 to 72 h
+"normal, started at steady state",46.3,3.5296,16.702,24 to 72 h
+"normal, started at steady state",46.4,3.5185,16.6968,24 to 72 h
+"normal, started at steady state",46.5,3.5062,16.6914,24 to 72 h
+"normal, started at steady state",46.6,3.4928,16.6859,24 to 72 h
+"normal, started at steady state",46.7,3.4785,16.6802,24 to 72 h
+"normal, started at steady state",46.8,3.4632,16.6745,24 to 72 h
+"normal, started at steady state",46.9,3.4472,16.6688,24 to 72 h
+"normal, started at steady state",47.0,3.4304,16.6631,24 to 72 h
+"normal, started at steady state",47.1,3.4131,16.6574,24 to 72 h
+"normal, started at steady state",47.2,3.3953,16.6518,24 to 72 h
+"normal, started at steady state",47.3,3.3771,16.6463,24 to 72 h
+"normal, started at steady state",47.4,3.3586,16.6409,24 to 72 h
+"normal, started at steady state",47.5,3.34,16.6357,24 to 72 h
+"normal, started at steady state",47.6,3.3213,16.6307,24 to 72 h
+"normal, started at steady state",47.7,3.3027,16.6259,24 to 72 h
+"normal, started at steady state",47.8,3.2843,16.6215,24 to 72 h
+"normal, started at steady state",47.9,3.2661,16.6173,24 to 72 h
+"normal, started at steady state",48.0,3.2484,16.6134,24 to 72 h
+"normal, started at steady state",48.1,3.2313,16.6098,24 to 72 h
+"normal, started at steady state",48.2,3.2147,16.6067,24 to 72 h
+"normal, started at steady state",48.3,3.1989,16.6039,24 to 72 h
+"normal, started at steady state",48.4,3.1839,16.6015,24 to 72 h
+"normal, started at steady state",48.5,3.1699,16.5995,24 to 72 h
+"normal, started at steady state",48.6,3.1568,16.598,24 to 72 h
+"normal, started at steady state",48.7,3.1448,16.5969,24 to 72 h
+"normal, started at steady state",48.8,3.134,16.5962,24 to 72 h
+"normal, started at steady state",48.9,3.1245,16.596,24 to 72 h
+"normal, started at steady state",49.0,3.1162,16.5962,24 to 72 h
+"normal, started at steady state",49.1,3.1092,16.5969,24 to 72 h
+"normal, started at steady state",49.2,3.1037,16.598,24 to 72 h
+"normal, started at steady state",49.3,3.0995,16.5996,24 to 72 h
+"normal, started at steady state",49.4,3.0968,16.6015,24 to 72 h
+"normal, started at steady state",49.5,3.0955,16.6039,24 to 72 h
+"normal, started at steady state",49.6,3.0958,16.6067,24 to 72 h
+"normal, started at steady state",49.7,3.0974,16.6099,24 to 72 h
+"normal, started at steady state",49.8,3.1006,16.6134,24 to 72 h
+"normal, started at steady state",49.9,3.1051,16.6173,24 to 72 h
+"normal, started at steady state",50.0,3.1111,16.6215,24 to 72 h
+"normal, started at steady state",50.1,3.1185,16.626,24 to 72 h
+"normal, started at steady state",50.2,3.1271,16.6307,24 to 72 h
+"normal, started at steady state",50.3,3.1371,16.6357,24 to 72 h
+"normal, started at steady state",50.4,3.1482,16.6409,24 to 72 h
+"normal, started at steady state",50.5,3.1605,16.6462,24 to 72 h
+"normal, started at steady state",50.6,3.1739,16.6517,24 to 72 h
+"normal, started at steady state",50.7,3.1882,16.6573,24 to 72 h
+"normal, started at steady state",50.8,3.2034,16.6629,24 to 72 h
+"normal, started at steady state",50.9,3.2195,16.6686,24 to 72 h
+"normal, started at steady state",51.0,3.2362,16.6743,24 to 72 h
+"normal, started at steady state",51.1,3.2536,16.68,24 to 72 h
+"normal, started at steady state",51.2,3.2714,16.6856,24 to 72 h
+"normal, started at steady state",51.3,3.2896,16.691,24 to 72 h
+"normal, started at steady state",51.4,3.3081,16.6964,24 to 72 h
+"normal, started at steady state",51.5,3.3267,16.7015,24 to 72 h
+"normal, started at steady state",51.6,3.3454,16.7065,24 to 72 h
+"normal, started at steady state",51.7,3.364,16.7112,24 to 72 h
+"normal, started at steady state",51.8,3.3824,16.7156,24 to 72 h
+"normal, started at steady state",51.9,3.4005,16.7198,24 to 72 h
+"normal, started at steady state",52.0,3.4182,16.7236,24 to 72 h
+"normal, started at steady state",52.1,3.4354,16.7271,24 to 72 h
+"normal, started at steady state",52.2,3.4519,16.7303,24 to 72 h
+"normal, started at steady state",52.3,3.4677,16.733,24 to 72 h
+"normal, started at steady state",52.4,3.4827,16.7354,24 to 72 h
+"normal, started at steady state",52.5,3.4968,16.7373,24 to 72 h
+"normal, started at steady state",52.6,3.5099,16.7388,24 to 72 h
+"normal, started at steady state",52.7,3.5218,16.7399,24 to 72 h
+"normal, started at steady state",52.8,3.5326,16.7405,24 to 72 h
+"normal, started at steady state",52.9,3.5422,16.7407,24 to 72 h
+"normal, started at steady state",53.0,3.5505,16.7405,24 to 72 h
+"normal, started at steady state",53.1,3.5574,16.7397,24 to 72 h
+"normal, started at steady state",53.2,3.563,16.7386,24 to 72 h
+"normal, started at steady state",53.3,3.5672,16.737,24 to 72 h
+"normal, started at steady state",53.4,3.5699,16.735,24 to 72 h
+"normal, started at steady state",53.5,3.5711,16.7326,24 to 72 h
+"normal, started at steady state",53.6,3.5709,16.7297,24 to 72 h
+"normal, started at steady state",53.7,3.5692,16.7265,24 to 72 h
+"normal, started at steady state",53.8,3.5661,16.723,24 to 72 h
+"normal, started at steady state",53.9,3.5615,16.7191,24 to 72 h
+"normal, started at steady state",54.0,3.5556,16.7148,24 to 72 h
+"normal, started at steady state",54.1,3.5482,16.7103,24 to 72 h
+"normal, started at steady state",54.2,3.5395,16.7056,24 to 72 h
+"normal, started at steady state",54.3,3.5296,16.7006,24 to 72 h
+"normal, started at steady state",54.4,3.5185,16.6954,24 to 72 h
+"normal, started at steady state",54.5,3.5062,16.69,24 to 72 h
+"normal, started at steady state",54.6,3.4928,16.6845,24 to 72 h
+"normal, started at steady state",54.7,3.4785,16.6788,24 to 72 h
+"normal, started at steady state",54.8,3.4632,16.6732,24 to 72 h
+"normal, started at steady state",54.9,3.4472,16.6674,24 to 72 h
+"normal, started at steady state",55.0,3.4304,16.6617,24 to 72 h
+"normal, started at steady state",55.1,3.4131,16.6561,24 to 72 h
+"normal, started at steady state",55.2,3.3953,16.6505,24 to 72 h
+"normal, started at steady state",55.3,3.3771,16.645,24 to 72 h
+"normal, started at steady state",55.4,3.3586,16.6396,24 to 72 h
+"normal, started at steady state",55.5,3.34,16.6344,24 to 72 h
+"normal, started at steady state",55.6,3.3213,16.6294,24 to 72 h
+"normal, started at steady state",55.7,3.3027,16.6247,24 to 72 h
+"normal, started at steady state",55.8,3.2843,16.6202,24 to 72 h
+"normal, started at steady state",55.9,3.2661,16.616,24 to 72 h
+"normal, started at steady state",56.0,3.2484,16.6122,24 to 72 h
+"normal, started at steady state",56.1,3.2313,16.6086,24 to 72 h
+"normal, started at steady state",56.2,3.2147,16.6055,24 to 72 h
+"normal, started at steady state",56.3,3.1989,16.6027,24 to 72 h
+"normal, started at steady state",56.4,3.1839,16.6003,24 to 72 h
+"normal, started at steady state",56.5,3.1699,16.5984,24 to 72 h
+"normal, started at steady state",56.6,3.1568,16.5968,24 to 72 h
+"normal, started at steady state",56.7,3.1448,16.5957,24 to 72 h
+"normal, started at steady state",56.8,3.134,16.5951,24 to 72 h
+"normal, started at steady state",56.9,3.1245,16.5949,24 to 72 h
+"normal, started at steady state",57.0,3.1162,16.5951,24 to 72 h
+"normal, started at steady state",57.1,3.1092,16.5958,24 to 72 h
+"normal, started at steady state",57.2,3.1037,16.5969,24 to 72 h
+"normal, started at steady state",57.3,3.0995,16.5985,24 to 72 h
+"normal, started at steady state",57.4,3.0968,16.6005,24 to 72 h
+"normal, started at steady state",57.5,3.0955,16.6029,24 to 72 h
+"normal, started at steady state",57.6,3.0958,16.6057,24 to 72 h
+"normal, started at steady state",57.7,3.0974,16.6089,24 to 72 h
+"normal, started at steady state",57.8,3.1006,16.6124,24 to 72 h
+"normal, started at steady state",57.9,3.1051,16.6163,24 to 72 h
+"normal, started at steady state",58.0,3.1111,16.6205,24 to 72 h
+"normal, started at steady state",58.1,3.1185,16.625,24 to 72 h
+"normal, started at steady state",58.2,3.1271,16.6297,24 to 72 h
+"normal, started at steady state",58.3,3.1371,16.6347,24 to 72 h
+"normal, started at steady state",58.4,3.1482,16.6399,24 to 72 h
+"normal, started at steady state",58.5,3.1605,16.6453,24 to 72 h
+"normal, started at steady state",58.6,3.1739,16.6508,24 to 72 h
+"normal, started at steady state",58.7,3.1882,16.6564,24 to 72 h
+"normal, started at steady state",58.8,3.2034,16.662,24 to 72 h
+"normal, started at steady state",58.9,3.2195,16.6677,24 to 72 h
+"normal, started at steady state",59.0,3.2362,16.6734,24 to 72 h
+"normal, started at steady state",59.1,3.2536,16.6791,24 to 72 h
+"normal, started at steady state",59.2,3.2714,16.6847,24 to 72 h
+"normal, started at steady state",59.3,3.2896,16.6902,24 to 72 h
+"normal, started at steady state",59.4,3.3081,16.6955,24 to 72 h
+"normal, started at steady state",59.5,3.3267,16.7007,24 to 72 h
+"normal, started at steady state",59.6,3.3454,16.7056,24 to 72 h
+"normal, started at steady state",59.7,3.364,16.7103,24 to 72 h
+"normal, started at steady state",59.8,3.3824,16.7148,24 to 72 h
+"normal, started at steady state",59.9,3.4005,16.719,24 to 72 h
+"normal, started at steady state",60.0,3.4182,16.7228,24 to 72 h
+"normal, started at steady state",60.1,3.4354,16.7263,24 to 72 h
+"normal, started at steady state",60.2,3.4519,16.7295,24 to 72 h
+"normal, started at steady state",60.3,3.4677,16.7322,24 to 72 h
+"normal, started at steady state",60.4,3.4827,16.7346,24 to 72 h
+"normal, started at steady state",60.5,3.4968,16.7365,24 to 72 h
+"normal, started at steady state",60.6,3.5099,16.7381,24 to 72 h
+"normal, started at steady state",60.7,3.5218,16.7391,24 to 72 h
+"normal, started at steady state",60.8,3.5326,16.7398,24 to 72 h
+"normal, started at steady state",60.9,3.5422,16.74,24 to 72 h
+"normal, started at steady state",61.0,3.5505,16.7397,24 to 72 h
+"normal, started at steady state",61.1,3.5574,16.739,24 to 72 h
+"normal, started at steady state",61.2,3.563,16.7379,24 to 72 h
+"normal, started at steady state",61.3,3.5672,16.7363,24 to 72 h
+"normal, started at steady state",61.4,3.5699,16.7343,24 to 72 h
+"normal, started at steady state",61.5,3.5711,16.7319,24 to 72 h
+"normal, started at steady state",61.6,3.5709,16.7291,24 to 72 h
+"normal, started at steady state",61.7,3.5692,16.7259,24 to 72 h
+"normal, started at steady state",61.8,3.5661,16.7223,24 to 72 h
+"normal, started at steady state",61.9,3.5615,16.7184,24 to 72 h
+"normal, started at steady state",62.0,3.5556,16.7142,24 to 72 h
+"normal, started at steady state",62.1,3.5482,16.7097,24 to 72 h
+"normal, started at steady state",62.2,3.5395,16.7049,24 to 72 h
+"normal, started at steady state",62.3,3.5296,16.6999,24 to 72 h
+"normal, started at steady state",62.4,3.5185,16.6947,24 to 72 h
+"normal, started at steady state",62.5,3.5062,16.6893,24 to 72 h
+"normal, started at steady state",62.6,3.4928,16.6838,24 to 72 h
+"normal, started at steady state",62.7,3.4785,16.6782,24 to 72 h
+"normal, started at steady state",62.8,3.4632,16.6726,24 to 72 h
+"normal, started at steady state",62.9,3.4472,16.6668,24 to 72 h
+"normal, started at steady state",63.0,3.4304,16.6611,24 to 72 h
+"normal, started at steady state",63.1,3.4131,16.6555,24 to 72 h
+"normal, started at steady state",63.2,3.3953,16.6499,24 to 72 h
+"normal, started at steady state",63.3,3.3771,16.6444,24 to 72 h
+"normal, started at steady state",63.4,3.3586,16.639,24 to 72 h
+"normal, started at steady state",63.5,3.34,16.6338,24 to 72 h
+"normal, started at steady state",63.6,3.3213,16.6289,24 to 72 h
+"normal, started at steady state",63.7,3.3027,16.6241,24 to 72 h
+"normal, started at steady state",63.8,3.2843,16.6197,24 to 72 h
+"normal, started at steady state",63.9,3.2661,16.6155,24 to 72 h
+"normal, started at steady state",64.0,3.2484,16.6116,24 to 72 h
+"normal, started at steady state",64.1,3.2313,16.6081,24 to 72 h
+"normal, started at steady state",64.2,3.2147,16.6049,24 to 72 h
+"normal, started at steady state",64.3,3.1989,16.6022,24 to 72 h
+"normal, started at steady state",64.4,3.1839,16.5998,24 to 72 h
+"normal, started at steady state",64.5,3.1699,16.5978,24 to 72 h
+"normal, started at steady state",64.6,3.1568,16.5963,24 to 72 h
+"normal, started at steady state",64.7,3.1448,16.5952,24 to 72 h
+"normal, started at steady state",64.8,3.134,16.5946,24 to 72 h
+"normal, started at steady state",64.9,3.1245,16.5944,24 to 72 h
+"normal, started at steady state",65.0,3.1162,16.5946,24 to 72 h
+"normal, started at steady state",65.1,3.1092,16.5953,24 to 72 h
+"normal, started at steady state",65.2,3.1037,16.5964,24 to 72 h
+"normal, started at steady state",65.3,3.0995,16.598,24 to 72 h
+"normal, started at steady state",65.4,3.0968,16.6,24 to 72 h
+"normal, started at steady state",65.5,3.0955,16.6024,24 to 72 h
+"normal, started at steady state",65.6,3.0958,16.6052,24 to 72 h
+"normal, started at steady state",65.7,3.0974,16.6084,24 to 72 h
+"normal, started at steady state",65.8,3.1006,16.612,24 to 72 h
+"normal, started at steady state",65.9,3.1051,16.6159,24 to 72 h
+"normal, started at steady state",66.0,3.1111,16.6201,24 to 72 h
+"normal, started at steady state",66.1,3.1185,16.6246,24 to 72 h
+"normal, started at steady state",66.2,3.1271,16.6293,24 to 72 h
+"normal, started at steady state",66.3,3.1371,16.6343,24 to 72 h
+"normal, started at steady state",66.4,3.1482,16.6395,24 to 72 h
+"normal, started at steady state",66.5,3.1605,16.6449,24 to 72 h
+"normal, started at steady state",66.6,3.1739,16.6504,24 to 72 h
+"normal, started at steady state",66.7,3.1882,16.656,24 to 72 h
+"normal, started at steady state",66.8,3.2034,16.6616,24 to 72 h
+"normal, started at steady state",66.9,3.2195,16.6673,24 to 72 h
+"normal, started at steady state",67.0,3.2362,16.673,24 to 72 h
+"normal, started at steady state",67.1,3.2536,16.6787,24 to 72 h
+"normal, started at steady state",67.2,3.2714,16.6843,24 to 72 h
+"normal, started at steady state",67.3,3.2896,16.6898,24 to 72 h
+"normal, started at steady state",67.4,3.3081,16.6951,24 to 72 h
+"normal, started at steady state",67.5,3.3267,16.7003,24 to 72 h
+"normal, started at steady state",67.6,3.3454,16.7052,24 to 72 h
+"normal, started at steady state",67.7,3.364,16.71,24 to 72 h
+"normal, started at steady state",67.8,3.3824,16.7144,24 to 72 h
+"normal, started at steady state",67.9,3.4005,16.7186,24 to 72 h
+"normal, started at steady state",68.0,3.4182,16.7225,24 to 72 h
+"normal, started at steady state",68.1,3.4354,16.726,24 to 72 h
+"normal, started at steady state",68.2,3.4519,16.7291,24 to 72 h
+"normal, started at steady state",68.3,3.4677,16.7319,24 to 72 h
+"normal, started at steady state",68.4,3.4827,16.7342,24 to 72 h
+"normal, started at steady state",68.5,3.4968,16.7362,24 to 72 h
+"normal, started at steady state",68.6,3.5099,16.7377,24 to 72 h
+"normal, started at steady state",68.7,3.5218,16.7388,24 to 72 h
+"normal, started at steady state",68.8,3.5326,16.7394,24 to 72 h
+"normal, started at steady state",68.9,3.5422,16.7396,24 to 72 h
+"normal, started at steady state",69.0,3.5505,16.7394,24 to 72 h
+"normal, started at steady state",69.1,3.5574,16.7387,24 to 72 h
+"normal, started at steady state",69.2,3.563,16.7376,24 to 72 h
+"normal, started at steady state",69.3,3.5672,16.736,24 to 72 h
+"normal, started at steady state",69.4,3.5699,16.734,24 to 72 h
+"normal, started at steady state",69.5,3.5711,16.7316,24 to 72 h
+"normal, started at steady state",69.6,3.5709,16.7287,24 to 72 h
+"normal, started at steady state",69.7,3.5692,16.7255,24 to 72 h
+"normal, started at steady state",69.8,3.5661,16.722,24 to 72 h
+"normal, started at steady state",69.9,3.5615,16.7181,24 to 72 h
+"normal, started at steady state",70.0,3.5556,16.7139,24 to 72 h
+"normal, started at steady state",70.1,3.5482,16.7094,24 to 72 h
+"normal, started at steady state",70.2,3.5395,16.7046,24 to 72 h
+"normal, started at steady state",70.3,3.5296,16.6996,24 to 72 h
+"normal, started at steady state",70.4,3.5185,16.6944,24 to 72 h
+"normal, started at steady state",70.5,3.5062,16.6891,24 to 72 h
+"normal, started at steady state",70.6,3.4928,16.6836,24 to 72 h
+"normal, started at steady state",70.7,3.4785,16.6779,24 to 72 h
+"normal, started at steady state",70.8,3.4632,16.6723,24 to 72 h
+"normal, started at steady state",70.9,3.4472,16.6666,24 to 72 h
+"normal, started at steady state",71.0,3.4304,16.6609,24 to 72 h
+"normal, started at steady state",71.1,3.4131,16.6552,24 to 72 h
+"normal, started at steady state",71.2,3.3953,16.6496,24 to 72 h
+"normal, started at steady state",71.3,3.3771,16.6441,24 to 72 h
+"normal, started at steady state",71.4,3.3586,16.6388,24 to 72 h
+"normal, started at steady state",71.5,3.34,16.6336,24 to 72 h
+"normal, started at steady state",71.6,3.3213,16.6286,24 to 72 h
+"normal, started at steady state",71.7,3.3027,16.6239,24 to 72 h
+"normal, started at steady state",71.8,3.2843,16.6194,24 to 72 h
+"normal, started at steady state",71.9,3.2661,16.6152,24 to 72 h
+"normal, started at steady state",72.0,3.2484,16.6114,24 to 72 h

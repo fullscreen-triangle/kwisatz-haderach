@@ -88,7 +88,7 @@
     const r = repoOf(g), x = exps[r.exp];
     tip.replaceChildren();
     const b = document.createElement("b"); b.textContent = r.name; tip.appendChild(b);
-    const lines = [`Experiment ${x.n}: ${x.title}`,
+    const lines = [`Part ${x.n}: ${x.title}`,
                    r.from ? (r.from === r.to ? fmt(r.from) : `${fmt(r.from)} – ${fmt(r.to)}`) : "",
                    r.private ? "private repository" : `${r.n} lab notebook ${r.n === 1 ? "entry" : "entries"}`];
     for (const l of lines.filter(Boolean)) { const s = document.createElement("span"); s.textContent = l; tip.appendChild(s); }
@@ -118,7 +118,7 @@
     for (const [id, r] of seen) if (r > ratio) { best = id; ratio = r; }
     if (best !== active) { active = best; light(); }
   }, { threshold: [0, 0.15, 0.35, 0.6] });
-  document.querySelectorAll("section.exp[data-exp]").forEach((s) => io.observe(s));
+  document.querySelectorAll("section[data-exp]").forEach((s) => io.observe(s));
   const ro = new ResizeObserver(draw);
   ro.observe(host);
 })();

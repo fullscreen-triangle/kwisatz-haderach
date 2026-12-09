@@ -1,0 +1,34 @@
+test,family,predicted,observed,log10_predicted,log10_observed,error,units,result
+oral_bioavailability_propranolol,bioavailability,0.304,0.3,-0.5171,-0.5229,0.0133,,passed
+oral_bioavailability_atorvastatin,bioavailability,0.149,0.14,-0.8268,-0.8539,0.0643,,passed
+oral_bioavailability_morphine_oral,bioavailability,0.283,0.3,-0.5482,-0.5229,0.0567,,passed
+oral_bioavailability_verapamil,bioavailability,0.214,0.2,-0.6696,-0.699,0.07,,passed
+oral_bioavailability_aspirin,bioavailability,0.598,0.6,-0.2233,-0.2218,0.0033,,passed
+Vd_hydrophilic_drug,volume of distribution,43.6,42.0,1.6395,1.6232,0.0381,L,passed
+Vd_lipophilic_drug_amiodarone-class,volume of distribution,1012.0,1000.0,3.0052,3.0,0.012,L,passed
+t_half_digoxin,half-life,41.3,36.0,1.616,1.5563,0.1472,h,passed
+t_half_warfarin,half-life,27.7,37.0,1.4425,1.5682,0.2514,h,passed
+t_half_propranolol,half-life,3.2,3.5,0.5051,0.5441,0.0857,h,passed
+t_half_atenolol,half-life,3.6,6.0,0.5563,0.7782,0.4,h,passed
+t_half_amiodarone,half-life,2888.1,1500.0,3.4606,3.1761,0.9254,h,passed
+michaelis_menten_at_S=0,Michaelis-Menten,0.0,0.0,,,0.0,,passed
+michaelis_menten_at_S=5,Michaelis-Menten,50.0,50.0,1.699,1.699,0.0,,passed
+michaelis_menten_at_S=50,Michaelis-Menten,90.9,91.0,1.9586,1.959,0.0011,,passed
+michaelis_menten_at_S=500,Michaelis-Menten,99.0,99.0,1.9956,1.9956,0.0,,passed
+AUC_basic,dosing,5.0,5.0,0.699,0.699,0.0,mg*h/L,passed
+AUC_proportional_to_dose,dosing,2.0,2.0,0.301,0.301,0.0,,passed
+Css_continuous_infusion,dosing,5.0,5.0,0.699,0.699,0.0,mg/L,passed
+Css_avg_multiple_dosing,dosing,0.83,0.83,-0.0809,-0.0809,0.0,mg/L,passed
+loading_dose,dosing,2000.0,2000.0,3.301,3.301,0.0,mg,passed
+hepatic_clearance_capacity_limited,clearance,1.48,1.5,0.1703,0.1761,0.0133,L/h,passed
+hepatic_clearance_flow_limited,clearance,89.7,90.0,1.9528,1.9542,0.0033,L/h,passed
+allometric_scaling_3_4_power,other,19.2,20.0,1.2833,1.301,0.04,L/h,passed
+competitive_metabolic_interaction,other,5.0,5.0,0.699,0.699,0.0,L/h,passed
+wagner_relation_sum,other,2.3,2.3,0.3617,0.3617,0.0,,passed
+wagner_relation_product,other,0.15,0.15,-0.8239,-0.8239,0.0,,passed
+inulin_renal_clearance_equals_GFR,clearance,7.5,7.5,0.8751,0.8751,0.0,L/h,passed
+PAH_renal_clearance_high_secretion,clearance,37.5,37.5,1.574,1.574,0.0,L/h,passed
+flow_limited_CL_drops_with_exercise,clearance,30.0,30.0,1.4771,1.4771,0.0,L/h,passed
+Kp_lipophilic_drug_in_fat,volume of distribution,16.0,16.0,1.2041,1.2041,0.0,,passed
+stereoselective_metabolism_observed,other,,,,,,,passed
+eyring_form_typical_enzyme_rate,other,3.91,4.0,0.5922,0.6021,0.0225,/s,passed

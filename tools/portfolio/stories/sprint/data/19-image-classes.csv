@@ -1,0 +1,24 @@
+family,class,constraint,status
+chain_imprint,sensor_noise,one camera,read
+chain_imprint,fixed_pattern,one camera,declared
+chain_imprint,lens_geometry,one camera,declared
+chain_imprint,rolling_shutter,one camera,declared
+chain_imprint,motion_blur,one time scale,declared
+chain_imprint,exposure_response,one camera,declared
+environment_imprint,rigid_geometry,one rigid world,declared
+environment_imprint,shadow_geometry,one light,declared
+environment_imprint,ballistic,one time scale,declared
+environment_imprint,stance_contact,one rigid world,declared
+environment_imprint,gait_mechanics,one time scale,declared
+diurnal_rotation,disc_drift,one time scale,read
+diurnal_rotation,star_rotation,one time scale,read
+diurnal_rotation,disc_setting,one light,read
+environment_imprint,wave_dispersion,one time scale,declared
+environment_imprint,pendulum,one time scale,declared
+environment_imprint,clock_face,one time scale,declared
+environment_imprint,skin_pulse,one time scale,declared
+environment_imprint,enf_flicker,one grid,read
+coupling,grid_coupling,one grid,read
+coupling,propagated_impulse,one speed of sound,declared
+coupling,tonal_doppler,one speed of sound,declared
+coupling,reverberation_volume,one rigid world,declared

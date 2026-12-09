@@ -1,0 +1,77 @@
+table,gene,factor,value
+performance,ACE,score,0.85
+performance,ACE,power,0.7
+performance,ACE,endurance,0.8
+performance,ACTN3,score,0.9
+performance,ACTN3,power,0.9
+performance,ACTN3,sprint,0.95
+performance,ACTN3,muscle comp,0.85
+performance,AGT,score,0.65
+performance,AGT,power,0.6
+performance,AGT,endurance,0.7
+performance,NRF1,score,0.75
+performance,NRF1,endurance,0.8
+performance,NRF1,metabolism,0.7
+performance,NRF2,score,0.7
+performance,NRF2,endurance,0.75
+performance,NRF2,recovery,0.65
+power,ACTN3,score,0.9
+power,ACTN3,sprint,0.95
+power,ACTN3,muscle comp,0.85
+power,MSTN,score,0.85
+power,MSTN,muscle comp,0.9
+power,IGF1,score,0.8
+power,IGF1,muscle comp,0.85
+power,IGF1,recovery,0.7
+power,IL6,score,0.65
+power,IL6,recovery,0.7
+power,IL6,sprint,0.6
+power,MTOR,score,0.75
+power,MTOR,muscle comp,0.8
+power,MTOR,recovery,0.7
+endurance,PPARGC1A,score,0.85
+endurance,PPARGC1A,metabolism,0.8
+endurance,EPAS1,score,0.8
+endurance,EPAS1,vo2 max,0.85
+endurance,ADRB2,score,0.7
+endurance,ADRB2,metabolism,0.65
+endurance,VEGFA,score,0.75
+endurance,VEGFA,vo2 max,0.7
+endurance,HIF1A,score,0.8
+endurance,HIF1A,vo2 max,0.75
+endurance,HIF1A,metabolism,0.7
+endurance,AMPD1,score,0.65
+endurance,AMPD1,metabolism,0.6
+injury risk,COL1A1,score,0.85
+injury risk,COL1A1,tendon strength,0.9
+injury risk,COL5A1,score,0.8
+injury risk,COL5A1,tendon strength,0.85
+injury risk,COL5A1,joint flexibility,0.75
+injury risk,MMP3,score,0.7
+injury risk,MMP3,tendon strength,0.65
+injury risk,MMP3,recovery,0.6
+injury risk,ACAN,score,0.75
+injury risk,ACAN,joint flexibility,0.8
+injury risk,GDF5,score,0.65
+injury risk,GDF5,joint flexibility,0.7
+injury risk,TIMP2,score,0.6
+injury risk,TIMP2,tendon strength,0.65
+recovery,IL6,score,0.75
+recovery,IL6,recovery,0.8
+recovery,TNF,score,0.7
+recovery,TNF,recovery,0.75
+recovery,IL10,score,0.8
+recovery,IL10,recovery,0.85
+recovery,CRP,score,0.65
+recovery,CRP,recovery,0.7
+recovery,SOD2,score,0.75
+recovery,SOD2,recovery,0.8
+recovery,SOD2,metabolism,0.65
+recovery,HSPA1A,score,0.7
+recovery,HSPA1A,recovery,0.75
+SNP effect size,ACTN3 rs1815739,effect size,0.85
+SNP effect size,PPARA rs4253778,effect size,0.7
+SNP effect size,ACE rs1799752,effect size,0.75
+SNP effect size,PPARGC1A rs8192678,effect size,0.65
+SNP effect size,VDR rs2228570,effect size,0.6
+SNP effect size,COL5A1 rs12722,effect size,0.7

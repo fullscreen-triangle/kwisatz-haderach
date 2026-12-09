@@ -1,0 +1,1218 @@
+body,t_s,x_m,v_ms,length_m,vmax_ms
+"170 cm, 68 kg · 5 iterations (as coded)",0.2,0.01,0.538,2.298,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.25,0.05,1.051,2.307,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.3,0.12,1.538,2.32,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.35,0.21,2.001,2.337,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.4,0.32,2.442,2.356,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.45,0.45,2.862,2.378,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.5,0.6,3.26,2.401,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.55,0.78,3.64,2.425,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.6,0.97,4.001,2.449,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.65,1.18,4.344,2.474,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.7,1.4,4.671,2.5,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.75,1.64,4.981,2.525,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.8,1.9,5.277,2.55,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.85,2.17,5.558,2.575,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.9,2.46,5.825,2.6,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",0.95,2.75,6.08,2.624,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.0,3.06,6.322,2.647,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.05,3.38,6.552,2.67,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.1,3.72,6.771,2.692,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.15,4.06,6.979,2.714,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.2,4.42,7.177,2.734,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.25,4.78,7.366,2.755,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.3,5.15,7.545,2.774,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.35,5.53,7.715,2.793,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.4,5.92,7.878,2.811,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.45,6.32,8.032,2.828,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.5,6.73,8.179,2.845,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.55,7.14,8.318,2.861,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.6,7.56,8.451,2.876,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.65,7.98,8.577,2.891,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.7,8.42,8.697,2.905,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.75,8.85,8.812,2.918,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.8,9.3,8.92,2.931,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.85,9.75,9.024,2.944,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.9,10.2,9.122,2.956,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",1.95,10.66,9.216,2.967,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.0,11.12,9.305,2.978,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.05,11.59,9.389,2.988,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.1,12.06,9.47,2.998,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.15,12.53,9.547,3.007,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.2,13.01,9.619,3.016,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.25,13.5,9.689,3.025,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.3,13.98,9.755,3.033,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.35,14.47,9.817,3.041,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.4,14.96,9.877,3.048,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.45,15.46,9.934,3.056,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.5,15.96,9.988,3.062,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.55,16.46,10.039,3.069,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.6,16.96,10.088,3.075,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.65,17.47,10.135,3.081,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.7,17.98,10.179,3.087,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.75,18.49,10.221,3.092,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.8,19.0,10.261,3.097,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.85,19.51,10.299,3.102,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.9,20.03,10.335,3.107,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",2.95,20.54,10.369,3.111,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.0,21.06,10.402,3.115,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.05,21.58,10.433,3.119,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.1,22.11,10.463,3.123,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.15,22.63,10.491,3.127,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.2,23.16,10.518,3.129,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.25,23.68,10.543,3.132,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.3,24.21,10.568,3.134,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.35,24.74,10.591,3.137,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.4,25.27,10.613,3.139,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.45,25.8,10.634,3.141,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.5,26.33,10.653,3.143,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.55,26.87,10.672,3.145,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.6,27.4,10.69,3.146,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.65,27.94,10.707,3.148,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.7,28.47,10.724,3.15,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.75,29.01,10.739,3.151,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.8,29.55,10.754,3.153,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.85,30.08,10.768,3.154,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.9,30.62,10.781,3.155,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",3.95,31.16,10.794,3.157,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.0,31.7,10.806,3.158,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.05,32.24,10.817,3.159,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.1,32.78,10.828,3.16,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.15,33.32,10.839,3.161,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.2,33.87,10.848,3.162,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.25,34.41,10.858,3.163,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.3,34.95,10.867,3.164,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.35,35.5,10.875,3.165,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.4,36.04,10.883,3.165,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.45,36.58,10.891,3.166,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.5,37.13,10.898,3.167,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.55,37.67,10.905,3.168,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.6,38.22,10.912,3.168,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.65,38.77,10.918,3.169,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.7,39.31,10.924,3.169,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.75,39.86,10.93,3.17,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.8,40.4,10.935,3.17,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.85,40.95,10.94,3.171,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.9,41.5,10.945,3.171,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",4.95,42.05,10.95,3.172,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.0,42.59,10.954,3.172,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.05,43.14,10.959,3.173,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.1,43.69,10.963,3.173,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.15,44.24,10.966,3.174,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.2,44.79,10.97,3.174,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.25,45.33,10.973,3.174,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.3,45.88,10.977,3.175,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.35,46.43,10.98,3.175,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.4,46.98,10.983,3.175,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.45,47.53,10.986,3.175,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.5,48.08,10.988,3.176,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.55,48.63,10.991,3.176,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.6,49.18,10.993,3.176,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.65,49.73,10.996,3.176,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.7,50.28,10.998,3.177,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.75,50.83,11.0,3.177,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.8,51.38,11.002,3.177,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.85,51.93,11.004,3.177,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.9,52.48,11.006,3.177,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",5.95,53.03,11.007,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.0,53.58,11.009,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.05,54.13,11.011,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.1,54.68,11.012,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.15,55.23,11.013,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.2,55.78,11.015,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.25,56.33,11.016,3.178,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.3,56.88,11.017,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.35,57.43,11.018,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.4,57.99,11.019,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.45,58.54,11.021,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.5,59.09,11.022,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.55,59.64,11.022,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.6,60.19,11.023,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.65,60.74,11.024,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.7,61.29,11.025,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.75,61.84,11.026,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.8,62.39,11.027,3.179,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.85,62.95,11.027,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.9,63.5,11.028,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",6.95,64.05,11.029,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.0,64.6,11.029,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.05,65.15,11.03,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.1,65.7,11.03,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.15,66.25,11.031,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.2,66.81,11.031,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.25,67.36,11.032,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.3,67.91,11.032,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.35,68.46,11.033,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.4,69.01,11.033,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.45,69.56,11.033,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.5,70.12,11.034,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.55,70.67,11.034,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.6,71.22,11.034,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.65,71.77,11.035,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.7,72.32,11.035,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.75,72.87,11.035,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.8,73.43,11.036,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.85,73.98,11.036,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.9,74.53,11.036,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",7.95,75.08,11.036,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.0,75.63,11.037,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.05,76.19,11.037,3.18,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.1,76.74,11.037,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.15,77.29,11.037,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.2,77.84,11.037,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.25,78.39,11.037,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.3,78.94,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.35,79.5,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.4,80.05,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.45,80.6,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.5,81.15,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.55,81.7,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.6,82.26,11.038,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.65,82.81,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.7,83.36,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.75,83.91,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.8,84.46,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.85,85.02,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.9,85.57,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",8.95,86.12,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.0,86.67,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.05,87.22,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.1,87.78,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.15,88.33,11.039,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.2,88.88,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.25,89.43,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.3,89.98,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.35,90.54,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.4,91.09,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.45,91.64,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.5,92.19,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.55,92.74,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.6,93.3,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.65,93.85,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.7,94.4,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.75,94.95,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.8,95.5,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.85,96.06,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.9,96.61,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",9.95,97.16,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.0,97.71,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.05,98.26,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.1,98.82,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.15,99.37,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.2,99.92,11.04,3.181,11.041
+"170 cm, 68 kg · 5 iterations (as coded)",10.21,100,11.04,3.181,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.2,0.01,0.538,2.433,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.25,0.05,1.051,2.443,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.3,0.12,1.538,2.457,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.35,0.21,2.001,2.474,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.4,0.32,2.442,2.495,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.45,0.45,2.862,2.517,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.5,0.6,3.26,2.542,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.55,0.78,3.64,2.567,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.6,0.97,4.001,2.593,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.65,1.18,4.344,2.62,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.7,1.4,4.671,2.647,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.75,1.64,4.981,2.674,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.8,1.9,5.277,2.7,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.85,2.17,5.558,2.727,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.9,2.46,5.825,2.753,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",0.95,2.75,6.08,2.778,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.0,3.06,6.322,2.803,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.05,3.38,6.552,2.827,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.1,3.72,6.771,2.85,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.15,4.06,6.979,2.873,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.2,4.42,7.177,2.895,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.25,4.78,7.366,2.917,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.3,5.15,7.545,2.937,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.35,5.53,7.715,2.957,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.4,5.92,7.878,2.976,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.45,6.32,8.032,2.994,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.5,6.73,8.179,3.012,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.55,7.14,8.318,3.029,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.6,7.56,8.451,3.045,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.65,7.98,8.577,3.061,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.7,8.42,8.697,3.076,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.75,8.85,8.812,3.09,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.8,9.3,8.92,3.104,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.85,9.75,9.024,3.117,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.9,10.2,9.122,3.129,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",1.95,10.66,9.216,3.141,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.0,11.12,9.305,3.153,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.05,11.59,9.389,3.164,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.1,12.06,9.47,3.174,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.15,12.53,9.547,3.184,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.2,13.01,9.619,3.194,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.25,13.5,9.689,3.203,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.3,13.98,9.755,3.212,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.35,14.47,9.817,3.22,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.4,14.96,9.877,3.228,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.45,15.46,9.934,3.235,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.5,15.96,9.988,3.243,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.55,16.46,10.039,3.249,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.6,16.96,10.088,3.256,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.65,17.47,10.135,3.262,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.7,17.98,10.179,3.268,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.75,18.49,10.221,3.274,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.8,19.0,10.261,3.279,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.85,19.51,10.299,3.284,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.9,20.03,10.335,3.289,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",2.95,20.54,10.369,3.294,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.0,21.06,10.402,3.298,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.05,21.58,10.433,3.303,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.1,22.11,10.463,3.307,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.15,22.63,10.491,3.31,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.2,23.16,10.518,3.314,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.25,23.68,10.543,3.316,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.3,24.21,10.568,3.319,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.35,24.74,10.591,3.321,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.4,25.27,10.613,3.323,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.45,25.8,10.634,3.326,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.5,26.33,10.653,3.328,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.55,26.87,10.672,3.33,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.6,27.4,10.69,3.331,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.65,27.94,10.707,3.333,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.7,28.47,10.724,3.335,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.75,29.01,10.739,3.337,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.8,29.55,10.754,3.338,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.85,30.08,10.768,3.339,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.9,30.62,10.781,3.341,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",3.95,31.16,10.794,3.342,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.0,31.7,10.806,3.343,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.05,32.24,10.817,3.345,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.1,32.78,10.828,3.346,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.15,33.32,10.839,3.347,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.2,33.87,10.848,3.348,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.25,34.41,10.858,3.349,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.3,34.95,10.867,3.35,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.35,35.5,10.875,3.351,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.4,36.04,10.883,3.352,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.45,36.58,10.891,3.352,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.5,37.13,10.898,3.353,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.55,37.67,10.905,3.354,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.6,38.22,10.912,3.355,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.65,38.77,10.918,3.355,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.7,39.31,10.924,3.356,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.75,39.86,10.93,3.356,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.8,40.4,10.935,3.357,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.85,40.95,10.94,3.357,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.9,41.5,10.945,3.358,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",4.95,42.05,10.95,3.358,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.0,42.59,10.954,3.359,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.05,43.14,10.959,3.359,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.1,43.69,10.963,3.36,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.15,44.24,10.966,3.36,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.2,44.79,10.97,3.361,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.25,45.33,10.973,3.361,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.3,45.88,10.977,3.361,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.35,46.43,10.98,3.362,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.4,46.98,10.983,3.362,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.45,47.53,10.986,3.362,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.5,48.08,10.988,3.363,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.55,48.63,10.991,3.363,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.6,49.18,10.993,3.363,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.65,49.73,10.996,3.363,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.7,50.28,10.998,3.364,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.75,50.83,11.0,3.364,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.8,51.38,11.002,3.364,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.85,51.93,11.004,3.364,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.9,52.48,11.006,3.364,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",5.95,53.03,11.007,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.0,53.58,11.009,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.05,54.13,11.011,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.1,54.68,11.012,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.15,55.23,11.013,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.2,55.78,11.015,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.25,56.33,11.016,3.365,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.3,56.88,11.017,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.35,57.43,11.018,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.4,57.99,11.019,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.45,58.54,11.021,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.5,59.09,11.022,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.55,59.64,11.022,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.6,60.19,11.023,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.65,60.74,11.024,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.7,61.29,11.025,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.75,61.84,11.026,3.366,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.8,62.39,11.027,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.85,62.95,11.027,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.9,63.5,11.028,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",6.95,64.05,11.029,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.0,64.6,11.029,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.05,65.15,11.03,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.1,65.7,11.03,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.15,66.25,11.031,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.2,66.81,11.031,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.25,67.36,11.032,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.3,67.91,11.032,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.35,68.46,11.033,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.4,69.01,11.033,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.45,69.56,11.033,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.5,70.12,11.034,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.55,70.67,11.034,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.6,71.22,11.034,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.65,71.77,11.035,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.7,72.32,11.035,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.75,72.87,11.035,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.8,73.43,11.036,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.85,73.98,11.036,3.367,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.9,74.53,11.036,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",7.95,75.08,11.036,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.0,75.63,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.05,76.19,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.1,76.74,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.15,77.29,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.2,77.84,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.25,78.39,11.037,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.3,78.94,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.35,79.5,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.4,80.05,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.45,80.6,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.5,81.15,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.55,81.7,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.6,82.26,11.038,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.65,82.81,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.7,83.36,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.75,83.91,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.8,84.46,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.85,85.02,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.9,85.57,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",8.95,86.12,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.0,86.67,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.05,87.22,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.1,87.78,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.15,88.33,11.039,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.2,88.88,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.25,89.43,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.3,89.98,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.35,90.54,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.4,91.09,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.45,91.64,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.5,92.19,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.55,92.74,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.6,93.3,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.65,93.85,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.7,94.4,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.75,94.95,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.8,95.5,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.85,96.06,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.9,96.61,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",9.95,97.16,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.0,97.71,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.05,98.26,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.1,98.82,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.15,99.37,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.2,99.92,11.04,3.368,11.041
+"180 cm, 75 kg (default) · 5 iterations (as coded)",10.21,100,11.04,3.368,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.2,0.01,0.538,2.636,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.25,0.05,1.051,2.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.3,0.12,1.538,2.661,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.35,0.21,2.001,2.68,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.4,0.32,2.442,2.703,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.45,0.45,2.862,2.727,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.5,0.6,3.26,2.754,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.55,0.78,3.64,2.781,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.6,0.97,4.001,2.809,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.65,1.18,4.344,2.838,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.7,1.4,4.671,2.867,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.75,1.64,4.981,2.897,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.8,1.9,5.277,2.925,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.85,2.17,5.558,2.954,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.9,2.46,5.825,2.982,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",0.95,2.75,6.08,3.01,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.0,3.06,6.322,3.036,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.05,3.38,6.552,3.063,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.1,3.72,6.771,3.088,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.15,4.06,6.979,3.113,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.2,4.42,7.177,3.137,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.25,4.78,7.366,3.16,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.3,5.15,7.545,3.182,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.35,5.53,7.715,3.203,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.4,5.92,7.878,3.224,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.45,6.32,8.032,3.244,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.5,6.73,8.179,3.263,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.55,7.14,8.318,3.281,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.6,7.56,8.451,3.299,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.65,7.98,8.577,3.316,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.7,8.42,8.697,3.332,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.75,8.85,8.812,3.348,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.8,9.3,8.92,3.362,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.85,9.75,9.024,3.377,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.9,10.2,9.122,3.39,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",1.95,10.66,9.216,3.403,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.0,11.12,9.305,3.416,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.05,11.59,9.389,3.427,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.1,12.06,9.47,3.439,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.15,12.53,9.547,3.45,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.2,13.01,9.619,3.46,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.25,13.5,9.689,3.47,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.3,13.98,9.755,3.479,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.35,14.47,9.817,3.488,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.4,14.96,9.877,3.497,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.45,15.46,9.934,3.505,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.5,15.96,9.988,3.513,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.55,16.46,10.039,3.52,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.6,16.96,10.088,3.527,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.65,17.47,10.135,3.534,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.7,17.98,10.179,3.54,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.75,18.49,10.221,3.547,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.8,19.0,10.261,3.552,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.85,19.51,10.299,3.558,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.9,20.03,10.335,3.563,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",2.95,20.54,10.369,3.568,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.0,21.06,10.402,3.573,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.05,21.58,10.433,3.578,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.1,22.11,10.463,3.582,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.15,22.63,10.491,3.586,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.2,23.16,10.518,3.59,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.25,23.68,10.543,3.593,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.3,24.21,10.568,3.595,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.35,24.74,10.591,3.598,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.4,25.27,10.613,3.6,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.45,25.8,10.634,3.603,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.5,26.33,10.653,3.605,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.55,26.87,10.672,3.607,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.6,27.4,10.69,3.609,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.65,27.94,10.707,3.611,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.7,28.47,10.724,3.613,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.75,29.01,10.739,3.615,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.8,29.55,10.754,3.616,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.85,30.08,10.768,3.618,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.9,30.62,10.781,3.619,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",3.95,31.16,10.794,3.621,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.0,31.7,10.806,3.622,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.05,32.24,10.817,3.623,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.1,32.78,10.828,3.625,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.15,33.32,10.839,3.626,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.2,33.87,10.848,3.627,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.25,34.41,10.858,3.628,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.3,34.95,10.867,3.629,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.35,35.5,10.875,3.63,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.4,36.04,10.883,3.631,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.45,36.58,10.891,3.632,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.5,37.13,10.898,3.633,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.55,37.67,10.905,3.633,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.6,38.22,10.912,3.634,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.65,38.77,10.918,3.635,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.7,39.31,10.924,3.635,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.75,39.86,10.93,3.636,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.8,40.4,10.935,3.637,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.85,40.95,10.94,3.637,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.9,41.5,10.945,3.638,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",4.95,42.05,10.95,3.638,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.0,42.59,10.954,3.639,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.05,43.14,10.959,3.639,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.1,43.69,10.963,3.64,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.15,44.24,10.966,3.64,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.2,44.79,10.97,3.641,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.25,45.33,10.973,3.641,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.3,45.88,10.977,3.641,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.35,46.43,10.98,3.642,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.4,46.98,10.983,3.642,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.45,47.53,10.986,3.642,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.5,48.08,10.988,3.643,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.55,48.63,10.991,3.643,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.6,49.18,10.993,3.643,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.65,49.73,10.996,3.644,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.7,50.28,10.998,3.644,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.75,50.83,11.0,3.644,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.8,51.38,11.002,3.644,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.85,51.93,11.004,3.644,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.9,52.48,11.006,3.645,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",5.95,53.03,11.007,3.645,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.0,53.58,11.009,3.645,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.05,54.13,11.011,3.645,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.1,54.68,11.012,3.645,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.15,55.23,11.013,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.2,55.78,11.015,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.25,56.33,11.016,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.3,56.88,11.017,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.35,57.43,11.018,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.4,57.99,11.019,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.45,58.54,11.021,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.5,59.09,11.022,3.646,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.55,59.64,11.022,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.6,60.19,11.023,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.65,60.74,11.024,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.7,61.29,11.025,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.75,61.84,11.026,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.8,62.39,11.027,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.85,62.95,11.027,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.9,63.5,11.028,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",6.95,64.05,11.029,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.0,64.6,11.029,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.05,65.15,11.03,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.1,65.7,11.03,3.647,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.15,66.25,11.031,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.2,66.81,11.031,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.25,67.36,11.032,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.3,67.91,11.032,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.35,68.46,11.033,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.4,69.01,11.033,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.45,69.56,11.033,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.5,70.12,11.034,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.55,70.67,11.034,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.6,71.22,11.034,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.65,71.77,11.035,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.7,72.32,11.035,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.75,72.87,11.035,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.8,73.43,11.036,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.85,73.98,11.036,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.9,74.53,11.036,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",7.95,75.08,11.036,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.0,75.63,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.05,76.19,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.1,76.74,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.15,77.29,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.2,77.84,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.25,78.39,11.037,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.3,78.94,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.35,79.5,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.4,80.05,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.45,80.6,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.5,81.15,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.55,81.7,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.6,82.26,11.038,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.65,82.81,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.7,83.36,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.75,83.91,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.8,84.46,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.85,85.02,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.9,85.57,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",8.95,86.12,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.0,86.67,11.039,3.648,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.05,87.22,11.039,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.1,87.78,11.039,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.15,88.33,11.039,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.2,88.88,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.25,89.43,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.3,89.98,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.35,90.54,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.4,91.09,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.45,91.64,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.5,92.19,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.55,92.74,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.6,93.3,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.65,93.85,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.7,94.4,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.75,94.95,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.8,95.5,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.85,96.06,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.9,96.61,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",9.95,97.16,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.0,97.71,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.05,98.26,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.1,98.82,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.15,99.37,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.2,99.92,11.04,3.649,11.041
+"195 cm, 94 kg · 5 iterations (as coded)",10.21,100,11.04,3.649,11.041
+"170 cm, 68 kg · balance solved exactly",0.2,0.01,0.531,2.298,10.892
+"170 cm, 68 kg · balance solved exactly",0.25,0.05,1.037,2.307,10.892
+"170 cm, 68 kg · balance solved exactly",0.3,0.12,1.517,2.32,10.892
+"170 cm, 68 kg · balance solved exactly",0.35,0.2,1.974,2.336,10.892
+"170 cm, 68 kg · balance solved exactly",0.4,0.31,2.409,2.355,10.892
+"170 cm, 68 kg · balance solved exactly",0.45,0.44,2.823,2.375,10.892
+"170 cm, 68 kg · balance solved exactly",0.5,0.6,3.217,2.398,10.892
+"170 cm, 68 kg · balance solved exactly",0.55,0.77,3.591,2.421,10.892
+"170 cm, 68 kg · balance solved exactly",0.6,0.95,3.947,2.445,10.892
+"170 cm, 68 kg · balance solved exactly",0.65,1.16,4.286,2.47,10.892
+"170 cm, 68 kg · balance solved exactly",0.7,1.38,4.608,2.495,10.892
+"170 cm, 68 kg · balance solved exactly",0.75,1.62,4.915,2.52,10.892
+"170 cm, 68 kg · balance solved exactly",0.8,1.87,5.206,2.544,10.892
+"170 cm, 68 kg · balance solved exactly",0.85,2.14,5.483,2.569,10.892
+"170 cm, 68 kg · balance solved exactly",0.9,2.42,5.747,2.592,10.892
+"170 cm, 68 kg · balance solved exactly",0.95,2.72,5.998,2.616,10.892
+"170 cm, 68 kg · balance solved exactly",1.0,3.02,6.237,2.639,10.892
+"170 cm, 68 kg · balance solved exactly",1.05,3.34,6.464,2.661,10.892
+"170 cm, 68 kg · balance solved exactly",1.1,3.67,6.68,2.683,10.892
+"170 cm, 68 kg · balance solved exactly",1.15,4.01,6.885,2.704,10.892
+"170 cm, 68 kg · balance solved exactly",1.2,4.36,7.081,2.724,10.892
+"170 cm, 68 kg · balance solved exactly",1.25,4.71,7.267,2.744,10.892
+"170 cm, 68 kg · balance solved exactly",1.3,5.08,7.443,2.763,10.892
+"170 cm, 68 kg · balance solved exactly",1.35,5.46,7.612,2.781,10.892
+"170 cm, 68 kg · balance solved exactly",1.4,5.84,7.772,2.799,10.892
+"170 cm, 68 kg · balance solved exactly",1.45,6.24,7.924,2.816,10.892
+"170 cm, 68 kg · balance solved exactly",1.5,6.64,8.069,2.832,10.892
+"170 cm, 68 kg · balance solved exactly",1.55,7.04,8.206,2.848,10.892
+"170 cm, 68 kg · balance solved exactly",1.6,7.46,8.337,2.863,10.892
+"170 cm, 68 kg · balance solved exactly",1.65,7.88,8.462,2.877,10.892
+"170 cm, 68 kg · balance solved exactly",1.7,8.3,8.581,2.891,10.892
+"170 cm, 68 kg · balance solved exactly",1.75,8.73,8.693,2.904,10.892
+"170 cm, 68 kg · balance solved exactly",1.8,9.17,8.801,2.917,10.892
+"170 cm, 68 kg · balance solved exactly",1.85,9.61,8.903,2.929,10.892
+"170 cm, 68 kg · balance solved exactly",1.9,10.06,9.0,2.941,10.892
+"170 cm, 68 kg · balance solved exactly",1.95,10.51,9.092,2.952,10.892
+"170 cm, 68 kg · balance solved exactly",2.0,10.97,9.18,2.962,10.892
+"170 cm, 68 kg · balance solved exactly",2.05,11.43,9.263,2.973,10.892
+"170 cm, 68 kg · balance solved exactly",2.1,11.9,9.343,2.982,10.892
+"170 cm, 68 kg · balance solved exactly",2.15,12.37,9.418,2.992,10.892
+"170 cm, 68 kg · balance solved exactly",2.2,12.84,9.49,3.0,10.892
+"170 cm, 68 kg · balance solved exactly",2.25,13.32,9.559,3.009,10.892
+"170 cm, 68 kg · balance solved exactly",2.3,13.8,9.624,3.017,10.892
+"170 cm, 68 kg · balance solved exactly",2.35,14.28,9.686,3.025,10.892
+"170 cm, 68 kg · balance solved exactly",2.4,14.76,9.744,3.032,10.892
+"170 cm, 68 kg · balance solved exactly",2.45,15.25,9.8,3.039,10.892
+"170 cm, 68 kg · balance solved exactly",2.5,15.74,9.854,3.046,10.892
+"170 cm, 68 kg · balance solved exactly",2.55,16.24,9.904,3.052,10.892
+"170 cm, 68 kg · balance solved exactly",2.6,16.73,9.952,3.058,10.892
+"170 cm, 68 kg · balance solved exactly",2.65,17.23,9.998,3.064,10.892
+"170 cm, 68 kg · balance solved exactly",2.7,17.73,10.042,3.069,10.892
+"170 cm, 68 kg · balance solved exactly",2.75,18.24,10.083,3.074,10.892
+"170 cm, 68 kg · balance solved exactly",2.8,18.74,10.123,3.079,10.892
+"170 cm, 68 kg · balance solved exactly",2.85,19.25,10.16,3.084,10.892
+"170 cm, 68 kg · balance solved exactly",2.9,19.76,10.196,3.089,10.892
+"170 cm, 68 kg · balance solved exactly",2.95,20.27,10.23,3.093,10.892
+"170 cm, 68 kg · balance solved exactly",3.0,20.78,10.262,3.097,10.892
+"170 cm, 68 kg · balance solved exactly",3.05,21.29,10.293,3.101,10.892
+"170 cm, 68 kg · balance solved exactly",3.1,21.81,10.322,3.105,10.892
+"170 cm, 68 kg · balance solved exactly",3.15,22.33,10.35,3.108,10.892
+"170 cm, 68 kg · balance solved exactly",3.2,22.85,10.377,3.112,10.892
+"170 cm, 68 kg · balance solved exactly",3.25,23.36,10.402,3.115,10.892
+"170 cm, 68 kg · balance solved exactly",3.3,23.89,10.426,3.118,10.892
+"170 cm, 68 kg · balance solved exactly",3.35,24.41,10.448,3.121,10.892
+"170 cm, 68 kg · balance solved exactly",3.4,24.93,10.47,3.124,10.892
+"170 cm, 68 kg · balance solved exactly",3.45,25.45,10.491,3.127,10.892
+"170 cm, 68 kg · balance solved exactly",3.5,25.98,10.51,3.129,10.892
+"170 cm, 68 kg · balance solved exactly",3.55,26.51,10.529,3.131,10.892
+"170 cm, 68 kg · balance solved exactly",3.6,27.03,10.547,3.132,10.892
+"170 cm, 68 kg · balance solved exactly",3.65,27.56,10.564,3.134,10.892
+"170 cm, 68 kg · balance solved exactly",3.7,28.09,10.58,3.135,10.892
+"170 cm, 68 kg · balance solved exactly",3.75,28.62,10.595,3.137,10.892
+"170 cm, 68 kg · balance solved exactly",3.8,29.15,10.609,3.138,10.892
+"170 cm, 68 kg · balance solved exactly",3.85,29.68,10.623,3.14,10.892
+"170 cm, 68 kg · balance solved exactly",3.9,30.21,10.636,3.141,10.892
+"170 cm, 68 kg · balance solved exactly",3.95,30.74,10.649,3.142,10.892
+"170 cm, 68 kg · balance solved exactly",4.0,31.28,10.661,3.143,10.892
+"170 cm, 68 kg · balance solved exactly",4.05,31.81,10.672,3.145,10.892
+"170 cm, 68 kg · balance solved exactly",4.1,32.34,10.683,3.146,10.892
+"170 cm, 68 kg · balance solved exactly",4.15,32.88,10.693,3.147,10.892
+"170 cm, 68 kg · balance solved exactly",4.2,33.41,10.703,3.148,10.892
+"170 cm, 68 kg · balance solved exactly",4.25,33.95,10.712,3.148,10.892
+"170 cm, 68 kg · balance solved exactly",4.3,34.48,10.721,3.149,10.892
+"170 cm, 68 kg · balance solved exactly",4.35,35.02,10.729,3.15,10.892
+"170 cm, 68 kg · balance solved exactly",4.4,35.56,10.737,3.151,10.892
+"170 cm, 68 kg · balance solved exactly",4.45,36.09,10.745,3.152,10.892
+"170 cm, 68 kg · balance solved exactly",4.5,36.63,10.752,3.152,10.892
+"170 cm, 68 kg · balance solved exactly",4.55,37.17,10.759,3.153,10.892
+"170 cm, 68 kg · balance solved exactly",4.6,37.71,10.765,3.154,10.892
+"170 cm, 68 kg · balance solved exactly",4.65,38.24,10.771,3.154,10.892
+"170 cm, 68 kg · balance solved exactly",4.7,38.78,10.777,3.155,10.892
+"170 cm, 68 kg · balance solved exactly",4.75,39.32,10.783,3.155,10.892
+"170 cm, 68 kg · balance solved exactly",4.8,39.86,10.788,3.156,10.892
+"170 cm, 68 kg · balance solved exactly",4.85,40.4,10.793,3.156,10.892
+"170 cm, 68 kg · balance solved exactly",4.9,40.94,10.798,3.157,10.892
+"170 cm, 68 kg · balance solved exactly",4.95,41.48,10.803,3.157,10.892
+"170 cm, 68 kg · balance solved exactly",5.0,42.02,10.807,3.158,10.892
+"170 cm, 68 kg · balance solved exactly",5.05,42.56,10.811,3.158,10.892
+"170 cm, 68 kg · balance solved exactly",5.1,43.1,10.815,3.159,10.892
+"170 cm, 68 kg · balance solved exactly",5.15,43.64,10.819,3.159,10.892
+"170 cm, 68 kg · balance solved exactly",5.2,44.18,10.823,3.159,10.892
+"170 cm, 68 kg · balance solved exactly",5.25,44.73,10.826,3.16,10.892
+"170 cm, 68 kg · balance solved exactly",5.3,45.27,10.829,3.16,10.892
+"170 cm, 68 kg · balance solved exactly",5.35,45.81,10.832,3.16,10.892
+"170 cm, 68 kg · balance solved exactly",5.4,46.35,10.835,3.161,10.892
+"170 cm, 68 kg · balance solved exactly",5.45,46.89,10.838,3.161,10.892
+"170 cm, 68 kg · balance solved exactly",5.5,47.43,10.841,3.161,10.892
+"170 cm, 68 kg · balance solved exactly",5.55,47.98,10.843,3.161,10.892
+"170 cm, 68 kg · balance solved exactly",5.6,48.52,10.846,3.162,10.892
+"170 cm, 68 kg · balance solved exactly",5.65,49.06,10.848,3.162,10.892
+"170 cm, 68 kg · balance solved exactly",5.7,49.6,10.85,3.162,10.892
+"170 cm, 68 kg · balance solved exactly",5.75,50.15,10.852,3.162,10.892
+"170 cm, 68 kg · balance solved exactly",5.8,50.69,10.854,3.162,10.892
+"170 cm, 68 kg · balance solved exactly",5.85,51.23,10.856,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",5.9,51.77,10.858,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",5.95,52.32,10.859,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",6.0,52.86,10.861,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",6.05,53.4,10.863,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",6.1,53.95,10.864,3.163,10.892
+"170 cm, 68 kg · balance solved exactly",6.15,54.49,10.865,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.2,55.03,10.867,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.25,55.58,10.868,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.3,56.12,10.869,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.35,56.66,10.87,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.4,57.21,10.871,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.45,57.75,10.872,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.5,58.29,10.873,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.55,58.84,10.874,3.164,10.892
+"170 cm, 68 kg · balance solved exactly",6.6,59.38,10.875,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.65,59.92,10.876,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.7,60.47,10.877,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.75,61.01,10.878,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.8,61.56,10.878,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.85,62.1,10.879,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.9,62.64,10.88,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",6.95,63.19,10.88,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.0,63.73,10.881,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.05,64.28,10.881,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.1,64.82,10.882,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.15,65.36,10.882,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.2,65.91,10.883,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.25,66.45,10.883,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.3,67.0,10.884,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.35,67.54,10.884,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.4,68.09,10.885,3.165,10.892
+"170 cm, 68 kg · balance solved exactly",7.45,68.63,10.885,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.5,69.17,10.885,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.55,69.72,10.886,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.6,70.26,10.886,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.65,70.81,10.886,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.7,71.35,10.887,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.75,71.9,10.887,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.8,72.44,10.887,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.85,72.98,10.887,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.9,73.53,10.888,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",7.95,74.07,10.888,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.0,74.62,10.888,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.05,75.16,10.888,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.1,75.71,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.15,76.25,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.2,76.79,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.25,77.34,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.3,77.88,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.35,78.43,10.889,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.4,78.97,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.45,79.52,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.5,80.06,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.55,80.61,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.6,81.15,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.65,81.7,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.7,82.24,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.75,82.78,10.89,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.8,83.33,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.85,83.87,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.9,84.42,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",8.95,84.96,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.0,85.51,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.05,86.05,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.1,86.6,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.15,87.14,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.2,87.69,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.25,88.23,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.3,88.77,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.35,89.32,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.4,89.86,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.45,90.41,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.5,90.95,10.891,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.55,91.5,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.6,92.04,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.65,92.59,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.7,93.13,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.75,93.68,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.8,94.22,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.85,94.76,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.9,95.31,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",9.95,95.85,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.0,96.4,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.05,96.94,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.1,97.49,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.15,98.03,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.2,98.58,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.25,99.12,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.3,99.67,10.892,3.166,10.892
+"170 cm, 68 kg · balance solved exactly",10.34,100,10.892,3.166,10.892
+"180 cm, 75 kg (default) · balance solved exactly",0.2,0.01,0.532,2.433,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.25,0.05,1.038,2.442,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.3,0.12,1.519,2.456,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.35,0.2,1.977,2.473,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.4,0.31,2.412,2.493,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.45,0.45,2.827,2.515,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.5,0.6,3.221,2.539,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.55,0.77,3.596,2.564,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.6,0.96,3.952,2.59,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.65,1.16,4.291,2.616,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.7,1.38,4.614,2.642,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.75,1.62,4.921,2.668,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.8,1.88,5.213,2.694,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.85,2.14,5.49,2.72,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.9,2.43,5.754,2.746,10.906
+"180 cm, 75 kg (default) · balance solved exactly",0.95,2.72,6.006,2.771,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.0,3.03,6.245,2.795,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.05,3.34,6.472,2.819,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.1,3.67,6.688,2.842,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.15,4.01,6.894,2.864,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.2,4.36,7.09,2.885,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.25,4.72,7.276,2.906,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.3,5.09,7.453,2.926,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.35,5.47,7.621,2.946,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.4,5.85,7.781,2.965,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.45,6.24,7.934,2.983,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.5,6.64,8.079,3.0,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.55,7.05,8.217,3.017,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.6,7.47,8.348,3.033,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.65,7.89,8.473,3.048,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.7,8.31,8.591,3.063,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.75,8.75,8.704,3.077,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.8,9.18,8.812,3.09,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.85,9.63,8.914,3.103,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.9,10.07,9.011,3.115,10.906
+"180 cm, 75 kg (default) · balance solved exactly",1.95,10.53,9.103,3.127,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.0,10.98,9.191,3.138,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.05,11.45,9.275,3.149,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.1,11.91,9.354,3.159,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.15,12.38,9.43,3.169,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.2,12.86,9.502,3.178,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.25,13.33,9.571,3.187,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.3,13.81,9.636,3.196,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.35,14.3,9.698,3.204,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.4,14.78,9.757,3.212,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.45,15.27,9.813,3.219,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.5,15.76,9.866,3.226,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.55,16.26,9.917,3.233,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.6,16.75,9.965,3.239,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.65,17.25,10.011,3.246,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.7,17.76,10.055,3.251,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.75,18.26,10.096,3.257,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.8,18.77,10.136,3.262,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.85,19.27,10.173,3.267,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.9,19.78,10.209,3.272,10.906
+"180 cm, 75 kg (default) · balance solved exactly",2.95,20.29,10.243,3.277,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.0,20.81,10.275,3.281,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.05,21.32,10.306,3.285,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.1,21.84,10.335,3.289,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.15,22.36,10.363,3.293,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.2,22.87,10.39,3.297,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.25,23.39,10.415,3.3,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.3,23.92,10.439,3.303,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.35,24.44,10.462,3.306,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.4,24.96,10.483,3.309,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.45,25.49,10.504,3.312,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.5,26.01,10.523,3.314,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.55,26.54,10.542,3.316,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.6,27.07,10.56,3.318,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.65,27.59,10.577,3.32,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.7,28.12,10.593,3.321,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.75,28.65,10.608,3.323,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.8,29.18,10.623,3.324,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.85,29.72,10.636,3.326,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.9,30.25,10.65,3.327,10.906
+"180 cm, 75 kg (default) · balance solved exactly",3.95,30.78,10.662,3.328,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.0,31.31,10.674,3.33,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.05,31.85,10.685,3.331,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.1,32.38,10.696,3.332,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.15,32.92,10.706,3.333,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.2,33.45,10.716,3.334,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.25,33.99,10.725,3.335,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.3,34.53,10.734,3.336,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.35,35.06,10.743,3.337,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.4,35.6,10.751,3.338,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.45,36.14,10.758,3.338,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.5,36.68,10.765,3.339,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.55,37.21,10.772,3.34,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.6,37.75,10.779,3.341,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.65,38.29,10.785,3.341,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.7,38.83,10.791,3.342,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.75,39.37,10.796,3.342,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.8,39.91,10.802,3.343,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.85,40.45,10.807,3.344,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.9,40.99,10.812,3.344,10.906
+"180 cm, 75 kg (default) · balance solved exactly",4.95,41.53,10.816,3.345,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.0,42.07,10.821,3.345,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.05,42.61,10.825,3.345,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.1,43.16,10.829,3.346,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.15,43.7,10.833,3.346,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.2,44.24,10.836,3.347,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.25,44.78,10.84,3.347,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.3,45.32,10.843,3.347,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.35,45.87,10.846,3.348,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.4,46.41,10.849,3.348,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.45,46.95,10.852,3.348,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.5,47.49,10.854,3.349,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.55,48.04,10.857,3.349,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.6,48.58,10.859,3.349,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.65,49.12,10.861,3.349,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.7,49.66,10.864,3.349,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.75,50.21,10.866,3.35,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.8,50.75,10.868,3.35,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.85,51.29,10.87,3.35,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.9,51.84,10.871,3.35,10.906
+"180 cm, 75 kg (default) · balance solved exactly",5.95,52.38,10.873,3.35,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.0,52.93,10.875,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.05,53.47,10.876,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.1,54.01,10.878,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.15,54.56,10.879,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.2,55.1,10.88,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.25,55.65,10.882,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.3,56.19,10.883,3.351,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.35,56.73,10.884,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.4,57.28,10.885,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.45,57.82,10.886,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.5,58.37,10.887,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.55,58.91,10.888,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.6,59.46,10.889,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.65,60.0,10.89,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.7,60.54,10.89,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.75,61.09,10.891,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.8,61.63,10.892,3.352,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.85,62.18,10.893,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.9,62.72,10.893,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",6.95,63.27,10.894,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.0,63.81,10.895,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.05,64.36,10.895,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.1,64.9,10.896,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.15,65.45,10.896,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.2,65.99,10.897,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.25,66.54,10.897,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.3,67.08,10.898,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.35,67.63,10.898,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.4,68.17,10.898,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.45,68.72,10.899,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.5,69.26,10.899,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.55,69.81,10.899,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.6,70.35,10.9,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.65,70.9,10.9,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.7,71.44,10.9,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.75,71.99,10.901,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.8,72.53,10.901,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.85,73.08,10.901,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.9,73.62,10.901,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",7.95,74.17,10.902,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.0,74.71,10.902,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.05,75.26,10.902,3.353,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.1,75.8,10.902,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.15,76.35,10.902,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.2,76.89,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.25,77.44,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.3,77.98,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.35,78.53,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.4,79.07,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.45,79.62,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.5,80.16,10.903,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.55,80.71,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.6,81.25,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.65,81.8,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.7,82.34,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.75,82.89,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.8,83.43,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.85,83.98,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.9,84.52,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",8.95,85.07,10.904,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.0,85.61,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.05,86.16,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.1,86.7,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.15,87.25,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.2,87.8,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.25,88.34,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.3,88.89,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.35,89.43,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.4,89.98,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.45,90.52,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.5,91.07,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.55,91.61,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.6,92.16,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.65,92.7,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.7,93.25,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.75,93.79,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.8,94.34,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.85,94.88,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.9,95.43,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",9.95,95.97,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.0,96.52,10.905,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.05,97.06,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.1,97.61,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.15,98.16,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.2,98.7,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.25,99.25,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.3,99.79,10.906,3.354,10.906
+"180 cm, 75 kg (default) · balance solved exactly",10.32,100,10.906,3.354,10.906
+"195 cm, 94 kg · balance solved exactly",0.2,0.01,0.535,2.636,10.97
+"195 cm, 94 kg · balance solved exactly",0.25,0.05,1.044,2.646,10.97
+"195 cm, 94 kg · balance solved exactly",0.3,0.12,1.528,2.661,10.97
+"195 cm, 94 kg · balance solved exactly",0.35,0.21,1.989,2.68,10.97
+"195 cm, 94 kg · balance solved exactly",0.4,0.32,2.427,2.702,10.97
+"195 cm, 94 kg · balance solved exactly",0.45,0.45,2.843,2.726,10.97
+"195 cm, 94 kg · balance solved exactly",0.5,0.6,3.24,2.752,10.97
+"195 cm, 94 kg · balance solved exactly",0.55,0.77,3.617,2.779,10.97
+"195 cm, 94 kg · balance solved exactly",0.6,0.96,3.975,2.807,10.97
+"195 cm, 94 kg · balance solved exactly",0.65,1.17,4.316,2.836,10.97
+"195 cm, 94 kg · balance solved exactly",0.7,1.39,4.641,2.865,10.97
+"195 cm, 94 kg · balance solved exactly",0.75,1.63,4.949,2.893,10.97
+"195 cm, 94 kg · balance solved exactly",0.8,1.89,5.243,2.922,10.97
+"195 cm, 94 kg · balance solved exactly",0.85,2.16,5.522,2.95,10.97
+"195 cm, 94 kg · balance solved exactly",0.9,2.44,5.788,2.978,10.97
+"195 cm, 94 kg · balance solved exactly",0.95,2.74,6.041,3.005,10.97
+"195 cm, 94 kg · balance solved exactly",1.0,3.04,6.281,3.032,10.97
+"195 cm, 94 kg · balance solved exactly",1.05,3.36,6.51,3.058,10.97
+"195 cm, 94 kg · balance solved exactly",1.1,3.69,6.727,3.083,10.97
+"195 cm, 94 kg · balance solved exactly",1.15,4.04,6.934,3.107,10.97
+"195 cm, 94 kg · balance solved exactly",1.2,4.39,7.131,3.131,10.97
+"195 cm, 94 kg · balance solved exactly",1.25,4.75,7.318,3.154,10.97
+"195 cm, 94 kg · balance solved exactly",1.3,5.12,7.496,3.176,10.97
+"195 cm, 94 kg · balance solved exactly",1.35,5.5,7.666,3.197,10.97
+"195 cm, 94 kg · balance solved exactly",1.4,5.89,7.827,3.218,10.97
+"195 cm, 94 kg · balance solved exactly",1.45,6.28,7.98,3.237,10.97
+"195 cm, 94 kg · balance solved exactly",1.5,6.68,8.126,3.256,10.97
+"195 cm, 94 kg · balance solved exactly",1.55,7.09,8.265,3.274,10.97
+"195 cm, 94 kg · balance solved exactly",1.6,7.51,8.397,3.292,10.97
+"195 cm, 94 kg · balance solved exactly",1.65,7.93,8.522,3.308,10.97
+"195 cm, 94 kg · balance solved exactly",1.7,8.36,8.642,3.324,10.97
+"195 cm, 94 kg · balance solved exactly",1.75,8.8,8.755,3.34,10.97
+"195 cm, 94 kg · balance solved exactly",1.8,9.24,8.863,3.355,10.97
+"195 cm, 94 kg · balance solved exactly",1.85,9.68,8.966,3.369,10.97
+"195 cm, 94 kg · balance solved exactly",1.9,10.13,9.064,3.382,10.97
+"195 cm, 94 kg · balance solved exactly",1.95,10.59,9.157,3.395,10.97
+"195 cm, 94 kg · balance solved exactly",2.0,11.05,9.245,3.407,10.97
+"195 cm, 94 kg · balance solved exactly",2.05,11.51,9.329,3.419,10.97
+"195 cm, 94 kg · balance solved exactly",2.1,11.98,9.409,3.43,10.97
+"195 cm, 94 kg · balance solved exactly",2.15,12.45,9.485,3.441,10.97
+"195 cm, 94 kg · balance solved exactly",2.2,12.93,9.558,3.451,10.97
+"195 cm, 94 kg · balance solved exactly",2.25,13.41,9.627,3.461,10.97
+"195 cm, 94 kg · balance solved exactly",2.3,13.89,9.692,3.47,10.97
+"195 cm, 94 kg · balance solved exactly",2.35,14.38,9.754,3.479,10.97
+"195 cm, 94 kg · balance solved exactly",2.4,14.87,9.814,3.488,10.97
+"195 cm, 94 kg · balance solved exactly",2.45,15.36,9.87,3.496,10.97
+"195 cm, 94 kg · balance solved exactly",2.5,15.86,9.924,3.504,10.97
+"195 cm, 94 kg · balance solved exactly",2.55,16.35,9.975,3.511,10.97
+"195 cm, 94 kg · balance solved exactly",2.6,16.85,10.023,3.518,10.97
+"195 cm, 94 kg · balance solved exactly",2.65,17.36,10.069,3.525,10.97
+"195 cm, 94 kg · balance solved exactly",2.7,17.86,10.113,3.531,10.97
+"195 cm, 94 kg · balance solved exactly",2.75,18.37,10.155,3.537,10.97
+"195 cm, 94 kg · balance solved exactly",2.8,18.88,10.195,3.543,10.97
+"195 cm, 94 kg · balance solved exactly",2.85,19.39,10.233,3.548,10.97
+"195 cm, 94 kg · balance solved exactly",2.9,19.9,10.269,3.554,10.97
+"195 cm, 94 kg · balance solved exactly",2.95,20.41,10.303,3.559,10.97
+"195 cm, 94 kg · balance solved exactly",3.0,20.93,10.335,3.563,10.97
+"195 cm, 94 kg · balance solved exactly",3.05,21.45,10.366,3.568,10.97
+"195 cm, 94 kg · balance solved exactly",3.1,21.97,10.396,3.572,10.97
+"195 cm, 94 kg · balance solved exactly",3.15,22.49,10.424,3.576,10.97
+"195 cm, 94 kg · balance solved exactly",3.2,23.01,10.45,3.58,10.97
+"195 cm, 94 kg · balance solved exactly",3.25,23.53,10.476,3.584,10.97
+"195 cm, 94 kg · balance solved exactly",3.3,24.06,10.5,3.588,10.97
+"195 cm, 94 kg · balance solved exactly",3.35,24.58,10.523,3.59,10.97
+"195 cm, 94 kg · balance solved exactly",3.4,25.11,10.545,3.593,10.97
+"195 cm, 94 kg · balance solved exactly",3.45,25.64,10.565,3.595,10.97
+"195 cm, 94 kg · balance solved exactly",3.5,26.16,10.585,3.597,10.97
+"195 cm, 94 kg · balance solved exactly",3.55,26.69,10.604,3.599,10.97
+"195 cm, 94 kg · balance solved exactly",3.6,27.22,10.622,3.601,10.97
+"195 cm, 94 kg · balance solved exactly",3.65,27.76,10.639,3.603,10.97
+"195 cm, 94 kg · balance solved exactly",3.7,28.29,10.655,3.605,10.97
+"195 cm, 94 kg · balance solved exactly",3.75,28.82,10.67,3.607,10.97
+"195 cm, 94 kg · balance solved exactly",3.8,29.36,10.685,3.608,10.97
+"195 cm, 94 kg · balance solved exactly",3.85,29.89,10.699,3.61,10.97
+"195 cm, 94 kg · balance solved exactly",3.9,30.43,10.712,3.611,10.97
+"195 cm, 94 kg · balance solved exactly",3.95,30.96,10.725,3.613,10.97
+"195 cm, 94 kg · balance solved exactly",4.0,31.5,10.736,3.614,10.97
+"195 cm, 94 kg · balance solved exactly",4.05,32.03,10.748,3.616,10.97
+"195 cm, 94 kg · balance solved exactly",4.1,32.57,10.759,3.617,10.97
+"195 cm, 94 kg · balance solved exactly",4.15,33.11,10.769,3.618,10.97
+"195 cm, 94 kg · balance solved exactly",4.2,33.65,10.779,3.619,10.97
+"195 cm, 94 kg · balance solved exactly",4.25,34.19,10.788,3.62,10.97
+"195 cm, 94 kg · balance solved exactly",4.3,34.73,10.797,3.621,10.97
+"195 cm, 94 kg · balance solved exactly",4.35,35.27,10.805,3.622,10.97
+"195 cm, 94 kg · balance solved exactly",4.4,35.81,10.813,3.623,10.97
+"195 cm, 94 kg · balance solved exactly",4.45,36.35,10.821,3.624,10.97
+"195 cm, 94 kg · balance solved exactly",4.5,36.89,10.828,3.625,10.97
+"195 cm, 94 kg · balance solved exactly",4.55,37.43,10.835,3.625,10.97
+"195 cm, 94 kg · balance solved exactly",4.6,37.97,10.842,3.626,10.97
+"195 cm, 94 kg · balance solved exactly",4.65,38.52,10.848,3.627,10.97
+"195 cm, 94 kg · balance solved exactly",4.7,39.06,10.854,3.628,10.97
+"195 cm, 94 kg · balance solved exactly",4.75,39.6,10.86,3.628,10.97
+"195 cm, 94 kg · balance solved exactly",4.8,40.14,10.865,3.629,10.97
+"195 cm, 94 kg · balance solved exactly",4.85,40.69,10.87,3.629,10.97
+"195 cm, 94 kg · balance solved exactly",4.9,41.23,10.875,3.63,10.97
+"195 cm, 94 kg · balance solved exactly",4.95,41.78,10.88,3.63,10.97
+"195 cm, 94 kg · balance solved exactly",5.0,42.32,10.884,3.631,10.97
+"195 cm, 94 kg · balance solved exactly",5.05,42.86,10.888,3.631,10.97
+"195 cm, 94 kg · balance solved exactly",5.1,43.41,10.892,3.632,10.97
+"195 cm, 94 kg · balance solved exactly",5.15,43.95,10.896,3.632,10.97
+"195 cm, 94 kg · balance solved exactly",5.2,44.5,10.9,3.633,10.97
+"195 cm, 94 kg · balance solved exactly",5.25,45.04,10.903,3.633,10.97
+"195 cm, 94 kg · balance solved exactly",5.3,45.59,10.906,3.633,10.97
+"195 cm, 94 kg · balance solved exactly",5.35,46.13,10.909,3.634,10.97
+"195 cm, 94 kg · balance solved exactly",5.4,46.68,10.912,3.634,10.97
+"195 cm, 94 kg · balance solved exactly",5.45,47.23,10.915,3.634,10.97
+"195 cm, 94 kg · balance solved exactly",5.5,47.77,10.918,3.635,10.97
+"195 cm, 94 kg · balance solved exactly",5.55,48.32,10.92,3.635,10.97
+"195 cm, 94 kg · balance solved exactly",5.6,48.86,10.923,3.635,10.97
+"195 cm, 94 kg · balance solved exactly",5.65,49.41,10.925,3.636,10.97
+"195 cm, 94 kg · balance solved exactly",5.7,49.96,10.927,3.636,10.97
+"195 cm, 94 kg · balance solved exactly",5.75,50.5,10.929,3.636,10.97
+"195 cm, 94 kg · balance solved exactly",5.8,51.05,10.931,3.636,10.97
+"195 cm, 94 kg · balance solved exactly",5.85,51.6,10.933,3.636,10.97
+"195 cm, 94 kg · balance solved exactly",5.9,52.14,10.935,3.637,10.97
+"195 cm, 94 kg · balance solved exactly",5.95,52.69,10.937,3.637,10.97
+"195 cm, 94 kg · balance solved exactly",6.0,53.24,10.938,3.637,10.97
+"195 cm, 94 kg · balance solved exactly",6.05,53.78,10.94,3.637,10.97
+"195 cm, 94 kg · balance solved exactly",6.1,54.33,10.941,3.637,10.97
+"195 cm, 94 kg · balance solved exactly",6.15,54.88,10.943,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.2,55.42,10.944,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.25,55.97,10.945,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.3,56.52,10.947,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.35,57.07,10.948,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.4,57.61,10.949,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.45,58.16,10.95,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.5,58.71,10.951,3.638,10.97
+"195 cm, 94 kg · balance solved exactly",6.55,59.26,10.952,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.6,59.8,10.953,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.65,60.35,10.953,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.7,60.9,10.954,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.75,61.45,10.955,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.8,61.99,10.956,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.85,62.54,10.956,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.9,63.09,10.957,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",6.95,63.64,10.958,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",7.0,64.19,10.958,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",7.05,64.73,10.959,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",7.1,65.28,10.959,3.639,10.97
+"195 cm, 94 kg · balance solved exactly",7.15,65.83,10.96,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.2,66.38,10.96,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.25,66.93,10.961,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.3,67.47,10.961,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.35,68.02,10.962,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.4,68.57,10.962,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.45,69.12,10.963,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.5,69.67,10.963,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.55,70.21,10.963,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.6,70.76,10.964,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.65,71.31,10.964,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.7,71.86,10.964,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.75,72.41,10.964,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.8,72.96,10.965,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.85,73.5,10.965,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.9,74.05,10.965,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",7.95,74.6,10.965,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.0,75.15,10.966,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.05,75.7,10.966,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.1,76.24,10.966,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.15,76.79,10.966,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.2,77.34,10.966,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.25,77.89,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.3,78.44,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.35,78.99,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.4,79.53,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.45,80.08,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.5,80.63,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.55,81.18,10.967,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.6,81.73,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.65,82.28,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.7,82.82,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.75,83.37,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.8,83.92,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.85,84.47,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.9,85.02,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",8.95,85.57,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.0,86.12,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.05,86.66,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.1,87.21,10.968,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.15,87.76,10.969,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.2,88.31,10.969,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.25,88.86,10.969,3.64,10.97
+"195 cm, 94 kg · balance solved exactly",9.3,89.41,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.35,89.95,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.4,90.5,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.45,91.05,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.5,91.6,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.55,92.15,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.6,92.7,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.65,93.24,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.7,93.79,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.75,94.34,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.8,94.89,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.85,95.44,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.9,95.99,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",9.95,96.54,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.0,97.08,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.05,97.63,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.1,98.18,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.15,98.73,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.2,99.28,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.25,99.83,10.969,3.641,10.97
+"195 cm, 94 kg · balance solved exactly",10.27,100,10.969,3.641,10.97

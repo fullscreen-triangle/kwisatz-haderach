@@ -1,0 +1,44 @@
+drug,class,aperture,target,Ki_nM,log10_Ki_nM,strength,response_rate,onset_weeks
+fluoxetine,SSRI,monopole,SERT,0.8,-0.097,below 100 nM,0.62,4
+fluoxetine,SSRI,monopole,5HT2C,72,1.857,below 100 nM,0.62,4
+fluoxetine,SSRI,monopole,NET,370,2.568,100 nM or above,0.62,4
+fluoxetine,SSRI,monopole,DAT,3600,3.556,100 nM or above,0.62,4
+sertraline,SSRI,monopole,SERT,0.29,-0.538,below 100 nM,0.63,4
+sertraline,SSRI,monopole,DAT,25,1.398,below 100 nM,0.63,4
+sertraline,SSRI,monopole,NET,420,2.623,100 nM or above,0.63,4
+sertraline,SSRI,monopole,5HT2C,2200,3.342,100 nM or above,0.63,4
+escitalopram,SSRI,monopole,SERT,1.1,0.041,below 100 nM,0.63,3
+escitalopram,SSRI,monopole,NET,7800,3.892,100 nM or above,0.63,3
+escitalopram,SSRI,monopole,DAT,27400,4.438,100 nM or above,0.63,3
+paroxetine,SSRI,monopole,SERT,0.13,-0.886,below 100 nM,0.61,4
+paroxetine,SSRI,monopole,NET,40,1.602,below 100 nM,0.61,4
+paroxetine,SSRI,monopole,DAT,490,2.69,100 nM or above,0.61,4
+paroxetine,SSRI,monopole,mACh,108,2.033,100 nM or above,0.61,4
+venlafaxine,SNRI,dipole,SERT,8.9,0.949,below 100 nM,0.64,4
+venlafaxine,SNRI,dipole,NET,1060,3.025,100 nM or above,0.64,4
+venlafaxine,SNRI,dipole,DAT,9300,3.968,100 nM or above,0.64,4
+duloxetine,SNRI,dipole,SERT,0.8,-0.097,below 100 nM,0.62,4
+duloxetine,SNRI,dipole,NET,7.5,0.875,below 100 nM,0.62,4
+duloxetine,SNRI,dipole,DAT,240,2.38,100 nM or above,0.62,4
+desvenlafaxine,SNRI,dipole,SERT,40.2,1.604,below 100 nM,0.59,4
+desvenlafaxine,SNRI,dipole,NET,558.4,2.747,100 nM or above,0.59,4
+amitriptyline,TCA,quadrupole,SERT,4.3,0.633,below 100 nM,0.63,4
+amitriptyline,TCA,quadrupole,NET,35,1.544,below 100 nM,0.63,4
+amitriptyline,TCA,quadrupole,H1,1.1,0.041,below 100 nM,0.63,4
+amitriptyline,TCA,quadrupole,mACh,18,1.255,below 100 nM,0.63,4
+amitriptyline,TCA,quadrupole,alpha1,27,1.431,below 100 nM,0.63,4
+imipramine,TCA,quadrupole,SERT,1.4,0.146,below 100 nM,0.6,5
+imipramine,TCA,quadrupole,NET,37,1.568,below 100 nM,0.6,5
+imipramine,TCA,quadrupole,H1,11,1.041,below 100 nM,0.6,5
+imipramine,TCA,quadrupole,mACh,46,1.663,below 100 nM,0.6,5
+imipramine,TCA,quadrupole,alpha1,32,1.505,below 100 nM,0.6,5
+clomipramine,TCA,quadrupole,SERT,0.28,-0.553,below 100 nM,0.62,5
+clomipramine,TCA,quadrupole,NET,38,1.58,below 100 nM,0.62,5
+clomipramine,TCA,quadrupole,H1,31,1.491,below 100 nM,0.62,5
+clomipramine,TCA,quadrupole,mACh,37,1.568,below 100 nM,0.62,5
+clomipramine,TCA,quadrupole,alpha1,39,1.591,below 100 nM,0.62,5
+nortriptyline,TCA,quadrupole,SERT,18,1.255,below 100 nM,0.59,5
+nortriptyline,TCA,quadrupole,NET,4.4,0.643,below 100 nM,0.59,5
+nortriptyline,TCA,quadrupole,H1,10,1.0,below 100 nM,0.59,5
+nortriptyline,TCA,quadrupole,mACh,37,1.568,below 100 nM,0.59,5
+nortriptyline,TCA,quadrupole,alpha1,55,1.74,below 100 nM,0.59,5

@@ -1,0 +1,14 @@
+group,component,low_ms,high_ms
+"reflex loop, upper limb",spindle mechanotransduction,1,5
+"reflex loop, upper limb",afferent conduction,5,15
+"reflex loop, upper limb",monosynaptic delay,0.5,1
+"reflex loop, upper limb",efferent conduction,5,15
+"reflex loop, upper limb",neuromuscular transmission,0.5,1
+"reflex loop, upper limb",excitation–contraction coupling,10,20
+"reflex loop, upper limb","sum, upper limb (stated)",22,57
+"reflex loop, upper limb","measured, upper limb",30,40
+"reflex loop, lower limb","sum, lower limb (stated)",32,72
+"reflex loop, lower limb","measured, lower limb",40,50
+strata (ms),reflex stratum,30,100
+strata (ms),spinal stratum,200,1000
+strata (ms),supraspinal stratum,1000,5000
