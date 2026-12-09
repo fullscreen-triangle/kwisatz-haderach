@@ -59,3 +59,14 @@ def test_site_config_parses_and_every_try_has_https():
     assert all(t["url"].startswith("https://") for t in cfg["try"])
     assert {"International Journal of Topology 3(4), 28", "International Journal of Topology 3(3), 21"} <= {
         p["venue"] for p in cfg["paper"]}
+
+
+def test_products_link_to_how_it_works_and_book_has_a_buy_link():
+    html = build.render_products([{"title": "X <y>", "field": "f", "url": "https://claude.ai/artifact/abc", "text": "t"}])
+    assert 'id="products"' in html and "X &lt;y&gt;" in html and 'href="https://claude.ai/artifact/abc"' in html
+    assert "How it works" in html and build.render_products([]) == ""
+    item = build.book_item({"title": "B", "url": "https://r", "buy": "https://www.amazon.com/dp/1", "buy_label": "Amazon"})
+    assert 'href="https://r"' in item and '<a href="https://www.amazon.com/dp/1">Amazon</a>' in item
+    import tomllib
+    cfg = tomllib.loads((build.HERE / "site.toml").read_text(encoding="utf-8"))
+    assert all(p["url"].startswith("https://") for p in cfg.get("product", []))

@@ -179,9 +179,11 @@ def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "", head:
     up = "../" * depth
     home = f"{up}index.html" if depth else ""
     desc = f'{person["name"]}: {person.get("headline", "")}. {" ".join(person.get("intro", "").split())}'
-    links = [("path", "Path"), ("story", "Story"), ("next", "Next"), ("try", "Try"), ("papers", "Writing"), ("projects", "Projects")]
+    links = [("path", "Path"), ("story", "Story"), ("next", "Next"), ("try", "Try"), ("products", "Products"), ("papers", "Writing"), ("projects", "Projects")]
     if not cfg.get("_stories"):
         links = [l for l in links if l[0] != "story"]
+    if not cfg.get("product"):
+        links = [l for l in links if l[0] != "products"]
     nav = "".join(f'<a href="{home}#{a}">{label}</a>' for a, label in links)
     base = cfg["base_url"].rstrip("/")
     canon = f'<link rel="canonical" href="{e(base)}/{e(path)}">\n' if depth == 0 or path else ""
@@ -284,6 +286,21 @@ def render_try(items: list[dict]) -> str:
             f'<div class="tries">{"".join(cards)}</div></div></section>')
 
 
+def render_products(items: list[dict]) -> str:
+    if not items:
+        return ""
+    cards = []
+    for t in items:
+        code = f'<a class="code" href="{e(t["code"])}">Code</a>' if t.get("code") else ""
+        cards.append(f'<article class="try"><p class="field">{e(t.get("field", ""))}</p>'
+                     f'<h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3><p>{prose(t.get("text", ""))}</p>'
+                     f'<p class="go"><a class="open" href="{e(t["url"])}">How it works</a>{code}</p></article>')
+    return ('<section id="products" class="tinted"><div class="wrap"><h2>Products</h2>'
+            '<p class="lead">Systems given, for now, to selected people. Each page explains how one works, '
+            'with its theory and its current state.</p>'
+            f'<div class="tries">{"".join(cards)}</div></div></section>')
+
+
 def paper_item(pp: dict) -> str:
     title = e(pp["title"])
     if pp.get("doi"):
@@ -294,9 +311,11 @@ def paper_item(pp: dict) -> str:
 
 def book_item(bk: dict) -> str:
     title = f'<a href="{e(bk["url"])}"><cite>{e(bk["title"])}</cite></a>' if bk.get("url") else f'<cite>{e(bk["title"])}</cite>'
-    venue = " · ".join(x for x in (bk.get("publisher", ""), "book, read online" if bk.get("url") else "book") if x)
+    venue = e(" · ".join(x for x in (bk.get("publisher", ""), "book, read online" if bk.get("url") else "book") if x))
+    if bk.get("buy"):
+        venue += f' · <a href="{e(bk["buy"])}">{e(bk.get("buy_label", "Buy"))}</a>'
     return (f'<li><span class="year">{e(str(bk.get("year", "")))}</span><div>{title}'
-            f'<div class="venue">{e(venue)}</div></div></li>')
+            f'<div class="venue">{venue}</div></div></li>')
 
 
 def render_papers(cfg: dict) -> str:
@@ -307,7 +326,7 @@ def render_papers(cfg: dict) -> str:
     rev = (f'<p class="note">Reviewer for {e(", ".join(roles["reviewer"]))}.</p>' if roles.get("reviewer") else "")
     head = "Book and papers" if books else "Papers"
     book = f'<h3 class="sub">Book</h3><ol class="papers">{"".join(book_item(b) for b in books)}</ol><h3 class="sub">Papers</h3>' if books else ""
-    return (f'<section id="papers" class="tinted"><div class="wrap"><h2>{head}</h2>{book}'
+    return (f'<section id="papers"><div class="wrap"><h2>{head}</h2>{book}'
             f'<ol class="papers">{"".join(paper_item(pp) for pp in papers)}</ol>{rev}</div></section>')
 
 
@@ -318,7 +337,7 @@ def project_row(p: Project, ax: Axis) -> str:
 
 
 def render_projects(groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
-    parts = ['<section id="projects"><div class="wrap"><h2>Projects</h2>'
+    parts = ['<section id="projects" class="tinted"><div class="wrap"><h2>Projects</h2>'
              '<p class="lead">Every public repository, by field. The bar runs from the first to the latest '
              'change; the name opens the code.</p>'
              f'<div class="axisrow"><span></span>{axis_svg(ax)}<span></span></div>']
@@ -337,7 +356,7 @@ def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: l
     person = cfg["person"]
     body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_stories(cfg.get("_stories", [])),
             render_goals(cfg.get("goal", [])),
-            render_try(cfg.get("try", [])), render_papers(cfg), render_projects(groups, earlier, ax)]
+            render_try(cfg.get("try", [])), render_products(cfg.get("product", [])), render_papers(cfg), render_projects(groups, earlier, ax)]
     return page(f'{person["name"]} · {person.get("headline", "")}', "\n".join(b for b in body if b), cfg)
 
 
