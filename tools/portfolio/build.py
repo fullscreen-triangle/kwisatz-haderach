@@ -184,7 +184,7 @@ def page(title: str, body: str, cfg: dict) -> str:
 </head><body>
 <nav class="top"><div class="wrap">
 <a class="me" href="#top">{e(person['name'])}</a>
-<span><a href="#path">Path</a><a href="#next">Next</a><a href="#try">Try</a><a href="#papers">Papers</a><a href="#projects">Projects</a></span>
+<span><a href="#path">Path</a><a href="#next">Next</a><a href="#try">Try</a><a href="#papers">Writing</a><a href="#projects">Projects</a></span>
 </div></nav>
 {body}
 <footer><div class="wrap">Built {now.day} {now:%B %Y} from public repositories and published papers.</div></footer>
@@ -260,13 +260,22 @@ def paper_item(pp: dict) -> str:
             f'<div class="venue">{e(pp.get("venue", ""))}</div></div></li>')
 
 
+def book_item(bk: dict) -> str:
+    title = f'<a href="{e(bk["url"])}"><cite>{e(bk["title"])}</cite></a>' if bk.get("url") else f'<cite>{e(bk["title"])}</cite>'
+    venue = " · ".join(x for x in (bk.get("publisher", ""), "book, read online" if bk.get("url") else "book") if x)
+    return (f'<li><span class="year">{e(str(bk.get("year", "")))}</span><div>{title}'
+            f'<div class="venue">{e(venue)}</div></div></li>')
+
+
 def render_papers(cfg: dict) -> str:
-    papers = cfg.get("paper", [])
-    if not papers:
+    papers, books = cfg.get("paper", []), cfg.get("book", [])
+    if not papers and not books:
         return ""
     roles = cfg.get("roles", {})
     rev = (f'<p class="note">Reviewer for {e(", ".join(roles["reviewer"]))}.</p>' if roles.get("reviewer") else "")
-    return ('<section id="papers" class="tinted"><div class="wrap"><h2>Papers</h2>'
+    head = "Book and papers" if books else "Papers"
+    book = f'<h3 class="sub">Book</h3><ol class="papers">{"".join(book_item(b) for b in books)}</ol><h3 class="sub">Papers</h3>' if books else ""
+    return (f'<section id="papers" class="tinted"><div class="wrap"><h2>{head}</h2>{book}'
             f'<ol class="papers">{"".join(paper_item(pp) for pp in papers)}</ol>{rev}</div></section>')
 
 

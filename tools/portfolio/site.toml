@@ -371,6 +371,13 @@ sites = [{ name = "Moriarty Sese Seko", url = "https://moriarty-sese-seko.vercel
 [repo.pugachev-cobra]
 summary = "A video production tool."
 
+# ── Books. ──────────────────────────────────────────────────────────────────────────────
+[[book]]
+title = "So happens that in Berlin, a man gave birth to himself"
+publisher = "Buhera Printing Press"
+year = 2025
+url = "https://fullscreen-triangle.github.io/buhera-printing-press/"
+
 # ── Papers, newest first. doi is optional. ────────────────────────────────────────────────
 [[paper]]
 title = "The irreducible boundary of a bounded resolvable space: individuation, boundary thickness, and the resolution floor"
