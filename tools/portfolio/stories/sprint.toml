@@ -1,0 +1,288 @@
+# A story on groupbench.com: /story/sprint/. The words are Kundai's and change only when edited
+# here; dates, commit counts, manuscripts, code and the lab notebooks come from the repositories
+# at every hourly build. A repository is fetched only if it is public on GitHub; one marked
+# private = true is described from the notes below and never fetched.
+
+id = "sprint"
+title = "From 10.78 to 9.58"
+subtitle = "A lab report: every computing method I tried on one sprint race"
+lede = """
+My personal best over 100 metres is 10.78 seconds. Usain Bolt ran 9.58 in Berlin on 16 August
+2009. For two years I tried to understand that gap with every computing method I could build:
+equations of the body, genomics, video analysis, wearable sensors, language models, models of the
+cell. Then I tried to place the race itself on the UTC timeline, and the method I built for that
+outgrew the race. This is the record of it, written as a lab report. Some of what these
+repositories claimed was wrong, and I have since removed the sprint aims from several of them;
+their histories keep everything, and so does this report. It is not finished. If you can supply
+a missing piece, write to me."""
+
+[[figure]]
+value = "10.78 s"
+label = "my personal best, 100 m"
+
+[[figure]]
+value = "9.58 s"
+label = "Berlin, 16 August 2009"
+
+[[figure]]
+value = "1.20 s"
+label = "the gap I set out to explain"
+
+# Lanes of the timeline, in order.
+[[lane]]
+id = "body"
+title = "The body"
+
+[[lane]]
+id = "data"
+title = "Data and language"
+
+[[lane]]
+id = "phys"
+title = "Inside the body"
+
+[[lane]]
+id = "grid"
+title = "The race in time"
+
+[[marker]]
+date = 2025-10-04
+label = "The Berlin 100 m derivation"
+
+[[marker]]
+date = 2026-12-02
+label = "The race entered in the geocoder"
+
+# ── Materials ────────────────────────────────────────────────────────────────────────────
+[materials]
+text = """
+The test subject was me. Over these years I ran with several sports watches, a smart suit, smart
+running shoes and two foot pods. I had cardiography, respiration tests and blood tests, four kinds
+of scan of my legs, and ultrasound bone-fragmentation therapy. Every experiment below either
+models what those instruments measured or tries to recover it from footage of other runners."""
+items = ["Sports watches (several)", "Smart suit", "Smart running shoes", "Two foot pods",
+         "Cardiography", "Respiration tests", "Blood tests", "Four kinds of leg scan",
+         "Ultrasound bone-fragmentation therapy"]
+
+# ── Experiments, in the order I ran them as I remember it. A repository's dates come from git
+# and are the latest its work can have started: each began by importing older work. ───────────
+[[experiment]]
+id = "equations"
+lane = "body"
+title = "The body as equations"
+aim = "Write the human musculoskeletal system as equations, and derive the 100 m from them."
+method = "Analytical biomechanics: segments, joints and muscles as coupled oscillators, solved for the phases of a sprint."
+text = """
+The first thing I built derived the musculoskeletal system and wrote down equations for the
+100 m. Bolt's Berlin race was the worked case. Corrected for its conditions, the derivation turns
+9.58 seconds into 9.56, and sets that against a limit estimated from 25,244 performances by 5,618
+athletes between 1991 and 2023. The work began in huygens, a solver for oscillatory dynamics, and
+moved into hehahe, which later grew Vitruvius, a language for musculoskeletal models, and pose
+analyses of the record race."""
+hindsight = """
+The Berlin derivation gives the race as 20:37 local time. The final was scheduled for 21:35 CEST,
+which is the time the later experiments use."""
+[[experiment.repo]]
+name = "huygens"
+
+[[experiment.repo]]
+name = "hehahe"
+
+[[experiment]]
+id = "athlete-data"
+lane = "body"
+title = "The athlete as data"
+aim = "Describe a sprinter completely enough to compare one with another: body, genome, movement."
+method = "A data model of the athlete; sensor fusion of wearable GPS and motion; variant calling on whole genomes."
+text = """
+Next I tried to hold an athlete as data. homo-veloce was a database model of the adult male body
+in athletic contexts. sighthound reconstructed high-resolution positions from the GPS of sports
+watches, for running on a track, which is where my own instruments came in. gospel read
+whole-genome sequences for the variants that matter to sprint performance; it grew out of an
+earlier framework of targeted SNP analysis."""
+hindsight = "homo-veloce's own description puts its focus on the 400 m, not the 100 m."
+[[experiment.repo]]
+name = "homo-veloce"
+
+[[experiment.repo]]
+name = "sighthound"
+
+[[experiment.repo]]
+name = "gospel"
+
+[[experiment]]
+id = "video"
+lane = "body"
+title = "Reading the race from video"
+aim = "Recover what a sprinter's body does from ordinary race footage, without sensors."
+method = "Computer vision: pose estimation, velocity from frames, and 3D biomechanical models fitted to broadcast clips."
+text = """
+Most of what is known about the fastest runners is on video. moriarty-sese-seko analysed sprint
+video, down to the maximum-velocity phase of the 9.58. space-computer took professional clips and
+turned them into training an individual could follow, combining 3D biomechanical models with a
+conversational interface."""
+[[experiment.repo]]
+name = "moriarty-sese-seko"
+
+[[experiment.repo]]
+name = "space-computer"
+
+[[experiment]]
+id = "language"
+lane = "data"
+title = "Language models of sprinting"
+aim = "A model that answers sprint questions from the literature, not from guesses."
+method = "Domain-specific distillation of a small language model, and an eight-stage retrieval pipeline over papers and race postures."
+text = """
+purpose started as a framework for training small language models on one domain, and the first
+domain was sprinting. four-sided-triangle put such a model behind a website: an eight-stage
+retrieval pipeline over the academic literature on sprint running and over postures extracted from
+races. Ask it the best angle for the starting blocks and it answers from the papers."""
+hindsight = "The two repositories disagree on how many papers went in: purpose's domain set lists 250, four-sided-triangle's documents 170."
+[[experiment.repo]]
+name = "purpose"
+
+[[experiment.repo]]
+name = "four-sided-triangle"
+
+[[experiment]]
+id = "inside"
+lane = "phys"
+title = "Inside the body"
+aim = "Model what the instruments measured: the cell, what substances do in a sprinter, the gut."
+method = "Cells as hierarchical electrical circuits with ATP as the rate unit; pharmacokinetics; the microbiome as coupled oscillators."
+text = """
+Then I went below the skin. nebuchadnezzar modelled the human cell as hierarchical electrical
+circuits, with ATP as the unit of rate. mekaneck set out to model what substances do in a
+sprinter's body. hippodrome analysed the microbiome as coupled oscillators, and it too took the
+9.58 as its worked example."""
+[[experiment.repo]]
+name = "nebuchadnezzar"
+
+[[experiment.repo]]
+name = "mekaneck"
+
+[[experiment.repo]]
+name = "hippodrome"
+
+[[experiment]]
+id = "utc"
+lane = "grid"
+title = "The race on the UTC timeline"
+aim = "Place the 9.58 on the UTC timeline from the footage itself, to the second or better."
+method = "Geocoding by independent emitters: the electric grid's frequency in hum and flicker, the sun, aircraft Doppler."
+text = """
+One day I watched a video in which someone located blurry footage from the Doppler curve of
+aeroplane engines passing overhead. The same idea could place the 9.58 in time. But the race
+exists as footage from many cameras at once, and no single camera's clock can be trusted. So I
+designed around the one clock every camera in the stadium shared: the European electric grid. Its
+frequency wanders by tens of millihertz and is recorded, so the hum and the flicker of the lights
+are a timestamp.
+
+It became the geocoder of geodcat-ap-plus-consumer, which tests a stated place and time against
+independent emitters: the grid, the sun and its shadows, aircraft, scheduled sources. The Berlin
+final is entered as its first real claim, tested over 19:30 to 19:40 UTC on the Continental
+Europe 50 Hz grid."""
+[[experiment.repo]]
+name = "geodcat-ap-plus-consumer"
+private = true
+from = 2026-10-21
+to = 2026-12-08
+about = "A consumer of wearable recordings (FIT, TCX, GPX) that became a geocoder: a stated place and time tested against the grid, the sun, aircraft and scheduled sources."
+notes = ["2026-10-21 · Begins as a consumer of wearable activity recordings.",
+         "2026-12-02 · Geocoding by the electric network frequency; the Berlin final entered as a claim, 19:35 UTC.",
+         "2026-12-06 · The geocode and imprint crates; tests on a synthetic grid record."]
+
+[[experiment]]
+id = "outgrew"
+lane = "grid"
+title = "What outgrew the race"
+aim = "Use the checks built for the race on recordings that have nothing to do with sprinting."
+method = "Mains hum from audio, one-camera consistency, corroborated placement of road and cost data."
+text = """
+The checks turned out to be more general than the question. tsuchi reads mains hum from any
+recording. kage checks a single camera against one rigid world, one light and one grid, and found
+the limit that matters for the race: at 25 or 50 frames a second, the 100 Hz flicker of a 50 Hz
+grid folds to zero, so frame brightness alone can never show it. Road friction data from probe
+vehicles (mobility-dcat-ap-plus-road) took the geocoder's rule for corroborating a placement, and
+dcat-ap-plus-finance took its place-and-time checks to verify where a firm's costs arise."""
+[[experiment.repo]]
+name = "tsuchi"
+private = true
+from = 2026-12-06
+to = 2026-12-06
+about = "Mains hum read from any recording, adapted from the geocoder's schema; 50 Hz and 60 Hz areas."
+notes = ["2026-12-06 · Adapted from the geocoding schema; matching hum against a grid-frequency record is the geocoder's verification path."]
+
+[[experiment.repo]]
+name = "kage"
+private = true
+from = 2026-12-06
+to = 2026-12-08
+about = "One camera, one rigid world, one light, one time scale, one grid, one speed of sound."
+notes = ["2026-12-06 · Checks a stated place and time against frequency records, shadows and Doppler.",
+         "2026-12-08 · Manuscript, Table 1: 100 Hz flicker aliases to 0 Hz at 25 and 50 fps."]
+
+[[experiment.repo]]
+name = "mobility-dcat-ap-plus-road"
+private = true
+from = 2026-10-22
+to = 2026-12-08
+about = "Road friction from probe vehicles, published only where grip binds."
+notes = ["2026-12-08 · Placement uses the geocoder's corroboration rule."]
+
+[[experiment.repo]]
+name = "dcat-ap-plus-finance"
+private = true
+from = 2026-11-10
+to = 2026-12-09
+about = "The cost a firm's ledger of supplier tiers cannot see, as an exact interval."
+notes = ["2026-12-08 · Place and time checked from position fixes and shadow bearings against the sun."]
+
+# ── Results so far: where placing the race stands. status: passed | waiting | cannot | open ──
+[[check]]
+name = "Sun position"
+reads = "Solar elevation at the stadium at 19:35 UTC"
+result = "The sun was below the horizon, as the night footage shows"
+status = "passed"
+
+[[check]]
+name = "Grid flicker in frames"
+reads = "Brightness of lit surfaces, frame by frame"
+result = "Cannot apply to frame means at 25 or 50 fps: 100 Hz aliases to 0 Hz"
+status = "cannot"
+
+[[check]]
+name = "Grid hum in audio"
+reads = "Mains hum in the broadcast sound, matched to the grid's frequency record"
+result = "Waits for the 2009 Continental Europe frequency record"
+status = "waiting"
+
+[[check]]
+name = "Aircraft Doppler"
+reads = "Engine tones over the stadium against flight tracks"
+result = "Declared, not yet run"
+status = "open"
+
+[[check]]
+name = "Verdict"
+reads = "All checks together"
+result = "Undecided"
+status = "waiting"
+
+# ── What would finish it. ───────────────────────────────────────────────────────────────────
+[[ask]]
+title = "The grid's frequency on 16 August 2009"
+text = "A record of the Continental Europe grid frequency for 19:30 to 19:40 UTC that evening, at one-second resolution or better."
+
+[[ask]]
+title = "The broadcast as it went out"
+text = "The original broadcast audio, or a recording of it that was never re-encoded, so the mains hum survives."
+
+[[ask]]
+title = "Aircraft over Berlin that evening"
+text = "Flight tracks over the Olympiastadion between 19:30 and 19:40 UTC, to test the Doppler of any engine on the soundtrack."
+
+[[ask]]
+title = "A camera's own clock"
+text = "Footage from any camera in the stadium whose frame rate and shutter are known, especially one with a rolling shutter."

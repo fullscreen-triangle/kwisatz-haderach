@@ -4,14 +4,18 @@
 # Caddy with no reverse_proxy, so the public address has no route to the desk. Idempotent.
 #
 # From the laptop:
-#     scp tools/portfolio/{build.py,site.toml,style.css} olduvai:/root/portfolio-upload/
+#     ssh olduvai 'mkdir -p /root/portfolio-upload/stories'
+#     scp tools/portfolio/{build.py,story.py,story.js,site.toml,style.css} olduvai:/root/portfolio-upload/
+#     scp tools/portfolio/stories/*.toml olduvai:/root/portfolio-upload/stories/
 #     ssh olduvai 'bash -s' < deploy/server2-portfolio.sh
 #
 # Isolation, deliberately:
 #   - the builder runs as its own user `portfolio` (not smith); systemd also makes the desk's
 #     state and code, /root and /etc/caddy inaccessible to it.
-#   - it reads only GitHub's public API, anonymously, so it can only ever see what is already
-#     public. It clones nothing.
+#   - it reads only public data, anonymously: GitHub's public API, and for the stories, blobless
+#     mirrors of the public repositories a story names (git with no system or global config and
+#     no credential helper, HTTPS only), so it can only ever see what is already public.
+#   - the story pages run one script, story.js, served from this site (script-src 'self').
 #   - Caddy serves /srv/portfolio/www as files; the site block has no proxy of any kind.
 
 set -euo pipefail
@@ -27,13 +31,16 @@ U=portfolio
 
 say() { printf '\033[1;32m==>\033[0m %s\n' "$*"; }
 
-for f in build.py site.toml style.css; do [ -f "$UP/$f" ] || { echo "missing $UP/$f" >&2; exit 1; }; done
+for f in build.py story.py story.js site.toml style.css; do [ -f "$UP/$f" ] || { echo "missing $UP/$f" >&2; exit 1; }; done
 id "$U" >/dev/null 2>&1 || useradd --system --no-create-home --shell /usr/sbin/nologin $U
 install -d -m 755 -o root -g root "$APP"
-install -m 644 -o root -g root "$UP/build.py" "$UP/site.toml" "$UP/style.css" "$APP/"
+command -v git >/dev/null || { echo "git is needed for the stories" >&2; exit 1; }
+install -m 644 -o root -g root "$UP/build.py" "$UP/story.py" "$UP/story.js" "$UP/site.toml" "$UP/style.css" "$APP/"
+rm -rf "$APP/stories"
+install -d -m 755 -o root -g root "$APP/stories"
+if compgen -G "$UP/stories/*.toml" >/dev/null; then install -m 644 -o root -g root "$UP"/stories/*.toml "$APP/stories/"; fi
 install -d -m 755 -o $U -g $U "$WWW"
 install -d -m 700 -o $U -g $U "$STATE"
-rm -rf "$STATE/clones"   # mirrors from the commit-feed version, no longer read
 
 say "systemd units (hourly build)"
 cat > /etc/systemd/system/portfolio-build.service <<UNIT
@@ -48,6 +55,7 @@ User=$U
 Group=$U
 UMask=0022
 Environment=PORTFOLIO_BASE_URL=https://$HOST
+Environment=HOME=$STATE
 ExecStart=/usr/bin/python3 $APP/build.py --config $APP/site.toml --state $STATE --out $WWW/www
 TimeoutStartSec=20min
 NoNewPrivileges=yes
@@ -85,7 +93,7 @@ $HOST {
 	root * $WWW/www
 	encode zstd gzip
 	header {
-		Content-Security-Policy "default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+		Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 		X-Content-Type-Options nosniff
 		Referrer-Policy no-referrer
 		-Server

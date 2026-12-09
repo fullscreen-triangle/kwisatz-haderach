@@ -1,0 +1,105 @@
+import datetime as dt
+import json
+import re
+from pathlib import Path
+
+import build
+import story
+
+UTC = dt.timezone.utc
+HERE = Path(__file__).resolve().parent
+PERSON = {"name": "A <B>", "email": "a@example.org"}
+CFG = {"owner": "o", "base_url": "https://example.org", "person": {**PERSON, "headline": "h", "intro": "i"},
+       "_stories": [{"id": "s"}]}
+shell = lambda title, body, depth=2: build.page(title, body, CFG, depth)
+
+
+def t(s):
+    return dt.datetime.fromisoformat(s).replace(tzinfo=UTC)
+
+
+def rec(name, **kw):
+    r = {"name": name, "private": False, "url": f"https://github.com/o/{name}", "first": t("2025-04-01"),
+         "last": t("2025-09-01"), "then": ["The aim <then>."], "then_t": t("2025-04-02"), "now": ["Now."],
+         "manuscripts": [{"title": "On <x>", "abstract": "Abs.", "path": "docs/a b.tex", "added": t("2025-05-01")}],
+         "pdfs": [{"path": "docs/a.pdf", "added": None}], "langs": [("Rust", 10), ("LaTeX", 3)],
+         "dirs": [("docs", 4)], "files": 13,
+         "commits": [{"sha": "b" * 40, "t": t("2025-09-01"), "s": "second <entry>"},
+                     {"sha": "a" * 40, "t": t("2025-04-01"), "s": "import"}]}
+    r.update(kw)
+    return r
+
+
+ST = {"id": "s", "title": "From <a> to b", "subtitle": "sub", "lede": "One.\n\nTwo.",
+      "figure": [{"value": "1 s", "label": "gap"}], "lane": [{"id": "body", "title": "Body"}],
+      "marker": [{"date": dt.date(2025, 6, 1), "label": "Mark"}],
+      "materials": {"text": "kit", "items": ["watch"]},
+      "experiment": [{"id": "e1", "lane": "body", "title": "First", "aim": "aim", "method": "m", "text": "t",
+                      "hindsight": "h", "repo": [{"name": "pub"}, {"name": "priv", "private": True}]}],
+      "check": [{"name": "c", "reads": "r", "result": "x", "status": "passed"}],
+      "ask": [{"title": "q", "text": "w"}]}
+RECS = {"pub": rec("pub"),
+        "priv": story.private_repo({"name": "priv", "from": dt.date(2026, 10, 1), "to": dt.date(2026, 12, 1),
+                                    "about": "A <secret-free> summary", "notes": ["one note"]})}
+
+
+def test_tex_manuscript_reads_title_and_abstract_of_whole_documents_only():
+    doc = r"""\documentclass{article}\title{On \emph{closed} loops\thanks{x}}\begin{document}
+\begin{abstract}We show $x$ holds~\cite{k}. % hidden
+\end{abstract}\end{document}"""
+    got = story.tex_manuscript(doc)
+    assert got["title"].startswith("On closed loops")
+    assert got["abstract"] == "We show x holds."
+    assert story.tex_manuscript(r"\section{A part}") is None
+
+
+def test_readme_paragraphs_skip_headings_badges_code_and_decode_entities():
+    md = ("# Title\n\n[![b](x)](y)\n\n```\ncode that is long enough to count as a paragraph here\n```\n\n"
+          "A real paragraph that explains what the tool does, long enough to be kept &middot; here.\n\n| a | b |")
+    assert story.readme_paragraphs(md) == ["A real paragraph that explains what the tool does, long enough to be kept · here."]
+
+
+def test_story_page_carries_timeline_data_and_no_inline_styles():
+    html = story.render_story(ST, RECS, shell, PERSON)
+    assert "style=" not in html and "<script>" not in html
+    assert 'src="../../story.js"' in html and 'href="../../style.css"' in html
+    assert "From &lt;a&gt; to b" in html and "second &lt;entry&gt;" in html
+    data = json.loads(re.search(r'id="story-data">(.*?)</script>', html).group(1))
+    assert [r["name"] for r in data["repos"]] == ["pub", "priv"]
+    assert data["repos"][0]["ticks"] == ["2025-04-01", "2025-09-01"] and data["repos"][1]["private"]
+    assert 'id="exp-e1" data-exp="e1"' in html and 'href="#exp-e1"' in html
+    assert "1 manuscript" in html and "1 manuscripts" not in html
+    assert "mailto:a@example.org" in html
+
+
+def test_repo_pages_show_aim_manuscripts_code_and_notebook():
+    pub = story.render_repo(ST, ST["experiment"][0], 1, RECS["pub"], None, RECS["priv"], shell, PERSON)
+    assert "The aim &lt;then&gt;." in pub and "2 Apr 2025" in pub
+    assert "On &lt;x&gt;" in pub and "/blob/HEAD/docs/a%20b.tex" in pub
+    assert "/commit/" + "b" * 40 in pub and "priv.html" in pub
+    priv = story.render_repo(ST, ST["experiment"][0], 1, RECS["priv"], RECS["pub"], None, shell, PERSON)
+    assert "private repository" in priv and "github.com" not in priv.split("<footer")[0].split("</nav>", 1)[1]
+    assert "one note" in priv and "style=" not in priv
+
+
+def test_saved_readings_come_back_with_times():
+    cache = HERE / ".state-test-story.json"
+    try:
+        cache.write_text(json.dumps(RECS["pub"], default=str), encoding="utf-8")
+        r = story.revive(cache)
+        assert r["first"] == RECS["pub"]["first"] and r["commits"][0]["t"] == t("2025-09-01")
+        assert r["langs"] == [("Rust", 10), ("LaTeX", 3)] and r["then_t"] == t("2025-04-02")
+    finally:
+        cache.unlink(missing_ok=True)
+
+
+def test_shipped_stories_parse_and_name_known_lanes():
+    stories = story.load_stories(HERE)
+    assert stories, "no stories/*.toml"
+    for st in stories:
+        lanes = {l["id"] for l in st.get("lane", [])}
+        for x in st["experiment"]:
+            assert x["lane"] in lanes, x["id"]
+            assert all(story.NAME_RE.match(r["name"]) for r in x.get("repo", []))
+        css = (HERE / "style.css").read_text(encoding="utf-8")
+        assert all(f".lane-{l}" in css for l in lanes)

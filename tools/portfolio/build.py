@@ -26,6 +26,8 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
+import story
+
 HERE = Path(__file__).resolve().parent
 NAME_RE = re.compile(r"^[A-Za-z0-9._-]+$")
 UTC = dt.timezone.utc
@@ -170,26 +172,53 @@ def axis_svg(ax: Axis) -> str:
     return f'<svg class="axis" viewBox="0 0 150 18" aria-hidden="true">{"".join(labels)}</svg>'
 
 
-def page(title: str, body: str, cfg: dict) -> str:
+def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "") -> str:
+    """One page of the site. depth is how many folders below the root the page sits."""
     person = cfg["person"]
     now = dt.datetime.now(UTC)
+    up = "../" * depth
+    home = f"{up}index.html" if depth else ""
     desc = f'{person["name"]}: {person.get("headline", "")}. {" ".join(person.get("intro", "").split())}'
+    links = [("path", "Path"), ("story", "Story"), ("next", "Next"), ("try", "Try"), ("papers", "Writing"), ("projects", "Projects")]
+    if not cfg.get("_stories"):
+        links = [l for l in links if l[0] != "story"]
+    nav = "".join(f'<a href="{home}#{a}">{label}</a>' for a, label in links)
+    base = cfg["base_url"].rstrip("/")
+    canon = f'<link rel="canonical" href="{e(base)}/{e(path)}">\n' if depth == 0 or path else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc[:300])}">
-<link rel="canonical" href="{e(cfg['base_url'].rstrip('/'))}/">
-<link rel="stylesheet" href="style.css">
+{canon}<link rel="stylesheet" href="{up}style.css">
 </head><body>
 <nav class="top"><div class="wrap">
-<a class="me" href="#top">{e(person['name'])}</a>
-<span><a href="#path">Path</a><a href="#next">Next</a><a href="#try">Try</a><a href="#papers">Writing</a><a href="#projects">Projects</a></span>
+<a class="me" href="{home}#top">{e(person['name'])}</a>
+<span>{nav}</span>
 </div></nav>
 {body}
 <footer><div class="wrap">Built {now.day} {now:%B %Y} from public repositories and published papers.</div></footer>
 </body></html>
 """
+
+
+def render_stories(summaries: list[dict]) -> str:
+    if not summaries:
+        return ""
+    cards = []
+    for s in summaries:
+        newest = ""
+        if s.get("newest"):
+            name, t = s["newest"]
+            newest = f'<p class="newest">Newest entry {t.day} {t:%b %Y}, in {e(name)}</p>'
+        cards.append(f'<a class="storycard" href="story/{e(s["id"])}/">'
+                     f'<h3>{e(s["title"])}</h3><p class="sub">{e(s["subtitle"])}</p>{prose(s["lede"])}'
+                     f'<p class="nums"><b>{s["experiments"]}</b> experiments · <b>{s["repos"]}</b> repositories · '
+                     f'<b>{s["entries"]:,}</b> lab notebook entries</p>{newest}<span class="go">Read the report →</span></a>')
+    return ('<section id="story"><div class="wrap"><h2>Story</h2>'
+            '<p class="lead">The same years, told through one question at a time. Each report is rebuilt from the '
+            'repositories every hour, so it grows as the work does.</p>'
+            f'<div class="stories">{"".join(cards)}</div></div></section>')
 
 
 def render_hero(cfg: dict) -> str:
@@ -303,7 +332,8 @@ def render_projects(groups: list[tuple[dict, list[Project]]], earlier: list[Proj
 
 def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
     person = cfg["person"]
-    body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_goals(cfg.get("goal", [])),
+    body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_stories(cfg.get("_stories", [])),
+            render_goals(cfg.get("goal", [])),
             render_try(cfg.get("try", [])), render_papers(cfg), render_projects(groups, earlier, ax)]
     return page(f'{person["name"]} · {person.get("headline", "")}', "\n".join(b for b in body if b), cfg)
 
@@ -360,6 +390,18 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     tmp = out.with_name(out.name + ".new")
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True)
+    stories = story.load_stories(HERE)
+    if stories:
+        cfg = {**cfg, "_stories": stories}
+        shell = lambda title, body, depth=2: page(title, body, cfg, depth)
+        try:
+            cfg["_stories"] = story.build_stories(stories, cfg["owner"], public, state, tmp, shell,
+                                                  cfg["person"], offline=offline) or stories
+        except Exception as ex:  # a story must never take the home page down with it
+            log(f"stories failed ({ex}); building without them")
+            shutil.rmtree(tmp / "story", ignore_errors=True)
+            cfg["_stories"] = []
+        shutil.copyfile(HERE / "story.js", tmp / "story.js")
     (tmp / "index.html").write_text(render_index(cfg, groups, earlier, ax), encoding="utf-8", newline="\n")
     shutil.copyfile(HERE / "style.css", tmp / "style.css")
 
