@@ -7,7 +7,7 @@ repos = ["kage", "geodcat-ap-plus-consumer"]
 
 If the grid's frequency is a clock, the most direct place to read it in race footage would seem to be the light. A stadium at night is lit by mains power. Every lamp on a magnetic ballast brightens and dims with the alternating current, and every camera samples that light frame by frame. The flicker should be in the pictures.
 
-It is, and it is not. This chapter follows the light from the lamp to the frame and shows where it goes. The answer turned out to be one of the cleanest negative results of the programme: at 25 and 50 frames per second, the rates European television was built on, the flicker of 50 Hz lighting folds onto zero hertz, and a frame-by-frame reading cannot see it. The image reader built in December 2026, kage, states the consequence in a sentence that reads like a riddle: frame means never show the grid a frame rate was chosen for.[^riddle]
+It is, and it is not. This chapter follows the light from the lamp to the frame and shows where it goes. The answer turned out to be one of the cleanest negative results of the programme. At 25 and 50 frames per second, the rates European television was built on, the flicker of 50 Hz lighting folds onto zero hertz, and a frame-by-frame reading cannot see it. The image reader built in December 2026, kage, states the consequence in a sentence that reads like a riddle: frame means never show the grid a frame rate was chosen for.[^riddle]
 
 ## A lamp at twice the mains frequency
 
@@ -17,7 +17,7 @@ $$p(t) \propto \sin^2(2\pi f_g t) = \tfrac12\bigl[1 - \cos(2\pi \cdot 2f_g\, t)\
 
 so the power, and with it the light, is modulated at **twice** the grid frequency: 100 Hz on a 50 Hz grid, 120 Hz on a 60 Hz grid. The lamp is brightest at both the positive and the negative peak of the voltage, and darkest at each zero crossing.
 
-How deep the modulation runs depends on the lamp. An incandescent filament has thermal inertia and dims only a little between peaks. A discharge lamp, the kind used for floodlighting sports grounds, responds almost at once to its current, and on a **magnetic ballast** (a coil that limits the current at mains frequency) it flickers deeply at $2f_g$. Electronic ballasts, which convert the supply to tens of kilohertz before driving the lamp, remove the 100 Hz component almost entirely. The geocoder's submission for the Berlin final writes this as a physical precondition of its flicker signature: mains lighting in view, on magnetic ballasts.[^pre] Whether the Olympiastadion's floodlights in 2009 were on magnetic ballasts is not recorded in the programme.
+How deep the modulation runs depends on the lamp. An incandescent filament has thermal inertia and dims only a little between peaks. A discharge lamp, the kind used for floodlighting sports grounds, responds almost at once to its current. On a **magnetic ballast** (a coil that limits the current at mains frequency) it flickers deeply at $2f_g$. Electronic ballasts, which convert the supply to tens of kilohertz before driving the lamp, remove the 100 Hz component almost entirely. The geocoder's submission for the Berlin final writes this as a physical precondition of its flicker signature: mains lighting in view, on magnetic ballasts.[^pre] Whether the Olympiastadion's floodlights in 2009 were on magnetic ballasts is not recorded in the programme.
 
 Write the light reaching the sensor as
 
@@ -73,7 +73,7 @@ because $2\pi k n$ is a whole number of turns. Nor can it be told from its mirro
 
 $$f_a = \bigl|\,f - k r\,\bigr|, \qquad k = \operatorname{round}(f/r).$$
 
-This is **aliasing**, the effect that makes wagon wheels turn backwards in films. kage writes the same formula for the flicker, with $f = 2f_g$, as its alias equation.[^sinc]
+This folding is **aliasing**, the effect that makes wagon wheels turn backwards in films. kage writes the same formula for the flicker, with $f = 2f_g$, as its alias equation.[^sinc]
 
 Put in the frame rates of the world's video standards, and a pattern appears.
 
@@ -109,7 +109,7 @@ The table also shows the opposite case. Point a North American 30 fps camera at 
 
 ### When an alias can be read
 
-An alias of exactly zero is unreadable in principle. Aliases near zero, or near half the frame rate, are unreadable in practice, and kage draws the line with care. It takes the frame means of each shot (a reading across a cut would mix two recordings), computes their spectrum by Welch's method with Hann windows of 8 s, 50 % overlap and linear detrending, and looks for power at the alias of each grid. With 8 s windows the spectrum resolves about $1/8$ Hz. An alias within two resolution bins, 0.25 Hz, of zero cannot be told from a slow drift of exposure or scene; one within two bins of half the frame rate cannot be told from its own mirror image.[^guard]
+An alias of exactly zero is unreadable in principle. Aliases near zero, or near half the frame rate, are unreadable in practice, and kage draws the line with care. It takes the frame means of each shot (a reading across a cut would mix two recordings). It computes their spectrum by Welch's method with Hann windows of 8 s, 50 % overlap and linear detrending, and looks for power at the alias of each grid. With 8 s windows the spectrum resolves about $1/8$ Hz. An alias within two resolution bins, 0.25 Hz, of zero cannot be told from a slow drift of exposure or scene. One within two bins of half the frame rate cannot be told from its own mirror image.[^guard]
 
 The reading then follows a short rule. One grid's alias standing at least 12 times above the median spectral power is a **consistent** reading, and the grid's nominal frequency is the measure. Both grids' aliases at once is **inconsistent**: no single supply produces both. Neither is **no signal**. Every finding also states which grid the frame rate hides.
 
@@ -117,7 +117,7 @@ kage's validation lit synthetic clips of 20 s with $1 + m\sin(2\pi\cdot 2f_g t)$
 
 ### The whole map
 
-The alias table is a slice through a surface. Vary the grid frequency continuously and the frame rate continuously, and the alias is a sawtooth landscape whose valleys of zero run along the lines $2f_g = k r$. kage's flicker figure draws that landscape; the book's version below makes it brushable.
+The alias table is a slice through a surface. Vary the grid frequency continuously and the frame rate continuously, and the alias is a sawtooth landscape whose valleys of zero run along the lines $2f_g = k r$. The flicker figure of kage draws that landscape; the book's version below makes it brushable.
 
 ```chart
 {"caption": "The alias of mains flicker over grid frequency (45–65 Hz) and frame rate (20–64 fps), coloured by alias. The dark lines are the valleys where $2f_g$ is a whole multiple of the frame rate: there the frame means go flat. Brush **grid frequency** tightly around 50 Hz in its histogram: the selected strip crosses valleys at 20, 25, 33.3 and 50 fps. Brush around 60 Hz: the valleys move to 20, 24, 30, 40 and 60 fps. Click **unreadable** to see the guard bands around every valley and every ridge at half the frame rate.",
@@ -162,7 +162,7 @@ Compare a 30 fps camera under the same lights. There the alias is $10 + 2\delta$
 
 Footage of a sports final rarely reaches an analyst as the camera recorded it. It is mixed in a production gallery, encoded for transmission, converted for broadcasters on other standards, archived, re-encoded and uploaded. It is tempting to hope that one of these steps might restore what the camera lost. None can, and the reason is the identity that defined aliasing.
 
-Aliasing happens once, at the sensor, at the moment the light is turned into a sequence of numbers. After that, a frame series that was 100 Hz flicker sampled at 25 fps and one that was a steady lamp are the same sequence of numbers, apart from the slow beat at $2|\delta|$. Every later step operates on the numbers. A conversion from 25 to 30 frames per second, for instance, can repeat one frame in five, or interpolate between neighbours; either way it builds the new frames out of the old ones and cannot recover a frequency the old ones did not contain. It can only add structure of its own. Repeating every fifth frame imposes a pattern that recurs five times a second, at a fixed rate set by the conversion. Such a pattern does not wander with the grid, and that is how it would be told apart from a real alias: the grid's signature is not a frequency but a frequency that moves.
+Aliasing happens once, at the sensor, at the moment the light is turned into a sequence of numbers. After that, a frame series that was 100 Hz flicker sampled at 25 fps and one that was a steady lamp are the same sequence of numbers, apart from the slow beat at $2|\delta|$. Every later step operates on the numbers. A conversion from 25 to 30 frames per second, for instance, can repeat one frame in five, or interpolate between neighbours. Either way it builds the new frames out of the old ones and cannot recover a frequency the old ones did not contain. It can only add structure of its own. Repeating every fifth frame imposes a pattern that recurs five times a second, at a fixed rate set by the conversion. Such a pattern does not wander with the grid, and that is how it would be told apart from a real alias: the grid's signature is not a frequency but a frequency that moves.
 
 Interlaced video, the format of most European broadcasting in 2009, does not help either. An interlaced camera at 25 frames per second captures 50 **fields** per second, each holding alternate rows, each a separate exposure. The fields are samples at 50 per second, and the alias of $100 + 2\delta$ Hz at 50 per second is again $2|\delta|$. Between the two fields of one frame the flicker advances by exactly two cycles, so the two fields agree with each other and interlacing hides nothing that the frame rate had not already hidden.
 
@@ -170,7 +170,7 @@ The film tradition reaches the same blind spot by a different gate. A film camer
 
 ### Cameras that run fast
 
-One class of camera escapes the 25/50 family as a matter of course. Sports broadcasts routinely include slow-motion replays from cameras that capture several times the broadcast rate and play back at the normal one. For a camera of that kind, what matters is the rate of capture, not the rate of playback: the sampling happened at capture. The alias equation, applied by the book to a few multiples of the European rates, gives:
+One class of camera escapes the 25/50 family in normal use. Sports broadcasts routinely include slow-motion replays from cameras that capture several times the broadcast rate and play back at the normal one. For a camera of that kind, what matters is the rate of capture, not the rate of playback: the sampling happened at capture. The alias equation, applied by the book to a few multiples of the European rates, gives:
 
 | Capture rate | Alias of $100 + 2\delta$ Hz | Readable? | Largest flicker kept at exposure $1/r$ |
 |---|---|---|---|
@@ -181,13 +181,13 @@ One class of camera escapes the 25/50 family as a matter of course. Sports broad
 
 A rate of three times the broadcast rate puts the flicker at a clean 25 Hz, well clear of every guard band, moving with the grid and keeping its sign. A rate of four times the frame rate (two times the field rate) is blind again, because 100 Hz is a whole multiple of it, as it is of 25 and 50. Exposures shorter than the frame interval, which fast cameras use to freeze motion, keep more of the flicker than the last column shows.
 
-Whether the Berlin broadcast of 2009 carried a replay from such a camera, at what rate it captured, and whether any copy of that replay survives with its frames intact, are questions the programme did not examine. The table says only that a replay is the one part of a 50 Hz broadcast in which the frame means could hold the grid's clock without a rolling shutter. A replay is also short, a few seconds of real time, and Chapter 17's analysis of clip length applies to it as to any other excerpt: a few seconds of a grid's frequency is nearly a straight line, and a straight line matches almost anywhere.
+The programme did not examine whether the Berlin broadcast of 2009 carried a replay from such a camera, at what rate it captured, and whether any copy of that replay survives with its frames intact. The table says only that a replay is the one part of a 50 Hz broadcast in which the frame means could hold the grid's clock without a rolling shutter. A replay is also short, a few seconds of real time, and Chapter 17's analysis of clip length applies to it as to any other excerpt. A few seconds of a grid's frequency is nearly a straight line, and a straight line matches almost anywhere.
 
 ## The rolling shutter, and the grid a frame rate hides
 
-There is one way round the blind spot, and kage names it: reading the grid a frame rate hides requires the rolling shutter, whose row-sequential readout samples the flicker at the line rate.[^rs] The geocoder's schema carries the parameter for it, a channel's `line_period_s`, "rolling shutter line period; sets the flicker band an image channel resolves", together with a `shutter` slot that takes `global`, `rolling` or `unknown`.[^rsl]
+There is one way round the blind spot, and kage names it. Reading the grid a frame rate hides requires the rolling shutter, whose row-sequential readout samples the flicker at the line rate.[^rs] The geocoder's schema carries the parameter for it, a channel's `line_period_s`, "rolling shutter line period; sets the flicker band an image channel resolves", together with a `shutter` slot that takes `global`, `rolling` or `unknown`.[^rsl]
 
-A **global shutter** exposes every pixel of a frame over the same window. A **rolling shutter**, standard in CMOS sensors, exposes the rows one after another: row $j$ of frame $n$ starts its exposure at
+A **global shutter** exposes every pixel of a frame over the same window. A **rolling shutter**, standard in complementary metal-oxide-semiconductor (CMOS) sensors, exposes the rows one after another: row $j$ of frame $n$ starts its exposure at
 
 $$t_{n,j} = \frac{n}{r} + j\,T_\ell,$$
 
@@ -220,7 +220,7 @@ At nominal frequency the bands stand still. At 30 mHz above nominal they drift b
    {"id": "t", "type": "histogram", "title": "Time", "field": "time_s", "bins": 50}]}}
 ```
 
-Two practical complications stand between the derivation and a reading. The line period has to be known: a sensor that idles for some lines between frames (readout blanking) has an effective $T_\ell$ that differs from the active readout time divided by the number of rows, and the band period and drift must be calibrated against it. And the camera must have a rolling shutter in the first place. Many high-definition broadcast cameras of the late 2000s used CCD sensors, which have a global shutter and show no bands at all; that is general background, not something the programme measured.[^ccd] The Berlin submission leaves the question exactly where the evidence leaves it, with the image channel declared at 50 Hz, `shutter: unknown`, and no line period.
+Two practical complications stand between the derivation and a reading. The line period has to be known. A sensor that idles for some lines between frames (readout blanking) has an effective $T_\ell$ that differs from the active readout time divided by the number of rows. The band period and drift must be calibrated against it. And the camera must have a rolling shutter in the first place. Many high-definition broadcast cameras of the late 2000s used charge-coupled device (CCD) sensors, which have a global shutter and show no bands at all; that is general background, not something the programme measured.[^ccd] The Berlin submission leaves the question exactly where the evidence leaves it, with the image channel declared at 50 Hz, `shutter: unknown`, and no line period.
 
 ## What the image channel could and could not say
 
@@ -232,16 +232,16 @@ For the race, the chain of this chapter ends in a short list of conditions, each
 4. A rolling-shutter camera could be read through the creep of its bands, if its line period were known.
 5. Footage from a camera at a rate outside the 25/50 family (a 30 or 60 fps consumer camera in the stands, say) would show the flicker as a clean alias at 10 or 20 Hz.
 
-None of these could be checked from what the programme held. The book's results table records the check plainly: grid flicker in frame means at 25 or 50 fps cannot apply, because 100 Hz aliases to 0 Hz. The geocoder's own image ENF system has no resolver; kage reads the flicker only to say *which* grid lit a scene, not *when*, and its rolling-shutter reader (P3) and the matching of ENF against grid records (P6) are still open steps in its build order.[^order]
+None of these could be checked from what the programme held. The book's results table records the check plainly: grid flicker in frame means at 25 or 50 fps cannot apply, because 100 Hz aliases to 0 Hz. The geocoder's own image electric-network frequency (ENF) system has no resolver. The image reader kage reads the flicker only to say *which* grid lit a scene, not *when*. Its rolling-shutter reader (P3) and the matching of ENF against grid records (P6) are still open steps in its build order.[^order]
 
-Even if the image channel could be read, it would not settle the time on its own. The point of reading it at all is that it is a *second instrument*: the image sensor, not the microphone. In the geocoder's decision rule, two readings that rest on disjoint sensors can corroborate a value; two that rest on the same sensor cannot. tsuchi's README lists `enf_flicker` first among its next systems for exactly that reason: it is "the first finding with a disjoint chain (camera rather than microphone), so the first that can license another."[^next] With the image channel blind, the race's grid clock rests on the sound alone. Chapter 17 asks how much the sound can carry.
+Even if the image channel could be read, it would not settle the time on its own. The point of reading it at all is that it is a *second instrument*: the image sensor, not the microphone. In the geocoder's decision rule, two readings that rest on disjoint sensors can corroborate a value; two that rest on the same sensor cannot. For exactly that reason, the README of tsuchi[^next] lists `enf_flicker` first among its next systems: it is "the first finding with a disjoint chain (camera rather than microphone), so the first that can license another." With the image channel blind, the race's grid clock rests on the sound alone. Chapter 17 asks how much the sound can carry.
 
 [^riddle]: kage `docs/manuscript/kage.tex`, section "Mains flicker" ("frame means never show the grid a frame rate was chosen for"); `docs/specification.md`, the alias table ("A 25 fps camera in Europe cannot show its own 50 Hz lights").
 [^pre]: geodcat-ap-plus-consumer `schema/examples/Submission-bolt-2009.yaml`, signature `enf-flicker`; `crates/gdc-geocode/src/lib.rs`, the flicker signature ("mains lighting in view, flickering at twice the grid frequency").
 [^sinc]: kage `docs/manuscript/kage.tex`, section "Mains flicker", the attenuation $\operatorname{sinc}(2f_g e)$ and Eq. (alias); `rust/kage-core/src/flicker.rs`.
 [^guard]: kage `docs/manuscript/kage.tex`, section "Mains flicker", and the appendix of defaults (Welch windows, guard of two bins, threshold 12).
 [^kval]: kage `docs/manuscript/kage.tex`, section "Validation", paragraph "Flicker" and figure "Mains flicker". Synthetic clips with fixed seeds.
-[^rs]: kage `docs/manuscript/kage.tex`, end of section "Mains flicker", citing Su, Hajj-Ahmad, Garg and Wu (ICIP 2014).
+[^rs]: kage `docs/manuscript/kage.tex`, end of section "Mains flicker", citing Su, Hajj-Ahmad, Garg and Wu (International Conference on Image Processing (ICIP) 2014).
 [^rsl]: geodcat-ap-plus-consumer `schema/geocode.yaml`, channel slots `line_period_s` and `shutter`.
 [^ccd]: General background on 2009-era broadcast sensors, given as context; no camera of the Berlin broadcast is identified in the programme's records.
 [^order]: kage `docs/specification.md`, "Build order": P3 (`rolling_shutter`, flicker from row bands) and P6 (ENF matched against grid records) are open. geodcat-ap-plus-consumer `README.md` §14.3 lists `enf_flicker` as declared, not yet run.

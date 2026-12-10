@@ -1,0 +1,11 @@
+scenario,node,margin,theta,low,high,lead_over_threshold,status,state,models_lead,need
+A: an uncalibrated model says all three hold,A: ZYP1,6.8024,4.0943,0.0,6.8024,2.7081,solved,convergent,not counted (2 of 5 reports),none
+A: an uncalibrated model says all three hold,A: ZYP2,-5.3753,4.0943,-5.3753,0.0,1.2809,declined,convergent,not counted (2 of 5 reports),none
+A: an uncalibrated model says all three hold,A: ZYP9,0.0,4.0943,0.0,0.0,-4.0943,assumed,assumed,not counted (2 of 5 reports),reach
+"B: a calibrated model, ZYP9 alone (A = 1)",B: ZYP9,3.0445,2.9957,0.0,3.0445,0.0488,solved,unconfirmed,ZYP9,corroboration
+"C: the same model, all three cells (A = 3)",C: ZYP1,6.8024,4.0943,0.0,6.8024,2.7081,solved,convergent,none,none
+"C: the same model, all three cells (A = 3)",C: ZYP2,-5.3753,4.0943,-5.3753,0.0,1.2809,declined,convergent,none,none
+"C: the same model, all three cells (A = 3)",C: ZYP9,3.0445,4.0943,0.0,3.0445,-1.0498,undecided,open,ZYP9,evidence
+D: a calibrated contrarian says ZYP2 holds (A = 1),D: ZYP2,-5.3753,2.9957,-5.3753,0.0,2.3795,declined,contested,ZYP2,a person
+"E: four identical calibrated models, ZYP9 alone (A = 1)",E: ZYP9,3.0445,2.9957,0.0,3.0445,0.0488,solved,unconfirmed,ZYP9,corroboration
+F: a one-of contract over the three cells (A = 3),F: which enzyme: ZYP1,6.8024,4.0943,0.0,6.8024,2.7081,solved,convergent,not counted (1 of 5 reports),none

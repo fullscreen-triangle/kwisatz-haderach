@@ -7,13 +7,15 @@ card = "A research operating system whose nodes keep only a record of what they 
 dek = "Each person holds one node. It records where data are and how every result was reached, runs work as modules written in the languages of their domains on a runtime that judges nothing, and lets a group answer a question without anyone handing over raw data."
 +++
 
-A working scientist spends a large part of each day on operations that are not research: choosing the application that can open a file, translating between formats, remembering where a result was saved and under what name, reconciling two tools that disagree. The overhead grows when work is shared. To combine what two laboratories know, one of them usually has to send the other its data, and the provenance of each number (which file, which version, which script, which person) thins with every copy.
+A working scientist spends a large part of each day on operations that are not research. These include choosing the application that can open a file, translating between formats, remembering where a result was saved and under what name, and reconciling two tools that disagree. The overhead grows when work is shared. To combine what two laboratories know, one of them usually has to send the other its data, and the provenance of each number (which file, which version, which script, which person) thins with every copy.
 
-Buhera is an operating system built against that overhead, for research and nothing else. Its foundational document puts the thesis in one sentence: for research computing, where the universe of meaningful operations is far narrower than the universe of all computation, the application layer can be replaced by a blank screen and a cursor.[^thesis] What sits behind the blank screen is the subject of this page. The system has grown in layers since its first prototype, and its reference design of December 2026, written to hold the whole together, describes it in a paragraph:
+Buhera is an operating system built against that overhead, for research and nothing else. Its foundational document puts the thesis in one sentence. For research computing, where the universe of meaningful operations is far narrower than the universe of all computation, the application layer can be replaced by a blank screen and a cursor.[^thesis]
+
+What sits behind the blank screen is the subject of this page. The system has grown in layers since its first prototype. Its reference design of December 2026, written to hold the whole together, describes it in a paragraph that names domain-specific languages (DSLs):
 
 > Each person has one node. It knows where their data are and how each result was reached. It runs their work as modules written in DSLs on a causal runtime that judges nothing, and it keeps its record as its only memory. Enthalpy joins the nodes: a question leaves as an anonymous contract, each node answers only with the cells it can rule out, and what the project knows is what all the answers leave possible together.[^lead]
 
-Each clause is machinery with a theory behind it: a decision rule with a proven error bound, a short theorem about exit codes, kernel conservation laws checked on every operation, and a calculus of exclusion that the sibling page [Enthalpy](02-enthalpy.html) takes apart on its own. This page follows them from a single file on a single disk to a question answered by a group.
+Each clause is machinery with a theory behind it. The theories are a decision rule with a proven error bound, a short theorem about exit codes, and kernel conservation laws checked on every operation. The last is a calculus of exclusion that the sibling page [Enthalpy](02-enthalpy.html) takes apart on its own. This page follows them from a single file on a single disk to a question answered by a group.
 
 The names come from the eastern highlands of Zimbabwe. Buhera is a district; its people are the vaHera, who trace their origin to Guruuswa, literally *long grass*, a savannah with no landmarks. In the system, vaHera is the language, long-grass the TypeScript compilers, and the blank screen is Guruuswa.[^names] The code is public at [github.com/fullscreen-triangle/buhera](https://github.com/fullscreen-triangle/buhera).
 
@@ -56,13 +58,13 @@ Readers turn held bytes into tables for the formats research datasets arrive in.
 What Buhera keeps instead of data is a **record**: a JSON Lines file in which each line is one act, appended and never rewritten. Its module follows three manuscripts on individuation, and its vocabulary is precise.[^record]
 
 - **An act excludes.** It records the values that remain for an item on a respect, two items told apart, an item placed inside or outside a name, an occurrence succeeded by another, or where an item is held. Every act has a holder and a method (recomputed, measured, stated by a source, derived, declared), and the method decides the item's ground.
-- **A metadata pair** records content read at a stage by a holder. The content of an information item is its digest at a declared level: `k0` the bytes, `k1` the RDF graph up to renaming of blank nodes or a table's values, `k2` the ground statements.
+- **A metadata pair** records content read at a stage by a holder. The content of an information item is its digest at a declared level. At `k0` it is the bytes, at `k1` the Resource Description Framework (RDF) graph up to renaming of blank nodes or a table's values, and at `k2` the ground statements.
 - **A commitment** says that two names are the same, that a chain of occurrences is one thing over a set of respects, or that one name is nested in another. Acts can refute a commitment; no act confirms one. Each commitment is reported as refuted, contested, holding, exercised or idle.
 - **Nothing is stored about a standing.** Whether two items are apart, which links of a chain an overlap witnesses, what a partition singles out: all are computed from the acts when asked, and can be asked of any earlier stage.
 
 The position of an act in the file is its stage, and it has no decrement path. A correction is a further act. A file whose bytes have changed gives a second information item at the same location; the first is "not wrong, only no longer there", in the module's phrase.
 
-Two runs on public catalysis datasets in the Repo4Cat repository show the record at work. Across six released versions of one dataset, it found a file name, `XPS-Pd-Pd.txt`, that held two different contents. On 92 GC-MS runs of a peroxygenase screening, `record identify` matched all 92 local files to items of version 1.0 by MD5; the depositor's own table named 55 of them and none of the other 37, a gap visible only because identity was decided by bytes rather than by file name.[^versions]
+Two runs on public catalysis datasets in the Repo4Cat repository show the record at work. Across six released versions of one dataset, it found a file name, `XPS-Pd-Pd.txt`, that held two different contents. On 92 gas chromatography–mass spectrometry (GC-MS) runs of a peroxygenase screening, `record identify` matched all 92 local files to items of version 1.0 by Message-Digest Algorithm 5 (MD5). The depositor's own table named 55 of them and none of the other 37. That gap was visible only because identity was decided by bytes rather than by file name.[^versions]
 
 ### How a value is decided
 
@@ -78,7 +80,7 @@ $$\mu_n = S_n(K_\text{lead}) - S_n(K_\text{run}) \quad\text{(in nats)}.$$
 
 A node then has exactly one of four statuses. With no observation it is **assumed**: only a completion value exists, never published. When a class other than $\bot$ leads by at least a threshold $\theta$, it is **solved** and its value is published. When $\bot$ leads by $\theta$, it is **declined**: the evidence favours none of the candidates, and nothing is published. Otherwise it is **undecided**.[^margin]
 
-The whole guarantee lies in the choice of $\theta$. The repository states it as a theorem (the *anytime error bound*): if every observation model is correct, the probability that any node is ever published wrongly is at most $\alpha$, at every time at once, so statuses may be recomputed whenever an observation arrives. The reason is a classical inequality, and the argument is short enough to give.
+The whole guarantee lies in the choice of $\theta$. The repository states it as a theorem (the *anytime error bound*). If every observation model is correct, the probability that any node is ever published wrongly is at most $\alpha$, at every time at once. Statuses may therefore be recomputed whenever an observation arrives. The reason is a classical inequality, and the argument is short enough to give.
 
 ```aside Why a margin bounds the error at every time at once
 Fix a node whose true value lies in class $T$, and one wrong candidate $w$. If the observation models are correct, the likelihood ratio $\Lambda_n = \prod_m p_m(y_m\mid w)/p_m(y_m\mid t)$ against the true candidate $t$ has expectation one at every $n$ and is a non-negative martingale. Ville's inequality bounds the chance that it *ever* reaches a level $c$: $P(\sup_n \Lambda_n \ge c) \le 1/c$. A wrong publication requires the wrong class to lead the true one by $\theta$ at some time, so $\log\Lambda_n \ge \theta$, which has probability at most $e^{-\theta}$. A union over the $|C|-1$ alternatives gives $(|C|-1)e^{-\theta}$ per node, and a union over nodes gives the sum of these allotments. This derivation is the book's reconstruction of the standard argument; the repository's tests check the allotments it implies.
@@ -88,7 +90,7 @@ For a catalogue that does not grow, with $A$ alternatives in total across all no
 
 $$\theta^* = \ln\frac{A}{\alpha},$$
 
-and the allotments sum to $\alpha$. The paper's HPLC experiment had $A = 336$ and $\alpha = 0.05$, which gives $\theta^* = 8.81$ nats; a test in the code checks exactly that value.[^thresh]
+and the allotments sum to $\alpha$. The paper's high-performance liquid chromatography (HPLC) experiment had $A = 336$ and $\alpha = 0.05$, which gives $\theta^* = 8.81$ nats; a test in the code checks exactly that value.[^thresh]
 
 A desktop's memory, however, only grows. New nodes keep arriving, and $A$ is never known. The tempting fix, recomputing $\theta^*$ from the current size of the catalogue, does not give the guarantee: a node published early, at a low threshold, stays published. The memory therefore spends its budget on a schedule. The $i$-th node to enter, with $|C_i| - 1$ alternatives, gets
 
@@ -115,7 +117,7 @@ by Euler's sum $\sum 1/i^2 = \pi^2/6$. The price of not knowing the future is $2
    {"id": "alt", "type": "bars", "title": "Alternatives per node", "field": "alternatives"}]}}
 ```
 
-The guarantee is conditional, and the README says so: a miscalibrated observation model loses the bound for the nodes it observes. The book's simulation below runs the margin rule with growing thresholds on 150 nodes per observer, each with four candidate values (0, 1.5, 3, 4.5) and "none of these"; in 85 % of nodes the truth is a candidate. Each step adds one measurement with unit noise. A calibrated observer uses the correct likelihood; an overconfident one believes its noise is 0.4; a biased one has the right width but reads one unit high without knowing it.
+The guarantee is conditional, and the README says so: a miscalibrated observation model loses the bound for the nodes it observes. The book's simulation below runs the margin rule with growing thresholds on 150 nodes per observer. Each node has four candidate values (0, 1.5, 3, 4.5) and "none of these"; in 85 % of nodes the truth is a candidate. Each step adds one measurement with unit noise. A calibrated observer uses the correct likelihood; an overconfident one believes its noise is 0.4; a biased one has the right width but reads one unit high without knowing it.
 
 The calibrated observer published 126 values, all correct, declined 20 nodes whose truth lay outside the candidates, and left 4 undecided: no wrong publication. The overconfident observer did not publish wrongly either, but its too-sharp likelihoods let "none of these" win, and it declined 90 nodes whose truth was a candidate. The biased observer published 50 wrong values. A broken model can fail in either direction, and only one direction is caught by refusing.
 
@@ -140,7 +142,7 @@ The calibrated observer published 126 values, all correct, declined 20 nodes who
 
 ### Where published values go
 
-A decided value is written into one of eleven named graphs, according to how it was reached. A stated value goes to `stated` if its node is solved with it and to `held` otherwise; a solved leader that no source stated goes to `derived`. The default graph, which a SPARQL query reads, is the merge of `stated`, `supplied` and `derived`; `held`, `assumed` and `virtual` are kept but invisible to it, and a declined node has no value in any graph.[^graphs] A value typed once into a spreadsheet thus never acquires, by repetition, the authority of a measurement.
+A decided value is written into one of eleven named graphs, according to how it was reached. A stated value goes to `stated` if its node is solved with it and to `held` otherwise; a solved leader that no source stated goes to `derived`. The default graph, which a SPARQL Protocol and RDF Query Language (SPARQL) query reads, is the merge of `stated`, `supplied` and `derived`. The graphs `held`, `assumed` and `virtual` are kept but invisible to it. A declined node has no value in any graph.[^graphs] A value typed once into a spreadsheet thus never acquires, by repetition, the authority of a measurement.
 
 ### A worked example: one catalytic run
 
@@ -150,15 +152,15 @@ The first dataset read end to end was a run of a syngas-to-ethanol screening on 
 
 Each statement in that brief is derived by a named rule and its tests. A variable is set once per factor when one of its values goes with each of the factor's levels. A process tag is read by its ISA-5.1 letters. The stream with no catalyst is the bypass. The space velocity is the stream flow over the bed volume. Every node and edge of the reading says how it is known: `stated` by the repository or a document line, `derived` by a rule, or `missing`.
 
-`mozambique describe` then individuates the run as records of NFDI4Cat's CoreMeta4Cat application profile, each value with its witness: the repository's metadata, the workbook (sheet, column, rows), or the documents (page and words). A claim drawn from a document is admitted only when its quoted words are in the document's text. When witnesses state different values for one slot, the slot is not published: it becomes a node of the memory, each value a candidate and each witness an observation, undecided until a further witness decides it. Run 46 left three such nodes open: whether the catalyst mass is in milligrams (the slides' table) or grams (their text); whether the CO and H₂ fractions are in volume percent (the documentation) or fractions (the values); and which of two flow controllers carries nitrogen and which argon.[^dino] Each is a margin of zero between two candidates, and each stays visible as a question rather than being settled by whichever file was read last.
+`mozambique describe` then individuates the run as records of NFDI4Cat's CoreMeta4Cat application profile, each value with its witness: the repository's metadata, the workbook (sheet, column, rows), or the documents (page and words). A claim drawn from a document is admitted only when its quoted words are in the document's text. When witnesses state different values for one slot, the slot is not published. It becomes a node of the memory, each value a candidate and each witness an observation, undecided until a further witness decides it. Run 46 left three such nodes open. One is whether the catalyst mass is in milligrams (the slides' table) or grams (their text). Another is whether the carbon monoxide (CO) and H₂ fractions are in volume percent (the documentation) or fractions (the values). The last is which of two flow controllers carries nitrogen and which argon.[^dino] Each is a margin of zero between two candidates. Each stays visible as a question rather than being settled by whichever file was read last.
 
 ## Modules, and the languages of their domains
 
-Work in Buhera is written in the languages of the domains it belongs to. The registry's catalogue lists 23 modules in five layers: general languages, domain calculi for the sciences, coordination (federated querying, allocation, scheduling), observation of software and repositories, and generation of DSL source by a model.[^catalogue] Among them are a federated plan language from [hegel](https://github.com/fullscreen-triangle/hegel), a cut calculus for chemistry from [borgia](https://github.com/fullscreen-triangle/borgia), a repository query language from [bloodhound](https://github.com/fullscreen-triangle/bloodhound), the Turbulance runtime of [kwasa-kwasa](https://github.com/fullscreen-triangle/kwasa-kwasa), and languages for genomics, metabolic circuits and virtual mass spectrometry.
+Work in Buhera is written in the languages of the domains it belongs to. Among the registry's modules are a federated plan language from [hegel](https://github.com/fullscreen-triangle/hegel), a cut calculus for chemistry from [borgia](https://github.com/fullscreen-triangle/borgia) and a repository query language from [bloodhound](https://github.com/fullscreen-triangle/bloodhound). Others are the Turbulance runtime of [kwasa-kwasa](https://github.com/fullscreen-triangle/kwasa-kwasa) and languages for genomics, metabolic circuits and virtual mass spectrometry. The registry's catalogue lists 23 modules in five layers. The layers are general languages, domain calculi for the sciences, coordination (federated querying, allocation, scheduling), observation of software and repositories, and generation of DSL source by a model.[^catalogue]
 
 Engines are vendored byte-exact at recorded upstream commits, adapters wrap the real interpreters rather than reimplementing them, and five conformance rules are checked by both the Rust and the TypeScript library.[^vendor]
 
-The rule that every module should have two compilers, one in Rust and one in TypeScript, is stated as a goal and audited as a fact. The long-grass README lists the coverage plainly: apart from vaHera's idea declarations, held to the same fixtures by `buhera_vahera::ideas` and its TypeScript twin, no module has both an independent Rust and an independent TypeScript compiler. Thirteen modules are TypeScript only; seven are Rust compiled to WebAssembly, so the same Rust code runs in the browser and Mozambique has nothing to choose between; two are Rust reached remotely; one, vaHera itself, is Rust only.[^coverage]
+The rule that every module should have two compilers, one in Rust and one in TypeScript, is stated as a goal and audited as a fact. The long-grass README lists the coverage plainly: apart from vaHera's idea declarations, held to the same fixtures by `buhera_vahera::ideas` and its TypeScript twin, no module has both an independent Rust and an independent TypeScript compiler. Thirteen modules are TypeScript only. Seven are Rust compiled to WebAssembly, so the same Rust code runs in the browser and Mozambique has nothing to choose between. Two are Rust reached remotely; one, vaHera itself, is Rust only.[^coverage]
 
 ```chart
 {"caption": "The 23 modules of the registry catalogue, by binding. The matrix crosses each module's Rust binding with its TypeScript binding; no cell has two native compilers that are independent of each other, since the seven native-native modules are one Rust code base compiled to WebAssembly. Click **Rust, run in the browser as wasm** in the pairing bars: these seven are the first candidates for the portable-module rule. Click a layer to see how each part of the system is bound, and brush the strip to find the modules that emit the most kinds of output.",
@@ -194,13 +196,13 @@ The runtime built on that model is a **causal knowledge graph** (CKG). Its unit 
 
 $$\nu = \bigl(\tau,\ \mathcal{C}(\nu),\ \mathcal{V}(\nu)\bigr),$$
 
-where $\tau$ is the identity of a subtask, $\mathcal{C}(\nu)$ a finite *bag* of code chunks, each an executable realisation of $\tau$, and $\mathcal{V}(\nu)$ the values the node carries over time. The bag is essential. A subtask can be realised in more than one way (a chunk in one module's DSL, another in a second module's), and these are not competing candidates to be selected among: the runtime executes all of them. Two agents that reach the same subtask converge on one node, which accretes chunks and values from every agent that reaches it.[^ckg]
+where $\tau$ is the identity of a subtask, $\mathcal{C}(\nu)$ a finite *bag* of code chunks, each an executable realisation of $\tau$, and $\mathcal{V}(\nu)$ the values the node carries over time. The bag is essential. A subtask can be realised in more than one way (a chunk in one module's DSL, another in a second module's). These realisations are not competing candidates to be selected among: the runtime executes all of them. Two agents that reach the same subtask converge on one node, which accretes chunks and values from every agent that reaches it.[^ckg]
 
 Modules interact with the graph through a closed vocabulary of four verbs: *identify* a node, *read* its values, *transform* internally, *emit* new values. There is no fifth verb. A module cannot ask the graph whether a value is correct, because correctness is not a property the graph represents.
 
 ### Edges are made by the run
 
-An edge $u \to v$ in this graph means that a value emitted at $u$ was read by a module that then emitted at $v$. Such a relation exists only once the reading has happened, so the edge set is a product of a run, not an input to it, and two runs over the same nodes may induce different edges (Proposition *edge generation*). From this the manuscript proves its trajectory theorem: the trajectory of a run (the set of nodes across which information actually propagated) is not knowable before the run and not storable as a schedule. Membership at step $t$ depends on values present at $t$, which are the emissions of earlier steps, which depend on the trajectory up to $t-1$. The trajectory is the fixed point of a map that consults run-produced values at every step, so no evaluation is possible without executing the steps it depends on.[^traj]
+An edge $u \to v$ in this graph means that a value emitted at $u$ was read by a module that then emitted at $v$. Such a relation exists only once the reading has happened, so the edge set is a product of a run, not an input to it. Two runs over the same nodes may induce different edges (Proposition *edge generation*). From this the manuscript proves its trajectory theorem: the trajectory of a run (the set of nodes across which information actually propagated) is not knowable before the run and not storable as a schedule. Membership at step $t$ depends on values present at $t$, which are the emissions of earlier steps, which depend on the trajectory up to $t-1$. The trajectory is the fixed point of a map that consults run-produced values at every step, so no evaluation is possible without executing the steps it depends on.[^traj]
 
 In the manuscript's executable model, 36 runs over one six-node catalogue discovered 13 distinct trajectories.[^traj]
 
@@ -239,7 +241,7 @@ Errors are not ignored; they are handled by whichever module reads them. The man
 
 ### Control at any depth, and reproducibility relocated
 
-If the trajectory cannot be planned, control comes from an address scheme. Every element (module, node, chunk, value) has a hierarchical address $a = \langle a_1, \dots, a_k\rangle$, coarsest first: a short address names a whole standard setup, a long one a single step inside it. If $a$ is a prefix of $b$, the object named by $b$ lies within the region named by $a$, and an edit at depth $k$ touches exactly the subtree beneath its prefix and nothing else (Proposition *prefix containment*). In a uniform tree of branching $b$ and depth $D$, the blast radius of an edit at depth $k$ is
+If the trajectory cannot be planned, control comes from an address scheme. Every element (module, node, chunk, value) has a hierarchical address $a = \langle a_1, \dots, a_k\rangle$, coarsest first: a short address names a whole standard setup, a long one a single step inside it. If $a$ is a prefix of $b$, the object named by $b$ lies within the region named by $a$. An edit at depth $k$ touches exactly the subtree beneath its prefix and nothing else (Proposition *prefix containment*). In a uniform tree of branching $b$ and depth $D$, the blast radius of an edit at depth $k$ is
 
 $$r(k) = b^{\,D-k}$$
 
@@ -264,7 +266,7 @@ The Rust runtime, `buhera-ckg`, is 293 lines. It keeps no state of its own: each
 
 ## The kernel and its conservation laws
 
-Beneath the runtime is the kernel, with five subsystems inherited from the system's first design: a Categorical Memory Manager (CMM), a Penultimate State Scheduler (PSS), a Demon I/O Controller (DIC), a Proof Validation Engine (PVE) and a Triple Equivalence Monitor (TEM). Since December 2026 all five carry their theorems on live dispatch.[^kernel] Every operation is measured, checked by the PVE, committed, observed by the transport law and read by the PSS; every 64 dispatches the TEM audits the log.
+Beneath the runtime is the kernel, with five subsystems inherited from the system's first design. They are a Categorical Memory Manager (CMM), a Penultimate State Scheduler (PSS), a Demon I/O Controller (DIC), a Proof Validation Engine (PVE) and a Triple Equivalence Monitor (TEM). Since December 2026 all five carry their theorems on live dispatch.[^kernel] Every operation is measured, checked by the PVE, committed, observed by the transport law and read by the PSS. Every 64 dispatches the TEM audits the log.
 
 ### Time as a count of decisions
 
@@ -272,13 +274,13 @@ The commit step carries the kernel's accounting, drawn from the manuscript *Comp
 
 $$M_\text{after} = M_\text{before} + Q, \qquad t_\text{after} = t_\text{before} + \frac{Q}{f},$$
 
-with $f$ a reference frequency (the code fixes $10^6$ decisions per categorical second). The manuscript states the relation $t = M/f$ as an operational definition (the *time-count identity*): every procedure a kernel has for measuring elapsed time reduces to counting cycles of a reference oscillator, so the elapsed time of a kernel operation *is* its count over the frequency. Kernel time is then additive over non-overlapping operations and invariant under a change of oscillator, since the count is preserved.[^coe]
+with $f$ a reference frequency (the code fixes $10^6$ decisions per categorical second). The manuscript states the relation $t = M/f$ as an operational definition (the *time-count identity*). Every procedure a kernel has for measuring elapsed time reduces to counting cycles of a reference oscillator. The elapsed time of a kernel operation therefore *is* its count over the frequency. Kernel time is then additive over non-overlapping operations and invariant under a change of oscillator, since the count is preserved.[^coe]
 
 The log of operations is a hash chain. Its head starts at the SHA-256 of a fixed genesis string, and each committed operation replaces it by
 
 $$h_{n} = \operatorname{SHA\text{-}256}\bigl(h_{n-1} \,\|\, \mathrm{id}_n \,\|\, M_n\bigr).$$
 
-The TEM checks four invariants over the dispatch log, and each violation raises exactly one alarm: the count grows by exactly the operation's weight; the clock advances by $Q/f$ and continues from the previous event; a replay of a pure operation commits the same $Q$ and the same identity; and each event continues the log where the last ended, with the head recomputed. A truncated count breaks the chain, and with it the reproducibility of the log. The monitor observes; it never stops the kernel.[^tem]
+The TEM checks four invariants over the dispatch log, and each violation raises exactly one alarm. The invariants are that the count grows by exactly the operation's weight, and that the clock advances by $Q/f$ and continues from the previous event. The remaining invariants are that a replay of a pure operation commits the same $Q$ and the same identity, and that each event continues the log where the last ended, with the head recomputed. A truncated count breaks the chain, and with it the reproducibility of the log. The monitor observes; it never stops the kernel.[^tem]
 
 ```aside Three routes to one weight
 The PVE measures every operation's weight by three independent routes. Route I is a residue: a counter incremented once per decision. Route II is confinement: the number of distinct partition cells the decisions landed in. Route III is a negation fixed point: each decision that eliminated alternatives extends a hash chain, and a negation operator walks the chain back, one elimination per step, verifying every link, until it reaches the genesis. A categorical operation has $Q_\text{I} = Q_\text{II} = Q_\text{III}$ (the *three-route equivalence*, COE Thm. 5). The routes diverge when an operation re-decides a cell it had already decided ($Q_\text{II} < Q_\text{I}$), counts a decision that had nothing to eliminate ($Q_\text{III} < Q_\text{I}$), or has an altered chain ($Q_\text{III}$ stops short). Such an operation is refused and its result discarded. All three routes run in debug builds; release builds run Route I only.
@@ -286,11 +288,11 @@ The PVE measures every operation's weight by three independent routes. Route I i
 
 ### Throughput, extinction and the load alarm
 
-The second manuscript beneath the kernel, *The Universal Operating-System Transport Law*, treats a kernel as a stream of decisions sorted into classes. Let $\tau^{(ij)}$ be the mean lag of a class-$j$ decision that follows a class-$i$ one and $g^{(ij)}$ the coupling between the two classes, estimated from observed transitions. The law gives the steady-state inverse throughput in closed form,
+The second manuscript beneath the kernel, *The Universal Operating-System Transport Law*, treats a kernel as a stream of decisions sorted into classes. Let $\tau^{(ij)}$ be the mean lag of a class-$j$ decision that follows a class-$i$ one and $g^{(ij)}$ the coupling between the two classes, estimated from observed transitions. The law gives the steady-state inverse of the throughput (TP) in closed form,
 
 $$\mathrm{TP}^{-1} = \frac{1}{N^2}\sum_{i,j=1}^{N} \tau^{(ij)}\, g^{(ij)},$$
 
-each class pair contributing its lag weighted by how often it occurs. A content-addressed cache that answers by lookup makes two classes indistinguishable, so their lag is not small but absent and the term leaves the sum (*decision extinction*); the CMM keeps such a cache and records each extinction.[^utl]
+each class pair contributing its lag weighted by how often it occurs. A content-addressed cache that answers by lookup makes two classes indistinguishable, so their lag is not small but absent and the term leaves the sum (*decision extinction*). The CMM keeps such a cache and records each extinction.[^utl]
 
 The other consequence is a load indicator. The kernel assigns each decision class a phase by golden-angle spacing, $\varphi_c = 2\pi\,\{c \cdot 0.618\ldots\}$, and measures the **phase coherence** of the recent class series,
 
@@ -300,7 +302,7 @@ over a window of 256 dispatches. A series spread over many classes has low coher
 
 $$\tau_\text{relax}(R) = \frac{C_b}{|R - R_b|}.$$
 
-The PSS raises a load alarm when $R$ comes within 0.02 of a boundary, and under its slack policy dispatches the pending operation whose class keeps the predicted $R$ farthest from every boundary, with an aging rule so that nothing starves.[^pss] The kernel's conformance test compares the slack policy with first-in-first-out on a synthetic workload: at a utilisation of 0.57 the slack policy cut the 95th-percentile latency from 29.2 to 14.3 units, by 51 %, where the test requires at least 20 %.[^p95]
+The PSS raises a load alarm when $R$ comes within 0.02 of a boundary. Under its slack policy it dispatches the pending operation whose class keeps the predicted $R$ farthest from every boundary. It follows an aging rule so that nothing starves.[^pss] The kernel's conformance test compares the slack policy with first-in-first-out on a synthetic workload. At a utilisation of 0.57 the slack policy cut the 95th-percentile latency from 29.2 to 14.3 units, by 51 %, where the test requires at least 20 %.[^p95]
 
 ```chart
 {"caption": "The scheduler's coherence estimator, computed with the kernel's own phases, boundaries and alarm distance on the book's class series: windows of 256 dispatches over 8 classes, in which a share $p$ of dispatches belong to one class and the rest are uniform. Top: coherence $R$ against that share, coloured by regime. Bottom left: the relaxation time $C/|R - R_b|$ on a log scale. Click **alarm**: the points cluster at the four boundaries, where relaxation diverges. Click a regime to see which mixtures of work produce it.",
@@ -318,11 +320,11 @@ The PSS raises a load alarm when $R$ comes within 0.02 of a boundary, and under 
    {"id": "al", "type": "bars", "title": "Load alarm", "field": "alarm", "span": 2}]}}
 ```
 
-The DIC carries the last theorem: a column coupled to a query with strength $g$ behaves as a binary symmetric channel, so a minimum coupling $g^*$ implies a threshold $I^* = 1 - H_2\bigl((1-g^*)/2\bigr)$ bits, and only columns whose probed mutual information exceeds it are fetched in full.[^dic]
+The DIC carries the last theorem: a column coupled to a query with strength $g$ behaves as a binary symmetric channel. A minimum coupling $g^*$ therefore implies a threshold $I^* = 1 - H_2\bigl((1-g^*)/2\bigr)$ bits, and only columns whose probed mutual information exceeds it are fetched in full.[^dic]
 
 ### What the kernel has not yet shown
 
-The kernel passes 29 unit and 20 conformance tests, which follow the Python oracles' claims (their numbers differ because the random generators differ). The TEM's target of one microsecond per event is not met on the development laptop, which measures 3.6 to 5 µs on a processor without SHA instructions, and the server's release figure has not been measured. And the browser's vaHera runs on a JavaScript port of the kernel, not on the Rust kernel.[^kernelopen] The CMM also still keeps its own address store rather than the propagation structure.
+The kernel passes 29 unit and 20 conformance tests, which follow the Python oracles' claims (their numbers differ because the random generators differ). The TEM's target of one microsecond per event is not met on the development laptop, which measures 3.6 to 5 µs on a processor without SHA instructions. The server's release figure has not been measured. And the browser's vaHera runs on a JavaScript port of the kernel, not on the Rust kernel.[^kernelopen] The CMM also still keeps its own address store rather than the propagation structure.
 
 ```aside The categorical substrate
 The oldest layer of Buhera embeds every state in the unit cube $\mathbf{S} = (S_k, S_t, S_e) \in [0,1]^3$ with the product Fisher metric $ds^2 = \sum_i dS_i^2/[S_i(1-S_i)]$. On a ternary hierarchy of $N = 3^k$ leaves, the overview states, backward navigation reaches the root in $\log_3 N$ distance comparisons, against $\Omega(N)$ queries without a metric; its demonstration on 32 NIST compounds reports 100 % property retrieval. The overview predates the Rust workspace; the substrate now lives in the crate `buhera-substrate`, which the CMM's addresses still use.
@@ -330,9 +332,9 @@ The oldest layer of Buhera embeds every state in the unit cube $\mathbf{S} = (S_
 
 ## The conductor at the blank screen
 
-The person's side of all this is a blank screen. Text in a DSL runs as written; questions about Buhera's own contents are answered from its registries, with no model; everything else goes to the **conductor**, which works in small steps and reads each result before the next. It has three tools: `run` executes a script in a module's DSL in the browser, laying its line in the causal graph; `ask_around` asks the registries, the person's own sources and the web in parallel and returns each reading with a standing; `read_page` reads a page a holder named.[^conductor]
+The person's side of all this is a blank screen. Text in a DSL runs as written. Questions about Buhera's own contents are answered from its registries, with no model. Everything else goes to the **conductor**, which works in small steps and reads each result before the next. It has three tools. `run` executes a script in a module's DSL in the browser, laying its line in the causal graph. `ask_around` asks the registries, the person's own sources and the web in parallel and returns each reading with a standing. `read_page` reads a page a holder named.[^conductor]
 
-Every claim in an answer carries a standing (determined, corroborated, contested, unconfirmed or open), and the conductor never fills a gap from memory. The rule that a model proposes and never determines is enforced in the memory itself, where a personal model may *propose* a candidate, which is kept in the `virtual` graph, or *observe* a node with likelihoods, which the margin weighs against every other observation; in neither role does it decide a value.[^models]
+Every claim in an answer carries a standing (determined, corroborated, contested, unconfirmed or open), and the conductor never fills a gap from memory. The rule that a model proposes and never determines is enforced in the memory itself. There a personal model may *propose* a candidate, which is kept in the `virtual` graph. It may also *observe* a node with likelihoods, which the margin weighs against every other observation. In neither role does it decide a value.[^models]
 
 The web and the literature are asked through folly, the search engine of [graffiti](https://github.com/fullscreen-triangle/graffiti). A test on 9 December 2026 asked for the turnover frequency of rhodium catalysts for syngas to ethanol. The one explicit value in the literature it reached, 493 h⁻¹, was found in two reviews and correctly reported as belonging to CO₂ hydrogenation, not to syngas.[^folly] A search takes one to two minutes.
 
@@ -340,15 +342,15 @@ The web and the literature are asked through folly, the search engine of [graffi
 
 ### Enthalpy inside Buhera
 
-Everything so far happens on one person's node. The reference design's second half joins the nodes through **Enthalpy**, the coordinator-free calculus that the [next page](02-enthalpy.html) treats in full. Its vocabulary has eight words. An *item* is an individuated thing with an IRI; a *respect* is a schema slot with its unit and a grid of cells; a *position* is one item on one respect; a *holder* is an account and its one node; an *act* is a signed record entry (`within`, `decline`, `rest`, `commit`, `apart`, `install`); a *standing* is what all acts on a position leave, computed on read; a *contract* is a file holding an item, a respect and a requirement, named by its hash; and a *rest* means "I looked at this state and have nothing to add".[^eight]
+Everything so far happens on one person's node. The reference design's second half joins the nodes through **Enthalpy**, the coordinator-free calculus that the [next page](02-enthalpy.html) treats in full. Its vocabulary has eight words. An *item* is an individuated thing with an Internationalized Resource Identifier (IRI); a *respect* is a schema slot with its unit and a grid of cells; a *position* is one item on one respect. A *holder* is an account and its one node; an *act* is a signed record entry (`within`, `decline`, `rest`, `commit`, `apart`, `install`). A *standing* is what all acts on a position leave, computed on read. A *contract* is a file holding an item, a respect and a requirement, named by its hash. A *rest* means "I looked at this state and have nothing to add".[^eight]
 
 The fit with the single node is close. Enthalpy's act file, like Buhera's record, is appended lines identified by the SHA-256 of their canonical JSON and merged as a set; its `commit` and `apart` acts are Buhera's commitments. A contract arriving at a node becomes a CKG node whose subtask is the position and whose bag holds every chunk that emits the respect. And both halves judge nothing where an answer is produced: judgment happens once, where it is used.[^fit]
 
-The schema is the one thing every node must share. A respect is a profile slot with a quantity kind, a unit, a grid of cells and a floor; the reference example is a retention factor from 0 to 20 in steps of 0.05, 400 cells. Buhera reads its application profiles natively (CoreMeta4Cat, Chem-DCAT-AP, DCAT-AP+ and Voc4Cat, pinned by digest), so the respects of a catalysis project come from NFDI4Cat's own schemas. A respect a node does not know is rejected by every node.[^semantics]
+The schema is the one thing every node must share. A respect is a profile slot with a quantity kind, a unit, a grid of cells and a floor. The reference example is a retention factor from 0 to 20 in steps of 0.05, 400 cells. Buhera reads its application profiles natively, pinned by digest: CoreMeta4Cat, Voc4Cat and two profiles built on the Data Catalog Vocabulary Application Profile (DCAT-AP), Chem-DCAT-AP and DCAT-AP+. The respects of a catalysis project therefore come from NFDI4Cat's own schemas. A respect a node does not know is rejected by every node.[^semantics]
 
 ### The release boundary
 
-Raw data never leave a node. What leaves is acts, and every act passes a **release boundary** first. A holder's policy names, for each respect, whether acts on it may leave at all (a respect not named never leaves), how coarsely (a reading may be widened to blocks of cells, or to named groups), and a budget in bits per item. The bits an item has disclosed are computed from the intersection of every act the holder has released on it:
+Raw data never leave a node. What leaves is acts, and every act passes a **release boundary** first. A holder's policy names, for each respect, whether acts on it may leave at all (a respect not named never leaves) and how coarsely. A reading may be widened to blocks of cells, or to named groups. The policy also names a budget in bits per item. The bits an item has disclosed are computed from the intersection of every act the holder has released on it:
 
 $$b = \log_2 \frac{|\text{grid}|}{|\text{cells still possible}|}.$$
 
@@ -402,17 +404,17 @@ The reference design follows one question from words to a standing, naming the p
 
 Closure needs no coordinator. A `rest` names the digest of the state it looked at (the acts on the position and the relevant module installs, not the rests). A new act changes the digest, every rest goes stale, and every member looks again; a rest carries no time, so the same rest written twice is one act. A contract closes when every member has rested on its current state.[^closure]
 
-The reference implementation's evidence, at the commit the design was written against, is a six-node demonstration that reaches a fixed point in three rounds with all six contracts closed, 47 of 47 tests passing, and identical standings from its Python and Rust code; a synthetic record of 200,000 acts gave its standings in 34 s, from one untuned run.[^ref] That implementation is the oracle: the design rebuilds Enthalpy's node side natively in Buhera's Rust and TypeScript, as a new crate, and keeps the Python package as the reference the rebuild is tested against.
+The reference implementation's evidence, at the commit the design was written against, is a six-node demonstration. It reaches a fixed point in three rounds with all six contracts closed, 47 of 47 tests passing, and identical standings from its Python and Rust code. A synthetic record of 200,000 acts gave its standings in 34 s, from one untuned run.[^ref] That implementation is the oracle. The design rebuilds Enthalpy's node side natively in Buhera's Rust and TypeScript, as a new crate. It keeps the Python package as the reference the rebuild is tested against.
 
 ### Witnesses from the physical world
 
-Three of the author's other systems read physical imprints (wearable recordings, audio, video) and report bands. None can prove who is signing in, since a replayed recording carries every imprint, so the design keeps them out of sign-in and makes them witnesses for Enthalpy: each reading is a band, so it becomes a `within` act directly, and each missing value has a reason that maps onto a `decline`. Each finding also names its chain parts (sensors, microphone, room, mains supply, camera, light), and corroboration should count only holders whose chains are disjoint, the design's proposed remedy for the overconfident holder discussed below.[^witness]
+Three of the author's other systems read physical imprints (wearable recordings, audio, video) and report bands. None can prove who is signing in, since a replayed recording carries every imprint, so the design keeps them out of sign-in. It makes them witnesses for Enthalpy: each reading is a band, so it becomes a `within` act directly, and each missing value has a reason that maps onto a `decline`. Each finding also names its chain parts (sensors, microphone, room, mains supply, camera, light), and corroboration should count only holders whose chains are disjoint, the design's proposed remedy for the overconfident holder discussed below.[^witness]
 
 ## Accounts, devices and what is trusted
 
 An account is a holder, with one node. Devices are screens onto it and never release anything themselves. The reason is arithmetic: if every device were a node, two offline devices could each stay within an item's budget and together exceed it. Releases happen in one place only, the account's node.[^devices]
 
-A node runs either on the person's own machine, inside the Mozambique desktop (while it sleeps, the web shows its last state read-only and its contracts wait), or on the public service at buhera.groupbench.com, for people with only a browser. Hosting means trusting the operator, and the sign-up page must say so. For a hosted holder the service is the one home, encrypted at rest; for a desktop holder it keeps nothing durable, so it never becomes a second, competing home.
+A node runs either on the person's own machine, inside the Mozambique desktop, or on the public service at buhera.groupbench.com, for people with only a browser. While the desktop sleeps, the web shows the node's last state read-only and its contracts wait. Hosting means trusting the operator, and the sign-up page must say so. For a hosted holder the service is the one home, encrypted at rest; for a desktop holder it keeps nothing durable, so it never becomes a second, competing home.
 
 ```aside The trust model in outline
 - **Identity.** Sign-up by invitation, with passkeys (WebAuthn) first; sessions can be listed and revoked one by one, and optional passwords are hashed with argon2id.
@@ -432,7 +434,7 @@ The first collaboration designed on the system is a group of two: one member who
 
 What is new is validation as an act. On any statement the validator answers **holds**, **does not hold, because …**, or asks a **question**; each answer is a hash-chained act in the group's record, and a dispute appears on the working member's screen. The validator's node reads the group's material and runs nothing on the other member's machine. To rerun code from a repository at the commit a document names, the validator queues a job that runs in the validator's own session on an institutional compute cluster.
 
-At the date of the design, 76 items of material had been published, each linked to its file at a commit; validation acts, threads and the queue were built, the queue not yet run on the cluster itself, and the validator's sign-in still to come.
+At the date of the design, 76 items of material had been published, each linked to its file at a commit. Validation acts, threads and the queue were built, the queue not yet run on the cluster itself, and the validator's sign-in was still to come.
 
 ## Gaps the design names
 
@@ -467,7 +469,7 @@ The reference design closes with a status table of 26 parts. Fifteen are built, 
    {"id": "p", "type": "bars", "title": "Build phase that delivers the part", "field": "phase", "span": 2}]}}
 ```
 
-The build order runs in ten phases, each finished only when its test passes in the installed desktop with a real home and on the public service; a development server on a scratch home does not count.[^phases]
+The build order runs in ten phases, each finished only when its test passes in the installed desktop with a real home and on the public service. A development server on a scratch home does not count.[^phases]
 
 | Phase | Work | Passes when |
 |---|---|---|
@@ -482,7 +484,7 @@ The build order runs in ten phases, each finished only when its test passes in t
 | 9 Personal AI | Words to positions, mechanically first; a model sees schema and item names only | A question maps to a position with no model when its words match the schema |
 | 10 First project | Invited people, real data, at least two machines | Contracts close without a coordinator across machines, and no raw value appears in any place |
 
-Phases 1 and 2 are done. The single node is the working system today: sources by digest, the append-only record, the propagation structure, the module registry, the runtime, the kernel and the conductor. The joining of nodes is designed, specified to the test and demonstrated on one machine in its reference implementation, but not yet built into Buhera, and it has not yet been put to people with real data on separate machines.
+Phases 1 and 2 are done. The single node is the working system today: sources by digest, the append-only record, the propagation structure, the module registry, the runtime, the kernel and the conductor. The joining of nodes is designed, specified to the test and demonstrated on one machine in its reference implementation, but not yet built into Buhera. It has not yet been put to people with real data on separate machines.
 
 Buhera is given, for now, to selected people who will use it and say where it breaks. The author can be contacted through this portfolio.
 

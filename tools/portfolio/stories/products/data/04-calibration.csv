@@ -1,0 +1,369 @@
+settled,series,nats,counts,decides_alone
+0,a perfect record,0.0,no: fewer than 5 settled,none
+2,a perfect record,0.0,no: fewer than 5 settled,none
+4,a perfect record,0.0,no: fewer than 5 settled,none
+6,a perfect record,1.3863,yes,none
+8,a perfect record,1.6094,yes,none
+10,a perfect record,1.7918,yes,none
+12,a perfect record,1.9459,yes,none
+14,a perfect record,2.0794,yes,none
+16,a perfect record,2.1972,yes,none
+18,a perfect record,2.3026,yes,none
+20,a perfect record,2.3979,yes,none
+22,a perfect record,2.4849,yes,none
+24,a perfect record,2.5649,yes,none
+26,a perfect record,2.6391,yes,none
+28,a perfect record,2.7081,yes,none
+30,a perfect record,2.7726,yes,none
+32,a perfect record,2.8332,yes,none
+34,a perfect record,2.8904,yes,none
+36,a perfect record,2.9444,yes,none
+38,a perfect record,2.9957,yes,A = 1 only
+40,a perfect record,3.0445,yes,A = 1 only
+42,a perfect record,3.091,yes,A = 1 only
+44,a perfect record,3.1355,yes,A = 1 only
+46,a perfect record,3.1781,yes,A = 1 only
+48,a perfect record,3.2189,yes,A = 1 only
+50,a perfect record,3.2581,yes,A = 1 only
+52,a perfect record,3.2958,yes,A = 1 only
+54,a perfect record,3.3322,yes,A = 1 only
+56,a perfect record,3.3673,yes,A = 1 only
+58,a perfect record,3.4012,yes,A = 1 only
+60,a perfect record,3.434,yes,A = 1 only
+62,a perfect record,3.4657,yes,A = 1 only
+64,a perfect record,3.4965,yes,A = 1 only
+66,a perfect record,3.5264,yes,A = 1 only
+68,a perfect record,3.5553,yes,A = 1 only
+70,a perfect record,3.5835,yes,A = 1 only
+72,a perfect record,3.6109,yes,A = 1 only
+74,a perfect record,3.6376,yes,A = 1 only
+76,a perfect record,3.6636,yes,A = 1 only
+78,a perfect record,3.6889,yes,A ≤ 2
+80,a perfect record,3.7136,yes,A ≤ 2
+82,a perfect record,3.7377,yes,A ≤ 2
+84,a perfect record,3.7612,yes,A ≤ 2
+86,a perfect record,3.7842,yes,A ≤ 2
+88,a perfect record,3.8067,yes,A ≤ 2
+90,a perfect record,3.8286,yes,A ≤ 2
+92,a perfect record,3.8501,yes,A ≤ 2
+94,a perfect record,3.8712,yes,A ≤ 2
+96,a perfect record,3.8918,yes,A ≤ 2
+98,a perfect record,3.8918,yes,A ≤ 2
+100,a perfect record,3.8918,yes,A ≤ 2
+102,a perfect record,3.8918,yes,A ≤ 2
+104,a perfect record,3.8918,yes,A ≤ 2
+106,a perfect record,3.8918,yes,A ≤ 2
+108,a perfect record,3.8918,yes,A ≤ 2
+110,a perfect record,3.8918,yes,A ≤ 2
+112,a perfect record,3.8918,yes,A ≤ 2
+114,a perfect record,3.8918,yes,A ≤ 2
+116,a perfect record,3.8918,yes,A ≤ 2
+118,a perfect record,3.8918,yes,A ≤ 2
+120,a perfect record,3.8918,yes,A ≤ 2
+0,90 % right,0.0,no: fewer than 5 settled,none
+2,90 % right,0.0,no: fewer than 5 settled,none
+4,90 % right,0.0,no: fewer than 5 settled,none
+6,90 % right,1.046,yes,none
+8,90 % right,1.1896,yes,none
+10,90 % right,1.2993,yes,none
+12,90 % right,1.3863,yes,none
+14,90 % right,1.4572,yes,none
+16,90 % right,1.5163,yes,none
+18,90 % right,1.5664,yes,none
+20,90 % right,1.6094,yes,none
+22,90 % right,1.6468,yes,none
+24,90 % right,1.6796,yes,none
+26,90 % right,1.7087,yes,none
+28,90 % right,1.7346,yes,none
+30,90 % right,1.7579,yes,none
+32,90 % right,1.7789,yes,none
+34,90 % right,1.7979,yes,none
+36,90 % right,1.8153,yes,none
+38,90 % right,1.8312,yes,none
+40,90 % right,1.8458,yes,none
+42,90 % right,1.8593,yes,none
+44,90 % right,1.8718,yes,none
+46,90 % right,1.8834,yes,none
+48,90 % right,1.8942,yes,none
+50,90 % right,1.9042,yes,none
+52,90 % right,1.9136,yes,none
+54,90 % right,1.9225,yes,none
+56,90 % right,1.9308,yes,none
+58,90 % right,1.9386,yes,none
+60,90 % right,1.9459,yes,none
+62,90 % right,1.9529,yes,none
+64,90 % right,1.9594,yes,none
+66,90 % right,1.9656,yes,none
+68,90 % right,1.9716,yes,none
+70,90 % right,1.9772,yes,none
+72,90 % right,1.9825,yes,none
+74,90 % right,1.9876,yes,none
+76,90 % right,1.9924,yes,none
+78,90 % right,1.9971,yes,none
+80,90 % right,2.0015,yes,none
+82,90 % right,2.0057,yes,none
+84,90 % right,2.0098,yes,none
+86,90 % right,2.0136,yes,none
+88,90 % right,2.0174,yes,none
+90,90 % right,2.0209,yes,none
+92,90 % right,2.0244,yes,none
+94,90 % right,2.0277,yes,none
+96,90 % right,2.0309,yes,none
+98,90 % right,2.0339,yes,none
+100,90 % right,2.0369,yes,none
+102,90 % right,2.0397,yes,none
+104,90 % right,2.0425,yes,none
+106,90 % right,2.0451,yes,none
+108,90 % right,2.0477,yes,none
+110,90 % right,2.0502,yes,none
+112,90 % right,2.0526,yes,none
+114,90 % right,2.0549,yes,none
+116,90 % right,2.0571,yes,none
+118,90 % right,2.0593,yes,none
+120,90 % right,2.0614,yes,none
+0,75 % right,0.0,no: fewer than 5 settled,none
+2,75 % right,0.0,no: fewer than 5 settled,none
+4,75 % right,0.0,no: fewer than 5 settled,none
+6,75 % right,0.619,yes,none
+8,75 % right,0.6931,yes,none
+10,75 % right,0.7472,yes,none
+12,75 % right,0.7885,yes,none
+14,75 % right,0.821,yes,none
+16,75 % right,0.8473,yes,none
+18,75 % right,0.869,yes,none
+20,75 % right,0.8873,yes,none
+22,75 % right,0.9029,yes,none
+24,75 % right,0.9163,yes,none
+26,75 % right,0.928,yes,none
+28,75 % right,0.9383,yes,none
+30,75 % right,0.9474,yes,none
+32,75 % right,0.9555,yes,none
+34,75 % right,0.9628,yes,none
+36,75 % right,0.9694,yes,none
+38,75 % right,0.9754,yes,none
+40,75 % right,0.9808,yes,none
+42,75 % right,0.9858,yes,none
+44,75 % right,0.9904,yes,none
+46,75 % right,0.9946,yes,none
+48,75 % right,0.9985,yes,none
+50,75 % right,1.0022,yes,none
+52,75 % right,1.0055,yes,none
+54,75 % right,1.0087,yes,none
+56,75 % right,1.0116,yes,none
+58,75 % right,1.0144,yes,none
+60,75 % right,1.0169,yes,none
+62,75 % right,1.0194,yes,none
+64,75 % right,1.0217,yes,none
+66,75 % right,1.0238,yes,none
+68,75 % right,1.0259,yes,none
+70,75 % right,1.0278,yes,none
+72,75 % right,1.0296,yes,none
+74,75 % right,1.0314,yes,none
+76,75 % right,1.033,yes,none
+78,75 % right,1.0346,yes,none
+80,75 % right,1.0361,yes,none
+82,75 % right,1.0375,yes,none
+84,75 % right,1.0389,yes,none
+86,75 % right,1.0402,yes,none
+88,75 % right,1.0415,yes,none
+90,75 % right,1.0427,yes,none
+92,75 % right,1.0438,yes,none
+94,75 % right,1.0449,yes,none
+96,75 % right,1.046,yes,none
+98,75 % right,1.047,yes,none
+100,75 % right,1.048,yes,none
+102,75 % right,1.0489,yes,none
+104,75 % right,1.0498,yes,none
+106,75 % right,1.0507,yes,none
+108,75 % right,1.0515,yes,none
+110,75 % right,1.0524,yes,none
+112,75 % right,1.0531,yes,none
+114,75 % right,1.0539,yes,none
+116,75 % right,1.0546,yes,none
+118,75 % right,1.0554,yes,none
+120,75 % right,1.0561,yes,none
+0,50 % right (a coin),0.0,no: fewer than 5 settled,none
+2,50 % right (a coin),0.0,no: fewer than 5 settled,none
+4,50 % right (a coin),0.0,no: fewer than 5 settled,none
+6,50 % right (a coin),0.0,yes,none
+8,50 % right (a coin),0.0,yes,none
+10,50 % right (a coin),0.0,yes,none
+12,50 % right (a coin),0.0,yes,none
+14,50 % right (a coin),0.0,yes,none
+16,50 % right (a coin),0.0,yes,none
+18,50 % right (a coin),0.0,yes,none
+20,50 % right (a coin),0.0,yes,none
+22,50 % right (a coin),0.0,yes,none
+24,50 % right (a coin),0.0,yes,none
+26,50 % right (a coin),0.0,yes,none
+28,50 % right (a coin),0.0,yes,none
+30,50 % right (a coin),0.0,yes,none
+32,50 % right (a coin),0.0,yes,none
+34,50 % right (a coin),0.0,yes,none
+36,50 % right (a coin),0.0,yes,none
+38,50 % right (a coin),0.0,yes,none
+40,50 % right (a coin),0.0,yes,none
+42,50 % right (a coin),0.0,yes,none
+44,50 % right (a coin),0.0,yes,none
+46,50 % right (a coin),0.0,yes,none
+48,50 % right (a coin),0.0,yes,none
+50,50 % right (a coin),0.0,yes,none
+52,50 % right (a coin),0.0,yes,none
+54,50 % right (a coin),0.0,yes,none
+56,50 % right (a coin),0.0,yes,none
+58,50 % right (a coin),0.0,yes,none
+60,50 % right (a coin),0.0,yes,none
+62,50 % right (a coin),0.0,yes,none
+64,50 % right (a coin),0.0,yes,none
+66,50 % right (a coin),0.0,yes,none
+68,50 % right (a coin),0.0,yes,none
+70,50 % right (a coin),0.0,yes,none
+72,50 % right (a coin),0.0,yes,none
+74,50 % right (a coin),0.0,yes,none
+76,50 % right (a coin),0.0,yes,none
+78,50 % right (a coin),0.0,yes,none
+80,50 % right (a coin),0.0,yes,none
+82,50 % right (a coin),0.0,yes,none
+84,50 % right (a coin),0.0,yes,none
+86,50 % right (a coin),0.0,yes,none
+88,50 % right (a coin),0.0,yes,none
+90,50 % right (a coin),0.0,yes,none
+92,50 % right (a coin),0.0,yes,none
+94,50 % right (a coin),0.0,yes,none
+96,50 % right (a coin),0.0,yes,none
+98,50 % right (a coin),0.0,yes,none
+100,50 % right (a coin),0.0,yes,none
+102,50 % right (a coin),0.0,yes,none
+104,50 % right (a coin),0.0,yes,none
+106,50 % right (a coin),0.0,yes,none
+108,50 % right (a coin),0.0,yes,none
+110,50 % right (a coin),0.0,yes,none
+112,50 % right (a coin),0.0,yes,none
+114,50 % right (a coin),0.0,yes,none
+116,50 % right (a coin),0.0,yes,none
+118,50 % right (a coin),0.0,yes,none
+120,50 % right (a coin),0.0,yes,none
+0,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+4,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+8,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+12,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+16,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+20,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+24,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+28,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+32,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+36,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+40,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+44,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+48,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+52,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+56,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+60,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+64,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+68,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+72,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+76,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+80,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+84,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+88,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+92,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+96,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+100,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+104,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+108,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+112,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+116,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+120,θ* for A = 1 (3.00),2.9957,threshold line,threshold line
+0,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+4,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+8,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+12,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+16,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+20,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+24,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+28,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+32,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+36,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+40,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+44,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+48,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+52,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+56,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+60,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+64,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+68,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+72,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+76,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+80,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+84,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+88,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+92,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+96,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+100,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+104,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+108,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+112,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+116,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+120,θ* for A = 2 (3.69),3.6889,threshold line,threshold line
+0,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+4,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+8,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+12,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+16,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+20,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+24,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+28,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+32,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+36,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+40,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+44,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+48,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+52,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+56,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+60,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+64,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+68,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+72,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+76,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+80,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+84,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+88,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+92,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+96,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+100,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+104,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+108,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+112,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+116,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+120,θ* for A = 3 (4.09),4.0943,threshold line,threshold line
+0,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+4,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+8,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+12,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+16,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+20,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+24,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+28,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+32,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+36,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+40,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+44,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+48,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+52,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+56,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+60,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+64,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+68,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+72,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+76,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+80,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+84,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+88,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+92,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+96,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+100,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+104,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+108,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+112,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+116,ceiling ln 49 (3.89),3.8918,threshold line,threshold line
+120,ceiling ln 49 (3.89),3.8918,threshold line,threshold line

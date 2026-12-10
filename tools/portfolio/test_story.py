@@ -113,3 +113,16 @@ def test_shipped_stories_parse_and_name_known_lanes():
             assert all(story.NAME_RE.match(r["name"]) for r in x.get("repo", []))
         css = (HERE / "style.css").read_text(encoding="utf-8")
         assert all(f".lane-{l}" in css for l in lanes)
+
+
+def test_martial_view_blanks_front_matter_in_place_and_points_links_at_sources():
+    text = '+++\ntitle = "A"\nlabel = "Prologue"\n+++\n\nSee [two](02-two.html#f1) and [b](../book/03-x.html), [web](https://e.org/a.html).'
+    view = story.martial_view(text, {})
+    lines = view.split("\n")
+    assert len(lines) == len(text.split("\n")) and lines[:4] == ["", "", "", ""]
+    assert "[two](02-two.md#f1)" in view
+    assert "[b](../../book/chapters/03-x.md)" in view
+    assert "[web](https://e.org/a.html)" in view
+    assert story.martial_view("Fast.[^a] Then slow.", {}) == "Fast[^a]. Then slow."
+    assert story.martial_view('He said "go."[^b] Then', {}) == 'He said "go[^b]." Then'
+    assert story.martial_view("A $gMh/RT$ b.\n$$\nP = FP\n$$\nc", {}) == "A xxxxxxxx b.\n  \n      \n  \nc"

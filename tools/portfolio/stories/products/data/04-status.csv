@@ -1,0 +1,24 @@
+source,target,native,family,learns
+published,observation,model:answered,model,an observation
+published,observation,source:answered,source,an observation
+empty-finding,observation,source:empty,source,an observation
+not-known,underdetermined: corpus,model:unknown,model,nothing: a refusal
+declined-by-model,unsupported: model,model:refusal,model,nothing: a refusal
+no-access,unsupported: model,http:401,http,nothing: a refusal
+no-access,unsupported: model,http:403,http,nothing: a refusal
+no-access,unsupported: model,http:404,http,nothing: a refusal
+no-access,unsupported: model,key:missing,key,nothing: a refusal
+no-access,unsupported: model,model:unknown-model,model,nothing: a refusal
+not-finished,exhausted: budget,http:408,http,nothing: a refusal
+not-finished,exhausted: budget,http:429,http,nothing: a refusal
+not-finished,exhausted: budget,http:5xx,http,nothing: a refusal
+not-finished,exhausted: budget,net:timeout,net,nothing: a refusal
+not-finished,exhausted: budget,net:connection,net,nothing: a refusal
+over-budget,refused: budget,budget:spent,budget,nothing: a refusal
+out-of-scope,refused: plan,scope:private,scope,nothing: a refusal
+cannot-serve,unsupported: model,capability:missing,capability,nothing: a refusal
+unreadable,unparsable: engine,answer:not-json,answer,nothing: a refusal
+unreadable,unparsable: engine,answer:shape,answer,nothing: a refusal
+unreadable,unparsable: engine,answer:unknown-cell,answer,nothing: a refusal
+defect,defect: engine,answer:not-asked,answer,nothing: a refusal
+no row: folly's own defect,defect: engine,an unlisted outcome (e.g. http:418),unlisted,nothing: a refusal

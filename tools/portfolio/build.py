@@ -407,16 +407,18 @@ def publish_downloads(state: Path, out: Path) -> dict:
     Returns name -> size, sha256 and mtime, for the pages that offer them."""
     src = state / "downloads"
     found = {}
-    for f in sorted(src.glob("*")) if src.is_dir() else []:
-        if not f.is_file() or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", f.name):
+    files = (sorted(src.glob("*")) + sorted(src.glob("*/*"))) if src.is_dir() else []
+    for f in files:
+        rel = f.relative_to(src).as_posix()
+        if not f.is_file() or not all(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", part) for part in rel.split("/")):
             continue
-        (out / "download").mkdir(parents=True, exist_ok=True)
-        shutil.copy2(f, out / "download" / f.name)
+        (out / "download" / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, out / "download" / rel)
         h = hashlib.sha256()
         with f.open("rb") as fh:
             for block in iter(lambda: fh.read(1 << 20), b""):
                 h.update(block)
-        found[f.name] = {"size": f.stat().st_size, "sha256": h.hexdigest(), "mtime": f.stat().st_mtime}
+        found[rel] = {"size": f.stat().st_size, "sha256": h.hexdigest(), "mtime": f.stat().st_mtime}
     return found
 
 

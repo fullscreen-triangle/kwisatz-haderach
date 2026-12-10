@@ -783,11 +783,88 @@ def check(story_id: str, state: Path | None = None) -> int:
     return 1 if problems else 0
 
 
+def martial_view(text: str, slug_of: dict[str, str]) -> str:
+    """A chapter as martial should read it: the front matter blanked line for line (so positions
+    stay the same) and links to built pages pointed at the source files they are built from."""
+    lines = text.split("\n")
+    if lines and lines[0].strip() == "+++":
+        for i in range(1, len(lines)):
+            done = lines[i].strip() == "+++"
+            lines[i] = ""
+            if done:
+                break
+        lines[0] = ""
+
+    def link(m: re.Match) -> str:
+        target = m.group(2)
+        hit = re.fullmatch(r"(?:\.\./([a-z0-9-]+)/)?([0-9]{2}-[a-z0-9-]+)\.html(#[^)]*)?", target)
+        if not hit:
+            return m.group(0)
+        book, slug, frag = hit.group(1), hit.group(2), hit.group(3) or ""
+        if book:
+            return f"{m.group(1)}(../../{book}/chapters/{slug}.md{frag})"
+        return f"{m.group(1)}({slug}.md{frag})"
+    text = re.sub(r"(\[[^\]]*\])\(([^)\s]+)\)", link, "\n".join(lines))
+    # Math is not prose: martial would read RT or FP in a formula as acronyms, a bracket as a
+    # link, and two equations with the same symbols as a repetition. Display math becomes
+    # blank lines, inline math one placeholder word, each the same length as before.
+    text = re.sub(r"\$\$.*?\$\$", lambda m: re.sub(r"[^\n]", " ", m.group(0)), text, flags=re.S)
+    text = re.sub(r"(?<![\\$])\$(?=\S)([^$\n]+?)(?<=\S)\$(?!\d)",
+                  lambda m: "x" * len(m.group(0)), text)
+    # The books put a footnote marker after the full stop ("age.[^x] The"); martial ends a
+    # sentence only at the stop itself, so it would read the two as one. Swapping the two
+    # (same length, so columns stay right) lets it see the boundary.
+    return re.sub(r"([.!?][\"”’)]?)(\[\^[A-Za-z0-9_-]+\])", r"\2\1", text)
+
+
+def martial_review(story_id: str, slugs: list[str], against: Path | None = None) -> int:
+    """Runs martial (the author's prose reviewer, profile general) over a story's chapters as
+    martial_view presents them. Prints its report with the real paths. Exit 0 only when every
+    chapter is clean."""
+    import tempfile
+    here = Path(__file__).resolve().parent
+    stories = [s for s in load_stories(here) if s.get("_dir")]
+    if story_id not in {s["id"] for s in stories}:
+        print(f"no story directory stories/{story_id}/", file=sys.stderr)
+        return 2
+    worst = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        for st in stories:  # every book is mirrored, so links between books resolve
+            for f in sorted((st["_dir"] / "chapters").glob("*.md")):
+                dst = Path(tmp) / st["id"] / "chapters" / f.name
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                dst.write_text(martial_view(f.read_text(encoding="utf-8"), {}), encoding="utf-8")
+        chapters = sorted((Path(tmp) / story_id / "chapters").glob("*.md"))
+        for f in chapters:
+            if slugs and f.stem not in slugs:
+                continue
+            real = here / "stories" / story_id / "chapters" / f.name
+            cmd = ["martial", "check", str(f), "--profile", "general"]
+            if against:
+                prev = Path(tmp) / "_against" / f.name
+                prev.parent.mkdir(parents=True, exist_ok=True)
+                src = against / f.name if against.is_dir() else against
+                prev.write_text(martial_view(src.read_text(encoding="utf-8"), {}), encoding="utf-8")
+                cmd += ["--against", str(prev)]
+            p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            out = (p.stdout + p.stderr).replace(str(f), str(real)).replace(f.as_posix(), str(real))
+            print(out.rstrip())
+            worst = max(worst, p.returncode)
+    return worst
+
+
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description="Check a story's chapters while writing them.")
-    ap.add_argument("cmd", choices=["check"])
+    ap.add_argument("cmd", choices=["check", "martial"])
     ap.add_argument("story")
+    ap.add_argument("slugs", nargs="*", help="martial: only these chapters (file stems)")
     ap.add_argument("--state", type=Path, default=None, help="a build's state dir, for real repository readings")
+    ap.add_argument("--against", type=Path, default=None, help="martial: a saved copy (file or chapters dir) to catch drift")
     a = ap.parse_args()
+    for stream in (sys.stdout, sys.stderr):  # chapters hold "−", "→"; a cp1252 console cannot print them
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+    if a.cmd == "martial":
+        sys.exit(martial_review(a.story, a.slugs, a.against))
     sys.exit(check(a.story, a.state))

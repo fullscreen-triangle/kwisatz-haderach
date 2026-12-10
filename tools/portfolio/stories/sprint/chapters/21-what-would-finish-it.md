@@ -28,11 +28,11 @@ Before the open questions, the shape of the work itself. Every entry in the lab 
             {"id": "hh", "type": "histogram", "title": "Hour of day", "field": "hour", "bins": 24}]}}
 ```
 
-Two things stand out. The parts overlap far more than the book's order suggests: the GPS framework of Part II was begun before anything else and was still receiving entries when the language models of Part IV were running, and the video work ran beside both. The order of the chapters is the order of the ideas, not of the calendar. And the race-timing work of Parts VI and VII does not appear above at all: its repositories are not public, and it was compressed into the last weeks of 2026, after nearly two years of approaching the same race from the inside of the body.
+Two things stand out. The parts overlap far more than the book's order suggests. The GPS framework of Part II was begun before anything else and was still receiving entries when the language models of Part IV were running, and the video work ran beside both. The order of the chapters is the order of the ideas, not of the calendar. And the race-timing work of Parts VI and VII does not appear above at all, because its repositories are not public. That work was compressed into the last weeks of 2026, after nearly two years of approaching the same race from the inside of the body.
 
 ## Where the placement stands
 
-The geocoder's verdict on the Berlin final is **undecided**, and Chapter 18 explains why that word is a result rather than a shrug: every path through its catalogue of emitters ends in a stated reason, and none ends in a value.
+The geocoder's verdict on the Berlin final is **undecided**, and Chapter 18 explains why that word is a result rather than a shrug. Every path through its catalogue of emitters ends in a stated reason, and none ends in a value.
 
 | Check | What it reads | Where it stands |
 |---|---|---|
@@ -48,15 +48,15 @@ The difference between the last two kinds of entry matters. "Cannot apply" is a 
 
 ### The grid's frequency on 16 August 2009
 
-The Continental Europe synchronous area ran as one machine that evening, from Portugal to Poland, and its frequency wandered by tens of millihertz around 50 Hz as load and generation shifted (Chapter 15). Transmission operators and a number of research groups log that frequency continuously. A record covering 18:30 to 20:40 UTC, with one value per second or better, no gaps longer than two seconds and a stated accuracy, is what the geocoder's hum check needs to leave `dataset_gap`. Such logs exist for later years in public archives; whether one survives for that evening is the first open question.
+The Continental Europe synchronous area ran as one machine that evening, from Portugal to Poland, and its frequency wandered by tens of millihertz around 50 Hz as load and generation shifted (Chapter 15). Transmission operators and a number of research groups log that frequency continuously. The geocoder's hum check needs a record covering 18:30 to 20:40 Coordinated Universal Time (UTC) to leave `dataset_gap`. The record needs one value per second or better, no gaps longer than two seconds and a stated accuracy. Such logs exist for later years in public archives; whether one survives for that evening is the first open question.
 
 ### The broadcast as it went out
 
-Hum survives only in audio that was never filtered or re-encoded through a codec that discarded it. The geocoder's Berlin submission describes a hypothetical 42-second clip. Chapter 17's re-computation suggests that a clip that short usually gives a band too wide to time anything, and occasionally a narrow band that could be wrong; minutes of continuous, unedited sound from one feed would be needed. A recording of the original broadcast, including the minutes around the start, made directly from the transmission, is the second open question.
+Hum survives only in audio that was never filtered or re-encoded through a codec that discarded it. The geocoder's Berlin submission describes a hypothetical 42-second clip. Chapter 17's re-computation suggests that a clip that short usually gives a band too wide to time anything, and occasionally a narrow band that could be wrong. Minutes of continuous, unedited sound from one feed would be needed. A recording of the original broadcast, including the minutes around the start, made directly from the transmission, is the second open question.
 
 ### Aircraft over Berlin that evening
 
-The idea that started Part VI was a video in which the Doppler curves of passing aircraft fixed a place and time. The geocoder declares that check and does not yet implement it. Flight tracks over the Olympiastadion between 19:30 and 19:40 UTC would say whether any aircraft could be heard, and if one could, its tone's Doppler curve against its known track would give a second clock that shares nothing with the grid. That independence is exactly what the decision rule demands before it will publish a time.
+The idea that started Part VI was a video in which the Doppler curves of passing aircraft fixed a place and time. The geocoder declares that check and does not yet implement it. Flight tracks over the Olympiastadion between 19:30 and 19:40 UTC would say whether any aircraft could be heard. If one could, its tone's Doppler curve against its known track would give a second clock that shares nothing with the grid. That independence is exactly what the decision rule demands before it will publish a time.
 
 ### A camera's own clock
 
@@ -68,12 +68,12 @@ Any one of these records would not finish the account by itself. Any two that sh
 
 ## Corrections are results too
 
-The other way to move this book on is to correct it. The chapters quote numbers from repositories that sometimes disagree with each other: two split arrays for the same race, two local times for the same start, three labels for one training session. Where the book had to choose, it says which source it followed. A reader who holds a better source for any of those numbers, or who can show that a derivation in Part I or a model in Part V was misread, adds to the record in the same way a missing frequency log would.
+The other way to move this book on is to correct it. The chapters quote numbers from repositories that sometimes disagree with each other: two split arrays for the same race, two local times for the same start, three labels for one training session. Where the book had to choose, it says which source it followed. Suppose a reader holds a better source for any of those numbers, or can show that a derivation in Part I or a model in Part V was misread. That reader adds to the record in the same way a missing frequency log would.
 
 The dossiers in the appendix keep each repository's full lab notebook, rebuilt every hour from the repositories themselves, so a correction made upstream reaches this book on its own. The words of the chapters change only when someone edits them.
 
 ## Where the next page comes from
 
-The programme that began with a 1.20-second gap between one sprinter and the fastest man in history ended somewhere neither of them would have predicted: with a method for asking any recording whether a single physical world explains everything it carries, and with that method's rule for corroboration adopted by catalogues of road friction and of corporate cost (Part VII). The race that started it remains the method's first and still-undecided claim.
+The programme that began with a 1.20-second gap between one sprinter and the fastest man in history ended somewhere neither of them would have predicted. It ended with a method for asking any recording whether a single physical world explains everything it carries. And it ended with that method's rule for corroboration adopted by catalogues of road friction and of corporate cost (Part VII). The race that started it remains the method's first and still-undecided claim.
 
 The next page of this book will be written when one of the four records above turns up, or when a reader writes with a correction. The address is at the foot of the contents page.

@@ -1,0 +1,103 @@
+language,route,check,family,severity,named_by,on_refusal
+sangoma .sgn,the chat,construct-bars,time and position,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,floor-declared,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,floor-negotiation,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,floor-on-target,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,floor-positivity,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,headroom,physics and ranges,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,latency,physics and ranges,warning,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,operator-known,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,operator-unrendered,vocabulary,warning,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,over-claim,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-axis,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-construct,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-duplicate,form,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-empty,form,warning,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-exp,form,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,pad-still,form,warning,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,param-duplicate,form,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,param-known,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,param-range,physics and ranges,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,param-resolution,resolution,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,reachability,reachability,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,set-bar,time and position,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,signal-kind,physics and ranges,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,species-declared,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,stage-duplicate,form,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,stage-ref,vocabulary,error,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,target-required,reachability,error or warning,the checker,verdict on the Approve card; printing refuses it
+sangoma .sgn,the chat,syntax,form,error,the checker,verdict on the Approve card; printing refuses it
+mishima .mma,the chat,coherence,reachability,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,floor-declared,resolution,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,floor-negotiation,resolution,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,floor-positivity,resolution,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,mandatory-not,form,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,saturation,reachability,error,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,undiscriminated,reachability,warning,the checker,verdict on the Approve card; running refuses it
+mishima .mma,the chat,syntax,form,error,the checker,verdict on the Approve card; running refuses it
+plan .plan,the chat,effect,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,empty,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,empty-change,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,extra-words,form,warning,the checker,playing the plan refuses it
+plan .plan,the chat,keep-first,form,warning,the checker,playing the plan refuses it
+plan .plan,the chat,no-range,time and position,error,the checker,playing the plan refuses it
+plan .plan,the chat,no-tags,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,number,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,outside-pass,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,param-value,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,past-the-end,time and position,warning,the checker,playing the plan refuses it
+plan .plan,the chat,phrase-contested,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,phrase-not-a-part,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,phrase-unknown,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,play,time and position,error,the checker,playing the plan refuses it
+plan .plan,the chat,range,time and position,error,the checker,playing the plan refuses it
+plan .plan,the chat,silent-target,time and position,warning,the checker,playing the plan refuses it
+plan .plan,the chat,solo-window,time and position,warning,the checker,playing the plan refuses it
+plan .plan,the chat,time,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,unknown,form,error,the checker,playing the plan refuses it
+plan .plan,the chat,unknown-bus,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,unknown-change,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,unknown-param,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,unknown-track,vocabulary,error,the checker,playing the plan refuses it
+plan .plan,the chat,window,time and position,error,the checker,playing the plan refuses it
+plan .plan,the chat,window-outside,time and position,warning,the checker,playing the plan refuses it
+machtig .mix,the set's prompt,control,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,control-range,physics and ranges,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,control-silent,time and position,warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,deck,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,deck-analysed,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,deck-track,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,deck-unique,form,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,drift,physics and ranges,warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,hold,form,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,hold-length,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,hold-open,time and position,warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,hold-playing,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,marker,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,marker-reached,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,own-marker,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,pad-length,form,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,pad-position,physics and ranges,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,pad-program,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,ramp,form,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,release,time and position,warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,sangoma,vocabulary,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,stop,time and position,warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,swap,form,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,swap-ended,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,sync,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,sync-range,physics and ranges,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,tempo,time and position,error or warning,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,time,time and position,error,the checker,Accept disabled; one retry; rendering refuses it
+machtig .mix,the set's prompt,syntax,form,error,the checker,Accept disabled; one retry; rendering refuses it
+mix patch,the chat,"target is master, a track or a bus that exists",vocabulary,error,the book,the whole patch is refused
+mix patch,the chat,"field is gain_db, pan, mute or solo",vocabulary,error,the book,the whole patch is refused
+mix patch,the chat,value has the field's type,form,error,the book,the whole patch is refused
+mix patch,the chat,an insert is a known effect with known parameters,form,error,the book,the whole patch is refused
+mix patch,the chat,an insert index exists,vocabulary,error,the book,the whole patch is refused
+mix patch,the chat,gain held to -96..24 dB,physics and ranges,clamped,the book,the whole patch is refused
+mix patch,the chat,pan held to -1..1,physics and ranges,clamped,the book,the whole patch is refused
+distinctions,every render,the reply holds a JSON object of distinctions,form,dropped,the book,the word is dropped
+distinctions,every render,no judgement word (18 listed),no verdicts,dropped,the book,the word is dropped
+distinctions,every render,at most 48 characters,form,dropped,the book,the word is dropped
+distinctions,every render,at most 8 distinctions,form,truncated,the book,the word is dropped

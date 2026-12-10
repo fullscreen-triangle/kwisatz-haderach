@@ -18,6 +18,16 @@ columns, and runs every chart spec through spectacular's own validator):
 
 It must print `clean` before a chapter is committed. `book.py`'s docstring is the full syntax.
 
+Then review the prose with martial (profile `general`, 35-word sentence cap). Keep a copy of the
+chapters before editing and pass it with `--against` to catch new numbers, citations or stronger
+claims:
+
+    python story.py martial <id> [NN-slug …] [--against <copy dir>]
+
+The command blanks the front matter and points `.html` links at their source chapters, so
+the report holds only real problems. Fix the `[agent]` problems. Never invent a number or
+an expansion to clear one. Leave the `[author]` problems for the author.
+
 ## Voice
 
 A science magazine's long-form feature (Quanta, Scientific American), not a diary:
@@ -39,8 +49,8 @@ A science magazine's long-form feature (Quanta, Scientific American), not a diar
 
 ## Figures
 
-- Data files are CSV in `data/`, named `NN-what.csv` after the chapter that introduced them, kept
-  under about 2 MB (downsample long series). Numeric codes that are categories are declared
+- Data files are CSV in `data/`. Each name starts with the `NN-` of the chapter that introduced
+  it, followed by what it holds. Keep each under about 2 MB (downsample long series). Numeric codes that are categories are declared
   `nominal` in the spec's `fields`.
 - A file can instead be read from a **public** repository at build time (`data = [...]` in the
   front matter), so the figure follows the repository as it changes.

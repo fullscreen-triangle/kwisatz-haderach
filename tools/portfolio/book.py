@@ -378,7 +378,7 @@ def resolve_download(fm: dict, downloads: dict | None) -> dict | None:
 def download_box(dl: dict, up: str) -> str:
     mb = dl["size"] / 1e6
     return (f'<div class="dlbox"><a class="dlbtn" href="{up}download/{e(dl["name"])}" download>Download the installer</a>'
-            f'<p class="dlmeta">{e(dl["platform"])} · {e(dl["name"])} · {mb:.1f} MB</p>'
+            f'<p class="dlmeta">{e(dl["platform"])} · {e(dl["name"].rsplit("/", 1)[-1])} · {mb:.1f} MB</p>'
             f'<p class="dlsum">SHA-256 <code>{e(dl["sha256"])}</code></p></div>')
 
 

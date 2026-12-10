@@ -70,3 +70,15 @@ def test_products_link_to_their_pages_and_book_has_a_buy_link():
     assert build.render_products(None) == "" and build.render_products({"id": "p", "pages": []}) == ""
     item = build.book_item({"title": "B", "url": "https://r", "buy": "https://www.amazon.com/dp/1", "buy_label": "Amazon"})
     assert 'href="https://r"' in item and '<a href="https://www.amazon.com/dp/1">Amazon</a>' in item
+
+
+def test_downloads_publish_one_level_of_folders(tmp_path):
+    src = tmp_path / "state" / "downloads"
+    (src / "folly").mkdir(parents=True)
+    (src / "App-1-setup.exe").write_bytes(b"a")
+    (src / "folly" / "latest.json").write_text("{}")
+    (src / "folly" / "bad name.exe").write_bytes(b"x")
+    out = tmp_path / "out"
+    found = build.publish_downloads(tmp_path / "state", out)
+    assert set(found) == {"App-1-setup.exe", "folly/latest.json"}
+    assert (out / "download" / "folly" / "latest.json").exists() and not (out / "download" / "folly" / "bad name.exe").exists()

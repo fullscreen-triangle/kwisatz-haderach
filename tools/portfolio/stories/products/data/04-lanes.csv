@@ -1,0 +1,18 @@
+source,target,lane,carries,path
+question,reader model,the person,the question,setup
+reader model,1 propose,models (actors),positions without cells,setup
+contract file,freeze,the person,contracts with their cells,setup
+1 propose,freeze,models (actors),candidates and spellings,setup
+freeze,2 report,coordinator and decision core,"frozen contracts, cells in each model's own order",setup
+freeze,3 witness,coordinator and decision core,frozen cells and their spellings,setup
+3 witness,4 settle,search engines (sources),one observation per independent source,sources: settle and decide
+3 witness,6 decide,search engines (sources),one observation per independent source,sources: settle and decide
+4 settle,ledger,coordinator and decision core,"settlements, basis sources",record
+a person's settlement,ledger,the person,"settlements, basis person",record
+2 report,ledger,models (actors),every report and refusal,record
+ledger,5 calibrate,the ledger,latest report on each settled node,record
+5 calibrate,models as one,the ledger,"rates per model version, from 5 settled reports",models: one averaged observation
+2 report,models as one,models (actors),this run's reports,models: one averaged observation
+models as one,6 decide,coordinator and decision core,"one observation, only on nodes the sources left open",models: one averaged observation
+6 decide,node states,coordinator and decision core,statuses and states,output
+node states,next run,coordinator and decision core,"needs: candidates, evidence, reach",output

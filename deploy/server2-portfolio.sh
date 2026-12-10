@@ -7,7 +7,7 @@
 #     tar czf - -C tools/portfolio $(cat tools/portfolio/SHIPPED) #       | ssh olduvai 'rm -rf /root/portfolio-upload && mkdir -p /root/portfolio-upload && tar xzf - -C /root/portfolio-upload'
 #     ssh olduvai 'bash -s' < deploy/server2-portfolio.sh
 # Installers offered for download (never in git) go beside the upload first:
-#     ssh olduvai 'mkdir -p /root/portfolio-upload/downloads' && scp <file> olduvai:/root/portfolio-upload/downloads/
+#     scp -r <file or folder> olduvai:/root/portfolio-upload/downloads/   (one level of folders, e.g. folly/)
 # They are kept in the state dir and published under /download/ by every build.
 #
 # Isolation, deliberately:
@@ -47,7 +47,8 @@ install -d -m 755 -o $U -g $U "$WWW"
 install -d -m 700 -o $U -g $U "$STATE"
 install -d -m 755 -o $U -g $U "$STATE/downloads"
 if [ -d "$UP/downloads" ]; then
-  for f in "$UP"/downloads/*; do [ -f "$f" ] && install -m 644 -o $U -g $U "$f" "$STATE/downloads/"; done
+  cp -r "$UP"/downloads/. "$STATE/downloads/"
+  chown -R $U:$U "$STATE/downloads"; chmod -R a+rX,go-w "$STATE/downloads"
 fi
 
 say "systemd units (hourly build)"
@@ -107,6 +108,9 @@ $HOST {
 	header {
 		X-Content-Type-Options nosniff
 		Referrer-Policy no-referrer
+		# The site is rebuilt hourly: a browser must ask again (a 304 when nothing changed),
+		# never show a page it kept from an earlier build.
+		Cache-Control no-cache
 		-Server
 	}
 	try_files {path} {path}.html {path}/index.html

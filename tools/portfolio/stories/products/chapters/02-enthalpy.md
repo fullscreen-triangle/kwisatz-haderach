@@ -11,11 +11,11 @@ A research group rarely holds its knowledge in one place. One member has chromat
 
 Enthalpy is a small system built to remove the coordinator. Its README describes it in one sentence: "A project as one computer."[^readme] Every person keeps working with their own AI and their own data. A question goes out as a **contract**, a file that names no one. Every node answers from what its holder can witness, and what leaves a node is never data but **acts**: statements of which values the holder can rule out. What the project knows is what all those acts, taken together, leave possible. No one computes it on behalf of the others. Anyone holding the shared folder can compute it, and every node does.
 
-This page takes the system apart in the order its explainer does: the vocabulary, the arithmetic of exclusion, the standings computed from it, the release boundary that keeps raw data at home, the contracts that carry only a gap, the rule by which a contract closes with no one to close it, the modules that compute values, and the two engines that compute the same answers. It then examines a synthetic record of 200,000 acts and states what the design does not hide and what is not yet built. Every figure is computed by the book from the system's own rules and published numbers; where the book re-implements a rule to make a figure, it checks the re-implementation against the system's own output.
+This page takes the system apart in the order its explainer does. It starts with the vocabulary, the arithmetic of exclusion and the standings computed from it, then the release boundary that keeps raw data at home. Next come the contracts that carry only a gap and the rule by which a contract closes with no one to close it. Last come the modules that compute values and the two engines that compute the same answers. It then examines a synthetic record of 200,000 acts and states what the design does not hide and what is not yet built. Every figure is computed by the book from the system's own rules and published numbers; where the book re-implements a rule to make a figure, it checks the re-implementation against the system's own output.
 
 ## Eight words
 
-The design rests on a short vocabulary, and the explainer gives it as a table.[^explainer-words] The examples come from the system's demonstration, a six-holder project about the retention of caffeine and related compounds on a reversed-phase column, with small invented data.
+The design rests on a short vocabulary, and the explainer gives it as a table.[^explainer-words] The examples come from the system's demonstration, a six-holder project with small invented data. It concerns the retention of caffeine and related compounds on a reversed-phase column.
 
 | Word | Meaning | Example from the demonstration |
 |---|---|---|
@@ -28,11 +28,11 @@ The design rests on a short vocabulary, and the explainer gives it as a table.[^
 | **contract** | A question as a file: item, respect, and what must hold | `{"item":"caffeine@C18-A","requires":"determined","respect":"retention_factor"}` |
 | **rest** | "I looked at this state and have nothing to add" | each node rested on all six contracts |
 
-Two of the words carry most of the weight. A **respect** fixes, once and for all, what the project can tell apart: a respect once used is never redefined, because "the meaning of every cell would otherwise change under the acts that already name it"; a new resolution is a new respect.[^schema] An **act** is the only thing the system keeps. Everything else, including the answer to every question, is recomputed from the acts whenever it is read.
+Two of the words carry most of the weight. A **respect** fixes, once and for all, what the project can tell apart. A respect once used is never redefined, because "the meaning of every cell would otherwise change under the acts that already name it". A new resolution is a new respect.[^schema] An **act** is the only thing the system keeps. Everything else, including the answer to every question, is recomputed from the acts whenever it is read.
 
 ## An answer is what it rules out
 
-The central idea is stated in the explainer as a claim: an answer is not a value but the set of cells it leaves possible, and answers from different holders intersect, so "a value can be settled by people who each know only part of it."[^explainer-exclusion]
+The central idea is stated in the explainer as a claim. An answer is not a value but the set of cells it leaves possible, and answers from different holders intersect, so "a value can be settled by people who each know only part of it."[^explainer-exclusion]
 
 ### Cells instead of numbers
 
@@ -46,9 +46,9 @@ A measured value is never a point. A reading $v \pm u$ becomes the cells its int
 
 $$C(v, u) = \bigl[\,c(v - u),\ c(v + u)\,\bigr], \qquad c(x) = \left\lfloor \frac{x - \ell}{\rho} + 10^{-9} \right\rfloor,$$
 
-clipped to the range. The small constant keeps a value printed as 0.3 from falling into the cell below through binary rounding.[^schema] The act that carries the reading is a `within` act: it names the cells, and every other cell is excluded.
+clipped to the range. The small constant keeps a value printed as 0.3 from falling into the cell below through binary rounding.[^schema] The act that carries the reading is a `within` act. It names the cells, and every other cell is excluded.
 
-The choice has a consequence the specification makes explicit. Floating-point numbers never enter an act's identity, "because two languages print them differently"; a measured value is kept as the cells it excludes to.[^acts] Two implementations, one in Python and one in Rust, can therefore hash the same act to the same identity.
+The choice has a consequence the specification makes explicit. Floating-point numbers never enter an act's identity, "because two languages print them differently". A measured value is kept as the cells it excludes to.[^acts] Two implementations, one in Python and one in Rust, can therefore hash the same act to the same identity.
 
 ### Intersection
 
@@ -93,7 +93,7 @@ No row leaves one cell. All four together leave only cell 90, the interval [4.50
 
 ### Merging is a set union
 
-An act is identified by the SHA-256 hash of its canonical JSON: sorted keys, no spaces, raw UTF-8, no floats. The same act written twice is one act, and merging two records is a set union, which is commutative, associative and idempotent.[^acts] Each node appends only to its own file, so no two nodes ever write the same file, and reading the project's state is the union of the files. The shared place can be any synchronised folder.
+An act is identified by the SHA-256 hash of its canonical JSON: sorted keys, no spaces, raw UTF-8, no floats. The same act written twice is one act. Merging two records is a set union, which is commutative, associative and idempotent.[^acts] Each node appends only to its own file, so no two nodes ever write the same file. Reading the project's state is the union of the files. The shared place can be any synchronised folder.
 
 ```aside Why a union is enough
 In the language of distributed systems, a record of acts is a *grow-only set*, the simplest conflict-free replicated data type. Two replicas that have seen the same acts, in any order and with any repetitions, hold the same set. Because every standing is a function of the set alone, two nodes that hold the same acts compute the same standings, with no protocol for agreeing on them. The price is that nothing can be deleted: an act once released stays released, and a mistaken one can only be outweighed, contradicted or left out by whoever uses it. A tampered act shows itself, because its content no longer hashes to its identity; where two copies claim one identity, the one whose content hashes to it is kept, "so a forged copy cannot shadow the act it imitates."[^standing]
@@ -135,7 +135,7 @@ A refuted commitment leaves the class, and the name it carried a value to falls 
 
 ### Why clashes are pairwise on a line and not on a list
 
-The test suite contains a pair of tests that look like a technicality and rest on a theorem: "a clash of intervals is pairwise; listed cells clash as a set only."[^tests-core] When witnessed acts on a quantity leave nothing, the standings module names the acts that clash by looking for disjoint pairs, and on a quantity it always finds one.
+The test suite contains a pair of tests that look like a technicality and rest on a theorem. The theorem reads: "a clash of intervals is pairwise; listed cells clash as a set only."[^tests-core] When witnessed acts on a quantity leave nothing, the standings module names the acts that clash. It finds them by looking for disjoint pairs, and on a quantity it always finds one.
 
 The reason is Helly's theorem in one dimension, which has a two-line proof. Let the acts name intervals $[a_i, b_i]$. Their intersection is $[\max_i a_i,\ \min_j b_j]$, which is empty exactly when $\max_i a_i > \min_j b_j$. Take $i^*$ attaining the maximum left end and $j^*$ attaining the minimum right end: then $a_{i^*} > b_{j^*}$, so intervals $i^*$ and $j^*$ are themselves disjoint. Any empty intersection of intervals contains a disjoint pair, and that pair identifies two holders of whom at least one erred.
 
@@ -155,7 +155,7 @@ On a listed respect no such pair need exist. Three acts naming $\{a, b\}$, $\{b,
 
 ## Only cells leave a node
 
-The demonstration's holders keep their raw retention and hold-up times on their own machines. The explainer states the rule as a claim: raw data never leave; a holder's policy names which respects may leave, how coarsely, and a budget in bits per item; because every released act stays in the record, disclosure is always computable, and an act that would pass the budget becomes a decline.[^explainer-release]
+The demonstration's holders keep their raw retention and hold-up times on their own machines. The explainer states the rule as a claim. Raw data never leave, and a holder's policy names which respects may leave, how coarsely, and a budget in bits per item. Because every released act stays in the record, disclosure is always computable, and an act that would pass the budget becomes a decline.[^explainer-release]
 
 ### The boundary
 
@@ -166,7 +166,7 @@ Every act passes the holder's release boundary before it is appended. A holder's
 - `groups`: a listed respect is released by groups of cells;
 - `budget_bits`: how much the holder's released acts may exclude, in total, for one item on this respect.
 
-Only the cells leave. The reading as written, which can carry more precision than a cell, is stripped, and so is the name of the private table it came from. The one source that may leave is the digest of a module, which any node can fetch and rerun.[^release] The test suite checks the strongest form of the claim on the demonstration's files: none of the raw numbers of the holders' private tables, and none of their file or column names, appears anywhere in the shared record.[^tests-field]
+Only the cells leave. The reading as written, which can carry more precision than a cell, is stripped, and so is the name of the private table it came from. The one source that may leave is the digest of a module, which any node can fetch and rerun.[^release] The test suite checks the strongest form of the claim on the demonstration's files. None of the raw numbers of the holders' private tables, and none of their file or column names, appears anywhere in the shared record.[^tests-field]
 
 ### Bits
 
@@ -203,7 +203,7 @@ The boundary never widens a reading to fit the budget; it releases it as the pol
 
 $$n \;\ge\; \frac{N}{2^{B}}.$$
 
-On the 400-cell retention factor, a budget of 8 bits forbids only a single cell ($n \ge 1.56$, so two cells suffice), while a budget of 3 bits requires $n \ge 50$ cells, an interval 2.5 wide in $k$. Fay's 3-bit budget is in effect a policy that paraxanthine's retention factor is released, if at all, only to within an interval 2.5 wide, an eighth of the respect's range. Her node coarsens nothing, so no reading she holds can pass. The book's sweep below makes the trade visible for one reading at $k = 4.52$.
+On the 400-cell retention factor, a budget of 8 bits forbids only a single cell ($n \ge 1.56$, so two cells suffice). A budget of 3 bits requires $n \ge 50$ cells, an interval 2.5 wide in $k$. Fay's 3-bit budget is in effect a policy that paraxanthine's retention factor is released, if at all, only to within an interval 2.5 wide, an eighth of the respect's range. Her node coarsens nothing, so no reading she holds can pass. The book's sweep below makes the trade visible for one reading at $k = 4.52$.
 
 ```chart
 {"caption": "The release boundary for one reading at k = 4.52 on the 400-cell retention factor (the book's sweep, by the specification's rules), for uncertainties from 0.0025 to 0.5, six coarsenings and three budgets. Click **3 bits** in the budget bars and then **released** in the outcome bars: nothing gets through but readings coarsened to 32-cell blocks that straddle a block edge and so leave 64 cells; an uncoarsened reading would need an uncertainty above 1.2 to touch 50 cells. Click **8 bits** and **declined**: only the narrowest uncoarsened readings, which touch a single cell. Brush the scatter's upper left to see which coarsenings keep the most information.",
@@ -228,11 +228,11 @@ The budget is kept per item and per respect, which is what the specification def
 
 ## Modules, and judgment where answers are used
 
-Ana and ben do not hold retention factors. They hold retention and hold-up times, and compute the factor with a **module**. A module computes one respect from others, for one item at a time, and is installed by an act that names the digest of its bytes and of its manifest: the respects it reads and writes, and its cases, inputs with the outputs its author expects.[^modules]
+Ana and ben do not hold retention factors. They hold retention and hold-up times, and compute the factor with a **module**. A module computes one respect from others, for one item at a time. It is installed by an act that names the digest of its bytes and of its manifest. The manifest holds the respects it reads and writes, and its cases, inputs with the outputs its author expects.[^modules]
 
 ### Portable and bounded
 
-A portable module is WebAssembly that imports nothing: no clock, no files, no network. The host checks this before the first run, so a module can only return its output, and the output still has to pass the release boundary. It runs under a fuel limit of fifty million units, which stops a module that never returns. It exports exactly three things, its memory, an `alloc` function and a `run` function that takes the input as JSON and returns the output as JSON packed into a 64-bit pointer and length.[^modules] A **native** module, by contrast, runs only on a node whose configuration maps its name to a local command; elsewhere it is declined with that reason "instead of pretending to run."[^modules]
+A portable module is WebAssembly that imports nothing: no clock, no files, no network. The host checks this before the first run, so a module can only return its output, and the output still has to pass the release boundary. It runs under a fuel limit of fifty million units, which stops a module that never returns. It exports exactly three things: its memory, an `alloc` function and a `run` function. The `run` function takes JSON input and returns JSON output packed into a 64-bit pointer and length.[^modules] A **native** module, by contrast, runs only where a node's configuration maps its name to a local command. Elsewhere it is declined with that reason "instead of pretending to run."[^modules]
 
 ### The retention factor
 
@@ -275,15 +275,15 @@ The second derivative term is the one that matters in practice. Because $u_k$ ca
 
 ### No check where the answer is produced
 
-The most unusual decision in the design concerns who checks a module. An earlier version had nodes verify a module's conformance cases before running it. The current one does not. The explainer states the position as a claim: no node checks anything before it answers, not even a module someone else wrote; a result computed with a module carries the module's digest; and the AI that asked "chooses what helps its task and leaves out the rest, right or wrong."[^explainer-judgment]
+The most unusual decision in the design concerns who checks a module. An earlier version had nodes verify a module's conformance cases before running it. The current one does not. The explainer states the position as a claim. No node checks anything before it answers, not even a module someone else wrote, and a result computed with a module carries the module's digest. The AI that asked "chooses what helps its task and leaves out the rest, right or wrong."[^explainer-judgment]
 
-The reasoning in the node's documentation is that a module someone else's AI wrote is that holder's own tool, and nobody has to run it. A node runs it only if its policy allows it (from holders it trusts to install, or by digest), and only to answer a contract. "A wrong result is still information; against other answers it shows as a clash."[^node] The function that reruns a module's cases, `conformance()`, remains, but as a tool for whoever judges a result, not as a gate on the producing side.[^modules]
+The reasoning in the node's documentation is that a module someone else's AI wrote is that holder's own tool, and nobody has to run it. A node runs it only if its policy allows it (from holders it trusts to install, or by digest), and only to answer a contract. "A wrong result is still information; against other answers it shows as a clash."[^node] The function that reruns a module's cases, `conformance()`, remains. It serves as a tool for whoever judges a result, not as a gate on the producing side.[^modules]
 
 Theobromine is the demonstration's case. Ana computes its retention factor with the module from her times and gets [1.55, 1.65); dan measured it in his notebook as [2.05, 2.15). The two do not overlap. One of them is wrong, and the record shows it as **contested**, with both sources named, instead of hiding it behind a check. Whoever asked can rerun the module's cases, compare ana's inputs (which never left her node) with dan's method, ask a third holder, or leave theobromine out.
 
 ## A contract carries only the gap
 
-The explainer's claim about contracts is the one that gives the system its shape: the asker's AI knows what it already has and why it needs the rest; only the missing piece goes out, and it names no one. "Each contract is an isolated subtask: another AI can answer it, but cannot know why it was needed or how it will be used."[^explainer-contracts]
+The explainer's claim about contracts is the one that gives the system its shape. The asker's AI knows what it already has and why it needs the rest; only the missing piece goes out, and it names no one. "Each contract is an isolated subtask: another AI can answer it, but cannot know why it was needed or how it will be used."[^explainer-contracts]
 
 A contract is a file in the shared place whose content is exactly three keys and whose name is the SHA-256 of that content:
 
@@ -292,9 +292,9 @@ contracts/f7c0ab9e2dfc….json
 {"item":"caffeine@C18-A","requires":"determined","respect":"retention_factor"}
 ```
 
-There is no asker, no time and no words in it. Two people asking the same thing write the same file, "so the shared place cannot even count how often a gap was asked."[^contracts] The asker's own node keeps the question in words, its time and its reason in a private file in its home, which never leaves; only the browser view served from that node marks those contracts as the holder's own. The requirement is one of two values, `determined` or `corroborated`. A file that is anything else is rejected with one of three fixed reasons, worded identically in Python and Rust: "not a contract", "id does not match content", "unknown respect".[^contracts]
+There is no asker, no time and no words in it. The asker's own node keeps the question in words, its time and its reason in a private file in its home, which never leaves. Only the browser view served from that node marks those contracts as the holder's own. Two people asking the same thing write the same file, "so the shared place cannot even count how often a gap was asked."[^contracts] The requirement is one of two values, `determined` or `corroborated`. A file that is anything else is rejected with one of three fixed reasons, worded identically in Python and Rust: "not a contract", "id does not match content", "unknown respect".[^contracts]
 
-What a holder can answer is never written by the holder. A **profile**, the system's account of what each holder is, is derived from the released acts alone: the respects a holder has witnessed values on, what it computed, what it declined, the modules it installed, how many contracts it looked at.[^standing] "Nothing here is a description someone gave of themselves."
+What a holder can answer is never written by the holder. A **profile**, the system's account of what each holder is, is derived from the released acts alone. It holds the respects a holder has witnessed values on, what it computed and declined, the modules it installed and how many contracts it looked at.[^standing] "Nothing here is a description someone gave of themselves."
 
 ## Closing a contract with no one to close it
 
@@ -306,7 +306,7 @@ The state of a position is a digest:
 
 $$\text{seen}(\pi) \;=\; \mathrm{SHA\text{-}256}\bigl(\operatorname{sorted}\ \{\,\text{ids of acts on }\pi,\ \text{commitments on its item},\ \text{installs writing its respect}\,\}\bigr).$$
 
-Rests themselves are left out, so resting does not reopen anything. A rest is timeless: its `at` field is empty, so the same rest written twice is one act.[^acts] When any act bearing on the position is added, the digest changes, every rest on it goes stale, and every member is waiting again. "Nobody schedules this."[^explainer-closure] A node skips every contract on which it has already rested at the current digest, so a project in which nothing changes costs nothing: the test suite checks that a node stepping again after the fixed point appends nothing and does not even log a probe.[^tests-contracts]
+Rests themselves are left out, so resting does not reopen anything. A rest is timeless: its `at` field is empty, so the same rest written twice is one act.[^acts] When any act bearing on the position is added, the digest changes. Every rest on it then goes stale, and every member is waiting again. "Nobody schedules this."[^explainer-closure] A node skips every contract on which it has already rested at the current digest. A project in which nothing changes therefore costs nothing. The test suite checks that a node stepping again after the fixed point appends nothing and does not even log a probe.[^tests-contracts]
 
 The members are the holders with acts in the shared place. A contract is closed when every member's rests include the current digest:
 
@@ -328,7 +328,7 @@ Its outcome is then read off the position's standing, in a fixed order:[^standin
 
 ### The demonstration, act by act
 
-The demonstration's set-up appends two acts: ana installs the module, and ben commits that 1,3,7-trimethylxanthine is caffeine. Four holders post six contracts. Then a loop steps every node in turn until a full round adds nothing, a loop the source describes as standing in "for nodes running on their own machines."[^demo] The book re-implemented the step rule from the specification and ran it on what each holder can say. It reaches the demonstration's published end state exactly: a fixed point after three rounds, 58 acts, six contracts closed with nobody waiting.[^explainer-closure]
+The demonstration's set-up appends two acts: ana installs the module, and ben commits that 1,3,7-trimethylxanthine is caffeine. Four holders post six contracts. Then a loop steps every node in turn until a full round adds nothing. The source describes the loop as standing in "for nodes running on their own machines."[^demo] The book re-implemented the step rule from the specification and ran it on what each holder can say. It reaches the demonstration's published end state exactly: a fixed point after three rounds, 58 acts, six contracts closed with nobody waiting.[^explainer-closure]
 
 Round 1 holds 36 acts: nine `within` acts, three declines and 24 rests. Round 2 holds 20 acts, all of them rests. Round 3 adds nothing. The rests of round 2 are the cost of having no coordinator: they are the nodes that had looked at a position before a later node in the round changed it, looking again.
 
@@ -371,9 +371,9 @@ and with every node reading the same state at the start of a round,
 
 $$R_{\text{sync}} \;=\; 2N - a.$$
 
-With no answer at all, $R = N$. Applied to the demonstration's six contracts in its order of nodes, the first formula gives $7 + 6 + 8 + 11 + 6 + 6 = 44$ rests, which is the demonstration's count (24 in round 1, 20 in round 2). Paraxanthine is the expensive contract: fay, the only holder, steps last, so the five nodes before her rest once on the empty state and once on her decline.
+With no answer at all, $R = N$. Applied to the demonstration's six contracts in its order of nodes, the first formula gives $7 + 6 + 8 + 11 + 6 + 6 = 44$ rests. The total is the demonstration's count (24 in round 1, 20 in round 2). Paraxanthine is the expensive contract: fay, the only holder, steps last, so the five nodes before her rest once on the empty state and once on her decline.
 
-Two consequences follow. First, closure costs between one and two rests per member per contract, for any number of members, and the bound does not depend on how many answer. Second, the order matters for the count but not for the result. Running the demonstration's nodes in reverse order, the book's re-implementation reaches the same six outcomes in the same three rounds with 63 acts instead of 58, because fay, stepping first, now forces four other contracts to be looked at again. The test suite checks the result's independence of order; it does not compare the counts.[^tests-order]
+Two consequences follow. First, closure costs between one and two rests per member per contract, for any number of members, and the bound does not depend on how many answer. Second, the order matters for the count but not for the result. Running the demonstration's nodes in reverse order, the book's re-implementation reaches the same six outcomes in the same three rounds with 63 acts instead of 58. The extra acts arise because fay, stepping first, now forces four other contracts to be looked at again. The test suite checks the result's independence of order; it does not compare the counts.[^tests-order]
 
 The three rounds are not specific to six holders. In the demonstration no answer depends on another holder's answer: modules read only the holder's own sources. Every answerer therefore answers in round 1, the position stops changing within that round, everyone rests on the final state in round 2, and round 3 is empty. The bound holds for any number of nodes under that premise. A project in which one contract's answer became the input of another node's module would need one more round for each link of such a chain.
 
@@ -395,19 +395,19 @@ The three rounds are not specific to six holders. In the demonstration no answer
 
 ## The holder's own AI does the work
 
-A second design position concerns what contracts may ask for. The explainer puts it bluntly: the personal AI handles "about nine tasks in ten" on its own; when it meets something search does not resolve, it asks other AIs for the specific information it lacks, "never for a module or other work", then builds what it needs from the answers. "If it asked others to do the work, there would be no reason to have it."[^explainer-work]
+A second design position concerns what contracts may ask for. The explainer puts it bluntly: the personal AI handles "about nine tasks in ten" on its own. When it meets something search does not resolve, it asks other AIs for the specific information it lacks, "never for a module or other work". It then builds what it needs from the answers. "If it asked others to do the work, there would be no reason to have it."[^explainer-work]
 
-The mechanism enforces the first half of the position and leaves the second as a claim. There is no field in which to ask for work: a contract has exactly three keys, and anything else is rejected as "not a contract". The holder's model sits at the two ends of the system and never in the middle.[^agent] At one end it **reads**: it turns a question in words into positions of the schema, shown only the schema and the item names the record already holds, never any data. A model's reading is held to the schema, so an unknown respect becomes a stated assumption, not a position. At the other end it may **answer**, if the holder's policy allows it and the holder's sources and modules have nothing: it states what it believes as a `within` act with method `model`, which never makes a position determined and is marked refuted when witnessed acts exclude it. Everything between, the intersection, the standings, the release boundary, is computed without a model. The configured provider may be a commercial API, any endpoint that speaks the chat-completions protocol, or none, in which case questions are read by matching words and nothing is answered.
+The mechanism enforces the first half of the position and leaves the second as a claim. There is no field in which to ask for work: a contract has exactly three keys, and anything else is rejected as "not a contract". The holder's model sits at the two ends of the system and never in the middle.[^agent] At one end it **reads**: it turns a question in words into positions of the schema. It is shown only the schema and the item names the record already holds, never any data. A model's reading is held to the schema, so an unknown respect becomes a stated assumption, not a position. At the other end it may **answer**, if the holder's policy allows it and the holder's sources and modules have nothing. It then states what it believes as a `within` act with method `model`. Such an act never makes a position determined and is marked refuted when witnessed acts exclude it. Everything between, the intersection, the standings, the release boundary, is computed without a model. The configured provider may be a commercial API, any endpoint that speaks the chat-completions protocol, or none, in which case questions are read by matching words and nothing is answered.
 
 The explainer is explicit about the status of the second half: "This is a design position, not a measured result. The tests show that contracts can only ask for information. Whether nine tasks in ten need no contract has not been measured."[^explainer-work]
 
 ## Two engines, and a record of 200,000 acts
 
-The Python package is the reference implementation and the prototype. A Rust crate, `enthalpy-engine`, computes the same standings for large records. Parity tests compare whole outputs between the two, except for a human-readable text field, with bits equal to within $10^{-6}$: on the demonstration, on a synthetic record, on contracts and their states, and on a tampered and a malformed act, which both engines reject alike.[^engine]
+The Python package is the reference implementation and the prototype. A Rust crate, `enthalpy-engine`, computes the same standings for large records. Parity tests compare whole outputs between the two, except for a human-readable text field, with bits equal to within $10^{-6}$. They run on the demonstration, on a synthetic record, on contracts and their states, and on a tampered and a malformed act, which both engines reject alike.[^engine]
 
-For timing, the engine ships a deterministic generator of synthetic records. It uses a linear congruential generator, so that a synthetic record is the same on every machine, and writes acts by fixed proportions: of every hundred, 80 are intervals one to forty cells wide on a quantity respect $k$ of 10,000 cells, around each item's true cell, one in fifty of them centred 3,000 cells away so that some positions are contested; 12 are readings of a four-cell listed respect; six are contracts, each with a rest on a state that never existed; two are commitments between two random items.[^synth] The explainer reports one measurement on a record of 200,000 acts over 10,001 items and 50 holders: writing it took 84 s, and computing its standings 34 s, including verifying every act's hash, "one run … not tuned and not repeated, so treat it as an order of magnitude."[^explainer-engines]
+For timing, the engine ships a deterministic generator of synthetic records. It uses a linear congruential generator, so that a synthetic record is the same on every machine, and writes acts by fixed proportions. Of every hundred acts, 80 are intervals one to forty cells wide on a quantity respect $k$ of 10,000 cells, around each item's true cell. One in fifty of those intervals is centred 3,000 cells away so that some positions are contested. Of the rest, 12 are readings of a four-cell listed respect and six are contracts, each with a rest on a state that never existed. The last two are commitments between two random items.[^synth] The explainer reports one measurement on a record of 200,000 acts over 10,001 items and 50 holders. Writing it took 84 s, and computing its standings 34 s, including verifying every act's hash. The explainer calls the measurement "one run … not tuned and not repeated, so treat it as an order of magnitude."[^explainer-engines]
 
-The book regenerated the same record with the engine's own generator and default seed, and computed its standings with the engine: 92 s to write and 16 s to compute, again in one untuned run. It then re-implemented the generator and the standing rules in standard-library Python and obtained the engine's counts exactly: 19,074 positions, of which, on $k$, 3,276 determined, 3,656 narrowed, 2,212 contested and 857 unconfirmed, and on the shape respect 6,810 determined and 2,263 narrowed.
+The book regenerated the same record with the engine's own generator and default seed, and computed its standings with the engine: 92 s to write and 16 s to compute, again in one untuned run. It then re-implemented the generator and the standing rules in standard-library Python and obtained the engine's counts exactly. There are 19,074 positions. On $k$, 3,276 are determined, 3,656 narrowed, 2,212 contested and 857 unconfirmed; on the shape respect, 6,810 are determined and 2,263 narrowed.
 
 ```chart
 {"caption": "The standing of every position in the engine's synthetic record of 200,000 acts (the book's standard-library re-computation, which matches the engine's own output count for count). Click **contested** in the status bars: 2,212 positions on k, about 22 % of items, from a generator in which only one act in fifty is wrong. Click **determined** and then **yes** in the corroborated bars: 226 positions, all on the shape respect, none on k. Brush the acts histogram to see how the share of contested positions grows with the number of acts on a position.",
@@ -439,9 +439,9 @@ against the record's $2{,}212 / 10{,}001 = 0.221$. One wrong act in fifty become
 
 ## The browser view
 
-The command `enthalpy serve` draws, per position, one row per holder with what that holder's released acts leave possible and a band for what all of them leave together, plus the contracts, who narrowed what, the bits each holder released, the modules with the holders who answered with them, and the commitments. Started from a node's home, it adds that holder's budgets and the words of the holder's own contracts; started from the shared folder alone, it shows what anyone holding that folder could compute.[^serve]
+The command `enthalpy serve` draws, per position, one row per holder with what that holder's released acts leave possible and a band for what all of them leave together. It also shows the contracts, who narrowed what, the bits each holder released, the modules with the holders who answered with them, and the commitments. Started from a node's home, it adds that holder's budgets and the words of the holder's own contracts; started from the shared folder alone, it shows what anyone holding that folder could compute.[^serve]
 
-Its security design is narrow by intent. The server listens on the loopback interface only. A random token is made for each process and handed to the browser in the URL fragment, which browsers never send to a server; the page then sends it in a header. The token is never written to disk. Requests without it are refused, and so are requests whose Host header names anything other than the loopback address, so that a page on another site cannot reach the server by rebinding a domain name to the local machine. The served state carries cells, never raw values. Four tests check each of these properties.[^serve]
+Its security design is narrow by intent. The server listens on the loopback interface only. A random token is made for each process and handed to the browser in the URL fragment, which browsers never send to a server; the page then sends it in a header. The token is never written to disk. Requests without it are refused. So are requests whose Host header names anything other than the loopback address, so that a page on another site cannot reach the server by rebinding a domain name to the local machine. The served state carries cells, never raw values. Four tests check each of these properties.[^serve]
 
 ## What a contract does not hide
 
@@ -451,17 +451,17 @@ A contract carries no asker, so nothing in it links two contracts to one person.
 - **The transport.** A shared folder synchronised by a version-control system puts an author on every commit, and some synchronisation tools record which device wrote a file. Contracts need a channel that carries no author, or the name returns one layer down.
 - **Timing.** Files appear when they are written. A contract that appears shortly before one node's acts start can point at that node. Rests carry no time, and the asker's node treats its own contracts like everyone else's, but the synchronisation can still show who wrote first.
 
-There is a fourth limit, which the explainer records under what is not shown: the demonstration runs all nodes against one folder on one machine, and synchronisation between machines "is assumed to deliver files and has not been run."[^explainer-exclusion]
+There is a fourth limit, which the explainer records under what is not shown. The demonstration runs all nodes against one folder on one machine, and synchronisation between machines "is assumed to deliver files and has not been run."[^explainer-exclusion]
 
 ## Where the ideas come from
 
-The explainer names three sources.[^explainer-open] The constraint view, in which an answer is an exclusion and a derived answer carries the weakest standing of its premises, comes from the author's ontology papers on individuation by exclusion and relational partitioning chains. Error-budgeted contracts come from an earlier system of the author's. The principle of having no orchestrator comes from a composition argument: items that are each constrained give results constrained in the same way, so a result assembled from constrained answers needs no further authority to be trusted as far as its parts are.
+The explainer names three sources.[^explainer-open] One is the constraint view, in which an answer is an exclusion and a derived answer carries the weakest standing of its premises. It comes from the author's ontology papers on individuation by exclusion and relational partitioning chains. Error-budgeted contracts come from an earlier system of the author's. The principle of having no orchestrator comes from a composition argument. Items that are each constrained give results constrained in the same way. A result assembled from constrained answers therefore needs no further authority to be trusted as far as its parts are.
 
-Two neighbouring pages describe related systems in the same family: [Buhera](01-buhera.html), a research operating system, and [Staged HFQ](03-staged-hfq.html), a plan language for questions answered across federated knowledge graphs.
+Two neighbouring pages describe related systems in the same family: [Buhera](01-buhera.html), a research operating system, and [Staged Hegel Federated Query (HFQ)](03-staged-hfq.html), a plan language for questions answered across federated knowledge graphs.
 
 ## Current state
 
-The explainer reports the system as run on 8 December 2026: 47 of 47 tests passing in 57 s, a six-node demonstration reaching its fixed point in three rounds with every contract closed, 58 acts in the shared place, no raw time released by any node, and the Python and Rust engines agreeing on every standing.[^explainer-top]
+The explainer reports the system as run on 8 December 2026. In that run 47 of 47 tests passed in 57 s, and a six-node demonstration reached its fixed point in three rounds with every contract closed. The shared place held 58 acts, no node released a raw time, and the Python and Rust engines agreed on every standing.[^explainer-top]
 
 | Part | State |
 |---|---|
@@ -476,7 +476,7 @@ The explainer reports the system as run on 8 December 2026: 47 of 47 tests passi
 | Synchronisation between machines | assumed, not run |
 | "Nine tasks in ten need no contract" | a design position, not measured |
 
-The explainer also lists open items found while it was written, and the book's reading of the repository adds two. The README's opening paragraph still says that modules "run on every node that reproduces their conformance cases", and its paragraph on the view still mentions "the hosts that checked them"; both predate the removal of producing-side checks. The demonstration's docstring says three holders compute with the module, while the record shows two, ana and ben: fay ran it too, but her budget turned the result into a decline.[^explainer-open] The command-line help for the demonstration describes "a five-holder project"; the demonstration has six holders.[^cli] And the test that the order of nodes does not change what is settled compares outcomes only: in the book's re-implementation, the reverse order reaches the same outcomes with five more rests.
+The explainer also lists open items found while it was written, and the book's reading of the repository adds two. The README's opening paragraph still says that modules "run on every node that reproduces their conformance cases". Its paragraph on the view still mentions "the hosts that checked them"; both predate the removal of producing-side checks. The demonstration's docstring says three holders compute with the module. The record shows two, ana and ben: fay ran it too, but her budget turned the result into a decline.[^explainer-open] The command-line help for the demonstration describes "a five-holder project". The demonstration has six holders.[^cli] And the test that the order of nodes does not change what is settled compares outcomes only. In the book's re-implementation, the reverse order reaches the same outcomes with five more rests.
 
 Enthalpy is given, for now, to selected people who will run it on a real project and say where it breaks. The author can be contacted through this portfolio.
 
