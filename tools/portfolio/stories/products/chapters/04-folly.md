@@ -271,6 +271,10 @@ The provider layer was committed on 10 December 2026, together with a charter th
 
 The charter also states four tests by which the design is to be judged. A node the sources settled keeps its status, whatever any model says about it. Ten models that agree move a decision no further than the best-calibrated of them alone. A timeout, a missing key and a refusal are never read as "nothing found". And a new AI service is added with its key and a model name, with no change to the code. Each is checked by an offline test, as the sections below show.
 
+The charter names four kinds of user. A person with a question gets, for every position the question turns on, a status: solved, declined, undecided or assumed. Each status comes with its margin and the sources that decided it. An open status also says what would move it. A person with API keys gets one place to add any service, and each model gets a measured record instead of a reputation. A program or an AI agent gets one way to ask, a contract file, and one shape of answer. Someone who writes a model or a search engine gets a small protocol and an admission suite that says whether folly can read the answers.
+
+The charter is as precise about what folly is not. It is not an answer aggregator: no model's prose is ever shown as the answer. It is not a model judge, since no model judges another model or its own claim, and only sources settle. It is not a leaderboard. A calibration is a record on the positions a person asked about, not a general ranking. And it is not a key store: keys are named in files and kept by the operating system.
+
 ### A contract
 
 A contract names an *item*, a *respect* and a frozen set of *cells*: "zorbamide", "metabolising enzyme", {ZYP1, ZYP2, ZYP9}. It comes in three shapes, and the answer to each is a JSON object, never prose.[^protocol]
@@ -441,6 +445,23 @@ folly-search settle <contract-id> ZYP1 holds
 ```
 
 Keys are named in the provider list, never stored in it, and read at call time. A program can be a model too: it reads a `folly-provider/0` request on standard input and writes `{"answers": [...]}`. Two guards act before any call. A run marked private refuses every provider whose scope is external, as `refused: plan`. A run whose budget is spent refuses further calls, as `refused: budget`. 
+
+### The charter's words
+
+The charter keeps its own vocabulary, and gives for each word the term colleagues would use.
+
+| Word | Meaning | To colleagues |
+|---|---|---|
+| contract | a fixed question: an item, a respect and a frozen set of cells | a closed-form item |
+| position | an item and a respect before its cells are frozen | an open slot |
+| cell | one answer a contract admits; ⊥ is "none of these" | a response option |
+| actor | a model that answers contracts | a rater |
+| source | a search engine or database that witnesses cells | an evidence source |
+| node | a cell of an `each` contract, or a whole `one` contract | a decision unit |
+| settlement | a node decided without any model | a reference label |
+| calibration | a model version's record on settled nodes | rater accuracy against a reference |
+| card | the admission result for one exact provider version | a conformance report |
+| stage key | the digest of everything a run depended on | a run fingerprint |
 
 ### What the charter leaves open
 
