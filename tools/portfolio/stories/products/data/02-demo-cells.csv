@@ -1,0 +1,18 @@
+compound,holder,method,cell,k_low,k_high,cells_left,bits
+caffeine,ana,computed,4.45,4.45,4.5,3,7.059
+caffeine,ana,computed,4.50,4.5,4.55,3,7.059
+caffeine,ana,computed,4.55,4.55,4.6,3,7.059
+caffeine,ben,computed,4.40,4.4,4.45,4,6.644
+caffeine,ben,computed,4.45,4.45,4.5,4,6.644
+caffeine,ben,computed,4.50,4.5,4.55,4,6.644
+caffeine,ben,computed,4.55,4.55,4.6,4,6.644
+caffeine,chi,stated,4.50,4.5,4.55,2,7.644
+caffeine,chi,stated,4.55,4.55,4.6,2,7.644
+caffeine,eve,stated,4.40,4.4,4.45,3,7.059
+caffeine,eve,stated,4.45,4.45,4.5,3,7.059
+caffeine,eve,stated,4.50,4.5,4.55,3,7.059
+caffeine,all together,intersection,4.50,4.5,4.55,1,8.644
+theobromine,ana,computed,1.55,1.55,1.6,2,7.644
+theobromine,ana,computed,1.60,1.6,1.65,2,7.644
+theobromine,dan,measured,2.05,2.05,2.1,2,7.644
+theobromine,dan,measured,2.10,2.1,2.15,2,7.644

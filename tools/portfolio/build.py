@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -182,7 +183,7 @@ def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "", head:
     links = [("path", "Path"), ("story", "Story"), ("next", "Next"), ("try", "Try"), ("products", "Products"), ("papers", "Writing"), ("projects", "Projects")]
     if not cfg.get("_stories"):
         links = [l for l in links if l[0] != "story"]
-    if not cfg.get("product"):
+    if not cfg.get("_products"):
         links = [l for l in links if l[0] != "products"]
     nav = "".join(f'<a href="{home}#{a}">{label}</a>' for a, label in links)
     base = cfg["base_url"].rstrip("/")
@@ -286,18 +287,23 @@ def render_try(items: list[dict]) -> str:
             f'<div class="tries">{"".join(cards)}</div></div></section>')
 
 
-def render_products(items: list[dict]) -> str:
-    if not items:
+def render_products(book: dict | None) -> str:
+    """Cards for the systems in the products book; each opens its page."""
+    if not book or not book.get("pages"):
         return ""
+    base = f'story/{e(book["id"])}/'
     cards = []
-    for t in items:
-        code = f'<a class="code" href="{e(t["code"])}">Code</a>' if t.get("code") else ""
-        cards.append(f'<article class="try"><p class="field">{e(t.get("field", ""))}</p>'
-                     f'<h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3><p>{prose(t.get("text", ""))}</p>'
-                     f'<p class="go"><a class="open" href="{e(t["url"])}">How it works</a>{code}</p></article>')
+    for c in book["pages"]:
+        href = f'{base}{e(c["slug"])}.html'
+        figs = f' · {c["figures"]} interactive figures' if c["figures"] else ""
+        dl = c.get("download")
+        dlink = (f'<a class="code" href="download/{e(dl["name"])}" download>Download ({dl["size"] / 1e6:.0f} MB)</a>' if dl else "")
+        cards.append(f'<article class="try"><p class="field">{e(c["field"])}</p>'
+                     f'<h3><a href="{href}">{e(c["title"])}</a></h3><p>{prose(c["card"] or c["dek"])}</p>'
+                     f'<p class="go"><a class="open" href="{href}">How it works</a>{dlink}<span class="pmeta">{c["mins"]} min{figs}</span></p></article>')
     return ('<section id="products" class="tinted"><div class="wrap"><h2>Products</h2>'
-            '<p class="lead">Systems given, for now, to selected people. Each page explains how one works, '
-            'with its theory and its current state.</p>'
+            '<p class="lead">Systems given, for now, to selected people. Each page explains how one works: '
+            f'the theory, the machinery and its current state. <a href="{base}">All {len(book["pages"])} systems →</a></p>'
             f'<div class="tries">{"".join(cards)}</div></div></section>')
 
 
@@ -311,7 +317,7 @@ def paper_item(pp: dict) -> str:
 
 def book_item(bk: dict) -> str:
     title = f'<a href="{e(bk["url"])}"><cite>{e(bk["title"])}</cite></a>' if bk.get("url") else f'<cite>{e(bk["title"])}</cite>'
-    venue = e(" · ".join(x for x in (bk.get("publisher", ""), "book, read online" if bk.get("url") else "book") if x))
+    venue = e(" · ".join(x for x in (bk.get("publisher", ""), "book") if x))
     if bk.get("buy"):
         venue += f' · <a href="{e(bk["buy"])}">{e(bk.get("buy_label", "Buy"))}</a>'
     return (f'<li><span class="year">{e(str(bk.get("year", "")))}</span><div>{title}'
@@ -356,7 +362,7 @@ def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: l
     person = cfg["person"]
     body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_stories(cfg.get("_stories", [])),
             render_goals(cfg.get("goal", [])),
-            render_try(cfg.get("try", [])), render_products(cfg.get("product", [])), render_papers(cfg), render_projects(groups, earlier, ax)]
+            render_try(cfg.get("try", [])), render_products(cfg.get("_products")), render_papers(cfg), render_projects(groups, earlier, ax)]
     return page(f'{person["name"]} · {person.get("headline", "")}', "\n".join(b for b in body if b), cfg)
 
 
@@ -396,6 +402,24 @@ def collect(cfg: dict, public: dict[str, dict], now: dt.datetime) -> tuple[list[
     return groups, earlier, projects + earlier
 
 
+def publish_downloads(state: Path, out: Path) -> dict:
+    """Files in <state>/downloads/ (installers, uploaded by hand, never in git) are served from /download/.
+    Returns name -> size, sha256 and mtime, for the pages that offer them."""
+    src = state / "downloads"
+    found = {}
+    for f in sorted(src.glob("*")) if src.is_dir() else []:
+        if not f.is_file() or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", f.name):
+            continue
+        (out / "download").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, out / "download" / f.name)
+        h = hashlib.sha256()
+        with f.open("rb") as fh:
+            for block in iter(lambda: fh.read(1 << 20), b""):
+                h.update(block)
+        found[f.name] = {"size": f.stat().st_size, "sha256": h.hexdigest(), "mtime": f.stat().st_mtime}
+    return found
+
+
 def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     now = dt.datetime.now(UTC)
     public = public_repos(cfg["owner"], state, offline)
@@ -412,17 +436,21 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     tmp = out.with_name(out.name + ".new")
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True)
+    downloads = publish_downloads(state, tmp)
     stories = story.load_stories(HERE)
     if stories:
-        cfg = {**cfg, "_stories": stories}
+        cfg = {**cfg, "_stories": stories, "_products": next((s for s in stories if s.get("kind") == "products"), None)}
         shell = lambda title, body, depth=2, head="": page(title, body, cfg, depth, head=head)
         try:
-            cfg["_stories"] = story.build_stories(stories, cfg["owner"], public, state, tmp, shell,
-                                                  cfg["person"], offline=offline) or stories
+            built = story.build_stories(stories, cfg["owner"], public, state, tmp, shell, cfg["person"], offline=offline,
+                                       downloads=downloads)
+            cfg["_products"] = next((s for s in built if s.get("kind") == "products"), None)
+            cfg["_stories"] = [s for s in built if s.get("kind") != "products"]
         except Exception as ex:  # a story must never take the home page down with it
             log(f"stories failed ({ex}); building without them")
             shutil.rmtree(tmp / "story", ignore_errors=True)
             cfg["_stories"] = []
+            cfg["_products"] = None
         for js in ("story.js", "book.js"):
             shutil.copyfile(HERE / js, tmp / js)
         shutil.copytree(HERE / "vendor", tmp / "lib", ignore=shutil.ignore_patterns("README.md"))

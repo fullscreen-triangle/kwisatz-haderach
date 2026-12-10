@@ -1,0 +1,407 @@
+state,mode,omega_scene,omega_book,kind
+1 internal aldimine,1,1230.9986,1230.9986,other mode
+1 internal aldimine,2,1259.0241,1259.0241,other mode
+1 internal aldimine,3,1276.6875,1276.6875,other mode
+1 internal aldimine,4,1282.869,1282.869,other mode
+1 internal aldimine,5,1319.5879,1319.5879,other mode
+1 internal aldimine,6,1329.7473,1329.7473,other mode
+1 internal aldimine,7,1335.7257,1335.7257,other mode
+1 internal aldimine,8,1344.4611,1344.4611,other mode
+1 internal aldimine,9,1376.0978,1376.0978,other mode
+1 internal aldimine,10,1392.979,1392.979,other mode
+1 internal aldimine,11,1405.0364,1405.0364,other mode
+1 internal aldimine,12,1421.3908,1421.3908,other mode
+1 internal aldimine,13,1461.5609,1461.5609,other mode
+1 internal aldimine,14,1462.4522,1462.4522,other mode
+1 internal aldimine,15,1490.5025,1490.5025,other mode
+1 internal aldimine,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+1 internal aldimine,28,1757.3017,1757.3017,other mode
+1 internal aldimine,29,1855.1443,1855.1443,other mode
+1 internal aldimine,30,1873.2215,1873.2215,other mode
+1 internal aldimine,31,1886.5718,1886.5718,other mode
+1 internal aldimine,32,2123.9057,2123.9057,other mode
+1 internal aldimine,33,2200.2133,2200.2133,other mode
+1 internal aldimine,34,2200.5,2200.5,other mode
+1 internal aldimine,35,2251.3665,2251.3665,other mode
+1 internal aldimine,36,2262.2815,2262.2815,other mode
+1 internal aldimine,37,2269.4259,2269.4259,other mode
+1 internal aldimine,38,2293.2119,2293.2119,other mode
+1 internal aldimine,39,2389.2334,2389.2334,other mode
+1 internal aldimine,40,2411.4995,2411.4995,other mode
+1 internal aldimine,41,2416.3028,2416.3028,other mode
+1 internal aldimine,42,2468.7893,2468.7893,other mode
+1 internal aldimine,43,2594.7135,2594.7135,other mode
+1 internal aldimine,44,2618.9689,2618.9689,other mode
+1 internal aldimine,45,2676.9817,2676.9817,other mode
+1 internal aldimine,46,2796.6142,2796.6142,other mode
+1 internal aldimine,47,2805.6083,2805.6083,other mode
+1 internal aldimine,48,2876.2789,2876.2789,other mode
+1 internal aldimine,49,2901.1492,2901.1492,other mode
+1 internal aldimine,50,2973.7772,2973.7772,other mode
+1 internal aldimine,51,3070.9647,3070.9647,other mode
+1 internal aldimine,52,3108.8195,3108.8195,other mode
+1 internal aldimine,53,3123.0322,3123.0322,other mode
+1 internal aldimine,54,3128.763,3128.763,other mode
+1 internal aldimine,55,3158.9505,3158.9505,other mode
+1 internal aldimine,56,3189.0994,3189.0994,other mode
+1 internal aldimine,57,3229.8698,3229.8698,other mode
+1 internal aldimine,58,3355.5951,3355.5951,other mode
+2 gem-diamine,1,1230.9367,1230.9367,other mode
+2 gem-diamine,2,1259.0557,1259.0557,other mode
+2 gem-diamine,3,1275.7325,1275.7325,other mode
+2 gem-diamine,4,1306.8924,1306.8924,other mode
+2 gem-diamine,5,1319.5879,1319.5879,other mode
+2 gem-diamine,6,1332.9894,1332.9894,other mode
+2 gem-diamine,7,1335.8987,1335.8987,other mode
+2 gem-diamine,8,1352.2635,1352.2635,other mode
+2 gem-diamine,9,1385.966,1385.966,other mode
+2 gem-diamine,10,1392.8768,1392.8768,other mode
+2 gem-diamine,11,1415.1432,1415.1432,other mode
+2 gem-diamine,12,1428.8196,1428.8196,other mode
+2 gem-diamine,13,1461.504,1461.504,other mode
+2 gem-diamine,14,1462.4458,1462.4458,other mode
+2 gem-diamine,15,1472.9887,1472.9887,other mode
+2 gem-diamine,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+2 gem-diamine,28,1757.3029,1757.3029,other mode
+2 gem-diamine,29,1857.3916,1857.3916,other mode
+2 gem-diamine,30,1873.5298,1873.5298,other mode
+2 gem-diamine,31,1886.6035,1886.6035,other mode
+2 gem-diamine,32,2124.0659,2124.0659,other mode
+2 gem-diamine,33,2200.5,2200.5,other mode
+2 gem-diamine,34,2222.4555,2222.4555,other mode
+2 gem-diamine,35,2258.8949,2258.8949,other mode
+2 gem-diamine,36,2267.0478,2267.0478,other mode
+2 gem-diamine,37,2269.7485,2269.7485,other mode
+2 gem-diamine,38,2294.6943,2294.6943,other mode
+2 gem-diamine,39,2378.4565,2378.4565,other mode
+2 gem-diamine,40,2404.2198,2404.2198,other mode
+2 gem-diamine,41,2455.0392,2455.0392,other mode
+2 gem-diamine,42,2481.1963,2481.1963,other mode
+2 gem-diamine,43,2594.7135,2594.7135,other mode
+2 gem-diamine,44,2620.7555,2620.7555,other mode
+2 gem-diamine,45,2700.4952,2700.4952,other mode
+2 gem-diamine,46,2798.2317,2798.2317,other mode
+2 gem-diamine,47,2824.575,2824.575,other mode
+2 gem-diamine,48,2874.0491,2874.0491,other mode
+2 gem-diamine,49,2881.0147,2881.0147,other mode
+2 gem-diamine,50,2990.3874,2990.3874,other mode
+2 gem-diamine,51,3029.3792,3029.3792,other mode
+2 gem-diamine,52,3109.439,3109.439,other mode
+2 gem-diamine,53,3123.1396,3123.1396,other mode
+2 gem-diamine,54,3130.7128,3130.7128,other mode
+2 gem-diamine,55,3150.3914,3150.3914,other mode
+2 gem-diamine,56,3159.809,3159.809,other mode
+2 gem-diamine,57,3205.8024,3205.8024,other mode
+2 gem-diamine,58,3349.5986,3349.5986,other mode
+3 external aldimine,1,1229.2358,1229.2358,other mode
+3 external aldimine,2,1254.9167,1254.9167,other mode
+3 external aldimine,3,1259.063,1259.063,other mode
+3 external aldimine,4,1311.0947,1311.0947,other mode
+3 external aldimine,5,1319.5879,1319.5879,other mode
+3 external aldimine,6,1320.7542,1320.7542,other mode
+3 external aldimine,7,1333.6788,1333.6788,other mode
+3 external aldimine,8,1364.8465,1364.8465,other mode
+3 external aldimine,9,1367.732,1367.732,other mode
+3 external aldimine,10,1393.88,1393.88,other mode
+3 external aldimine,11,1401.5029,1401.5029,other mode
+3 external aldimine,12,1421.3431,1421.3431,other mode
+3 external aldimine,13,1456.9269,1456.9269,other mode
+3 external aldimine,14,1462.4858,1462.4858,other mode
+3 external aldimine,15,1492.2746,1492.2746,other mode
+3 external aldimine,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+3 external aldimine,28,1757.3016,1757.3016,other mode
+3 external aldimine,29,1854.5862,1854.5862,other mode
+3 external aldimine,30,1873.1954,1873.1954,other mode
+3 external aldimine,31,1886.5451,1886.5451,other mode
+3 external aldimine,32,2123.8958,2123.8958,other mode
+3 external aldimine,33,2196.2896,2196.2896,other mode
+3 external aldimine,34,2200.5,2200.5,other mode
+3 external aldimine,35,2247.5952,2247.5952,other mode
+3 external aldimine,36,2268.0564,2268.0564,other mode
+3 external aldimine,37,2270.5982,2270.5982,other mode
+3 external aldimine,38,2293.6857,2293.6857,other mode
+3 external aldimine,39,2389.2972,2389.2972,other mode
+3 external aldimine,40,2406.0051,2406.0051,other mode
+3 external aldimine,41,2418.4653,2418.4653,other mode
+3 external aldimine,42,2501.6646,2501.6646,other mode
+3 external aldimine,43,2580.0233,2580.0233,other mode
+3 external aldimine,44,2594.7135,2594.7135,other mode
+3 external aldimine,45,2666.0651,2666.0651,other mode
+3 external aldimine,46,2798.6111,2798.6111,other mode
+3 external aldimine,47,2854.049,2854.049,other mode
+3 external aldimine,48,2854.8865,2854.8865,other mode
+3 external aldimine,49,2876.5904,2876.5904,other mode
+3 external aldimine,50,3020.7673,3020.7673,other mode
+3 external aldimine,51,3047.8122,3047.8122,other mode
+3 external aldimine,52,3107.8131,3107.8131,other mode
+3 external aldimine,53,3124.8829,3124.8829,other mode
+3 external aldimine,54,3133.3839,3133.3839,other mode
+3 external aldimine,55,3157.4622,3157.4622,other mode
+3 external aldimine,56,3161.8176,3161.8176,other mode
+3 external aldimine,57,3245.3529,3245.3529,other mode
+3 external aldimine,58,3355.9135,3355.9135,other mode
+4 quinonoid,1,1225.5172,1225.5172,other mode
+4 quinonoid,2,1240.8559,1240.8559,other mode
+4 quinonoid,3,1260.3681,1260.3681,other mode
+4 quinonoid,4,1301.8827,1301.8827,other mode
+4 quinonoid,5,1319.5879,1319.5879,other mode
+4 quinonoid,6,1329.02,1329.02,other mode
+4 quinonoid,7,1334.8792,1334.8792,other mode
+4 quinonoid,8,1359.0788,1359.0788,other mode
+4 quinonoid,9,1379.6445,1379.6445,other mode
+4 quinonoid,10,1394.6035,1394.6035,other mode
+4 quinonoid,11,1398.9825,1398.9825,other mode
+4 quinonoid,12,1420.7426,1420.7426,other mode
+4 quinonoid,13,1457.86,1457.86,other mode
+4 quinonoid,14,1462.0737,1462.0737,other mode
+4 quinonoid,15,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+4 quinonoid,28,1757.3231,1757.3231,other mode
+4 quinonoid,29,1843.4612,1843.4612,other mode
+4 quinonoid,30,1868.4849,1868.4849,other mode
+4 quinonoid,31,1885.7217,1885.7217,other mode
+4 quinonoid,32,2079.8705,2079.8705,other mode
+4 quinonoid,33,2164.8751,2164.8751,other mode
+4 quinonoid,34,2200.5,2200.5,other mode
+4 quinonoid,35,2261.8671,2261.8671,other mode
+4 quinonoid,36,2268.6248,2268.6248,other mode
+4 quinonoid,37,2270.0241,2270.0241,other mode
+4 quinonoid,38,2294.8523,2294.8523,other mode
+4 quinonoid,39,2334.619,2334.619,other mode
+4 quinonoid,40,2387.7356,2387.7356,other mode
+4 quinonoid,41,2439.3191,2439.3191,other mode
+4 quinonoid,42,2563.425,2563.425,other mode
+4 quinonoid,43,2594.7135,2594.7135,other mode
+4 quinonoid,44,2605.285,2605.285,other mode
+4 quinonoid,45,2731.0837,2731.0837,other mode
+4 quinonoid,46,2740.8308,2740.8308,other mode
+4 quinonoid,47,2824.3307,2824.3307,other mode
+4 quinonoid,48,2876.0787,2876.0787,other mode
+4 quinonoid,49,2902.6947,2902.6947,other mode
+4 quinonoid,50,2981.5704,2981.5704,other mode
+4 quinonoid,51,3046.2457,3046.2457,other mode
+4 quinonoid,52,3097.4868,3097.4868,other mode
+4 quinonoid,53,3127.5122,3127.5122,other mode
+4 quinonoid,54,3137.2303,3137.2303,other mode
+4 quinonoid,55,3140.3247,3140.3247,other mode
+4 quinonoid,56,3187.6149,3187.6149,other mode
+4 quinonoid,57,3265.2035,3265.2035,other mode
+4 quinonoid,58,3340.6323,3340.6323,other mode
+5 ketimine,1,1229.2358,1229.2358,other mode
+5 ketimine,2,1254.9167,1254.9167,other mode
+5 ketimine,3,1258.9863,1258.9863,other mode
+5 ketimine,4,1311.0947,1311.0947,other mode
+5 ketimine,5,1315.8799,1315.8799,other mode
+5 ketimine,6,1319.5879,1319.5879,other mode
+5 ketimine,7,1334.4847,1334.4847,other mode
+5 ketimine,8,1347.7843,1347.7843,other mode
+5 ketimine,9,1364.8465,1364.8465,other mode
+5 ketimine,10,1393.6086,1393.6086,other mode
+5 ketimine,11,1401.5029,1401.5029,other mode
+5 ketimine,12,1421.3431,1421.3431,other mode
+5 ketimine,13,1444.6973,1444.6973,other mode
+5 ketimine,14,1462.4629,1462.4629,other mode
+5 ketimine,15,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+5 ketimine,28,1757.3064,1757.3064,other mode
+5 ketimine,29,1845.493,1845.493,other mode
+5 ketimine,30,1862.6998,1862.6998,other mode
+5 ketimine,31,1885.7032,1885.7032,other mode
+5 ketimine,32,2124.1384,2124.1384,other mode
+5 ketimine,33,2181.4841,2181.4841,other mode
+5 ketimine,34,2200.5,2200.5,other mode
+5 ketimine,35,2236.2487,2236.2487,other mode
+5 ketimine,36,2269.0471,2269.0471,other mode
+5 ketimine,37,2281.8629,2281.8629,other mode
+5 ketimine,38,2290.4191,2290.4191,other mode
+5 ketimine,39,2359.8114,2359.8114,other mode
+5 ketimine,40,2402.3083,2402.3083,other mode
+5 ketimine,41,2406.0051,2406.0051,other mode
+5 ketimine,42,2501.6646,2501.6646,other mode
+5 ketimine,43,2594.7135,2594.7135,other mode
+5 ketimine,44,2666.0651,2666.0651,other mode
+5 ketimine,45,2687.0505,2687.0505,other mode
+5 ketimine,46,2796.133,2796.133,other mode
+5 ketimine,47,2822.4759,2822.4759,other mode
+5 ketimine,48,2854.049,2854.049,other mode
+5 ketimine,49,2877.1512,2877.1512,other mode
+5 ketimine,50,3020.7673,3020.7673,other mode
+5 ketimine,51,3022.6916,3022.6916,other mode
+5 ketimine,52,3114.2361,3114.2361,other mode
+5 ketimine,53,3123.8502,3123.8502,other mode
+5 ketimine,54,3133.3839,3133.3839,other mode
+5 ketimine,55,3139.0333,3139.0333,other mode
+5 ketimine,56,3159.3675,3159.3675,other mode
+5 ketimine,57,3274.9482,3274.9482,other mode
+5 ketimine,58,3350.4577,3350.4577,other mode
+6 carbinolamine,1,1229.2358,1229.2358,other mode
+6 carbinolamine,2,1254.9167,1254.9167,other mode
+6 carbinolamine,3,1258.925,1258.925,other mode
+6 carbinolamine,4,1296.5952,1296.5952,other mode
+6 carbinolamine,5,1311.0947,1311.0947,other mode
+6 carbinolamine,6,1334.0159,1334.0159,other mode
+6 carbinolamine,7,1343.0866,1343.0866,other mode
+6 carbinolamine,8,1364.8465,1364.8465,other mode
+6 carbinolamine,9,1390.7139,1390.7139,other mode
+6 carbinolamine,10,1397.9004,1397.9004,other mode
+6 carbinolamine,11,1401.5029,1401.5029,other mode
+6 carbinolamine,12,1421.3431,1421.3431,other mode
+6 carbinolamine,13,1425.9841,1425.9841,other mode
+6 carbinolamine,14,1462.4608,1462.4608,other mode
+6 carbinolamine,15,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+6 carbinolamine,28,1757.3066,1757.3066,other mode
+6 carbinolamine,29,1856.4643,1856.4643,other mode
+6 carbinolamine,30,1862.4386,1862.4386,other mode
+6 carbinolamine,31,1885.8571,1885.8571,other mode
+6 carbinolamine,32,2124.1793,2124.1793,other mode
+6 carbinolamine,33,2200.5,2200.5,other mode
+6 carbinolamine,34,2232.9754,2232.9754,other mode
+6 carbinolamine,35,2242.7932,2242.7932,other mode
+6 carbinolamine,36,2269.1788,2269.1788,other mode
+6 carbinolamine,37,2285.6406,2285.6406,other mode
+6 carbinolamine,38,2313.0613,2313.0613,other mode
+6 carbinolamine,39,2353.6649,2353.6649,other mode
+6 carbinolamine,40,2401.1701,2401.17,other mode
+6 carbinolamine,41,2406.0051,2406.0051,other mode
+6 carbinolamine,42,2501.6646,2501.6646,other mode
+6 carbinolamine,43,2587.0201,2587.0201,other mode
+6 carbinolamine,44,2666.0651,2666.0651,other mode
+6 carbinolamine,45,2677.7928,2677.7928,other mode
+6 carbinolamine,46,2798.3855,2798.3855,other mode
+6 carbinolamine,47,2854.049,2854.049,other mode
+6 carbinolamine,48,2858.4319,2858.4319,other mode
+6 carbinolamine,49,2877.7092,2877.7092,other mode
+6 carbinolamine,50,2994.8319,2994.8319,other mode
+6 carbinolamine,51,3020.7673,3020.7673,other mode
+6 carbinolamine,52,3110.6279,3110.6279,other mode
+6 carbinolamine,53,3123.1544,3123.1544,other mode
+6 carbinolamine,54,3133.3839,3133.3839,other mode
+6 carbinolamine,55,3141.8541,3141.8541,other mode
+6 carbinolamine,56,3159.4738,3159.4738,other mode
+6 carbinolamine,57,3210.824,3210.824,other mode
+6 carbinolamine,58,3348.988,3348.988,other mode
+7 PMP + oxaloacetate,1,1229.2358,1229.2358,other mode
+7 PMP + oxaloacetate,2,1241.3671,1241.3671,other mode
+7 PMP + oxaloacetate,3,1254.9167,1254.9167,other mode
+7 PMP + oxaloacetate,4,1259.3979,1259.3979,other mode
+7 PMP + oxaloacetate,5,1311.0947,1311.0947,other mode
+7 PMP + oxaloacetate,6,1333.4144,1333.4144,other mode
+7 PMP + oxaloacetate,7,1339.0832,1339.0832,other mode
+7 PMP + oxaloacetate,8,1364.8465,1364.8465,other mode
+7 PMP + oxaloacetate,9,1373.519,1373.519,other mode
+7 PMP + oxaloacetate,10,1394.4062,1394.4062,other mode
+7 PMP + oxaloacetate,11,1401.5029,1401.5029,other mode
+7 PMP + oxaloacetate,12,1421.3431,1421.3431,other mode
+7 PMP + oxaloacetate,13,1462.4605,1462.4605,other mode
+7 PMP + oxaloacetate,14,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,15,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,16,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,17,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,18,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,19,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,20,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,21,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,22,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,23,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,24,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,25,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,26,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,27,1555.9885,1555.9885,√2 mode: hydrogens against each other
+7 PMP + oxaloacetate,28,1757.3066,1757.3066,other mode
+7 PMP + oxaloacetate,29,1813.0178,1813.0178,other mode
+7 PMP + oxaloacetate,30,1862.2927,1862.2927,other mode
+7 PMP + oxaloacetate,31,1885.4823,1885.4823,other mode
+7 PMP + oxaloacetate,32,2062.5365,2062.5365,other mode
+7 PMP + oxaloacetate,33,2124.1846,2124.1846,other mode
+7 PMP + oxaloacetate,34,2200.5,2200.5,other mode
+7 PMP + oxaloacetate,35,2234.5364,2234.5364,other mode
+7 PMP + oxaloacetate,36,2268.8742,2268.8742,other mode
+7 PMP + oxaloacetate,37,2276.0539,2276.0539,other mode
+7 PMP + oxaloacetate,38,2286.02,2286.02,other mode
+7 PMP + oxaloacetate,39,2349.0875,2349.0875,other mode
+7 PMP + oxaloacetate,40,2400.9411,2400.9411,other mode
+7 PMP + oxaloacetate,41,2406.0051,2406.0051,other mode
+7 PMP + oxaloacetate,42,2501.6646,2501.6646,other mode
+7 PMP + oxaloacetate,43,2640.9299,2640.9299,other mode
+7 PMP + oxaloacetate,44,2666.0651,2666.0651,other mode
+7 PMP + oxaloacetate,45,2696.7233,2696.7233,other mode
+7 PMP + oxaloacetate,46,2799.0054,2799.0054,other mode
+7 PMP + oxaloacetate,47,2854.049,2854.049,other mode
+7 PMP + oxaloacetate,48,2876.1136,2876.1136,other mode
+7 PMP + oxaloacetate,49,2955.2537,2955.2537,other mode
+7 PMP + oxaloacetate,50,2973.8969,2973.8969,other mode
+7 PMP + oxaloacetate,51,3020.7673,3020.7673,other mode
+7 PMP + oxaloacetate,52,3114.3451,3114.3451,other mode
+7 PMP + oxaloacetate,53,3123.0166,3123.0166,other mode
+7 PMP + oxaloacetate,54,3133.3839,3133.3839,other mode
+7 PMP + oxaloacetate,55,3145.0669,3145.0669,other mode
+7 PMP + oxaloacetate,56,3159.7099,3159.7099,other mode
+7 PMP + oxaloacetate,57,3224.0467,3224.0467,other mode
+7 PMP + oxaloacetate,58,3348.7836,3348.7836,other mode

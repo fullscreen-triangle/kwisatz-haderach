@@ -1,0 +1,104 @@
+word,problem_kind,problem,lexeme_kind
+ambuya,letter,letter:a,noun stem
+ambuya,band,band:rare,noun stem
+ambuya,class,class:1a,noun stem
+ambuya,onset,onset:mb,noun stem
+batsa,onset,onset:ts,verb root
+bhuku,onset,onset:bh,noun stem
+bvuma,letter,letter:b,verb root
+bvuma,extension,extension:RECIP,verb root
+bvuma,onset,onset:bv,verb root
+chifananidzo,letter,letter:c,noun stem
+chifananidzo,kind,kind:stem,noun stem
+chifananidzo,band,band:mid,noun stem
+chifananidzo,origin,origin:induced,noun stem
+chifananidzo,focus,focus:prediction,noun stem
+chifananidzo,onset,onset:ch,noun stem
+chifananidzo,onset,onset:dz,noun stem
+dya,letter,letter:d,verb root
+dya,onset,onset:dy,verb root
+enda,letter,letter:e,verb root
+fanha,letter,letter:f,verb root
+fanha,onset,onset:nh,verb root
+gona,letter,letter:g,verb root
+hupenyu,letter,letter:h,noun stem
+hupenyu,onset,onset:ny,noun stem
+iine,letter,letter:i,noun stem
+iine,vowels,vowels:ii,noun stem
+jaira,letter,letter:j,verb root
+kuvhiringira,letter,letter:k,predicted
+kuvhiringira,predicted by ext,predicted by ext,predicted
+-mwe,letter,letter:m,adjective stem
+-mwe,kind,kind:adj,adjective stem
+-mwe,band,band:high,adjective stem
+-mwe,origin,origin:seed,adjective stem
+-mwe,class,class:1,adjective stem
+-mwe,class,class:10,adjective stem
+-mwe,class,class:12,adjective stem
+-mwe,class,class:14,adjective stem
+-mwe,class,class:15,adjective stem
+-mwe,class,class:16,adjective stem
+-mwe,class,class:2,adjective stem
+-mwe,class,class:4,adjective stem
+-mwe,class,class:5,adjective stem
+-mwe,class,class:6,adjective stem
+-mwe,class,class:7,adjective stem
+-mwe,class,class:8,adjective stem
+-mwe,class,class:9,adjective stem
+-mwe,focus,focus:place,adjective stem
+-mwe,monosyllabic,monosyllabic,adjective stem
+mhuri,onset,onset:mh,noun stem
+mitauro,class,class:3,noun stem
+mitauro,vowels,vowels:au,noun stem
+mpombe,non-native shape,non-native shape,noun stem
+muimbi,vowels,vowels:ui,noun stem
+musikana,class,class:2a,noun stem
+mvura,onset,onset:mv,noun stem
+mwana,class,class:13,noun stem
+nza,letter,letter:n,verb root
+nza,ambiguous reading,ambiguous reading,verb root
+nza,onset,onset:nz,verb root
+nzvimbo,onset,onset:nzv,noun stem
+nzwa,extension,extension:INTENS,verb root
+ona,letter,letter:o,verb root
+pfuura,letter,letter:p,verb root
+pfuura,vowels,vowels:uu,verb root
+pfuura,onset,onset:pf,verb root
+ria,vowels,vowels:ia,verb root
+rudzi,letter,letter:r,noun stem
+rudzi,class,class:11,noun stem
+shanda,letter,letter:s,verb root
+shanda,kind,kind:root,verb root
+shanda,extension,extension:APPL,verb root
+shanda,extension,extension:CAUS,verb root
+shanda,extension,extension:PASS,verb root
+shanda,extension,extension:REV.INTR,verb root
+shanda,extension,extension:REV.TR,verb root
+shanda,relation,relation:kudzokera,verb root
+shanda,relation,relation:kuitira,verb root
+shanda,relation,relation:kukonzera,verb root
+shanda,onset,onset:sh,verb root
+shanda,onset,onset:nd,verb root
+svika,onset,onset:sv,verb root
+tendeuka,vowels,vowels:eu,verb root
+tsvaira,letter,letter:t,verb root
+tsvaira,vowels,vowels:ai,verb root
+tsvaira,onset,onset:tsv,verb root
+tyora,onset,onset:ty,verb root
+unga,letter,letter:u,noun stem
+-viri,class,class:21,adjective stem
+-viri,shares a cell,shares a cell,adjective stem
+vhiringa,letter,letter:v,verb root
+vhiringa,band,band:low,verb root
+vhiringa,extension,extension:CAUS2,verb root
+vhiringa,extension,extension:STAT,verb root
+vhiringa,onset,onset:vh,verb root
+vhiringa,onset,onset:ng,verb root
+wana,letter,letter:w,verb root
+yenza,letter,letter:y,verb root
+-zhinji,onset,onset:zh,adjective stem
+zveranjisi,letter,letter:z,predicted
+zveranjisi,kind,kind:predicted,predicted
+zveranjisi,predicted by class,predicted by class,predicted
+zveranjisi,onset,onset:zv,predicted
+zveranjisi,onset,onset:nj,predicted

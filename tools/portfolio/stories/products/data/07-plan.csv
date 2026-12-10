@@ -1,0 +1,604 @@
+road,accuracy,pass,along_m,across_m,fix_llr,fix_favours
+the segment,3 m,1,17.79,1.54,5.69,favours on
+the segment,3 m,1,61.63,-3.8,5.488,favours on
+the segment,3 m,1,99.76,9.63,4.322,favours on
+the segment,3 m,1,140.16,0.02,5.674,favours on
+the segment,3 m,1,179.89,-2.47,5.579,favours on
+the segment,3 m,1,212.72,6.12,5.118,favours on
+the segment,3 m,1,261.58,-3.67,5.476,favours on
+the segment,3 m,1,300.57,-4.73,5.356,favours on
+the segment,3 m,1,340.41,3.98,5.469,favours on
+the segment,3 m,1,385.28,-0.45,5.724,favours on
+the segment,10 m,1,4.84,-10.33,4.279,favours on
+the segment,10 m,1,62.89,6.24,4.894,favours on
+the segment,10 m,1,103.05,-5.34,4.919,favours on
+the segment,10 m,1,145.77,8.62,4.725,favours on
+the segment,10 m,1,194.2,2.89,4.984,favours on
+the segment,10 m,1,218.39,-6.53,4.847,favours on
+the segment,10 m,1,269.91,0.35,5.025,favours on
+the segment,10 m,1,289.45,-12.13,4.443,favours on
+the segment,10 m,1,345.52,1.53,5.044,favours on
+the segment,10 m,1,390.15,4.88,4.807,favours on
+the segment,3 m,2,18.37,-5.77,5.235,favours on
+the segment,3 m,2,63.25,6.82,5.016,favours on
+the segment,3 m,2,96.9,-7.44,4.872,favours on
+the segment,3 m,2,141.37,2.97,5.544,favours on
+the segment,3 m,2,184.2,1.69,5.626,favours on
+the segment,3 m,2,219.28,-11.17,3.834,favours on
+the segment,3 m,2,260.17,-4.36,5.395,favours on
+the segment,3 m,2,298.24,0.73,5.677,favours on
+the segment,3 m,2,333.36,-0.44,5.696,favours on
+the segment,3 m,2,381.03,-0.53,5.72,favours on
+the segment,10 m,2,4.21,-0.94,4.669,favours on
+the segment,10 m,2,60.69,4.52,4.969,favours on
+the segment,10 m,2,88.68,-14.54,4.193,favours on
+the segment,10 m,2,139.92,11.24,4.519,favours on
+the segment,10 m,2,183.86,-15.98,3.997,favours on
+the segment,10 m,2,227.72,21.46,3.177,favours on
+the segment,10 m,2,267.58,-2.74,4.995,favours on
+the segment,10 m,2,306.31,-20.87,3.296,favours on
+the segment,10 m,2,344.38,-4.52,4.971,favours on
+the segment,10 m,2,380.94,6.46,4.878,favours on
+the segment,3 m,3,20.85,3.95,5.493,favours on
+the segment,3 m,3,59.89,-6.16,5.144,favours on
+the segment,3 m,3,96.06,-2.32,5.607,favours on
+the segment,3 m,3,139.95,8.24,4.675,favours on
+the segment,3 m,3,177.65,-8.29,4.657,favours on
+the segment,3 m,3,223.08,-1.75,5.624,favours on
+the segment,3 m,3,262.56,3.7,5.473,favours on
+the segment,3 m,3,304.16,-2.35,5.605,favours on
+the segment,3 m,3,340.56,4.59,5.393,favours on
+the segment,3 m,3,375.85,3.85,5.503,favours on
+the segment,10 m,3,17.58,0.58,5.033,favours on
+the segment,10 m,3,58.76,-5.99,4.908,favours on
+the segment,10 m,3,114.77,-0.05,5.03,favours on
+the segment,10 m,3,151.66,-10.66,4.567,favours on
+the segment,10 m,3,172.57,-7.16,4.814,favours on
+the segment,10 m,3,197.79,-8.08,4.756,favours on
+the segment,10 m,3,263.57,-3.13,4.985,favours on
+the segment,10 m,3,312.93,8.22,4.769,favours on
+the segment,10 m,3,339.74,-9.23,4.71,favours on
+the segment,10 m,3,381.35,0.58,5.041,favours on
+the segment,3 m,4,25.5,1.52,5.686,favours on
+the segment,3 m,4,59.5,6.5,5.08,favours on
+the segment,3 m,4,100.07,-0.44,5.682,favours on
+the segment,3 m,4,139.31,4.62,5.361,favours on
+the segment,3 m,4,180.54,2.66,5.565,favours on
+the segment,3 m,4,220.37,8.08,4.708,favours on
+the segment,3 m,4,260.97,-12.81,3.26,favours on
+the segment,3 m,4,302.49,11.47,3.751,favours on
+the segment,3 m,4,338.7,-0.09,5.701,favours on
+the segment,3 m,4,381.32,-3.12,5.582,favours on
+the segment,10 m,4,26.5,21.9,3.148,favours on
+the segment,10 m,4,71.87,1.85,5.032,favours on
+the segment,10 m,4,91.42,-4.28,4.964,favours on
+the segment,10 m,4,127.39,24.06,2.711,favours on
+the segment,10 m,4,171.55,-16.3,3.957,favours on
+the segment,10 m,4,232.77,3.8,4.961,favours on
+the segment,10 m,4,269.75,7.64,4.792,favours on
+the segment,10 m,4,291.12,0.2,5.031,favours on
+the segment,10 m,4,345.92,4.28,4.981,favours on
+the segment,10 m,4,375.62,-12.82,4.405,favours on
+the segment,3 m,5,23.04,-0.39,5.719,favours on
+the segment,3 m,5,59.18,2.73,5.593,favours on
+the segment,3 m,5,92.31,-4.67,5.367,favours on
+the segment,3 m,5,143.81,-4.95,5.313,favours on
+the segment,3 m,5,181.92,3.37,5.501,favours on
+the segment,3 m,5,224.03,-1.06,5.652,favours on
+the segment,3 m,5,257.48,-12.41,3.409,favours on
+the segment,3 m,5,298.31,3.01,5.551,favours on
+the segment,3 m,5,335.47,7.67,4.835,favours on
+the segment,3 m,5,382.48,1.6,5.687,favours on
+the segment,10 m,5,14.92,23.59,2.782,favours on
+the segment,10 m,5,54.88,3.12,5.014,favours on
+the segment,10 m,5,107.76,7.19,4.825,favours on
+the segment,10 m,5,136.81,-4.25,4.952,favours on
+the segment,10 m,5,191.06,5.39,4.901,favours on
+the segment,10 m,5,220.17,9.68,4.643,favours on
+the segment,10 m,5,285.65,5.69,4.9,favours on
+the segment,10 m,5,295.5,-15.37,4.089,favours on
+the segment,10 m,5,352.94,-3.02,5.021,favours on
+the segment,10 m,5,365.25,4.31,4.99,favours on
+the segment,3 m,6,17.84,2.07,5.662,favours on
+the segment,3 m,6,58.25,7.02,4.977,favours on
+the segment,3 m,6,101.22,1.11,5.666,favours on
+the segment,3 m,6,140.0,9.54,4.336,favours on
+the segment,3 m,6,179.83,-0.46,5.665,favours on
+the segment,3 m,6,220.04,1.87,5.617,favours on
+the segment,3 m,6,259.92,7.52,4.842,favours on
+the segment,3 m,6,302.11,-10.72,3.996,favours on
+the segment,3 m,6,338.02,-2.37,5.618,favours on
+the segment,3 m,6,381.88,-4.57,5.417,favours on
+the segment,10 m,6,25.55,-10.98,4.582,favours on
+the segment,10 m,6,46.58,-0.08,5.058,favours on
+the segment,10 m,6,97.08,-3.71,4.98,favours on
+the segment,10 m,6,163.61,-2.29,4.998,favours on
+the segment,10 m,6,170.94,9.84,4.632,favours on
+the segment,10 m,6,210.24,6.72,4.837,favours on
+the segment,10 m,6,258.09,37.22,-0.515,favours none
+the segment,10 m,6,305.09,1.4,5.028,favours on
+the segment,10 m,6,329.63,-7.24,4.836,favours on
+the segment,10 m,6,368.33,1.83,5.052,favours on
+"same length, 10 m beside",3 m,1,19.77,18.22,0.843,favours on
+"same length, 10 m beside",3 m,1,59.69,20.65,-0.567,favours none
+"same length, 10 m beside",3 m,1,98.76,11.58,3.715,favours on
+"same length, 10 m beside",3 m,1,136.46,13.3,3.074,favours on
+"same length, 10 m beside",3 m,1,187.0,14.67,2.503,favours on
+"same length, 10 m beside",3 m,1,216.1,16.01,1.897,favours on
+"same length, 10 m beside",3 m,1,258.44,12.59,3.342,favours on
+"same length, 10 m beside",3 m,1,305.92,2.21,5.615,favours on
+"same length, 10 m beside",3 m,1,342.62,16.6,1.65,favours on
+"same length, 10 m beside",3 m,1,378.75,18.07,0.923,favours on
+"same length, 10 m beside",10 m,1,18.35,29.66,1.523,favours on
+"same length, 10 m beside",10 m,1,51.93,16.6,3.954,favours on
+"same length, 10 m beside",10 m,1,100.06,5.87,4.896,favours on
+"same length, 10 m beside",10 m,1,139.16,28.32,1.817,favours on
+"same length, 10 m beside",10 m,1,182.98,24.81,2.557,favours on
+"same length, 10 m beside",10 m,1,224.51,18.03,3.718,favours on
+"same length, 10 m beside",10 m,1,243.91,12.39,4.407,favours on
+"same length, 10 m beside",10 m,1,299.34,10.93,4.557,favours on
+"same length, 10 m beside",10 m,1,331.08,10.36,4.618,favours on
+"same length, 10 m beside",10 m,1,389.02,31.51,0.962,favours on
+"same length, 10 m beside",3 m,2,22.31,-4.55,5.418,favours on
+"same length, 10 m beside",3 m,2,55.84,7.6,4.854,favours on
+"same length, 10 m beside",3 m,2,104.97,14.41,2.629,favours on
+"same length, 10 m beside",3 m,2,138.4,-2.2,5.603,favours on
+"same length, 10 m beside",3 m,2,180.55,13.78,2.877,favours on
+"same length, 10 m beside",3 m,2,224.78,2.85,5.55,favours on
+"same length, 10 m beside",3 m,2,260.9,14.71,2.491,favours on
+"same length, 10 m beside",3 m,2,301.31,17.07,1.401,favours on
+"same length, 10 m beside",3 m,2,340.77,8.21,4.712,favours on
+"same length, 10 m beside",3 m,2,375.34,18.73,0.564,favours on
+"same length, 10 m beside",10 m,2,21.2,11.78,4.5,favours on
+"same length, 10 m beside",10 m,2,62.6,3.48,5.001,favours on
+"same length, 10 m beside",10 m,2,101.56,3.16,4.994,favours on
+"same length, 10 m beside",10 m,2,143.29,4.69,4.935,favours on
+"same length, 10 m beside",10 m,2,175.62,-17.2,3.835,favours on
+"same length, 10 m beside",10 m,2,235.84,-2.08,5.002,favours on
+"same length, 10 m beside",10 m,2,260.68,12.32,4.417,favours on
+"same length, 10 m beside",10 m,2,290.97,20.6,3.335,favours on
+"same length, 10 m beside",10 m,2,334.47,11.04,4.561,favours on
+"same length, 10 m beside",10 m,2,402.79,2.04,4.13,favours on
+"same length, 10 m beside",3 m,3,20.23,4.09,5.478,favours on
+"same length, 10 m beside",3 m,3,63.57,17.87,1.002,favours on
+"same length, 10 m beside",3 m,3,98.64,7.24,4.914,favours on
+"same length, 10 m beside",3 m,3,139.77,-5.59,5.214,favours on
+"same length, 10 m beside",3 m,3,180.39,5.12,5.282,favours on
+"same length, 10 m beside",3 m,3,217.86,12.33,3.434,favours on
+"same length, 10 m beside",3 m,3,262.38,9.63,4.311,favours on
+"same length, 10 m beside",3 m,3,304.88,12.4,3.425,favours on
+"same length, 10 m beside",3 m,3,340.22,4.2,5.442,favours on
+"same length, 10 m beside",3 m,3,383.17,5.73,5.243,favours on
+"same length, 10 m beside",10 m,3,25.22,5.72,4.933,favours on
+"same length, 10 m beside",10 m,3,71.92,6.15,4.894,favours on
+"same length, 10 m beside",10 m,3,95.18,32.46,0.824,favours on
+"same length, 10 m beside",10 m,3,134.58,1.84,5.011,favours on
+"same length, 10 m beside",10 m,3,168.63,1.42,5.011,favours on
+"same length, 10 m beside",10 m,3,231.64,34.68,0.211,favours on
+"same length, 10 m beside",10 m,3,252.95,10.64,4.569,favours on
+"same length, 10 m beside",10 m,3,284.54,17.64,3.785,favours on
+"same length, 10 m beside",10 m,3,350.68,6.88,4.867,favours on
+"same length, 10 m beside",10 m,3,388.8,4.69,4.85,favours on
+"same length, 10 m beside",3 m,4,22.02,16.68,1.63,favours on
+"same length, 10 m beside",3 m,4,66.26,11.94,3.603,favours on
+"same length, 10 m beside",3 m,4,93.35,3.04,5.552,favours on
+"same length, 10 m beside",3 m,4,136.52,15.89,1.961,favours on
+"same length, 10 m beside",3 m,4,180.04,9.18,4.429,favours on
+"same length, 10 m beside",3 m,4,217.5,13.53,2.977,favours on
+"same length, 10 m beside",3 m,4,257.6,16.86,1.494,favours on
+"same length, 10 m beside",3 m,4,299.96,13.61,2.961,favours on
+"same length, 10 m beside",3 m,4,339.16,12.44,3.426,favours on
+"same length, 10 m beside",3 m,4,379.53,-2.58,5.626,favours on
+"same length, 10 m beside",10 m,4,18.11,9.41,4.684,favours on
+"same length, 10 m beside",10 m,4,61.84,24.68,2.615,favours on
+"same length, 10 m beside",10 m,4,103.5,-3.96,4.97,favours on
+"same length, 10 m beside",10 m,4,132.42,2.57,4.999,favours on
+"same length, 10 m beside",10 m,4,167.92,-2.06,5.002,favours on
+"same length, 10 m beside",10 m,4,225.39,14.37,4.193,favours on
+"same length, 10 m beside",10 m,4,276.67,3.85,4.968,favours on
+"same length, 10 m beside",10 m,4,304.37,1.41,5.028,favours on
+"same length, 10 m beside",10 m,4,335.82,13.5,4.32,favours on
+"same length, 10 m beside",10 m,4,384.71,-2.0,4.995,favours on
+"same length, 10 m beside",3 m,5,16.43,13.17,3.174,favours on
+"same length, 10 m beside",3 m,5,64.73,3.2,5.549,favours on
+"same length, 10 m beside",3 m,5,98.55,17.0,1.435,favours on
+"same length, 10 m beside",3 m,5,147.99,0.32,5.671,favours on
+"same length, 10 m beside",3 m,5,181.4,9.92,4.221,favours on
+"same length, 10 m beside",3 m,5,221.69,7.83,4.767,favours on
+"same length, 10 m beside",3 m,5,260.2,6.81,4.993,favours on
+"same length, 10 m beside",3 m,5,298.66,4.42,5.397,favours on
+"same length, 10 m beside",3 m,5,339.2,2.76,5.589,favours on
+"same length, 10 m beside",3 m,5,383.92,10.31,4.163,favours on
+"same length, 10 m beside",10 m,5,18.3,21.31,3.225,favours on
+"same length, 10 m beside",10 m,5,53.09,13.47,4.329,favours on
+"same length, 10 m beside",10 m,5,95.82,13.92,4.261,favours on
+"same length, 10 m beside",10 m,5,137.42,15.14,4.108,favours on
+"same length, 10 m beside",10 m,5,175.92,21.74,3.129,favours on
+"same length, 10 m beside",10 m,5,227.87,11.64,4.476,favours on
+"same length, 10 m beside",10 m,5,276.92,11.33,4.514,favours on
+"same length, 10 m beside",10 m,5,298.83,13.97,4.253,favours on
+"same length, 10 m beside",10 m,5,360.82,17.65,3.816,favours on
+"same length, 10 m beside",10 m,5,380.05,23.37,2.867,favours on
+"same length, 10 m beside",3 m,6,18.87,2.58,5.627,favours on
+"same length, 10 m beside",3 m,6,57.19,13.52,3.017,favours on
+"same length, 10 m beside",3 m,6,100.05,8.82,4.541,favours on
+"same length, 10 m beside",3 m,6,142.28,9.04,4.472,favours on
+"same length, 10 m beside",3 m,6,184.08,9.9,4.226,favours on
+"same length, 10 m beside",3 m,6,219.03,6.05,5.129,favours on
+"same length, 10 m beside",3 m,6,261.72,1.68,5.633,favours on
+"same length, 10 m beside",3 m,6,298.4,-1.35,5.658,favours on
+"same length, 10 m beside",3 m,6,335.56,9.76,4.3,favours on
+"same length, 10 m beside",3 m,6,377.57,12.92,3.269,favours on
+"same length, 10 m beside",10 m,6,18.23,-1.59,5.029,favours on
+"same length, 10 m beside",10 m,6,58.3,-6.76,4.869,favours on
+"same length, 10 m beside",10 m,6,107.89,13.0,4.356,favours on
+"same length, 10 m beside",10 m,6,149.03,21.4,3.191,favours on
+"same length, 10 m beside",10 m,6,171.72,12.42,4.402,favours on
+"same length, 10 m beside",10 m,6,226.0,23.77,2.759,favours on
+"same length, 10 m beside",10 m,6,265.63,40.12,-1.41,favours none
+"same length, 10 m beside",10 m,6,293.16,-1.88,5.018,favours on
+"same length, 10 m beside",10 m,6,329.97,15.21,4.122,favours on
+"same length, 10 m beside",10 m,6,372.75,26.65,2.226,favours on
+"same length, 30 m beside",3 m,1,21.16,42.75,-21.147,favours none
+"same length, 30 m beside",3 m,1,58.44,35.74,-13.082,favours none
+"same length, 30 m beside",3 m,1,102.72,29.22,-6.87,favours none
+"same length, 30 m beside",3 m,1,142.11,33.07,-10.404,favours none
+"same length, 30 m beside",3 m,1,176.16,18.86,0.439,favours on
+"same length, 30 m beside",3 m,1,219.35,25.24,-3.696,favours none
+"same length, 30 m beside",3 m,1,260.99,27.3,-5.282,favours none
+"same length, 30 m beside",3 m,1,296.35,38.06,-15.616,favours none
+"same length, 30 m beside",3 m,1,341.59,25.67,-3.984,favours none
+"same length, 30 m beside",3 m,1,385.37,39.11,-16.76,favours none
+"same length, 30 m beside",10 m,1,16.63,34.29,0.324,favours on
+"same length, 30 m beside",10 m,1,62.84,19.19,3.577,favours on
+"same length, 30 m beside",10 m,1,104.08,53.65,-6.476,favours none
+"same length, 30 m beside",10 m,1,153.65,34.58,0.24,favours on
+"same length, 30 m beside",10 m,1,180.29,22.22,3.044,favours on
+"same length, 30 m beside",10 m,1,218.5,12.43,4.4,favours on
+"same length, 30 m beside",10 m,1,262.46,17.25,3.834,favours on
+"same length, 30 m beside",10 m,1,293.35,27.99,1.9,favours on
+"same length, 30 m beside",10 m,1,340.23,24.25,2.699,favours on
+"same length, 30 m beside",10 m,1,379.28,37.81,-0.663,favours none
+"same length, 30 m beside",3 m,2,21.3,19.89,-0.095,favours none
+"same length, 30 m beside",3 m,2,63.92,22.48,-1.73,favours none
+"same length, 30 m beside",3 m,2,104.42,39.95,-17.781,favours none
+"same length, 30 m beside",3 m,2,133.31,26.02,-4.28,favours none
+"same length, 30 m beside",3 m,2,174.52,22.32,-1.654,favours none
+"same length, 30 m beside",3 m,2,222.0,11.64,3.677,favours on
+"same length, 30 m beside",3 m,2,256.11,22.69,-1.9,favours none
+"same length, 30 m beside",3 m,2,300.36,32.2,-9.559,favours none
+"same length, 30 m beside",3 m,2,338.64,27.29,-5.252,favours none
+"same length, 30 m beside",3 m,2,378.44,17.64,1.147,favours on
+"same length, 30 m beside",10 m,2,19.83,44.29,-2.794,favours none
+"same length, 30 m beside",10 m,2,39.5,30.68,1.298,favours on
+"same length, 30 m beside",10 m,2,112.56,26.93,2.13,favours on
+"same length, 30 m beside",10 m,2,135.57,28.64,1.745,favours on
+"same length, 30 m beside",10 m,2,198.27,30.34,1.336,favours on
+"same length, 30 m beside",10 m,2,214.7,25.01,2.517,favours on
+"same length, 30 m beside",10 m,2,250.21,34.46,0.273,favours on
+"same length, 30 m beside",10 m,2,304.09,30.68,1.273,favours on
+"same length, 30 m beside",10 m,2,332.02,10.77,4.584,favours on
+"same length, 30 m beside",10 m,2,376.13,40.26,-1.418,favours none
+"same length, 30 m beside",3 m,3,18.54,32.62,-9.925,favours none
+"same length, 30 m beside",3 m,3,57.7,27.18,-5.161,favours none
+"same length, 30 m beside",3 m,3,98.81,24.4,-3.065,favours none
+"same length, 30 m beside",3 m,3,143.75,23.6,-2.514,favours none
+"same length, 30 m beside",3 m,3,181.94,21.84,-1.345,favours none
+"same length, 30 m beside",3 m,3,218.44,33.73,-11.059,favours none
+"same length, 30 m beside",3 m,3,258.32,17.46,1.193,favours on
+"same length, 30 m beside",3 m,3,301.69,24.33,-3.017,favours none
+"same length, 30 m beside",3 m,3,337.23,29.03,-6.69,favours none
+"same length, 30 m beside",3 m,3,381.73,29.33,-6.928,favours none
+"same length, 30 m beside",10 m,3,31.74,33.68,0.53,favours on
+"same length, 30 m beside",10 m,3,51.26,30.75,1.276,favours on
+"same length, 30 m beside",10 m,3,104.54,43.88,-2.665,favours none
+"same length, 30 m beside",10 m,3,143.12,20.29,3.376,favours on
+"same length, 30 m beside",10 m,3,180.15,34.04,0.386,favours on
+"same length, 30 m beside",10 m,3,219.71,46.44,-3.605,favours none
+"same length, 30 m beside",10 m,3,274.46,44.16,-2.768,favours none
+"same length, 30 m beside",10 m,3,296.02,32.58,0.788,favours on
+"same length, 30 m beside",10 m,3,358.22,16.09,4.025,favours on
+"same length, 30 m beside",10 m,3,358.85,10.93,4.583,favours on
+"same length, 30 m beside",3 m,4,15.97,34.29,-11.567,favours none
+"same length, 30 m beside",3 m,4,59.36,31.51,-8.9,favours none
+"same length, 30 m beside",3 m,4,98.18,31.93,-9.307,favours none
+"same length, 30 m beside",3 m,4,142.96,23.97,-2.774,favours none
+"same length, 30 m beside",3 m,4,177.88,41.81,-20.034,favours none
+"same length, 30 m beside",3 m,4,224.74,28.93,-6.639,favours none
+"same length, 30 m beside",3 m,4,254.85,35.8,-13.176,favours none
+"same length, 30 m beside",3 m,4,299.97,28.86,-6.56,favours none
+"same length, 30 m beside",3 m,4,335.1,37.08,-14.521,favours none
+"same length, 30 m beside",3 m,4,380.18,31.03,-8.435,favours none
+"same length, 30 m beside",10 m,4,19.76,24.95,2.561,favours on
+"same length, 30 m beside",10 m,4,51.34,22.28,3.07,favours on
+"same length, 30 m beside",10 m,4,107.91,52.28,-5.895,favours none
+"same length, 30 m beside",10 m,4,133.56,20.76,3.301,favours on
+"same length, 30 m beside",10 m,4,189.34,30.2,1.371,favours on
+"same length, 30 m beside",10 m,4,222.11,38.27,-0.838,favours none
+"same length, 30 m beside",10 m,4,251.3,38.48,-0.897,favours none
+"same length, 30 m beside",10 m,4,305.54,27.6,1.99,favours on
+"same length, 30 m beside",10 m,4,344.51,28.19,1.876,favours on
+"same length, 30 m beside",10 m,4,385.6,12.79,4.345,favours on
+"same length, 30 m beside",3 m,5,21.51,20.86,-0.678,favours none
+"same length, 30 m beside",3 m,5,57.95,22.74,-1.901,favours none
+"same length, 30 m beside",3 m,5,104.79,42.83,-21.29,favours none
+"same length, 30 m beside",3 m,5,139.68,31.0,-8.456,favours none
+"same length, 30 m beside",3 m,5,185.17,29.8,-7.385,favours none
+"same length, 30 m beside",3 m,5,221.91,27.69,-5.605,favours none
+"same length, 30 m beside",3 m,5,262.02,30.63,-8.12,favours none
+"same length, 30 m beside",3 m,5,298.59,33.81,-11.121,favours none
+"same length, 30 m beside",3 m,5,344.42,30.89,-8.326,favours none
+"same length, 30 m beside",3 m,5,378.91,28.89,-6.553,favours none
+"same length, 30 m beside",10 m,5,14.77,10.53,4.561,favours on
+"same length, 30 m beside",10 m,5,53.48,14.25,4.242,favours on
+"same length, 30 m beside",10 m,5,109.57,24.09,2.711,favours on
+"same length, 30 m beside",10 m,5,152.46,30.08,1.405,favours on
+"same length, 30 m beside",10 m,5,175.87,42.36,-2.157,favours none
+"same length, 30 m beside",10 m,5,208.99,19.29,3.529,favours on
+"same length, 30 m beside",10 m,5,267.98,44.57,-2.917,favours none
+"same length, 30 m beside",10 m,5,302.61,35.57,-0.022,favours none
+"same length, 30 m beside",10 m,5,336.13,31.97,0.963,favours on
+"same length, 30 m beside",10 m,5,383.5,43.22,-2.444,favours none
+"same length, 30 m beside",3 m,6,21.73,40.08,-17.904,favours none
+"same length, 30 m beside",3 m,6,61.48,33.82,-11.117,favours none
+"same length, 30 m beside",3 m,6,100.69,25.77,-4.078,favours none
+"same length, 30 m beside",3 m,6,140.83,28.57,-6.327,favours none
+"same length, 30 m beside",3 m,6,184.16,26.72,-4.833,favours none
+"same length, 30 m beside",3 m,6,223.32,33.96,-11.287,favours none
+"same length, 30 m beside",3 m,6,260.4,39.94,-17.779,favours none
+"same length, 30 m beside",3 m,6,300.82,34.83,-12.154,favours none
+"same length, 30 m beside",3 m,6,335.53,32.56,-9.891,favours none
+"same length, 30 m beside",3 m,6,381.1,27.45,-5.358,favours none
+"same length, 30 m beside",10 m,6,19.78,13.55,4.315,favours on
+"same length, 30 m beside",10 m,6,67.3,41.25,-1.754,favours none
+"same length, 30 m beside",10 m,6,74.24,49.65,-4.812,favours none
+"same length, 30 m beside",10 m,6,135.7,35.37,0.023,favours on
+"same length, 30 m beside",10 m,6,201.97,43.74,-2.631,favours none
+"same length, 30 m beside",10 m,6,216.67,40.67,-1.597,favours none
+"same length, 30 m beside",10 m,6,246.82,41.55,-1.88,favours none
+"same length, 30 m beside",10 m,6,312.29,8.38,4.758,favours on
+"same length, 30 m beside",10 m,6,344.03,22.19,3.085,favours on
+"same length, 30 m beside",10 m,6,368.95,33.74,0.514,favours on
+"1.5 × as long, 50 m beside",3 m,1,-68.12,65.07,-318.274,favours none
+"1.5 × as long, 50 m beside",3 m,1,-9.32,58.13,-50.909,favours none
+"1.5 × as long, 50 m beside",3 m,1,50.11,55.22,-39.129,favours none
+"1.5 × as long, 50 m beside",3 m,1,119.55,48.85,-29.416,favours none
+"1.5 × as long, 50 m beside",3 m,1,173.8,48.16,-28.432,favours none
+"1.5 × as long, 50 m beside",3 m,1,234.2,38.17,-15.755,favours none
+"1.5 × as long, 50 m beside",3 m,1,288.24,63.62,-53.837,favours none
+"1.5 × as long, 50 m beside",3 m,1,347.78,51.22,-32.874,favours none
+"1.5 × as long, 50 m beside",3 m,1,412.29,49.29,-40.761,favours none
+"1.5 × as long, 50 m beside",3 m,1,466.99,52.89,-288.692,favours none
+"1.5 × as long, 50 m beside",10 m,1,-72.8,62.05,-39.668,favours none
+"1.5 × as long, 50 m beside",10 m,1,-0.98,54.77,-7.68,favours none
+"1.5 × as long, 50 m beside",10 m,1,82.24,36.14,-0.181,favours none
+"1.5 × as long, 50 m beside",10 m,1,109.94,74.54,-17.18,favours none
+"1.5 × as long, 50 m beside",10 m,1,184.34,41.0,-1.702,favours none
+"1.5 × as long, 50 m beside",10 m,1,236.86,64.3,-11.511,favours none
+"1.5 × as long, 50 m beside",10 m,1,282.78,59.94,-9.336,favours none
+"1.5 × as long, 50 m beside",10 m,1,357.03,57.13,-7.989,favours none
+"1.5 × as long, 50 m beside",10 m,1,421.4,80.95,-25.225,favours none
+"1.5 × as long, 50 m beside",10 m,1,473.77,38.62,-30.964,favours none
+"1.5 × as long, 50 m beside",3 m,2,-72.58,42.31,-317.261,favours none
+"1.5 × as long, 50 m beside",3 m,2,-10.22,53.33,-44.093,favours none
+"1.5 × as long, 50 m beside",3 m,2,53.43,51.09,-32.679,favours none
+"1.5 × as long, 50 m beside",3 m,2,106.05,44.44,-23.355,favours none
+"1.5 × as long, 50 m beside",3 m,2,164.13,51.63,-33.53,favours none
+"1.5 × as long, 50 m beside",3 m,2,230.65,62.68,-52.097,favours none
+"1.5 × as long, 50 m beside",3 m,2,288.26,54.68,-38.279,favours none
+"1.5 × as long, 50 m beside",3 m,2,349.86,54.57,-38.072,favours none
+"1.5 × as long, 50 m beside",3 m,2,406.01,55.95,-44.083,favours none
+"1.5 × as long, 50 m beside",3 m,2,471.71,56.14,-330.357,favours none
+"1.5 × as long, 50 m beside",10 m,2,-98.75,46.54,-55.459,favours none
+"1.5 × as long, 50 m beside",10 m,2,-3.31,51.51,-6.512,favours none
+"1.5 × as long, 50 m beside",10 m,2,44.73,53.47,-6.371,favours none
+"1.5 × as long, 50 m beside",10 m,2,107.31,49.77,-4.871,favours none
+"1.5 × as long, 50 m beside",10 m,2,174.64,50.77,-5.287,favours none
+"1.5 × as long, 50 m beside",10 m,2,234.83,22.8,2.94,favours on
+"1.5 × as long, 50 m beside",10 m,2,278.02,58.02,-8.43,favours none
+"1.5 × as long, 50 m beside",10 m,2,342.17,56.4,-7.665,favours none
+"1.5 × as long, 50 m beside",10 m,2,420.51,29.51,-2.285,favours none
+"1.5 × as long, 50 m beside",10 m,2,475.92,30.11,-30.254,favours none
+"1.5 × as long, 50 m beside",3 m,3,-74.28,44.84,-334.407,favours none
+"1.5 × as long, 50 m beside",3 m,3,-4.7,50.76,-34.977,favours none
+"1.5 × as long, 50 m beside",3 m,3,49.64,56.84,-41.797,favours none
+"1.5 × as long, 50 m beside",3 m,3,110.66,49.08,-29.742,favours none
+"1.5 × as long, 50 m beside",3 m,3,168.91,57.33,-42.664,favours none
+"1.5 × as long, 50 m beside",3 m,3,231.18,51.08,-32.702,favours none
+"1.5 × as long, 50 m beside",3 m,3,285.99,46.58,-26.228,favours none
+"1.5 × as long, 50 m beside",3 m,3,349.32,48.15,-28.389,favours none
+"1.5 × as long, 50 m beside",3 m,3,409.68,48.27,-35.892,favours none
+"1.5 × as long, 50 m beside",3 m,3,477.36,59.29,-382.539,favours none
+"1.5 × as long, 50 m beside",10 m,3,-80.93,41.18,-37.448,favours none
+"1.5 × as long, 50 m beside",10 m,3,-20.63,37.27,-4.385,favours none
+"1.5 × as long, 50 m beside",10 m,3,57.34,51.94,-5.733,favours none
+"1.5 × as long, 50 m beside",10 m,3,115.06,52.03,-5.795,favours none
+"1.5 × as long, 50 m beside",10 m,3,173.57,42.91,-2.342,favours none
+"1.5 × as long, 50 m beside",10 m,3,215.5,53.84,-6.57,favours none
+"1.5 × as long, 50 m beside",10 m,3,285.84,27.62,1.98,favours on
+"1.5 × as long, 50 m beside",10 m,3,338.1,52.53,-5.982,favours none
+"1.5 × as long, 50 m beside",10 m,3,412.76,55.77,-9.633,favours none
+"1.5 × as long, 50 m beside",10 m,3,470.64,72.84,-43.91,favours none
+"1.5 × as long, 50 m beside",3 m,4,-67.4,48.56,-285.268,favours none
+"1.5 × as long, 50 m beside",3 m,4,-8.7,59.37,-52.373,favours none
+"1.5 × as long, 50 m beside",3 m,4,51.12,49.01,-29.615,favours none
+"1.5 × as long, 50 m beside",3 m,4,113.28,59.27,-45.969,favours none
+"1.5 × as long, 50 m beside",3 m,4,168.22,56.1,-40.604,favours none
+"1.5 × as long, 50 m beside",3 m,4,235.19,49.12,-29.81,favours none
+"1.5 × as long, 50 m beside",3 m,4,286.41,61.62,-50.155,favours none
+"1.5 × as long, 50 m beside",3 m,4,347.88,48.4,-28.743,favours none
+"1.5 × as long, 50 m beside",3 m,4,407.83,58.13,-49.345,favours none
+"1.5 × as long, 50 m beside",3 m,4,466.68,49.85,-281.788,favours none
+"1.5 × as long, 50 m beside",10 m,4,-82.29,51.02,-41.989,favours none
+"1.5 × as long, 50 m beside",10 m,4,9.54,55.0,-7.202,favours none
+"1.5 × as long, 50 m beside",10 m,4,52.22,39.35,-1.137,favours none
+"1.5 × as long, 50 m beside",10 m,4,104.08,30.58,1.294,favours on
+"1.5 × as long, 50 m beside",10 m,4,164.95,48.09,-4.227,favours none
+"1.5 × as long, 50 m beside",10 m,4,233.91,37.0,-0.454,favours none
+"1.5 × as long, 50 m beside",10 m,4,303.29,54.66,-6.91,favours none
+"1.5 × as long, 50 m beside",10 m,4,348.17,55.09,-7.078,favours none
+"1.5 × as long, 50 m beside",10 m,4,423.92,64.19,-16.155,favours none
+"1.5 × as long, 50 m beside",10 m,4,474.93,34.79,-30.714,favours none
+"1.5 × as long, 50 m beside",3 m,5,-75.3,53.55,-355.501,favours none
+"1.5 × as long, 50 m beside",3 m,5,-13.0,48.63,-40.846,favours none
+"1.5 × as long, 50 m beside",3 m,5,51.13,50.36,-31.58,favours none
+"1.5 × as long, 50 m beside",3 m,5,105.0,46.3,-25.838,favours none
+"1.5 × as long, 50 m beside",3 m,5,175.4,49.25,-30.0,favours none
+"1.5 × as long, 50 m beside",3 m,5,226.79,54.21,-37.548,favours none
+"1.5 × as long, 50 m beside",3 m,5,292.9,53.75,-36.796,favours none
+"1.5 × as long, 50 m beside",3 m,5,351.98,55.41,-39.437,favours none
+"1.5 × as long, 50 m beside",3 m,5,410.1,57.08,-50.044,favours none
+"1.5 × as long, 50 m beside",3 m,5,467.0,48.35,-282.004,favours none
+"1.5 × as long, 50 m beside",10 m,5,-60.9,58.14,-29.671,favours none
+"1.5 × as long, 50 m beside",10 m,5,-4.06,19.89,2.436,favours on
+"1.5 × as long, 50 m beside",10 m,5,51.2,47.81,-4.082,favours none
+"1.5 × as long, 50 m beside",10 m,5,107.91,65.83,-12.296,favours none
+"1.5 × as long, 50 m beside",10 m,5,155.97,47.24,-3.9,favours none
+"1.5 × as long, 50 m beside",10 m,5,252.68,44.63,-2.942,favours none
+"1.5 × as long, 50 m beside",10 m,5,284.47,51.22,-5.46,favours none
+"1.5 × as long, 50 m beside",10 m,5,356.21,48.82,-4.468,favours none
+"1.5 × as long, 50 m beside",10 m,5,411.25,43.73,-4.591,favours none
+"1.5 × as long, 50 m beside",10 m,5,472.93,50.74,-34.669,favours none
+"1.5 × as long, 50 m beside",3 m,6,-67.87,34.3,-271.469,favours none
+"1.5 × as long, 50 m beside",3 m,6,-10.4,53.3,-44.274,favours none
+"1.5 × as long, 50 m beside",3 m,6,54.45,50.59,-31.921,favours none
+"1.5 × as long, 50 m beside",3 m,6,114.07,50.98,-32.538,favours none
+"1.5 × as long, 50 m beside",3 m,6,169.3,53.13,-35.841,favours none
+"1.5 × as long, 50 m beside",3 m,6,232.94,42.76,-21.22,favours none
+"1.5 × as long, 50 m beside",3 m,6,289.64,41.94,-20.183,favours none
+"1.5 × as long, 50 m beside",3 m,6,350.93,56.21,-40.756,favours none
+"1.5 × as long, 50 m beside",3 m,6,410.23,45.29,-32.439,favours none
+"1.5 × as long, 50 m beside",3 m,6,466.24,38.07,-263.262,favours none
+"1.5 × as long, 50 m beside",10 m,6,-61.8,45.9,-25.15,favours none
+"1.5 × as long, 50 m beside",10 m,6,-6.2,23.42,1.58,favours on
+"1.5 × as long, 50 m beside",10 m,6,57.88,84.29,-23.353,favours none
+"1.5 × as long, 50 m beside",10 m,6,92.81,49.96,-4.944,favours none
+"1.5 × as long, 50 m beside",10 m,6,185.11,60.67,-9.698,favours none
+"1.5 × as long, 50 m beside",10 m,6,218.84,56.58,-7.78,favours none
+"1.5 × as long, 50 m beside",10 m,6,287.12,64.16,-11.427,favours none
+"1.5 × as long, 50 m beside",10 m,6,349.57,45.36,-3.17,favours none
+"1.5 × as long, 50 m beside",10 m,6,411.98,51.68,-7.742,favours none
+"1.5 × as long, 50 m beside",10 m,6,452.69,41.05,-18.102,favours none
+centreline,,,0,0,,
+half-width w,,,0,5.0,,
+half-width w,,,0,-5.0,,
+centreline,,,10,0,,
+half-width w,,,10,5.0,,
+half-width w,,,10,-5.0,,
+centreline,,,20,0,,
+half-width w,,,20,5.0,,
+half-width w,,,20,-5.0,,
+centreline,,,30,0,,
+half-width w,,,30,5.0,,
+half-width w,,,30,-5.0,,
+centreline,,,40,0,,
+half-width w,,,40,5.0,,
+half-width w,,,40,-5.0,,
+centreline,,,50,0,,
+half-width w,,,50,5.0,,
+half-width w,,,50,-5.0,,
+centreline,,,60,0,,
+half-width w,,,60,5.0,,
+half-width w,,,60,-5.0,,
+centreline,,,70,0,,
+half-width w,,,70,5.0,,
+half-width w,,,70,-5.0,,
+centreline,,,80,0,,
+half-width w,,,80,5.0,,
+half-width w,,,80,-5.0,,
+centreline,,,90,0,,
+half-width w,,,90,5.0,,
+half-width w,,,90,-5.0,,
+centreline,,,100,0,,
+half-width w,,,100,5.0,,
+half-width w,,,100,-5.0,,
+centreline,,,110,0,,
+half-width w,,,110,5.0,,
+half-width w,,,110,-5.0,,
+centreline,,,120,0,,
+half-width w,,,120,5.0,,
+half-width w,,,120,-5.0,,
+centreline,,,130,0,,
+half-width w,,,130,5.0,,
+half-width w,,,130,-5.0,,
+centreline,,,140,0,,
+half-width w,,,140,5.0,,
+half-width w,,,140,-5.0,,
+centreline,,,150,0,,
+half-width w,,,150,5.0,,
+half-width w,,,150,-5.0,,
+centreline,,,160,0,,
+half-width w,,,160,5.0,,
+half-width w,,,160,-5.0,,
+centreline,,,170,0,,
+half-width w,,,170,5.0,,
+half-width w,,,170,-5.0,,
+centreline,,,180,0,,
+half-width w,,,180,5.0,,
+half-width w,,,180,-5.0,,
+centreline,,,190,0,,
+half-width w,,,190,5.0,,
+half-width w,,,190,-5.0,,
+centreline,,,200,0,,
+half-width w,,,200,5.0,,
+half-width w,,,200,-5.0,,
+centreline,,,210,0,,
+half-width w,,,210,5.0,,
+half-width w,,,210,-5.0,,
+centreline,,,220,0,,
+half-width w,,,220,5.0,,
+half-width w,,,220,-5.0,,
+centreline,,,230,0,,
+half-width w,,,230,5.0,,
+half-width w,,,230,-5.0,,
+centreline,,,240,0,,
+half-width w,,,240,5.0,,
+half-width w,,,240,-5.0,,
+centreline,,,250,0,,
+half-width w,,,250,5.0,,
+half-width w,,,250,-5.0,,
+centreline,,,260,0,,
+half-width w,,,260,5.0,,
+half-width w,,,260,-5.0,,
+centreline,,,270,0,,
+half-width w,,,270,5.0,,
+half-width w,,,270,-5.0,,
+centreline,,,280,0,,
+half-width w,,,280,5.0,,
+half-width w,,,280,-5.0,,
+centreline,,,290,0,,
+half-width w,,,290,5.0,,
+half-width w,,,290,-5.0,,
+centreline,,,300,0,,
+half-width w,,,300,5.0,,
+half-width w,,,300,-5.0,,
+centreline,,,310,0,,
+half-width w,,,310,5.0,,
+half-width w,,,310,-5.0,,
+centreline,,,320,0,,
+half-width w,,,320,5.0,,
+half-width w,,,320,-5.0,,
+centreline,,,330,0,,
+half-width w,,,330,5.0,,
+half-width w,,,330,-5.0,,
+centreline,,,340,0,,
+half-width w,,,340,5.0,,
+half-width w,,,340,-5.0,,
+centreline,,,350,0,,
+half-width w,,,350,5.0,,
+half-width w,,,350,-5.0,,
+centreline,,,360,0,,
+half-width w,,,360,5.0,,
+half-width w,,,360,-5.0,,
+centreline,,,370,0,,
+half-width w,,,370,5.0,,
+half-width w,,,370,-5.0,,
+centreline,,,380,0,,
+half-width w,,,380,5.0,,
+half-width w,,,380,-5.0,,
+centreline,,,390,0,,
+half-width w,,,390,5.0,,
+half-width w,,,390,-5.0,,
+centreline,,,400,0,,
+half-width w,,,400,5.0,,
+half-width w,,,400,-5.0,,

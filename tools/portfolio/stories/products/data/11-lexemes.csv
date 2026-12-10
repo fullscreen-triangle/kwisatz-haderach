@@ -1,0 +1,330 @@
+headword,kind,origin,letter,commitment,definition,clusters,tokens,log2_tokens,separation,contrasts_above_floor,medium_share
+-diki,adjective stem,seed lexicon,d,committed,no definition yet,5,5,2.3219,48.0,2,0.778
+-kuru,adjective stem,seed lexicon,k,committed,no definition yet,8,9,3.1699,99.0,4,0.6509
+-mwe,adjective stem,seed lexicon,m,committed,no definition yet,132,162,7.3399,946.0,62,0.5484
+-na,adjective stem,seed lexicon,n,open,no definition yet,38,44,5.4594,328.0,31,0.5234
+-naka,adjective stem,seed lexicon,n,committed,no definition yet,11,12,3.585,118.0,9,0.5604
+-refu,adjective stem,seed lexicon,r,not a genuine region,no definition yet,2,2,1.0,8.0,0,1.0
+-shanu,adjective stem,seed lexicon,s,not a genuine region,no definition yet,4,5,2.3219,37.0,1,0.6445
+-shoma,adjective stem,seed lexicon,s,not a genuine region,no definition yet,3,3,1.585,27.0,0,0.8283
+-tatu,adjective stem,seed lexicon,t,not a genuine region,no definition yet,4,4,2.0,37.0,0,0.7583
+-tsva,adjective stem,seed lexicon,t,not a genuine region,no definition yet,1,1,0.0,4.0,0,1.0
+-viri,adjective stem,seed lexicon,v,committed,no definition yet,25,27,4.7549,168.77,7,0.6194
+-zhinji,adjective stem,seed lexicon,z,committed,no definition yet,14,14,3.8074,134.0,8,0.6249
+chacho,noun stem,induced from the corpus,c,committed,no definition yet,10,12,3.585,85.0,2,0.7251
+zvakadaro,noun stem,induced from the corpus,z,not a genuine region,no definition yet,3,3,1.585,25.0,0,0.8496
+kwakange,noun stem,induced from the corpus,k,not a genuine region,no definition yet,4,4,2.0,34.0,1,0.7466
+ambuya,noun stem,seed lexicon,a,not a genuine region,no definition yet,2,2,1.0,11.0,0,0.9244
+mwana,noun stem,seed lexicon,m,not a genuine region,no definition yet,4,6,2.585,20.0,0,0.8365
+baba,noun stem,seed lexicon,b,not a genuine region,no definition yet,3,4,2.0,7.0,0,0.8257
+bhuku,noun stem,seed lexicon,b,committed,no definition yet,6,7,2.8074,56.0,4,0.5327
+pachena,noun stem,induced from the corpus,p,committed,no definition yet,10,10,3.3219,59.0,2,0.7949
+muchero,noun stem,induced from the corpus,m,committed,no definition yet,4,4,2.0,37.0,4,0.5321
+kuchinja,noun stem,induced from the corpus,k,not a genuine region,no definition yet,4,4,2.0,31.0,0,0.8361
+pachokwadi,noun stem,induced from the corpus,p,committed,no definition yet,8,8,3.0,83.0,3,0.5936
+kudenga,noun stem,induced from the corpus,k,committed,no definition yet,7,10,3.3219,81.0,6,0.5388
+dombo,noun stem,seed lexicon,d,not a genuine region,no definition yet,1,1,0.0,3.0,0,1.0
+doro,noun stem,seed lexicon,d,not a genuine region,no definition yet,1,1,0.0,4.0,0,1.0
+rudzi,noun stem,seed lexicon,r,committed,no definition yet,15,18,4.1699,103.0,5,0.7021
+dzidzo,noun stem,seed lexicon,d,not a genuine region,no definition yet,3,7,2.8074,30.0,1,0.7844
+mwedzi,noun stem,seed lexicon,m,committed,no definition yet,11,14,3.8074,121.0,9,0.6369
+rweranjisi,noun stem,induced from the corpus,r,committed,no definition yet,4,6,2.585,45.0,3,0.5587
+hweva,noun stem,induced from the corpus,h,not a genuine region,no definition yet,4,4,2.0,36.0,0,0.7791
+chifananidzo,noun stem,induced from the corpus,c,committed,no definition yet,10,16,4.0,74.0,4,0.5679
+mufudzi,noun stem,induced from the corpus,m,not a genuine region,no definition yet,3,7,2.8074,43.0,0,0.7576
+mufundi,noun stem,induced from the corpus,m,not a genuine region,no definition yet,2,2,1.0,10.0,0,1.0
+vaganda,noun stem,induced from the corpus,v,committed,no definition yet,5,5,2.3219,15.0,2,0.5771
+miganhu,noun stem,induced from the corpus,m,not a genuine region,no definition yet,3,3,1.585,20.0,0,0.8322
+migogo,noun stem,induced from the corpus,m,not a genuine region,no definition yet,4,5,2.3219,20.0,0,0.8353
+gore,noun stem,seed lexicon,g,not a genuine region,no definition yet,3,3,1.585,8.0,0,0.8475
+huku,noun stem,seed lexicon,h,not a genuine region,no definition yet,1,1,0.0,5.0,0,1.0
+hurumende,noun stem,seed lexicon,h,committed,no definition yet,6,6,2.585,56.0,4,0.6226
+muimbi,noun stem,induced from the corpus,m,not a genuine region,no definition yet,6,6,2.585,28.0,0,0.7224
+iine,noun stem,induced from the corpus,i,not a genuine region,no definition yet,4,5,2.3219,31.0,0,0.9286
+chipi,noun stem,induced from the corpus,c,not a genuine region,no definition yet,3,3,1.585,38.0,1,0.6103
+zviro,noun stem,induced from the corpus,z,not a genuine region,no definition yet,3,3,1.585,27.0,0,0.736
+chiitiko,noun stem,seed lexicon,c,committed,no definition yet,8,8,3.0,117.0,5,0.5845
+zviito,noun stem,seed lexicon,z,not a genuine region,no definition yet,1,1,0.0,7.0,0,1.0
+rwiyo,noun stem,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,8.0,0,1.0
+izwi,noun stem,seed lexicon,i,committed,no definition yet,8,9,3.1699,54.0,3,0.7067
+mukadzi,noun stem,seed lexicon,m,committed,no definition yet,9,9,3.1699,93.0,3,0.6564
+mukaka,noun stem,seed lexicon,m,not a genuine region,no definition yet,1,1,0.0,7.0,0,1.0
+chikamu,noun stem,induced from the corpus,c,not a genuine region,no definition yet,5,5,2.3219,62.0,1,0.7193
+kodzero,noun stem,seed lexicon,k,committed,no definition yet,47,56,5.8074,359.0,33,0.4021
+vakomana,noun stem,seed lexicon,v,not a genuine region,no definition yet,2,2,1.0,21.0,0,0.9604
+ikondo,noun stem,induced from the corpus,i,not a genuine region,no definition yet,3,3,1.585,7.0,0,0.9646
+chikono,noun stem,induced from the corpus,c,not a genuine region,no definition yet,3,3,1.585,6.0,0,0.9587
+chikoro,noun stem,seed lexicon,c,committed,no definition yet,9,9,3.1699,77.0,2,0.7237
+chikumbi,noun stem,induced from the corpus,c,not a genuine region,no definition yet,4,4,2.0,9.0,0,0.7451
+makore,noun stem,seed lexicon,m,committed,no definition yet,6,8,3.0,70.0,4,0.6922
+mari,noun stem,seed lexicon,m,committed,no definition yet,10,14,3.8074,112.0,8,0.5301
+matombo,noun stem,seed lexicon,m,not a genuine region,no definition yet,1,1,0.0,11.0,0,1.0
+mazwi,noun stem,seed lexicon,m,committed,no definition yet,67,78,6.2854,315.0,11,0.4723
+imba,noun stem,seed lexicon,i,open,no definition yet,13,15,3.9069,113.0,6,0.5816
+mambo,noun stem,induced from the corpus,m,committed,no definition yet,9,9,3.1699,81.0,5,0.6476
+kambwa,noun stem,seed lexicon,k,not a genuine region,no definition yet,1,1,0.0,5.0,0,1.0
+meno,noun stem,seed lexicon,m,not a genuine region,no definition yet,1,2,1.0,2.0,0,1.0
+mhuri,noun stem,seed lexicon,m,committed,quiescent definition,64,64,6.0,189.0,2,0.4573
+mombe,noun stem,seed lexicon,m,not a genuine region,no definition yet,7,12,3.585,49.0,1,0.701
+mvura,noun stem,seed lexicon,m,committed,no definition yet,11,14,3.8074,94.0,2,0.6388
+chinangwa,noun stem,seed lexicon,c,committed,no definition yet,9,9,3.1699,85.0,8,0.5264
+ndege,noun stem,seed lexicon,n,not a genuine region,no definition yet,2,3,1.585,32.0,0,0.8003
+zvindeya,noun stem,induced from the corpus,z,committed,no definition yet,19,34,5.0875,158.0,14,0.4522
+chindeyana,noun stem,induced from the corpus,c,not a genuine region,no definition yet,2,3,1.585,13.0,0,0.7045
+unga,noun stem,induced from the corpus,u,not a genuine region,no definition yet,4,4,2.0,32.0,0,0.8353
+chingava,noun stem,induced from the corpus,c,not a genuine region,no definition yet,4,4,2.0,27.0,0,0.954
+nguva,noun stem,seed lexicon,n,committed,no definition yet,39,57,5.8329,393.0,40,0.4509
+munharaunda,noun stem,induced from the corpus,m,committed,no definition yet,8,8,3.0,102.0,6,0.5376
+vanhu,noun stem,seed lexicon,v,committed,no definition yet,160,208,7.7004,1012.0,78,0.5263
+rinobva,noun stem,induced from the corpus,r,not a genuine region,no definition yet,4,5,2.3219,33.0,1,0.6338
+rinova,noun stem,induced from the corpus,r,committed,no definition yet,11,11,3.4594,106.0,5,0.6598
+nyama,noun stem,seed lexicon,n,not a genuine region,no definition yet,5,5,2.3219,32.0,0,0.8747
+nyika,noun stem,seed lexicon,n,committed,no definition yet,49,79,6.3038,465.0,44,0.4252
+munyoro,noun stem,induced from the corpus,m,not a genuine region,no definition yet,2,2,1.0,15.0,0,0.9445
+zvinyorwa,noun stem,induced from the corpus,z,not a genuine region,no definition yet,6,7,2.8074,49.0,0,0.8826
+munzira,noun stem,seed lexicon,m,not a genuine region,no definition yet,7,7,2.8074,62.0,1,0.7667
+nzvimbo,noun stem,seed lexicon,n,committed,quiescent definition,12,12,3.585,113.0,4,0.7214
+chombo,noun stem,induced from the corpus,c,committed,no definition yet,8,14,3.8074,44.0,2,0.6747
+hupenyu,noun stem,seed lexicon,h,committed,quiescent definition,11,11,3.4594,131.0,7,0.5834
+zvipfuyo,noun stem,seed lexicon,z,not a genuine region,no definition yet,2,2,1.0,20.0,0,0.8193
+mpombe,noun stem,induced from the corpus,m,not a genuine region,no definition yet,4,4,2.0,6.0,0,0.8894
+zvipuka,noun stem,seed lexicon,z,not a genuine region,no definition yet,1,1,0.0,14.0,0,1.0
+chiratidzo,noun stem,induced from the corpus,c,not a genuine region,no definition yet,4,4,2.0,45.0,0,0.8778
+chirevo,noun stem,induced from the corpus,c,not a genuine region,no definition yet,4,4,2.0,41.0,0,0.6117
+murimi,noun stem,seed lexicon,m,committed,no definition yet,7,8,3.0,28.0,2,0.7904
+zvirimwa,noun stem,seed lexicon,z,not a genuine region,no definition yet,4,4,2.0,48.0,0,0.8786
+huripo,noun stem,induced from the corpus,h,not a genuine region,no definition yet,3,3,1.585,28.0,0,0.94
+chirongwa,noun stem,induced from the corpus,c,not a genuine region,no definition yet,3,5,2.3219,23.0,0,0.927
+huroro,noun stem,induced from the corpus,h,not a genuine region,no definition yet,3,3,1.585,15.0,0,0.8525
+murume,noun stem,seed lexicon,m,committed,no definition yet,3,4,2.0,42.0,2,0.74
+murwi,noun stem,induced from the corpus,m,committed,no definition yet,7,7,2.8074,66.0,3,0.6976
+rwizi,noun stem,seed lexicon,r,not a genuine region,no definition yet,3,4,2.0,6.0,0,0.4633
+sadza,noun stem,seed lexicon,s,not a genuine region,no definition yet,1,1,0.0,7.0,0,1.0
+musha,noun stem,seed lexicon,m,committed,no definition yet,12,13,3.7004,74.0,3,0.7405
+ishiri,noun stem,seed lexicon,i,not a genuine region,no definition yet,2,2,1.0,17.0,0,1.0
+mashoko,noun stem,seed lexicon,m,committed,no definition yet,23,37,5.2095,178.0,15,0.6233
+musikana,noun stem,seed lexicon,m,not a genuine region,no definition yet,3,3,1.585,26.0,0,0.8061
+musoro,noun stem,seed lexicon,m,not a genuine region,no definition yet,4,4,2.0,14.0,0,1.0
+chisungo,noun stem,seed lexicon,c,not a genuine region,no definition yet,13,13,3.7004,18.0,1,0.4658
+rusununguko,noun stem,seed lexicon,r,committed,no definition yet,14,17,4.0875,121.0,6,0.5469
+chitadzo,noun stem,induced from the corpus,c,not a genuine region,no definition yet,4,5,2.3219,23.0,1,0.8568
+tarisiro,noun stem,seed lexicon,t,committed,no definition yet,12,12,3.585,101.0,9,0.1748
+mitauro,noun stem,seed lexicon,m,committed,no definition yet,25,40,5.3219,183.0,11,0.3409
+chitema,noun stem,induced from the corpus,c,open,no definition yet,5,5,2.3219,47.0,2,0.7352
+mutemo,noun stem,induced from the corpus,m,committed,no definition yet,13,18,4.1699,117.0,11,0.5633
+chitendero,noun stem,induced from the corpus,c,not a genuine region,no definition yet,3,3,1.585,30.0,0,0.9917
+miti,noun stem,seed lexicon,m,committed,no definition yet,7,7,2.8074,36.0,2,0.778
+mutondo,noun stem,induced from the corpus,m,not a genuine region,no definition yet,4,4,2.0,7.0,0,0.8253
+mitumbi,noun stem,induced from the corpus,m,committed,no definition yet,5,5,2.3219,39.0,3,0.5951
+ruvara,noun stem,seed lexicon,r,committed,no definition yet,15,27,4.7549,126.0,11,0.592
+vhiri,noun stem,seed lexicon,v,not a genuine region,no definition yet,1,1,0.0,4.0,0,1.0
+vawanga,noun stem,induced from the corpus,v,not a genuine region,no definition yet,3,3,1.585,25.0,0,0.9112
+muzana,noun stem,induced from the corpus,m,committed,no definition yet,5,7,2.8074,68.0,3,0.7296
+ziso,noun stem,seed lexicon,z,not a genuine region,no definition yet,2,2,1.0,16.0,0,0.948
+zita,noun stem,seed lexicon,z,committed,no definition yet,164,205,7.6795,574.0,16,0.6093
+zuva,noun stem,seed lexicon,z,committed,no definition yet,23,28,4.8074,184.0,17,0.5403
+anobva,verb root,induced from the corpus,a,not a genuine region,no definition yet,7,7,2.8074,56.0,0,0.7759
+bara,verb root,induced from the corpus,b,not a genuine region,no definition yet,3,3,1.585,14.0,0,0.9823
+basa,verb root,induced from the corpus,b,committed,no definition yet,18,19,4.2479,195.0,15,0.5907
+bata,verb root,seed lexicon,b,committed,no definition yet,21,23,4.5236,180.0,18,0.5162
+batsa,verb root,induced from the corpus,b,committed,no definition yet,5,5,2.3219,54.0,3,0.7272
+baya,verb root,induced from the corpus,b,not a genuine region,no definition yet,2,2,1.0,5.0,0,0.6626
+bemba,verb root,induced from the corpus,b,committed,no definition yet,5,5,2.3219,14.0,2,0.5482
+bera,verb root,seed lexicon,b,not a genuine region,no definition yet,5,5,2.3219,38.0,1,0.7098
+bhira,verb root,induced from the corpus,b,not a genuine region,no definition yet,2,2,1.0,8.0,0,0.4861
+bika,verb root,seed lexicon,b,not a genuine region,no definition yet,1,1,0.0,7.0,0,1.0
+buda,verb root,seed lexicon,b,committed,no definition yet,13,14,3.8074,108.0,11,0.5356
+bvisa,verb root,induced from the corpus,b,open,no definition yet,9,9,3.1699,88.0,8,0.5916
+bvuma,verb root,induced from the corpus,b,not a genuine region,no definition yet,6,6,2.585,66.0,1,0.7022
+chengeta,verb root,seed lexicon,c,committed,no definition yet,15,15,3.9069,163.0,13,0.5496
+cherecha,verb root,induced from the corpus,c,not a genuine region,no definition yet,4,4,2.0,35.0,2,0.6402
+chinga,verb root,induced from the corpus,c,not a genuine region,no definition yet,3,3,1.585,25.0,0,0.7932
+da,verb root,seed lexicon,d,open,no definition yet,24,26,4.7004,221.0,18,0.5715
+dara,verb root,induced from the corpus,d,committed,no definition yet,9,9,3.1699,89.0,5,0.6483
+dera,verb root,induced from the corpus,d,committed,no definition yet,13,18,4.1699,135.0,20,0.4107
+donha,verb root,induced from the corpus,d,committed,no definition yet,6,6,2.585,88.0,4,0.5165
+dudza,verb root,induced from the corpus,d,not a genuine region,no definition yet,7,7,2.8074,42.0,1,0.8527
+dya,verb root,seed lexicon,d,not a genuine region,no definition yet,8,8,3.0,57.0,1,0.8665
+dzidza,verb root,seed lexicon,d,committed,no definition yet,9,10,3.3219,85.0,4,0.6717
+dzika,verb root,induced from the corpus,d,committed,no definition yet,7,7,2.8074,97.0,8,0.5376
+dzinga,verb root,induced from the corpus,d,not a genuine region,no definition yet,5,5,2.3219,21.0,0,0.784
+dzoka,verb root,seed lexicon,d,not a genuine region,no definition yet,2,2,1.0,45.0,0,0.8957
+dzora,verb root,induced from the corpus,d,committed,no definition yet,3,4,2.0,48.0,2,0.7074
+dzosa,verb root,induced from the corpus,d,committed,no definition yet,4,5,2.3219,57.0,3,0.6515
+enda,verb root,seed lexicon,e,committed,no definition yet,14,15,3.9069,112.0,6,0.6188
+enza,verb root,induced from the corpus,e,committed,no definition yet,7,7,2.8074,58.0,4,0.6554
+fa,verb root,seed lexicon,f,committed,no definition yet,35,38,5.2479,270.0,24,0.5873
+fadza,verb root,induced from the corpus,f,not a genuine region,no definition yet,2,2,1.0,15.0,0,0.766
+famba,verb root,seed lexicon,f,committed,no definition yet,12,17,4.0875,122.0,13,0.5076
+fanha,verb root,induced from the corpus,f,not a genuine region,no definition yet,4,4,2.0,44.0,1,0.8258
+funga,verb root,seed lexicon,f,committed,no definition yet,11,12,3.585,95.0,9,0.6805
+gadza,verb root,induced from the corpus,g,committed,no definition yet,11,11,3.4594,93.0,8,0.6548
+ganha,verb root,induced from the corpus,g,not a genuine region,no definition yet,2,5,2.3219,16.0,0,0.7248
+gara,verb root,seed lexicon,g,open,no definition yet,9,10,3.3219,88.0,3,0.5597
+giya,verb root,induced from the corpus,g,not a genuine region,no definition yet,4,6,2.585,9.0,0,0.7451
+gona,verb root,seed lexicon,g,committed,no definition yet,12,13,3.7004,143.0,11,0.584
+guta,verb root,induced from the corpus,g,not a genuine region,no definition yet,5,7,2.8074,21.0,0,0.9079
+gwaza,verb root,induced from the corpus,g,not a genuine region,no definition yet,2,2,1.0,8.0,0,1.0
+gwera,verb root,induced from the corpus,g,not a genuine region,no definition yet,3,3,1.585,10.0,0,0.678
+haya,verb root,induced from the corpus,h,not a genuine region,no definition yet,2,2,1.0,5.0,0,0.5706
+ibva,verb root,induced from the corpus,i,not a genuine region,no definition yet,2,2,1.0,15.0,0,0.9445
+imba,verb root,seed lexicon,i,not a genuine region,no definition yet,2,2,1.0,4.0,0,0.5036
+iswa,verb root,induced from the corpus,i,not a genuine region,no definition yet,7,8,3.0,74.0,1,0.6894
+ita,verb root,seed lexicon,i,not a genuine region,no definition yet,2,2,1.0,31.0,0,0.814
+jaira,verb root,induced from the corpus,j,not a genuine region,no definition yet,2,2,1.0,30.0,0,0.8409
+kabva,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,3,1.585,16.0,0,0.9845
+kanga,verb root,induced from the corpus,k,open,no definition yet,12,13,3.7004,149.0,11,0.568
+kasa,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,3,1.585,22.0,0,0.8124
+katanga,verb root,induced from the corpus,k,not a genuine region,no definition yet,2,2,1.0,18.0,0,1.0
+kodza,verb root,induced from the corpus,k,not a genuine region,no definition yet,2,3,1.585,22.0,0,0.8404
+koma,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,4,2.0,16.0,0,0.9237
+komba,verb root,induced from the corpus,k,not a genuine region,no definition yet,7,9,3.1699,26.0,2,0.7126
+konza,verb root,induced from the corpus,k,committed,no definition yet,14,19,4.2479,182.0,26,0.408
+kosa,verb root,induced from the corpus,k,not a genuine region,no definition yet,2,2,1.0,7.0,0,0.8812
+kosha,verb root,induced from the corpus,k,committed,no definition yet,12,13,3.7004,125.0,7,0.6573
+kota,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,3,1.585,5.0,0,0.7559
+kumba,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,3,1.585,34.0,1,0.9633
+kunda,verb root,induced from the corpus,k,not a genuine region,no definition yet,3,3,1.585,13.0,0,0.981
+kura,verb root,induced from the corpus,k,committed,no definition yet,9,9,3.1699,94.0,3,0.7489
+kuva,verb root,induced from the corpus,k,committed,no definition yet,8,8,3.0,54.0,2,0.7103
+kwana,verb root,induced from the corpus,k,committed,no definition yet,15,16,4.0,162.0,14,0.5331
+kwira,verb root,seed lexicon,k,not a genuine region,no definition yet,3,3,1.585,33.0,0,0.8174
+mahombekomba,verb root,induced from the corpus,m,not a genuine region,no definition yet,2,2,1.0,17.0,0,0.7675
+mana,verb root,induced from the corpus,m,not a genuine region,no definition yet,4,4,2.0,48.0,2,0.6715
+masha,verb root,induced from the corpus,m,not a genuine region,no definition yet,3,3,1.585,31.0,1,0.9301
+mbota,verb root,induced from the corpus,m,not a genuine region,no definition yet,3,3,1.585,22.0,0,0.8208
+mira,verb root,induced from the corpus,m,open,no definition yet,16,16,4.0,171.0,14,0.5342
+misa,verb root,induced from the corpus,m,not a genuine region,no definition yet,3,3,1.585,44.0,0,0.7526
+mwecheta,verb root,induced from the corpus,m,not a genuine region,no definition yet,14,14,3.8074,26.0,0,0.8164
+mwenya,verb root,induced from the corpus,m,not a genuine region,no definition yet,2,2,1.0,3.0,0,0.7227
+namata,verb root,induced from the corpus,n,not a genuine region,no definition yet,6,6,2.585,41.0,2,0.7134
+naya,verb root,induced from the corpus,n,not a genuine region,no definition yet,2,2,1.0,12.0,0,0.6566
+ndoma,verb root,induced from the corpus,n,not a genuine region,no definition yet,3,3,1.585,5.0,0,0.9505
+nemavara,verb root,induced from the corpus,n,not a genuine region,no definition yet,2,2,1.0,12.0,0,0.9307
+nenga,verb root,induced from the corpus,n,committed,no definition yet,11,14,3.8074,115.0,6,0.6188
+netsa,verb root,induced from the corpus,n,not a genuine region,no definition yet,3,4,2.0,35.0,2,0.6833
+ngama,verb root,induced from the corpus,n,not a genuine region,no definition yet,6,7,2.8074,42.0,0,0.8129
+ngana,verb root,induced from the corpus,n,not a genuine region,no definition yet,7,8,3.0,48.0,1,0.7848
+nhanga,verb root,induced from the corpus,n,not a genuine region,no definition yet,2,2,1.0,23.0,0,0.8445
+nhuruma,verb root,induced from the corpus,n,not a genuine region,no definition yet,2,2,1.0,19.0,0,0.7161
+njika,verb root,induced from the corpus,n,not a genuine region,no definition yet,2,2,1.0,13.0,0,1.0
+noda,verb root,induced from the corpus,n,committed,no definition yet,4,4,2.0,39.0,3,0.5595
+nogara,verb root,induced from the corpus,n,not a genuine region,no definition yet,5,5,2.3219,30.0,1,0.7454
+nwa,verb root,seed lexicon,n,not a genuine region,no definition yet,1,1,0.0,2.0,0,1.0
+nyanya,verb root,induced from the corpus,n,committed,no definition yet,11,14,3.8074,107.0,5,0.7243
+nyaya,verb root,induced from the corpus,n,committed,no definition yet,7,8,3.0,69.0,3,0.7355
+nyora,verb root,seed lexicon,n,committed,no definition yet,24,24,4.585,197.0,12,0.3885
+nza,verb root,seed lexicon,n,open,no definition yet,46,53,5.7279,407.0,36,0.486
+nzwa,verb root,seed lexicon,n,not a genuine region,no definition yet,6,6,2.585,50.0,1,0.8082
+ona,verb root,seed lexicon,o,committed,no definition yet,16,19,4.2479,153.0,9,0.6017
+onga,verb root,induced from the corpus,o,not a genuine region,no definition yet,3,3,1.585,37.0,0,0.8509
+pa,verb root,seed lexicon,p,committed,no definition yet,23,25,4.6439,199.0,13,0.551
+panda,verb root,induced from the corpus,p,not a genuine region,no definition yet,2,4,2.0,8.0,0,0.896
+pedza,verb root,seed lexicon,p,not a genuine region,no definition yet,2,2,1.0,14.0,0,1.0
+pera,verb root,induced from the corpus,p,not a genuine region,no definition yet,6,6,2.585,38.0,1,0.7236
+pfeka,verb root,induced from the corpus,p,not a genuine region,no definition yet,4,4,2.0,31.0,0,0.7743
+pfuma,verb root,induced from the corpus,p,not a genuine region,no definition yet,3,3,1.585,16.0,0,0.8149
+pfupa,verb root,induced from the corpus,p,not a genuine region,no definition yet,2,2,1.0,11.0,0,1.0
+pfura,verb root,induced from the corpus,p,not a genuine region,no definition yet,3,3,1.585,23.0,0,0.8955
+pfuura,verb root,induced from the corpus,p,committed,no definition yet,6,6,2.585,81.0,2,0.6653
+piha,verb root,induced from the corpus,p,committed,no definition yet,5,5,2.3219,43.0,4,0.6099
+pinda,verb root,seed lexicon,p,not a genuine region,no definition yet,3,3,1.585,39.0,0,0.8596
+poma,verb root,induced from the corpus,p,not a genuine region,no definition yet,2,2,1.0,24.0,0,0.5016
+pota,verb root,induced from the corpus,p,committed,no definition yet,8,9,3.1699,55.0,6,0.5151
+raira,verb root,induced from the corpus,r,not a genuine region,no definition yet,7,7,2.8074,48.0,1,0.8919
+ramba,verb root,induced from the corpus,r,not a genuine region,no definition yet,6,6,2.585,51.0,0,0.8609
+ranga,verb root,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,9.0,0,1.0
+rara,verb root,seed lexicon,r,not a genuine region,no definition yet,2,2,1.0,16.0,0,0.8165
+rarama,verb root,seed lexicon,r,not a genuine region,no definition yet,2,2,1.0,18.0,0,0.91
+rasa,verb root,induced from the corpus,r,not a genuine region,no definition yet,4,4,2.0,40.0,1,0.8441
+rata,verb root,induced from the corpus,r,not a genuine region,no definition yet,7,7,2.8074,65.0,2,0.8478
+rawa,verb root,induced from the corpus,r,not a genuine region,no definition yet,2,2,1.0,18.0,0,0.7342
+raya,verb root,induced from the corpus,r,not a genuine region,no definition yet,6,6,2.585,35.0,1,0.7993
+reba,verb root,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,28.0,0,0.9335
+rega,verb root,induced from the corpus,r,not a genuine region,no definition yet,2,2,1.0,22.0,0,0.8766
+rema,verb root,induced from the corpus,r,committed,no definition yet,9,10,3.3219,70.0,4,0.73
+reva,verb root,seed lexicon,r,committed,no definition yet,289,320,8.3219,888.0,17,0.731
+ria,verb root,seed lexicon,r,not a genuine region,no definition yet,1,1,0.0,2.0,0,1.0
+rika,verb root,induced from the corpus,r,not a genuine region,no definition yet,2,2,1.0,9.0,0,1.0
+rima,verb root,seed lexicon,r,not a genuine region,no definition yet,3,3,1.585,36.0,0,0.9049
+rova,verb root,seed lexicon,r,not a genuine region,no definition yet,4,4,2.0,25.0,1,0.7742
+rudza,verb root,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,27.0,1,0.8652
+rumba,verb root,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,9.0,1,0.6835
+rwa,verb root,seed lexicon,r,committed,no definition yet,8,9,3.1699,70.0,4,0.5344
+rwadza,verb root,induced from the corpus,r,not a genuine region,no definition yet,3,3,1.585,24.0,0,0.93
+rwara,verb root,seed lexicon,r,not a genuine region,no definition yet,2,2,1.0,12.0,0,0.8904
+rwera,verb root,induced from the corpus,r,not a genuine region,no definition yet,2,2,1.0,20.0,0,1.0
+sangana,verb root,seed lexicon,s,open,no definition yet,19,20,4.3219,131.0,10,0.6294
+sara,verb root,induced from the corpus,s,not a genuine region,no definition yet,9,9,3.1699,55.0,4,0.6234
+sarudza,verb root,induced from the corpus,s,open,no definition yet,5,5,2.3219,39.0,2,0.7773
+sata,verb root,induced from the corpus,s,not a genuine region,no definition yet,4,4,2.0,41.0,1,0.7689
+sava,verb root,induced from the corpus,s,not a genuine region,no definition yet,2,2,1.0,20.0,0,0.8614
+senga,verb root,induced from the corpus,s,not a genuine region,no definition yet,5,7,2.8074,20.0,0,0.8707
+shanda,verb root,seed lexicon,s,committed,no definition yet,48,57,5.8329,392.0,38,0.5134
+shata,verb root,induced from the corpus,s,not a genuine region,no definition yet,3,3,1.585,27.0,0,0.8648
+shinga,verb root,induced from the corpus,s,not a genuine region,no definition yet,4,4,2.0,30.0,0,0.8128
+shonga,verb root,induced from the corpus,s,not a genuine region,no definition yet,4,5,2.3219,28.0,2,0.6706
+sika,verb root,induced from the corpus,s,not a genuine region,no definition yet,5,5,2.3219,37.0,2,0.7264
+simba,verb root,seed lexicon,s,not a genuine region,no definition yet,3,3,1.585,38.0,0,0.8814
+simudza,verb root,induced from the corpus,s,not a genuine region,no definition yet,2,2,1.0,22.0,0,0.7992
+siya,verb root,seed lexicon,s,committed,no definition yet,33,39,5.2854,294.0,20,0.4288
+sunga,verb root,seed lexicon,s,not a genuine region,no definition yet,2,2,1.0,15.0,0,0.7431
+sununga,verb root,induced from the corpus,s,committed,no definition yet,7,7,2.8074,53.0,3,0.6348
+sura,verb root,induced from the corpus,s,not a genuine region,no definition yet,2,3,1.585,30.0,0,0.9062
+sviba,verb root,induced from the corpus,s,committed,no definition yet,5,7,2.8074,50.0,2,0.6845
+svika,verb root,induced from the corpus,s,committed,no definition yet,9,9,3.1699,113.0,11,0.5071
+ta,verb root,seed lexicon,t,open,no definition yet,493,691,9.4325,1950.0,43,0.8095
+tadza,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,14.0,0,0.9061
+taka,verb root,induced from the corpus,t,not a genuine region,no definition yet,4,4,2.0,28.0,1,0.9303
+tama,verb root,induced from the corpus,t,not a genuine region,no definition yet,3,3,1.585,10.0,0,0.4822
+tamba,verb root,seed lexicon,t,not a genuine region,no definition yet,1,2,1.0,7.0,0,1.0
+tambarara,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,4.0,0,1.0
+tanda,verb root,induced from the corpus,t,not a genuine region,no definition yet,3,5,2.3219,5.0,0,0.7559
+tandara,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,5.0,0,1.0
+tanga,verb root,seed lexicon,t,open,no definition yet,25,29,4.858,264.0,22,0.4701
+tara,verb root,induced from the corpus,t,not a genuine region,no definition yet,10,12,3.585,61.0,1,0.8751
+taura,verb root,seed lexicon,t,committed,no definition yet,20,20,4.3219,214.0,25,0.4895
+tema,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,20.0,0,1.0
+tenda,verb root,induced from the corpus,t,committed,no definition yet,6,7,2.8074,55.0,2,0.657
+tendeuka,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,12.0,0,1.0
+tenga,verb root,seed lexicon,t,committed,no definition yet,7,7,2.8074,73.0,3,0.7544
+tepa,verb root,induced from the corpus,t,not a genuine region,no definition yet,3,4,2.0,5.0,0,0.9505
+teva,verb root,induced from the corpus,t,committed,no definition yet,5,5,2.3219,58.0,4,0.7007
+todza,verb root,induced from the corpus,t,committed,no definition yet,15,15,3.9069,131.0,10,0.3253
+tonga,verb root,induced from the corpus,t,not a genuine region,no definition yet,8,9,3.1699,48.0,1,0.7921
+tonha,verb root,induced from the corpus,t,not a genuine region,no definition yet,3,3,1.585,10.0,0,0.878
+tora,verb root,seed lexicon,t,committed,no definition yet,14,15,3.9069,121.0,7,0.585
+tsananga,verb root,induced from the corpus,t,not a genuine region,no definition yet,4,4,2.0,30.0,1,0.8551
+tsika,verb root,induced from the corpus,t,not a genuine region,no definition yet,4,4,2.0,33.0,0,0.9042
+tsunga,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,3,1.585,17.0,0,0.9511
+tsvaga,verb root,seed lexicon,t,not a genuine region,no definition yet,5,5,2.3219,22.0,1,0.6954
+tsvaira,verb root,induced from the corpus,t,not a genuine region,no definition yet,2,2,1.0,8.0,0,0.7316
+tuma,verb root,seed lexicon,t,not a genuine region,no definition yet,5,5,2.3219,37.0,0,0.7797
+tyora,verb root,induced from the corpus,t,committed,no definition yet,4,5,2.3219,33.0,2,0.4679
+umba,verb root,induced from the corpus,u,not a genuine region,no definition yet,3,3,1.585,17.0,0,0.8694
+uya,verb root,seed lexicon,u,not a genuine region,no definition yet,4,4,2.0,36.0,0,0.9505
+vaka,verb root,seed lexicon,v,not a genuine region,no definition yet,5,5,2.3219,53.0,1,0.8547
+vamba,verb root,induced from the corpus,v,not a genuine region,no definition yet,5,5,2.3219,45.0,1,0.8327
+verenga,verb root,seed lexicon,v,committed,no definition yet,6,6,2.585,61.0,4,0.7693
+vhara,verb root,seed lexicon,v,committed,no definition yet,8,8,3.0,73.0,7,0.5966
+vhiringa,verb root,induced from the corpus,v,not a genuine region,no definition yet,3,3,1.585,41.0,1,0.5553
+vimba,verb root,induced from the corpus,v,not a genuine region,no definition yet,3,3,1.585,15.0,0,0.8232
+vira,verb root,induced from the corpus,v,open,no definition yet,9,10,3.3219,84.0,6,0.7738
+visa,verb root,induced from the corpus,v,not a genuine region,no definition yet,4,4,2.0,59.0,1,0.7006
+vona,verb root,induced from the corpus,v,not a genuine region,no definition yet,2,2,1.0,28.0,0,0.9005
+wana,verb root,seed lexicon,w,open,no definition yet,95,99,6.6294,395.0,12,0.6094
+wanda,verb root,induced from the corpus,w,committed,no definition yet,17,20,4.3219,157.0,9,0.6497
+wedza,verb root,induced from the corpus,w,committed,no definition yet,7,9,3.1699,80.0,4,0.6265
+wira,verb root,induced from the corpus,w,not a genuine region,no definition yet,3,3,1.585,32.0,0,0.7285
+yamba,verb root,induced from the corpus,y,not a genuine region,no definition yet,2,2,1.0,15.0,0,1.0
+yedza,verb root,induced from the corpus,y,not a genuine region,no definition yet,2,2,1.0,25.0,0,0.9667
+yenza,verb root,induced from the corpus,y,committed,no definition yet,4,5,2.3219,25.0,3,0.7221
+zara,verb root,induced from the corpus,z,not a genuine region,no definition yet,2,2,1.0,11.0,0,1.0
+zera,verb root,induced from the corpus,z,not a genuine region,no definition yet,4,4,2.0,24.0,1,0.6341
+zeza,verb root,induced from the corpus,z,committed,no definition yet,5,6,2.585,15.0,2,0.6641
+zipa,verb root,induced from the corpus,z,not a genuine region,no definition yet,2,2,1.0,6.0,0,0.7808
+ziva,verb root,seed lexicon,z,committed,no definition yet,11,13,3.7004,104.0,6,0.6701
+zivikana,verb root,seed lexicon,z,open,no definition yet,11,11,3.4594,87.0,5,0.7088
+zotonga,verb root,induced from the corpus,z,not a genuine region,no definition yet,2,2,1.0,15.0,0,0.8727
+zova,verb root,induced from the corpus,z,not a genuine region,no definition yet,2,2,1.0,18.0,0,0.7836
+zvara,verb root,induced from the corpus,z,not a genuine region,no definition yet,7,8,3.0,50.0,2,0.8384

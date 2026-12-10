@@ -1,0 +1,39 @@
+ladder,rung,power,improvement,gain,composite_without_rung,if_removed
+"P450 cycle, linear (artefact plan)",1,0.62,additive: +0.01 to the rung,0.001381,0.86194,target lost without it
+"P450 cycle, linear (artefact plan)",1,0.62,proportional: +1 % of the rung's headroom,0.000525,0.86194,target lost without it
+"P450 cycle, linear (artefact plan)",2,0.55,additive: +0.01 to the rung,0.001166,0.883416,target lost without it
+"P450 cycle, linear (artefact plan)",2,0.55,proportional: +1 % of the rung's headroom,0.000525,0.883416,target lost without it
+"P450 cycle, linear (artefact plan)",3,0.48,additive: +0.01 to the rung,0.001009,0.89911,target lost without it
+"P450 cycle, linear (artefact plan)",3,0.48,proportional: +1 % of the rung's headroom,0.000525,0.89911,target lost without it
+"P450 cycle, linear (artefact plan)",4,0.41,additive: +0.01 to the rung,0.000889,0.91108,target lost without it
+"P450 cycle, linear (artefact plan)",4,0.41,proportional: +1 % of the rung's headroom,0.000525,0.91108,target lost without it
+two strong rungs,1,0.9,additive: +0.01 to the rung,0.002,0.8,target lost without it
+two strong rungs,1,0.9,proportional: +1 % of the rung's headroom,0.0002,0.8,target lost without it
+two strong rungs,2,0.8,additive: +0.01 to the rung,0.001,0.9,target lost without it
+two strong rungs,2,0.8,proportional: +1 % of the rung's headroom,0.0002,0.9,target lost without it
+one inert rung,1,0.7,additive: +0.01 to the rung,0.004,0.6,target lost without it
+one inert rung,1,0.7,proportional: +1 % of the rung's headroom,0.0012,0.6,target lost without it
+one inert rung,2,0.0,additive: +0.01 to the rung,0.0012,0.88,target still met without it
+one inert rung,2,0.0,proportional: +1 % of the rung's headroom,0.0012,0.88,target still met without it
+one inert rung,3,0.6,additive: +0.01 to the rung,0.003,0.7,target lost without it
+one inert rung,3,0.6,proportional: +1 % of the rung's headroom,0.0012,0.7,target lost without it
+"PX-a, four steps",1,0.45,additive: +0.01 to the rung,0.00252,0.748,target lost without it
+"PX-a, four steps",1,0.45,proportional: +1 % of the rung's headroom,0.001386,0.748,target lost without it
+"PX-a, four steps",2,0.3,additive: +0.01 to the rung,0.00198,0.802,target still met without it
+"PX-a, four steps",2,0.3,proportional: +1 % of the rung's headroom,0.001386,0.802,target still met without it
+"PX-a, four steps",3,0.55,additive: +0.01 to the rung,0.00308,0.692,target lost without it
+"PX-a, four steps",3,0.55,proportional: +1 % of the rung's headroom,0.001386,0.692,target lost without it
+"PX-a, four steps",4,0.2,additive: +0.01 to the rung,0.001732,0.82675,target still met without it
+"PX-a, four steps",4,0.2,proportional: +1 % of the rung's headroom,0.001386,0.82675,target still met without it
+"circuit R = 2, 1, 1; R_M = 1",1,0.4,additive: +0.01 to the rung,0.003333,0.666667,target lost without it
+"circuit R = 2, 1, 1; R_M = 1",1,0.4,proportional: +1 % of the rung's headroom,0.002,0.666667,target lost without it
+"circuit R = 2, 1, 1; R_M = 1",2,0.3333333333333333,additive: +0.01 to the rung,0.003,0.7,target lost without it
+"circuit R = 2, 1, 1; R_M = 1",2,0.3333333333333333,proportional: +1 % of the rung's headroom,0.002,0.7,target lost without it
+"circuit R = 2, 1, 1; R_M = 1",3,0.5,additive: +0.01 to the rung,0.004,0.6,target lost without it
+"circuit R = 2, 1, 1; R_M = 1",3,0.5,proportional: +1 % of the rung's headroom,0.002,0.6,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",1,0.7272727272727273,additive: +0.01 to the rung,0.003333,0.666667,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",1,0.7272727272727273,proportional: +1 % of the rung's headroom,0.000909,0.666667,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",2,0.3333333333333333,additive: +0.01 to the rung,0.001364,0.863636,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",2,0.3333333333333333,proportional: +1 % of the rung's headroom,0.000909,0.863636,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",3,0.5,additive: +0.01 to the rung,0.001818,0.818182,target lost without it
+"circuit R = 8, 1, 1; R_M = 1",3,0.5,proportional: +1 % of the rung's headroom,0.000909,0.818182,target lost without it

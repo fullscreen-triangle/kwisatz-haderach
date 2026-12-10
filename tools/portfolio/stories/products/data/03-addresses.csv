@@ -1,0 +1,26 @@
+a,b,address_a,address_b,relation,shared_prefix,receiver,relax
+participant,participant,0,0,same,1,same,allowed
+participant,catalyst,0,00,above (b under a),1,kept apart,allowed
+participant,used_catalyst,0,000,above (b under a),1,kept apart,allowed
+participant,substrate,0,01,above (b under a),1,kept apart,allowed
+participant,product,0,02,above (b under a),1,kept apart,allowed
+catalyst,participant,00,0,below (a under b),1,kept apart,allowed
+catalyst,catalyst,00,00,same,2,same,allowed
+catalyst,used_catalyst,00,000,above (b under a),2,merged by the receiver,refused if a step tells them apart
+catalyst,substrate,00,01,unrelated,1,kept apart,allowed
+catalyst,product,00,02,unrelated,1,kept apart,allowed
+used_catalyst,participant,000,0,below (a under b),1,kept apart,allowed
+used_catalyst,catalyst,000,00,below (a under b),2,merged by the receiver,refused if a step tells them apart
+used_catalyst,used_catalyst,000,000,same,3,same,allowed
+used_catalyst,substrate,000,01,unrelated,1,kept apart,allowed
+used_catalyst,product,000,02,unrelated,1,kept apart,allowed
+substrate,participant,01,0,below (a under b),1,kept apart,allowed
+substrate,catalyst,01,00,unrelated,1,kept apart,allowed
+substrate,used_catalyst,01,000,unrelated,1,kept apart,allowed
+substrate,substrate,01,01,same,2,same,allowed
+substrate,product,01,02,unrelated,1,kept apart,allowed
+product,participant,02,0,below (a under b),1,kept apart,allowed
+product,catalyst,02,00,unrelated,1,kept apart,allowed
+product,used_catalyst,02,000,unrelated,1,kept apart,allowed
+product,substrate,02,01,unrelated,1,kept apart,allowed
+product,product,02,02,same,2,same,allowed

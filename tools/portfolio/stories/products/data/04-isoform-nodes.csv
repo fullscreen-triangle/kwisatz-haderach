@@ -1,0 +1,57 @@
+isoform,family,margin,theta,status,grounding,observations,to_threshold
+CYP1A1,CYP1,0,7.0211,assumed,no observation,0,7.0211
+CYP1A2,CYP1,0,7.0211,assumed,no observation,0,7.0211
+CYP1B1,CYP1,0,7.0211,assumed,no observation,0,7.0211
+CYP2A6,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2A7,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2A13,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2B6,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2C8,CYP2,1.3863,7.0211,undecided,unsupported,1,5.6348
+CYP2C9,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2C18,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2C19,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2D6,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2D7,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2E1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2F1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2J2,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2R1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2S1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2U1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP2W1,CYP2,0,7.0211,assumed,no observation,0,7.0211
+CYP3A4,CYP3,8.1479,7.0211,solved,grounded,5,0
+CYP3A5,CYP3,4.9698,7.0211,undecided,two-sourced,2,2.0513
+CYP3A7,CYP3,2.4849,7.0211,undecided,single-sourced,1,4.5362
+CYP3A43,CYP3,0,7.0211,assumed,no observation,0,7.0211
+CYP4A11,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4A22,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4B1,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F2,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F3,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F8,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F11,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F12,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4F22,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4V2,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4X1,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP4Z1,CYP4,0,7.0211,assumed,no observation,0,7.0211
+CYP7A1,CYP7,0,7.0211,assumed,no observation,0,7.0211
+CYP7B1,CYP7,0,7.0211,assumed,no observation,0,7.0211
+CYP8B1,CYP8,0,7.0211,assumed,no observation,0,7.0211
+CYP11A1,CYP11,0,7.0211,assumed,no observation,0,7.0211
+CYP11B1,CYP11,0,7.0211,assumed,no observation,0,7.0211
+CYP11B2,CYP11,0,7.0211,assumed,no observation,0,7.0211
+CYP17A1,CYP17,0,7.0211,assumed,no observation,0,7.0211
+CYP19A1,CYP19,0,7.0211,assumed,no observation,0,7.0211
+CYP20A1,CYP20,0,7.0211,assumed,no observation,0,7.0211
+CYP21A2,CYP21,0,7.0211,assumed,no observation,0,7.0211
+CYP24A1,CYP24,0,7.0211,assumed,no observation,0,7.0211
+CYP26A1,CYP26,0,7.0211,assumed,no observation,0,7.0211
+CYP26B1,CYP26,0,7.0211,assumed,no observation,0,7.0211
+CYP26C1,CYP26,0,7.0211,assumed,no observation,0,7.0211
+CYP27A1,CYP27,0,7.0211,assumed,no observation,0,7.0211
+CYP27B1,CYP27,0,7.0211,assumed,no observation,0,7.0211
+CYP27C1,CYP27,0,7.0211,assumed,no observation,0,7.0211
+CYP39A1,CYP39,0,7.0211,assumed,no observation,0,7.0211
+CYP46A1,CYP46,0,7.0211,assumed,no observation,0,7.0211
+CYP51A1,CYP51,0,7.0211,assumed,no observation,0,7.0211

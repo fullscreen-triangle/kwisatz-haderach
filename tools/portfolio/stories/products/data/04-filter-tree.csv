@@ -1,0 +1,12 @@
+path,depth,filter,papers,log10_papers
+biocatalysis tree,0,"transaminase, no context words",88995,4.9494
+biocatalysis tree,1,+ biocatalysis context words,629,2.7987
+biocatalysis tree,2,with full text,195,2.29
+biocatalysis tree,3,+ buffer = HEPES (Methods),48,1.6812
+biocatalysis tree,4,+ analysis = LC-MS,8,0.9031
+biocatalysis tree,5,+ ionisation = ESI (only below LC-MS),6,0.7782
+biocatalysis tree,6,+ stationary phase = C18,4,0.6021
+request from another tool,0,context words alone,300238,5.4775
+request from another tool,1,+ transaminase,921,2.9643
+request from another tool,2,+ acetophenone,95,1.9777
+request from another tool,3,+ HEPES (Methods),16,1.2041

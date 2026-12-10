@@ -1,0 +1,3329 @@
+series,kind,u,value
+1 internal aldimine,amplitude of a state,0.0,0.0
+1 internal aldimine,amplitude of a state,0.00392,0.0
+1 internal aldimine,amplitude of a state,0.00784,0.0
+1 internal aldimine,amplitude of a state,0.01176,0.0
+1 internal aldimine,amplitude of a state,0.01569,0.0
+1 internal aldimine,amplitude of a state,0.01961,0.0
+1 internal aldimine,amplitude of a state,0.02353,0.0
+1 internal aldimine,amplitude of a state,0.02745,0.0
+1 internal aldimine,amplitude of a state,0.03137,0.0
+1 internal aldimine,amplitude of a state,0.03529,0.0
+1 internal aldimine,amplitude of a state,0.03922,0.0
+1 internal aldimine,amplitude of a state,0.04314,0.0
+1 internal aldimine,amplitude of a state,0.04706,0.0
+1 internal aldimine,amplitude of a state,0.05098,0.0
+1 internal aldimine,amplitude of a state,0.0549,0.0
+1 internal aldimine,amplitude of a state,0.05882,0.0
+1 internal aldimine,amplitude of a state,0.06275,0.0
+1 internal aldimine,amplitude of a state,0.06667,0.0
+1 internal aldimine,amplitude of a state,0.07059,0.0
+1 internal aldimine,amplitude of a state,0.07451,0.0
+1 internal aldimine,amplitude of a state,0.07843,0.0
+1 internal aldimine,amplitude of a state,0.08235,0.0
+1 internal aldimine,amplitude of a state,0.08627,0.0
+1 internal aldimine,amplitude of a state,0.0902,0.0
+1 internal aldimine,amplitude of a state,0.09412,0.0
+1 internal aldimine,amplitude of a state,0.09804,0.0
+1 internal aldimine,amplitude of a state,0.10196,0.0
+1 internal aldimine,amplitude of a state,0.10588,0.0
+1 internal aldimine,amplitude of a state,0.1098,0.0
+1 internal aldimine,amplitude of a state,0.11373,0.0
+1 internal aldimine,amplitude of a state,0.11765,0.0
+1 internal aldimine,amplitude of a state,0.12157,0.0
+1 internal aldimine,amplitude of a state,0.12549,0.0
+1 internal aldimine,amplitude of a state,0.12941,0.0
+1 internal aldimine,amplitude of a state,0.13333,0.0
+1 internal aldimine,amplitude of a state,0.13725,0.0
+1 internal aldimine,amplitude of a state,0.14118,0.0
+1 internal aldimine,amplitude of a state,0.1451,0.0
+1 internal aldimine,amplitude of a state,0.14902,0.0
+1 internal aldimine,amplitude of a state,0.15294,0.0
+1 internal aldimine,amplitude of a state,0.15686,0.0
+1 internal aldimine,amplitude of a state,0.16078,0.0
+1 internal aldimine,amplitude of a state,0.16471,0.0
+1 internal aldimine,amplitude of a state,0.16863,0.0
+1 internal aldimine,amplitude of a state,0.17255,0.0
+1 internal aldimine,amplitude of a state,0.17647,0.0
+1 internal aldimine,amplitude of a state,0.18039,0.0
+1 internal aldimine,amplitude of a state,0.18431,0.0
+1 internal aldimine,amplitude of a state,0.18824,0.0
+1 internal aldimine,amplitude of a state,0.19216,0.0
+1 internal aldimine,amplitude of a state,0.19608,0.0
+1 internal aldimine,amplitude of a state,0.2,1e-06
+1 internal aldimine,amplitude of a state,0.20392,4e-06
+1 internal aldimine,amplitude of a state,0.20784,9e-06
+1 internal aldimine,amplitude of a state,0.21176,2.4e-05
+1 internal aldimine,amplitude of a state,0.21569,5.7e-05
+1 internal aldimine,amplitude of a state,0.21961,0.000131
+1 internal aldimine,amplitude of a state,0.22353,0.000289
+1 internal aldimine,amplitude of a state,0.22745,0.00061
+1 internal aldimine,amplitude of a state,0.23137,0.001232
+1 internal aldimine,amplitude of a state,0.23529,0.00238
+1 internal aldimine,amplitude of a state,0.23922,0.004404
+1 internal aldimine,amplitude of a state,0.24314,0.007809
+1 internal aldimine,amplitude of a state,0.24706,0.013276
+1 internal aldimine,amplitude of a state,0.25098,0.021659
+1 internal aldimine,amplitude of a state,0.2549,0.033935
+1 internal aldimine,amplitude of a state,0.25882,0.051112
+1 internal aldimine,amplitude of a state,0.26275,0.074083
+1 internal aldimine,amplitude of a state,0.26667,0.103453
+1 internal aldimine,amplitude of a state,0.27059,0.13937
+1 internal aldimine,amplitude of a state,0.27451,0.181391
+1 internal aldimine,amplitude of a state,0.27843,0.228434
+1 internal aldimine,amplitude of a state,0.28235,0.278834
+1 internal aldimine,amplitude of a state,0.28627,0.330512
+1 internal aldimine,amplitude of a state,0.2902,0.381228
+1 internal aldimine,amplitude of a state,0.29412,0.428899
+1 internal aldimine,amplitude of a state,0.29804,0.471925
+1 internal aldimine,amplitude of a state,0.30196,0.509491
+1 internal aldimine,amplitude of a state,0.30588,0.541787
+1 internal aldimine,amplitude of a state,0.3098,0.570122
+1 internal aldimine,amplitude of a state,0.31373,0.596856
+1 internal aldimine,amplitude of a state,0.31765,0.625128
+1 internal aldimine,amplitude of a state,0.32157,0.658311
+1 internal aldimine,amplitude of a state,0.32549,0.699221
+1 internal aldimine,amplitude of a state,0.32941,0.74917
+1 internal aldimine,amplitude of a state,0.33333,0.807067
+1 internal aldimine,amplitude of a state,0.33725,0.868862
+1 internal aldimine,amplitude of a state,0.34118,0.92762
+1 internal aldimine,amplitude of a state,0.3451,0.97442
+1 internal aldimine,amplitude of a state,0.34902,1.0
+1 internal aldimine,amplitude of a state,0.35294,0.996817
+1 internal aldimine,amplitude of a state,0.35686,0.96097
+1 internal aldimine,amplitude of a state,0.36078,0.893383
+1 internal aldimine,amplitude of a state,0.36471,0.799874
+1 internal aldimine,amplitude of a state,0.36863,0.690034
+1 internal aldimine,amplitude of a state,0.37255,0.575294
+1 internal aldimine,amplitude of a state,0.37647,0.466713
+1 internal aldimine,amplitude of a state,0.38039,0.373138
+1 internal aldimine,amplitude of a state,0.38431,0.300124
+1 internal aldimine,amplitude of a state,0.38824,0.249744
+1 internal aldimine,amplitude of a state,0.39216,0.221117
+1 internal aldimine,amplitude of a state,0.39608,0.211304
+1 internal aldimine,amplitude of a state,0.4,0.216219
+1 internal aldimine,amplitude of a state,0.40392,0.231325
+1 internal aldimine,amplitude of a state,0.40784,0.252034
+1 internal aldimine,amplitude of a state,0.41176,0.273916
+1 internal aldimine,amplitude of a state,0.41569,0.292851
+1 internal aldimine,amplitude of a state,0.41961,0.305261
+1 internal aldimine,amplitude of a state,0.42353,0.308463
+1 internal aldimine,amplitude of a state,0.42745,0.301053
+1 internal aldimine,amplitude of a state,0.43137,0.283183
+1 internal aldimine,amplitude of a state,0.43529,0.256607
+1 internal aldimine,amplitude of a state,0.43922,0.224416
+1 internal aldimine,amplitude of a state,0.44314,0.190524
+1 internal aldimine,amplitude of a state,0.44706,0.159037
+1 internal aldimine,amplitude of a state,0.45098,0.133655
+1 internal aldimine,amplitude of a state,0.4549,0.117256
+1 internal aldimine,amplitude of a state,0.45882,0.111701
+1 internal aldimine,amplitude of a state,0.46275,0.117853
+1 internal aldimine,amplitude of a state,0.46667,0.135738
+1 internal aldimine,amplitude of a state,0.47059,0.164742
+1 internal aldimine,amplitude of a state,0.47451,0.20378
+1 internal aldimine,amplitude of a state,0.47843,0.251383
+1 internal aldimine,amplitude of a state,0.48235,0.305685
+1 internal aldimine,amplitude of a state,0.48627,0.36436
+1 internal aldimine,amplitude of a state,0.4902,0.424553
+1 internal aldimine,amplitude of a state,0.49412,0.482908
+1 internal aldimine,amplitude of a state,0.49804,0.53576
+1 internal aldimine,amplitude of a state,0.50196,0.579534
+1 internal aldimine,amplitude of a state,0.50588,0.611296
+1 internal aldimine,amplitude of a state,0.5098,0.629336
+1 internal aldimine,amplitude of a state,0.51373,0.633602
+1 internal aldimine,amplitude of a state,0.51765,0.625786
+1 internal aldimine,amplitude of a state,0.52157,0.608986
+1 internal aldimine,amplitude of a state,0.52549,0.586972
+1 internal aldimine,amplitude of a state,0.52941,0.563259
+1 internal aldimine,amplitude of a state,0.53333,0.540272
+1 internal aldimine,amplitude of a state,0.53725,0.51888
+1 internal aldimine,amplitude of a state,0.54118,0.498451
+1 internal aldimine,amplitude of a state,0.5451,0.477407
+1 internal aldimine,amplitude of a state,0.54902,0.454064
+1 internal aldimine,amplitude of a state,0.55294,0.427464
+1 internal aldimine,amplitude of a state,0.55686,0.397897
+1 internal aldimine,amplitude of a state,0.56078,0.366964
+1 internal aldimine,amplitude of a state,0.56471,0.337167
+1 internal aldimine,amplitude of a state,0.56863,0.311199
+1 internal aldimine,amplitude of a state,0.57255,0.29117
+1 internal aldimine,amplitude of a state,0.57647,0.278024
+1 internal aldimine,amplitude of a state,0.58039,0.271308
+1 internal aldimine,amplitude of a state,0.58431,0.26935
+1 internal aldimine,amplitude of a state,0.58824,0.269764
+1 internal aldimine,amplitude of a state,0.59216,0.270126
+1 internal aldimine,amplitude of a state,0.59608,0.268602
+1 internal aldimine,amplitude of a state,0.6,0.264377
+1 internal aldimine,amplitude of a state,0.60392,0.257764
+1 internal aldimine,amplitude of a state,0.60784,0.250002
+1 internal aldimine,amplitude of a state,0.61176,0.24281
+1 internal aldimine,amplitude of a state,0.61569,0.23785
+1 internal aldimine,amplitude of a state,0.61961,0.236246
+1 internal aldimine,amplitude of a state,0.62353,0.23829
+1 internal aldimine,amplitude of a state,0.62745,0.243384
+1 internal aldimine,amplitude of a state,0.63137,0.250225
+1 internal aldimine,amplitude of a state,0.63529,0.257133
+1 internal aldimine,amplitude of a state,0.63922,0.262435
+1 internal aldimine,amplitude of a state,0.64314,0.26479
+1 internal aldimine,amplitude of a state,0.64706,0.263405
+1 internal aldimine,amplitude of a state,0.65098,0.258118
+1 internal aldimine,amplitude of a state,0.6549,0.249381
+1 internal aldimine,amplitude of a state,0.65882,0.238171
+1 internal aldimine,amplitude of a state,0.66275,0.225854
+1 internal aldimine,amplitude of a state,0.66667,0.214041
+1 internal aldimine,amplitude of a state,0.67059,0.204395
+1 internal aldimine,amplitude of a state,0.67451,0.198429
+1 internal aldimine,amplitude of a state,0.67843,0.197267
+1 internal aldimine,amplitude of a state,0.68235,0.201423
+1 internal aldimine,amplitude of a state,0.68627,0.21063
+1 internal aldimine,amplitude of a state,0.6902,0.223779
+1 internal aldimine,amplitude of a state,0.69412,0.239011
+1 internal aldimine,amplitude of a state,0.69804,0.253956
+1 internal aldimine,amplitude of a state,0.70196,0.266103
+1 internal aldimine,amplitude of a state,0.70588,0.273223
+1 internal aldimine,amplitude of a state,0.7098,0.273733
+1 internal aldimine,amplitude of a state,0.71373,0.266949
+1 internal aldimine,amplitude of a state,0.71765,0.253147
+1 internal aldimine,amplitude of a state,0.72157,0.233458
+1 internal aldimine,amplitude of a state,0.72549,0.209616
+1 internal aldimine,amplitude of a state,0.72941,0.183634
+1 internal aldimine,amplitude of a state,0.73333,0.157483
+1 internal aldimine,amplitude of a state,0.73725,0.132819
+1 internal aldimine,amplitude of a state,0.74118,0.110806
+1 internal aldimine,amplitude of a state,0.7451,0.092043
+1 internal aldimine,amplitude of a state,0.74902,0.076601
+1 internal aldimine,amplitude of a state,0.75294,0.064132
+1 internal aldimine,amplitude of a state,0.75686,0.054043
+1 internal aldimine,amplitude of a state,0.76078,0.045673
+1 internal aldimine,amplitude of a state,0.76471,0.038444
+1 internal aldimine,amplitude of a state,0.76863,0.031957
+1 internal aldimine,amplitude of a state,0.77255,0.026013
+1 internal aldimine,amplitude of a state,0.77647,0.020584
+1 internal aldimine,amplitude of a state,0.78039,0.015743
+1 internal aldimine,amplitude of a state,0.78431,0.011586
+1 internal aldimine,amplitude of a state,0.78824,0.00818
+1 internal aldimine,amplitude of a state,0.79216,0.005528
+1 internal aldimine,amplitude of a state,0.79608,0.003571
+1 internal aldimine,amplitude of a state,0.8,0.002202
+1 internal aldimine,amplitude of a state,0.80392,0.001296
+1 internal aldimine,amplitude of a state,0.80784,0.000727
+1 internal aldimine,amplitude of a state,0.81176,0.000389
+1 internal aldimine,amplitude of a state,0.81569,0.000198
+1 internal aldimine,amplitude of a state,0.81961,9.6e-05
+1 internal aldimine,amplitude of a state,0.82353,4.5e-05
+1 internal aldimine,amplitude of a state,0.82745,2e-05
+1 internal aldimine,amplitude of a state,0.83137,8e-06
+1 internal aldimine,amplitude of a state,0.83529,3e-06
+1 internal aldimine,amplitude of a state,0.83922,1e-06
+1 internal aldimine,amplitude of a state,0.84314,0.0
+1 internal aldimine,amplitude of a state,0.84706,0.0
+1 internal aldimine,amplitude of a state,0.85098,0.0
+1 internal aldimine,amplitude of a state,0.8549,0.0
+1 internal aldimine,amplitude of a state,0.85882,0.0
+1 internal aldimine,amplitude of a state,0.86275,0.0
+1 internal aldimine,amplitude of a state,0.86667,0.0
+1 internal aldimine,amplitude of a state,0.87059,0.0
+1 internal aldimine,amplitude of a state,0.87451,0.0
+1 internal aldimine,amplitude of a state,0.87843,0.0
+1 internal aldimine,amplitude of a state,0.88235,0.0
+1 internal aldimine,amplitude of a state,0.88627,0.0
+1 internal aldimine,amplitude of a state,0.8902,0.0
+1 internal aldimine,amplitude of a state,0.89412,0.0
+1 internal aldimine,amplitude of a state,0.89804,0.0
+1 internal aldimine,amplitude of a state,0.90196,0.0
+1 internal aldimine,amplitude of a state,0.90588,0.0
+1 internal aldimine,amplitude of a state,0.9098,0.0
+1 internal aldimine,amplitude of a state,0.91373,0.0
+1 internal aldimine,amplitude of a state,0.91765,0.0
+1 internal aldimine,amplitude of a state,0.92157,0.0
+1 internal aldimine,amplitude of a state,0.92549,0.0
+1 internal aldimine,amplitude of a state,0.92941,0.0
+1 internal aldimine,amplitude of a state,0.93333,0.0
+1 internal aldimine,amplitude of a state,0.93725,0.0
+1 internal aldimine,amplitude of a state,0.94118,0.0
+1 internal aldimine,amplitude of a state,0.9451,0.0
+1 internal aldimine,amplitude of a state,0.94902,0.0
+1 internal aldimine,amplitude of a state,0.95294,0.0
+1 internal aldimine,amplitude of a state,0.95686,0.0
+1 internal aldimine,amplitude of a state,0.96078,0.0
+1 internal aldimine,amplitude of a state,0.96471,0.0
+1 internal aldimine,amplitude of a state,0.96863,0.0
+1 internal aldimine,amplitude of a state,0.97255,0.0
+1 internal aldimine,amplitude of a state,0.97647,0.0
+1 internal aldimine,amplitude of a state,0.98039,0.0
+1 internal aldimine,amplitude of a state,0.98431,0.0
+1 internal aldimine,amplitude of a state,0.98824,0.0
+1 internal aldimine,amplitude of a state,0.99216,0.0
+1 internal aldimine,amplitude of a state,0.99608,0.0
+1 internal aldimine,amplitude of a state,1.0,0.0
+2 gem-diamine,amplitude of a state,0.0,0.0
+2 gem-diamine,amplitude of a state,0.00392,0.0
+2 gem-diamine,amplitude of a state,0.00784,0.0
+2 gem-diamine,amplitude of a state,0.01176,0.0
+2 gem-diamine,amplitude of a state,0.01569,0.0
+2 gem-diamine,amplitude of a state,0.01961,0.0
+2 gem-diamine,amplitude of a state,0.02353,0.0
+2 gem-diamine,amplitude of a state,0.02745,0.0
+2 gem-diamine,amplitude of a state,0.03137,0.0
+2 gem-diamine,amplitude of a state,0.03529,0.0
+2 gem-diamine,amplitude of a state,0.03922,0.0
+2 gem-diamine,amplitude of a state,0.04314,0.0
+2 gem-diamine,amplitude of a state,0.04706,0.0
+2 gem-diamine,amplitude of a state,0.05098,0.0
+2 gem-diamine,amplitude of a state,0.0549,0.0
+2 gem-diamine,amplitude of a state,0.05882,0.0
+2 gem-diamine,amplitude of a state,0.06275,0.0
+2 gem-diamine,amplitude of a state,0.06667,0.0
+2 gem-diamine,amplitude of a state,0.07059,0.0
+2 gem-diamine,amplitude of a state,0.07451,0.0
+2 gem-diamine,amplitude of a state,0.07843,0.0
+2 gem-diamine,amplitude of a state,0.08235,0.0
+2 gem-diamine,amplitude of a state,0.08627,0.0
+2 gem-diamine,amplitude of a state,0.0902,0.0
+2 gem-diamine,amplitude of a state,0.09412,0.0
+2 gem-diamine,amplitude of a state,0.09804,0.0
+2 gem-diamine,amplitude of a state,0.10196,0.0
+2 gem-diamine,amplitude of a state,0.10588,0.0
+2 gem-diamine,amplitude of a state,0.1098,0.0
+2 gem-diamine,amplitude of a state,0.11373,0.0
+2 gem-diamine,amplitude of a state,0.11765,0.0
+2 gem-diamine,amplitude of a state,0.12157,0.0
+2 gem-diamine,amplitude of a state,0.12549,0.0
+2 gem-diamine,amplitude of a state,0.12941,0.0
+2 gem-diamine,amplitude of a state,0.13333,0.0
+2 gem-diamine,amplitude of a state,0.13725,0.0
+2 gem-diamine,amplitude of a state,0.14118,0.0
+2 gem-diamine,amplitude of a state,0.1451,0.0
+2 gem-diamine,amplitude of a state,0.14902,0.0
+2 gem-diamine,amplitude of a state,0.15294,0.0
+2 gem-diamine,amplitude of a state,0.15686,0.0
+2 gem-diamine,amplitude of a state,0.16078,0.0
+2 gem-diamine,amplitude of a state,0.16471,0.0
+2 gem-diamine,amplitude of a state,0.16863,0.0
+2 gem-diamine,amplitude of a state,0.17255,0.0
+2 gem-diamine,amplitude of a state,0.17647,0.0
+2 gem-diamine,amplitude of a state,0.18039,0.0
+2 gem-diamine,amplitude of a state,0.18431,0.0
+2 gem-diamine,amplitude of a state,0.18824,0.0
+2 gem-diamine,amplitude of a state,0.19216,0.0
+2 gem-diamine,amplitude of a state,0.19608,0.0
+2 gem-diamine,amplitude of a state,0.2,1e-06
+2 gem-diamine,amplitude of a state,0.20392,3e-06
+2 gem-diamine,amplitude of a state,0.20784,9e-06
+2 gem-diamine,amplitude of a state,0.21176,2.3e-05
+2 gem-diamine,amplitude of a state,0.21569,5.4e-05
+2 gem-diamine,amplitude of a state,0.21961,0.000125
+2 gem-diamine,amplitude of a state,0.22353,0.000275
+2 gem-diamine,amplitude of a state,0.22745,0.000579
+2 gem-diamine,amplitude of a state,0.23137,0.001164
+2 gem-diamine,amplitude of a state,0.23529,0.00224
+2 gem-diamine,amplitude of a state,0.23922,0.00413
+2 gem-diamine,amplitude of a state,0.24314,0.007299
+2 gem-diamine,amplitude of a state,0.24706,0.012372
+2 gem-diamine,amplitude of a state,0.25098,0.020137
+2 gem-diamine,amplitude of a state,0.2549,0.031499
+2 gem-diamine,amplitude of a state,0.25882,0.047411
+2 gem-diamine,amplitude of a state,0.26275,0.068742
+2 gem-diamine,amplitude of a state,0.26667,0.096142
+2 gem-diamine,amplitude of a state,0.27059,0.129882
+2 gem-diamine,amplitude of a state,0.27451,0.169733
+2 gem-diamine,amplitude of a state,0.27843,0.214901
+2 gem-diamine,amplitude of a state,0.28235,0.264048
+2 gem-diamine,amplitude of a state,0.28627,0.315403
+2 gem-diamine,amplitude of a state,0.2902,0.366966
+2 gem-diamine,amplitude of a state,0.29412,0.416779
+2 gem-diamine,amplitude of a state,0.29804,0.463228
+2 gem-diamine,amplitude of a state,0.30196,0.50533
+2 gem-diamine,amplitude of a state,0.30588,0.542966
+2 gem-diamine,amplitude of a state,0.3098,0.577002
+2 gem-diamine,amplitude of a state,0.31373,0.609255
+2 gem-diamine,amplitude of a state,0.31765,0.642258
+2 gem-diamine,amplitude of a state,0.32157,0.678802
+2 gem-diamine,amplitude of a state,0.32549,0.721244
+2 gem-diamine,amplitude of a state,0.32941,0.770666
+2 gem-diamine,amplitude of a state,0.33333,0.826058
+2 gem-diamine,amplitude of a state,0.33725,0.883764
+2 gem-diamine,amplitude of a state,0.34118,0.937498
+2 gem-diamine,amplitude of a state,0.3451,0.979095
+2 gem-diamine,amplitude of a state,0.34902,1.0
+2 gem-diamine,amplitude of a state,0.35294,0.993189
+2 gem-diamine,amplitude of a state,0.35686,0.955005
+2 gem-diamine,amplitude of a state,0.36078,0.886353
+2 gem-diamine,amplitude of a state,0.36471,0.792816
+2 gem-diamine,amplitude of a state,0.36863,0.683649
+2 gem-diamine,amplitude of a state,0.37255,0.569927
+2 gem-diamine,amplitude of a state,0.37647,0.462416
+2 gem-diamine,amplitude of a state,0.38039,0.369759
+2 gem-diamine,amplitude of a state,0.38431,0.297406
+2 gem-diamine,amplitude of a state,0.38824,0.247406
+2 gem-diamine,amplitude of a state,0.39216,0.218917
+2 gem-diamine,amplitude of a state,0.39608,0.209074
+2 gem-diamine,amplitude of a state,0.4,0.213888
+2 gem-diamine,amplitude of a state,0.40392,0.228918
+2 gem-diamine,amplitude of a state,0.40784,0.249663
+2 gem-diamine,amplitude of a state,0.41176,0.271749
+2 gem-diamine,amplitude of a state,0.41569,0.291073
+2 gem-diamine,amplitude of a state,0.41961,0.30403
+2 gem-diamine,amplitude of a state,0.42353,0.307871
+2 gem-diamine,amplitude of a state,0.42745,0.301101
+2 gem-diamine,amplitude of a state,0.43137,0.283777
+2 gem-diamine,amplitude of a state,0.43529,0.257568
+2 gem-diamine,amplitude of a state,0.43922,0.225502
+2 gem-diamine,amplitude of a state,0.44314,0.191449
+2 gem-diamine,amplitude of a state,0.44706,0.159476
+2 gem-diamine,amplitude of a state,0.45098,0.133232
+2 gem-diamine,amplitude of a state,0.4549,0.115522
+2 gem-diamine,amplitude of a state,0.45882,0.108114
+2 gem-diamine,amplitude of a state,0.46275,0.111784
+2 gem-diamine,amplitude of a state,0.46667,0.12652
+2 gem-diamine,amplitude of a state,0.47059,0.151784
+2 gem-diamine,amplitude of a state,0.47451,0.18674
+2 gem-diamine,amplitude of a state,0.47843,0.230363
+2 gem-diamine,amplitude of a state,0.48235,0.281415
+2 gem-diamine,amplitude of a state,0.48627,0.338278
+2 gem-diamine,amplitude of a state,0.4902,0.398744
+2 gem-diamine,amplitude of a state,0.49412,0.459858
+2 gem-diamine,amplitude of a state,0.49804,0.517947
+2 gem-diamine,amplitude of a state,0.50196,0.568932
+2 gem-diamine,amplitude of a state,0.50588,0.608899
+2 gem-diamine,amplitude of a state,0.5098,0.634832
+2 gem-diamine,amplitude of a state,0.51373,0.645279
+2 gem-diamine,amplitude of a state,0.51765,0.640743
+2 gem-diamine,amplitude of a state,0.52157,0.623616
+2 gem-diamine,amplitude of a state,0.52549,0.597648
+2 gem-diamine,amplitude of a state,0.52941,0.567088
+2 gem-diamine,amplitude of a state,0.53333,0.535747
+2 gem-diamine,amplitude of a state,0.53725,0.506271
+2 gem-diamine,amplitude of a state,0.54118,0.479813
+2 gem-diamine,amplitude of a state,0.5451,0.456166
+2 gem-diamine,amplitude of a state,0.54902,0.434263
+2 gem-diamine,amplitude of a state,0.55294,0.41284
+2 gem-diamine,amplitude of a state,0.55686,0.39104
+2 gem-diamine,amplitude of a state,0.56078,0.368767
+2 gem-diamine,amplitude of a state,0.56471,0.346717
+2 gem-diamine,amplitude of a state,0.56863,0.326092
+2 gem-diamine,amplitude of a state,0.57255,0.308157
+2 gem-diamine,amplitude of a state,0.57647,0.293768
+2 gem-diamine,amplitude of a state,0.58039,0.283079
+2 gem-diamine,amplitude of a state,0.58431,0.275494
+2 gem-diamine,amplitude of a state,0.58824,0.269887
+2 gem-diamine,amplitude of a state,0.59216,0.26499
+2 gem-diamine,amplitude of a state,0.59608,0.259818
+2 gem-diamine,amplitude of a state,0.6,0.25398
+2 gem-diamine,amplitude of a state,0.60392,0.247792
+2 gem-diamine,amplitude of a state,0.60784,0.242159
+2 gem-diamine,amplitude of a state,0.61176,0.238289
+2 gem-diamine,amplitude of a state,0.61569,0.237313
+2 gem-diamine,amplitude of a state,0.61961,0.239923
+2 gem-diamine,amplitude of a state,0.62353,0.246107
+2 gem-diamine,amplitude of a state,0.62745,0.255056
+2 gem-diamine,amplitude of a state,0.63137,0.265257
+2 gem-diamine,amplitude of a state,0.63529,0.274769
+2 gem-diamine,amplitude of a state,0.63922,0.281615
+2 gem-diamine,amplitude of a state,0.64314,0.284212
+2 gem-diamine,amplitude of a state,0.64706,0.281722
+2 gem-diamine,amplitude of a state,0.65098,0.27425
+2 gem-diamine,amplitude of a state,0.6549,0.262821
+2 gem-diamine,amplitude of a state,0.65882,0.249161
+2 gem-diamine,amplitude of a state,0.66275,0.23534
+2 gem-diamine,amplitude of a state,0.66667,0.223379
+2 gem-diamine,amplitude of a state,0.67059,0.214926
+2 gem-diamine,amplitude of a state,0.67451,0.211055
+2 gem-diamine,amplitude of a state,0.67843,0.212198
+2 gem-diamine,amplitude of a state,0.68235,0.218168
+2 gem-diamine,amplitude of a state,0.68627,0.228216
+2 gem-diamine,amplitude of a state,0.6902,0.241083
+2 gem-diamine,amplitude of a state,0.69412,0.255057
+2 gem-diamine,amplitude of a state,0.69804,0.268075
+2 gem-diamine,amplitude of a state,0.70196,0.277913
+2 gem-diamine,amplitude of a state,0.70588,0.282481
+2 gem-diamine,amplitude of a state,0.7098,0.280186
+2 gem-diamine,amplitude of a state,0.71373,0.270254
+2 gem-diamine,amplitude of a state,0.71765,0.252933
+2 gem-diamine,amplitude of a state,0.72157,0.229477
+2 gem-diamine,amplitude of a state,0.72549,0.20192
+2 gem-diamine,amplitude of a state,0.72941,0.172689
+2 gem-diamine,amplitude of a state,0.73333,0.144152
+2 gem-diamine,amplitude of a state,0.73725,0.118227
+2 gem-diamine,amplitude of a state,0.74118,0.09613
+2 gem-diamine,amplitude of a state,0.7451,0.078301
+2 gem-diamine,amplitude of a state,0.74902,0.064497
+2 gem-diamine,amplitude of a state,0.75294,0.054004
+2 gem-diamine,amplitude of a state,0.75686,0.045904
+2 gem-diamine,amplitude of a state,0.76078,0.039309
+2 gem-diamine,amplitude of a state,0.76471,0.033532
+2 gem-diamine,amplitude of a state,0.76863,0.028165
+2 gem-diamine,amplitude of a state,0.77255,0.023064
+2 gem-diamine,amplitude of a state,0.77647,0.018273
+2 gem-diamine,amplitude of a state,0.78039,0.013934
+2 gem-diamine,amplitude of a state,0.78431,0.010189
+2 gem-diamine,amplitude of a state,0.78824,0.007128
+2 gem-diamine,amplitude of a state,0.79216,0.004763
+2 gem-diamine,amplitude of a state,0.79608,0.003037
+2 gem-diamine,amplitude of a state,0.8,0.001847
+2 gem-diamine,amplitude of a state,0.80392,0.001071
+2 gem-diamine,amplitude of a state,0.80784,0.000592
+2 gem-diamine,amplitude of a state,0.81176,0.000312
+2 gem-diamine,amplitude of a state,0.81569,0.000156
+2 gem-diamine,amplitude of a state,0.81961,7.5e-05
+2 gem-diamine,amplitude of a state,0.82353,3.4e-05
+2 gem-diamine,amplitude of a state,0.82745,1.5e-05
+2 gem-diamine,amplitude of a state,0.83137,6e-06
+2 gem-diamine,amplitude of a state,0.83529,2e-06
+2 gem-diamine,amplitude of a state,0.83922,1e-06
+2 gem-diamine,amplitude of a state,0.84314,0.0
+2 gem-diamine,amplitude of a state,0.84706,0.0
+2 gem-diamine,amplitude of a state,0.85098,0.0
+2 gem-diamine,amplitude of a state,0.8549,0.0
+2 gem-diamine,amplitude of a state,0.85882,0.0
+2 gem-diamine,amplitude of a state,0.86275,0.0
+2 gem-diamine,amplitude of a state,0.86667,0.0
+2 gem-diamine,amplitude of a state,0.87059,0.0
+2 gem-diamine,amplitude of a state,0.87451,0.0
+2 gem-diamine,amplitude of a state,0.87843,0.0
+2 gem-diamine,amplitude of a state,0.88235,0.0
+2 gem-diamine,amplitude of a state,0.88627,0.0
+2 gem-diamine,amplitude of a state,0.8902,0.0
+2 gem-diamine,amplitude of a state,0.89412,0.0
+2 gem-diamine,amplitude of a state,0.89804,0.0
+2 gem-diamine,amplitude of a state,0.90196,0.0
+2 gem-diamine,amplitude of a state,0.90588,0.0
+2 gem-diamine,amplitude of a state,0.9098,0.0
+2 gem-diamine,amplitude of a state,0.91373,0.0
+2 gem-diamine,amplitude of a state,0.91765,0.0
+2 gem-diamine,amplitude of a state,0.92157,0.0
+2 gem-diamine,amplitude of a state,0.92549,0.0
+2 gem-diamine,amplitude of a state,0.92941,0.0
+2 gem-diamine,amplitude of a state,0.93333,0.0
+2 gem-diamine,amplitude of a state,0.93725,0.0
+2 gem-diamine,amplitude of a state,0.94118,0.0
+2 gem-diamine,amplitude of a state,0.9451,0.0
+2 gem-diamine,amplitude of a state,0.94902,0.0
+2 gem-diamine,amplitude of a state,0.95294,0.0
+2 gem-diamine,amplitude of a state,0.95686,0.0
+2 gem-diamine,amplitude of a state,0.96078,0.0
+2 gem-diamine,amplitude of a state,0.96471,0.0
+2 gem-diamine,amplitude of a state,0.96863,0.0
+2 gem-diamine,amplitude of a state,0.97255,0.0
+2 gem-diamine,amplitude of a state,0.97647,0.0
+2 gem-diamine,amplitude of a state,0.98039,0.0
+2 gem-diamine,amplitude of a state,0.98431,0.0
+2 gem-diamine,amplitude of a state,0.98824,0.0
+2 gem-diamine,amplitude of a state,0.99216,0.0
+2 gem-diamine,amplitude of a state,0.99608,0.0
+2 gem-diamine,amplitude of a state,1.0,0.0
+3 external aldimine,amplitude of a state,0.0,0.0
+3 external aldimine,amplitude of a state,0.00392,0.0
+3 external aldimine,amplitude of a state,0.00784,0.0
+3 external aldimine,amplitude of a state,0.01176,0.0
+3 external aldimine,amplitude of a state,0.01569,0.0
+3 external aldimine,amplitude of a state,0.01961,0.0
+3 external aldimine,amplitude of a state,0.02353,0.0
+3 external aldimine,amplitude of a state,0.02745,0.0
+3 external aldimine,amplitude of a state,0.03137,0.0
+3 external aldimine,amplitude of a state,0.03529,0.0
+3 external aldimine,amplitude of a state,0.03922,0.0
+3 external aldimine,amplitude of a state,0.04314,0.0
+3 external aldimine,amplitude of a state,0.04706,0.0
+3 external aldimine,amplitude of a state,0.05098,0.0
+3 external aldimine,amplitude of a state,0.0549,0.0
+3 external aldimine,amplitude of a state,0.05882,0.0
+3 external aldimine,amplitude of a state,0.06275,0.0
+3 external aldimine,amplitude of a state,0.06667,0.0
+3 external aldimine,amplitude of a state,0.07059,0.0
+3 external aldimine,amplitude of a state,0.07451,0.0
+3 external aldimine,amplitude of a state,0.07843,0.0
+3 external aldimine,amplitude of a state,0.08235,0.0
+3 external aldimine,amplitude of a state,0.08627,0.0
+3 external aldimine,amplitude of a state,0.0902,0.0
+3 external aldimine,amplitude of a state,0.09412,0.0
+3 external aldimine,amplitude of a state,0.09804,0.0
+3 external aldimine,amplitude of a state,0.10196,0.0
+3 external aldimine,amplitude of a state,0.10588,0.0
+3 external aldimine,amplitude of a state,0.1098,0.0
+3 external aldimine,amplitude of a state,0.11373,0.0
+3 external aldimine,amplitude of a state,0.11765,0.0
+3 external aldimine,amplitude of a state,0.12157,0.0
+3 external aldimine,amplitude of a state,0.12549,0.0
+3 external aldimine,amplitude of a state,0.12941,0.0
+3 external aldimine,amplitude of a state,0.13333,0.0
+3 external aldimine,amplitude of a state,0.13725,0.0
+3 external aldimine,amplitude of a state,0.14118,0.0
+3 external aldimine,amplitude of a state,0.1451,0.0
+3 external aldimine,amplitude of a state,0.14902,0.0
+3 external aldimine,amplitude of a state,0.15294,0.0
+3 external aldimine,amplitude of a state,0.15686,0.0
+3 external aldimine,amplitude of a state,0.16078,0.0
+3 external aldimine,amplitude of a state,0.16471,0.0
+3 external aldimine,amplitude of a state,0.16863,0.0
+3 external aldimine,amplitude of a state,0.17255,0.0
+3 external aldimine,amplitude of a state,0.17647,0.0
+3 external aldimine,amplitude of a state,0.18039,0.0
+3 external aldimine,amplitude of a state,0.18431,0.0
+3 external aldimine,amplitude of a state,0.18824,0.0
+3 external aldimine,amplitude of a state,0.19216,0.0
+3 external aldimine,amplitude of a state,0.19608,1e-06
+3 external aldimine,amplitude of a state,0.2,2e-06
+3 external aldimine,amplitude of a state,0.20392,4e-06
+3 external aldimine,amplitude of a state,0.20784,1.1e-05
+3 external aldimine,amplitude of a state,0.21176,2.8e-05
+3 external aldimine,amplitude of a state,0.21569,6.6e-05
+3 external aldimine,amplitude of a state,0.21961,0.000152
+3 external aldimine,amplitude of a state,0.22353,0.000332
+3 external aldimine,amplitude of a state,0.22745,0.000695
+3 external aldimine,amplitude of a state,0.23137,0.001388
+3 external aldimine,amplitude of a state,0.23529,0.002653
+3 external aldimine,amplitude of a state,0.23922,0.004852
+3 external aldimine,amplitude of a state,0.24314,0.008498
+3 external aldimine,amplitude of a state,0.24706,0.014264
+3 external aldimine,amplitude of a state,0.25098,0.022971
+3 external aldimine,amplitude of a state,0.2549,0.035527
+3 external aldimine,amplitude of a state,0.25882,0.052837
+3 external aldimine,amplitude of a state,0.26275,0.075675
+3 external aldimine,amplitude of a state,0.26667,0.104536
+3 external aldimine,amplitude of a state,0.27059,0.139516
+3 external aldimine,amplitude of a state,0.27451,0.180223
+3 external aldimine,amplitude of a state,0.27843,0.225751
+3 external aldimine,amplitude of a state,0.28235,0.274728
+3 external aldimine,amplitude of a state,0.28627,0.325423
+3 external aldimine,amplitude of a state,0.2902,0.375917
+3 external aldimine,amplitude of a state,0.29412,0.424316
+3 external aldimine,amplitude of a state,0.29804,0.469008
+3 external aldimine,amplitude of a state,0.30196,0.508942
+3 external aldimine,amplitude of a state,0.30588,0.543901
+3 external aldimine,amplitude of a state,0.3098,0.574712
+3 external aldimine,amplitude of a state,0.31373,0.603307
+3 external aldimine,amplitude of a state,0.31765,0.632547
+3 external aldimine,amplitude of a state,0.32157,0.665737
+3 external aldimine,amplitude of a state,0.32549,0.705829
+3 external aldimine,amplitude of a state,0.32941,0.754417
+3 external aldimine,amplitude of a state,0.33333,0.810749
+3 external aldimine,amplitude of a state,0.33725,0.871081
+3 external aldimine,amplitude of a state,0.34118,0.928696
+3 external aldimine,amplitude of a state,0.3451,0.974762
+3 external aldimine,amplitude of a state,0.34902,1.0
+3 external aldimine,amplitude of a state,0.35294,0.996774
+3 external aldimine,amplitude of a state,0.35686,0.961058
+3 external aldimine,amplitude of a state,0.36078,0.893663
+3 external aldimine,amplitude of a state,0.36471,0.800322
+3 external aldimine,amplitude of a state,0.36863,0.690589
+3 external aldimine,amplitude of a state,0.37255,0.575889
+3 external aldimine,amplitude of a state,0.37647,0.467302
+3 external aldimine,amplitude of a state,0.38039,0.3737
+3 external aldimine,amplitude of a state,0.38431,0.300665
+3 external aldimine,amplitude of a state,0.38824,0.250284
+3 external aldimine,amplitude of a state,0.39216,0.221683
+3 external aldimine,amplitude of a state,0.39608,0.211913
+3 external aldimine,amplitude of a state,0.4,0.216876
+3 external aldimine,amplitude of a state,0.40392,0.232016
+3 external aldimine,amplitude of a state,0.40784,0.252728
+3 external aldimine,amplitude of a state,0.41176,0.27457
+3 external aldimine,amplitude of a state,0.41569,0.293417
+3 external aldimine,amplitude of a state,0.41961,0.305699
+3 external aldimine,amplitude of a state,0.42353,0.308748
+3 external aldimine,amplitude of a state,0.42745,0.30118
+3 external aldimine,amplitude of a state,0.43137,0.283173
+3 external aldimine,amplitude of a state,0.43529,0.256498
+3 external aldimine,amplitude of a state,0.43922,0.224264
+3 external aldimine,amplitude of a state,0.44314,0.190395
+3 external aldimine,amplitude of a state,0.44706,0.159006
+3 external aldimine,amplitude of a state,0.45098,0.133803
+3 external aldimine,amplitude of a state,0.4549,0.117668
+3 external aldimine,amplitude of a state,0.45882,0.112463
+3 external aldimine,amplitude of a state,0.46275,0.11904
+3 external aldimine,amplitude of a state,0.46667,0.137389
+3 external aldimine,amplitude of a state,0.47059,0.166833
+3 external aldimine,amplitude of a state,0.47451,0.206194
+3 external aldimine,amplitude of a state,0.47843,0.253887
+3 external aldimine,amplitude of a state,0.48235,0.307946
+3 external aldimine,amplitude of a state,0.48627,0.365983
+3 external aldimine,amplitude of a state,0.4902,0.425162
+3 external aldimine,amplitude of a state,0.49412,0.482238
+3 external aldimine,amplitude of a state,0.49804,0.533742
+3 external aldimine,amplitude of a state,0.50196,0.576329
+3 external aldimine,amplitude of a state,0.50588,0.607254
+3 external aldimine,amplitude of a state,0.5098,0.624882
+3 external aldimine,amplitude of a state,0.51373,0.629062
+3 external aldimine,amplitude of a state,0.51765,0.621217
+3 external aldimine,amplitude of a state,0.52157,0.604065
+3 external aldimine,amplitude of a state,0.52549,0.581012
+3 external aldimine,amplitude of a state,0.52941,0.555373
+3 external aldimine,amplitude of a state,0.53333,0.529684
+3 external aldimine,amplitude of a state,0.53725,0.505314
+3 external aldimine,amplitude of a state,0.54118,0.482496
+3 external aldimine,amplitude of a state,0.5451,0.460737
+3 external aldimine,amplitude of a state,0.54902,0.439392
+3 external aldimine,amplitude of a state,0.55294,0.418183
+3 external aldimine,amplitude of a state,0.55686,0.397445
+3 external aldimine,amplitude of a state,0.56078,0.378025
+3 external aldimine,amplitude of a state,0.56471,0.360932
+3 external aldimine,amplitude of a state,0.56863,0.346878
+3 external aldimine,amplitude of a state,0.57255,0.335921
+3 external aldimine,amplitude of a state,0.57647,0.327342
+3 external aldimine,amplitude of a state,0.58039,0.319787
+3 external aldimine,amplitude of a state,0.58431,0.311629
+3 external aldimine,amplitude of a state,0.58824,0.301412
+3 external aldimine,amplitude of a state,0.59216,0.288272
+3 external aldimine,amplitude of a state,0.59608,0.2722
+3 external aldimine,amplitude of a state,0.6,0.254114
+3 external aldimine,amplitude of a state,0.60392,0.235712
+3 external aldimine,amplitude of a state,0.60784,0.219172
+3 external aldimine,amplitude of a state,0.61176,0.206722
+3 external aldimine,amplitude of a state,0.61569,0.200194
+3 external aldimine,amplitude of a state,0.61961,0.200604
+3 external aldimine,amplitude of a state,0.62353,0.207863
+3 external aldimine,amplitude of a state,0.62745,0.220676
+3 external aldimine,amplitude of a state,0.63137,0.236681
+3 external aldimine,amplitude of a state,0.63529,0.252825
+3 external aldimine,amplitude of a state,0.63922,0.265926
+3 external aldimine,amplitude of a state,0.64314,0.273321
+3 external aldimine,amplitude of a state,0.64706,0.273429
+3 external aldimine,amplitude of a state,0.65098,0.266114
+3 external aldimine,amplitude of a state,0.6549,0.25272
+3 external aldimine,amplitude of a state,0.65882,0.23578
+3 external aldimine,amplitude of a state,0.66275,0.218469
+3 external aldimine,amplitude of a state,0.66667,0.203937
+3 external aldimine,amplitude of a state,0.67059,0.19471
+3 external aldimine,amplitude of a state,0.67451,0.192269
+3 external aldimine,amplitude of a state,0.67843,0.196898
+3 external aldimine,amplitude of a state,0.68235,0.207761
+3 external aldimine,amplitude of a state,0.68627,0.223148
+3 external aldimine,amplitude of a state,0.6902,0.240785
+3 external aldimine,amplitude of a state,0.69412,0.25816
+3 external aldimine,amplitude of a state,0.69804,0.272803
+3 external aldimine,amplitude of a state,0.70196,0.282552
+3 external aldimine,amplitude of a state,0.70588,0.285789
+3 external aldimine,amplitude of a state,0.7098,0.281635
+3 external aldimine,amplitude of a state,0.71373,0.270071
+3 external aldimine,amplitude of a state,0.71765,0.251943
+3 external aldimine,amplitude of a state,0.72157,0.228813
+3 external aldimine,amplitude of a state,0.72549,0.202691
+3 external aldimine,amplitude of a state,0.72941,0.17569
+3 external aldimine,amplitude of a state,0.73333,0.149695
+3 external aldimine,amplitude of a state,0.73725,0.126113
+3 external aldimine,amplitude of a state,0.74118,0.105751
+3 external aldimine,amplitude of a state,0.7451,0.088826
+3 external aldimine,amplitude of a state,0.74902,0.075077
+3 external aldimine,amplitude of a state,0.75294,0.06394
+3 external aldimine,amplitude of a state,0.75686,0.054732
+3 external aldimine,amplitude of a state,0.76078,0.046816
+3 external aldimine,amplitude of a state,0.76471,0.039705
+3 external aldimine,amplitude of a state,0.76863,0.033119
+3 external aldimine,amplitude of a state,0.77255,0.026969
+3 external aldimine,amplitude of a state,0.77647,0.021308
+3 external aldimine,amplitude of a state,0.78039,0.016255
+3 external aldimine,amplitude of a state,0.78431,0.01193
+3 external aldimine,amplitude of a state,0.78824,0.008401
+3 external aldimine,amplitude of a state,0.79216,0.005664
+3 external aldimine,amplitude of a state,0.79608,0.003652
+3 external aldimine,amplitude of a state,0.8,0.002249
+3 external aldimine,amplitude of a state,0.80392,0.001322
+3 external aldimine,amplitude of a state,0.80784,0.000742
+3 external aldimine,amplitude of a state,0.81176,0.000397
+3 external aldimine,amplitude of a state,0.81569,0.000202
+3 external aldimine,amplitude of a state,0.81961,9.8e-05
+3 external aldimine,amplitude of a state,0.82353,4.5e-05
+3 external aldimine,amplitude of a state,0.82745,2e-05
+3 external aldimine,amplitude of a state,0.83137,8e-06
+3 external aldimine,amplitude of a state,0.83529,3e-06
+3 external aldimine,amplitude of a state,0.83922,1e-06
+3 external aldimine,amplitude of a state,0.84314,0.0
+3 external aldimine,amplitude of a state,0.84706,0.0
+3 external aldimine,amplitude of a state,0.85098,0.0
+3 external aldimine,amplitude of a state,0.8549,0.0
+3 external aldimine,amplitude of a state,0.85882,0.0
+3 external aldimine,amplitude of a state,0.86275,0.0
+3 external aldimine,amplitude of a state,0.86667,0.0
+3 external aldimine,amplitude of a state,0.87059,0.0
+3 external aldimine,amplitude of a state,0.87451,0.0
+3 external aldimine,amplitude of a state,0.87843,0.0
+3 external aldimine,amplitude of a state,0.88235,0.0
+3 external aldimine,amplitude of a state,0.88627,0.0
+3 external aldimine,amplitude of a state,0.8902,0.0
+3 external aldimine,amplitude of a state,0.89412,0.0
+3 external aldimine,amplitude of a state,0.89804,0.0
+3 external aldimine,amplitude of a state,0.90196,0.0
+3 external aldimine,amplitude of a state,0.90588,0.0
+3 external aldimine,amplitude of a state,0.9098,0.0
+3 external aldimine,amplitude of a state,0.91373,0.0
+3 external aldimine,amplitude of a state,0.91765,0.0
+3 external aldimine,amplitude of a state,0.92157,0.0
+3 external aldimine,amplitude of a state,0.92549,0.0
+3 external aldimine,amplitude of a state,0.92941,0.0
+3 external aldimine,amplitude of a state,0.93333,0.0
+3 external aldimine,amplitude of a state,0.93725,0.0
+3 external aldimine,amplitude of a state,0.94118,0.0
+3 external aldimine,amplitude of a state,0.9451,0.0
+3 external aldimine,amplitude of a state,0.94902,0.0
+3 external aldimine,amplitude of a state,0.95294,0.0
+3 external aldimine,amplitude of a state,0.95686,0.0
+3 external aldimine,amplitude of a state,0.96078,0.0
+3 external aldimine,amplitude of a state,0.96471,0.0
+3 external aldimine,amplitude of a state,0.96863,0.0
+3 external aldimine,amplitude of a state,0.97255,0.0
+3 external aldimine,amplitude of a state,0.97647,0.0
+3 external aldimine,amplitude of a state,0.98039,0.0
+3 external aldimine,amplitude of a state,0.98431,0.0
+3 external aldimine,amplitude of a state,0.98824,0.0
+3 external aldimine,amplitude of a state,0.99216,0.0
+3 external aldimine,amplitude of a state,0.99608,0.0
+3 external aldimine,amplitude of a state,1.0,0.0
+4 quinonoid,amplitude of a state,0.0,0.0
+4 quinonoid,amplitude of a state,0.00392,0.0
+4 quinonoid,amplitude of a state,0.00784,0.0
+4 quinonoid,amplitude of a state,0.01176,0.0
+4 quinonoid,amplitude of a state,0.01569,0.0
+4 quinonoid,amplitude of a state,0.01961,0.0
+4 quinonoid,amplitude of a state,0.02353,0.0
+4 quinonoid,amplitude of a state,0.02745,0.0
+4 quinonoid,amplitude of a state,0.03137,0.0
+4 quinonoid,amplitude of a state,0.03529,0.0
+4 quinonoid,amplitude of a state,0.03922,0.0
+4 quinonoid,amplitude of a state,0.04314,0.0
+4 quinonoid,amplitude of a state,0.04706,0.0
+4 quinonoid,amplitude of a state,0.05098,0.0
+4 quinonoid,amplitude of a state,0.0549,0.0
+4 quinonoid,amplitude of a state,0.05882,0.0
+4 quinonoid,amplitude of a state,0.06275,0.0
+4 quinonoid,amplitude of a state,0.06667,0.0
+4 quinonoid,amplitude of a state,0.07059,0.0
+4 quinonoid,amplitude of a state,0.07451,0.0
+4 quinonoid,amplitude of a state,0.07843,0.0
+4 quinonoid,amplitude of a state,0.08235,0.0
+4 quinonoid,amplitude of a state,0.08627,0.0
+4 quinonoid,amplitude of a state,0.0902,0.0
+4 quinonoid,amplitude of a state,0.09412,0.0
+4 quinonoid,amplitude of a state,0.09804,0.0
+4 quinonoid,amplitude of a state,0.10196,0.0
+4 quinonoid,amplitude of a state,0.10588,0.0
+4 quinonoid,amplitude of a state,0.1098,0.0
+4 quinonoid,amplitude of a state,0.11373,0.0
+4 quinonoid,amplitude of a state,0.11765,0.0
+4 quinonoid,amplitude of a state,0.12157,0.0
+4 quinonoid,amplitude of a state,0.12549,0.0
+4 quinonoid,amplitude of a state,0.12941,0.0
+4 quinonoid,amplitude of a state,0.13333,0.0
+4 quinonoid,amplitude of a state,0.13725,0.0
+4 quinonoid,amplitude of a state,0.14118,0.0
+4 quinonoid,amplitude of a state,0.1451,0.0
+4 quinonoid,amplitude of a state,0.14902,0.0
+4 quinonoid,amplitude of a state,0.15294,0.0
+4 quinonoid,amplitude of a state,0.15686,0.0
+4 quinonoid,amplitude of a state,0.16078,0.0
+4 quinonoid,amplitude of a state,0.16471,0.0
+4 quinonoid,amplitude of a state,0.16863,0.0
+4 quinonoid,amplitude of a state,0.17255,0.0
+4 quinonoid,amplitude of a state,0.17647,0.0
+4 quinonoid,amplitude of a state,0.18039,0.0
+4 quinonoid,amplitude of a state,0.18431,0.0
+4 quinonoid,amplitude of a state,0.18824,0.0
+4 quinonoid,amplitude of a state,0.19216,0.0
+4 quinonoid,amplitude of a state,0.19608,1e-06
+4 quinonoid,amplitude of a state,0.2,2e-06
+4 quinonoid,amplitude of a state,0.20392,6e-06
+4 quinonoid,amplitude of a state,0.20784,1.4e-05
+4 quinonoid,amplitude of a state,0.21176,3.6e-05
+4 quinonoid,amplitude of a state,0.21569,8.4e-05
+4 quinonoid,amplitude of a state,0.21961,0.00019
+4 quinonoid,amplitude of a state,0.22353,0.00041
+4 quinonoid,amplitude of a state,0.22745,0.000844
+4 quinonoid,amplitude of a state,0.23137,0.001661
+4 quinonoid,amplitude of a state,0.23529,0.003124
+4 quinonoid,amplitude of a state,0.23922,0.005621
+4 quinonoid,amplitude of a state,0.24314,0.009682
+4 quinonoid,amplitude of a state,0.24706,0.015979
+4 quinonoid,amplitude of a state,0.25098,0.025296
+4 quinonoid,amplitude of a state,0.2549,0.038458
+4 quinonoid,amplitude of a state,0.25882,0.056233
+4 quinonoid,amplitude of a state,0.26275,0.079208
+4 quinonoid,amplitude of a state,0.26667,0.107682
+4 quinonoid,amplitude of a state,0.27059,0.141573
+4 quinonoid,amplitude of a state,0.27451,0.180391
+4 quinonoid,amplitude of a state,0.27843,0.223254
+4 quinonoid,amplitude of a state,0.28235,0.268947
+4 quinonoid,amplitude of a state,0.28627,0.316013
+4 quinonoid,amplitude of a state,0.2902,0.362856
+4 quinonoid,amplitude of a state,0.29412,0.40787
+4 quinonoid,amplitude of a state,0.29804,0.44961
+4 quinonoid,amplitude of a state,0.30196,0.48702
+4 quinonoid,amplitude of a state,0.30588,0.519715
+4 quinonoid,amplitude of a state,0.3098,0.548266
+4 quinonoid,amplitude of a state,0.31373,0.574391
+4 quinonoid,amplitude of a state,0.31765,0.60092
+4 quinonoid,amplitude of a state,0.32157,0.631415
+4 quinonoid,amplitude of a state,0.32549,0.669388
+4 quinonoid,amplitude of a state,0.32941,0.717191
+4 quinonoid,amplitude of a state,0.33333,0.774831
+4 quinonoid,amplitude of a state,0.33725,0.83908
+4 quinonoid,amplitude of a state,0.34118,0.903278
+4 quinonoid,amplitude of a state,0.3451,0.958108
+4 quinonoid,amplitude of a state,0.34902,0.993311
+4 quinonoid,amplitude of a state,0.35294,1.0
+4 quinonoid,amplitude of a state,0.35686,0.972908
+4 quinonoid,amplitude of a state,0.36078,0.911904
+4 quinonoid,amplitude of a state,0.36471,0.822264
+4 quinonoid,amplitude of a state,0.36863,0.713618
+4 quinonoid,amplitude of a state,0.37255,0.597908
+4 quinonoid,amplitude of a state,0.37647,0.486988
+4 quinonoid,amplitude of a state,0.38039,0.390551
+4 quinonoid,amplitude of a state,0.38431,0.314859
+4 quinonoid,amplitude of a state,0.38824,0.262427
+4 quinonoid,amplitude of a state,0.39216,0.2325
+4 quinonoid,amplitude of a state,0.39608,0.221979
+4 quinonoid,amplitude of a state,0.4,0.226414
+4 quinonoid,amplitude of a state,0.40392,0.240812
+4 quinonoid,amplitude of a state,0.40784,0.260176
+4 quinonoid,amplitude of a state,0.41176,0.279845
+4 quinonoid,amplitude of a state,0.41569,0.295735
+4 quinonoid,amplitude of a state,0.41961,0.304607
+4 quinonoid,amplitude of a state,0.42353,0.304378
+4 quinonoid,amplitude of a state,0.42745,0.294391
+4 quinonoid,amplitude of a state,0.43137,0.275544
+4 quinonoid,amplitude of a state,0.43529,0.250171
+4 quinonoid,amplitude of a state,0.43922,0.221644
+4 quinonoid,amplitude of a state,0.44314,0.193773
+4 quinonoid,amplitude of a state,0.44706,0.170149
+4 quinonoid,amplitude of a state,0.45098,0.153578
+4 quinonoid,amplitude of a state,0.4549,0.145754
+4 quinonoid,amplitude of a state,0.45882,0.147209
+4 quinonoid,amplitude of a state,0.46275,0.157529
+4 quinonoid,amplitude of a state,0.46667,0.175712
+4 quinonoid,amplitude of a state,0.47059,0.200576
+4 quinonoid,amplitude of a state,0.47451,0.23107
+4 quinonoid,amplitude of a state,0.47843,0.266422
+4 quinonoid,amplitude of a state,0.48235,0.306101
+4 quinonoid,amplitude of a state,0.48627,0.349604
+4 quinonoid,amplitude of a state,0.4902,0.396166
+4 quinonoid,amplitude of a state,0.49412,0.444469
+4 quinonoid,amplitude of a state,0.49804,0.492471
+4 quinonoid,amplitude of a state,0.50196,0.53742
+4 quinonoid,amplitude of a state,0.50588,0.576103
+4 quinonoid,amplitude of a state,0.5098,0.605298
+4 quinonoid,amplitude of a state,0.51373,0.622335
+4 quinonoid,amplitude of a state,0.51765,0.625621
+4 quinonoid,amplitude of a state,0.52157,0.614976
+4 quinonoid,amplitude of a state,0.52549,0.591674
+4 quinonoid,amplitude of a state,0.52941,0.55819
+4 quinonoid,amplitude of a state,0.53333,0.517727
+4 quinonoid,amplitude of a state,0.53725,0.473688
+4 quinonoid,amplitude of a state,0.54118,0.429254
+4 quinonoid,amplitude of a state,0.5451,0.387145
+4 quinonoid,amplitude of a state,0.54902,0.349563
+4 quinonoid,amplitude of a state,0.55294,0.318239
+4 quinonoid,amplitude of a state,0.55686,0.294445
+4 quinonoid,amplitude of a state,0.56078,0.278925
+4 quinonoid,amplitude of a state,0.56471,0.271714
+4 quinonoid,amplitude of a state,0.56863,0.271965
+4 quinonoid,amplitude of a state,0.57255,0.277894
+4 quinonoid,amplitude of a state,0.57647,0.286957
+4 quinonoid,amplitude of a state,0.58039,0.296288
+4 quinonoid,amplitude of a state,0.58431,0.303281
+4 quinonoid,amplitude of a state,0.58824,0.306171
+4 quinonoid,amplitude of a state,0.59216,0.304386
+4 quinonoid,amplitude of a state,0.59608,0.298566
+4 quinonoid,amplitude of a state,0.6,0.290234
+4 quinonoid,amplitude of a state,0.60392,0.281249
+4 quinonoid,amplitude of a state,0.60784,0.27324
+4 quinonoid,amplitude of a state,0.61176,0.26721
+4 quinonoid,amplitude of a state,0.61569,0.263417
+4 quinonoid,amplitude of a state,0.61961,0.261515
+4 quinonoid,amplitude of a state,0.62353,0.260838
+4 quinonoid,amplitude of a state,0.62745,0.260681
+4 quinonoid,amplitude of a state,0.63137,0.260473
+4 quinonoid,amplitude of a state,0.63529,0.259804
+4 quinonoid,amplitude of a state,0.63922,0.258368
+4 quinonoid,amplitude of a state,0.64314,0.255887
+4 quinonoid,amplitude of a state,0.64706,0.252107
+4 quinonoid,amplitude of a state,0.65098,0.246873
+4 quinonoid,amplitude of a state,0.6549,0.240245
+4 quinonoid,amplitude of a state,0.65882,0.232605
+4 quinonoid,amplitude of a state,0.66275,0.22468
+4 quinonoid,amplitude of a state,0.66667,0.217469
+4 quinonoid,amplitude of a state,0.67059,0.212076
+4 quinonoid,amplitude of a state,0.67451,0.209492
+4 quinonoid,amplitude of a state,0.67843,0.210385
+4 quinonoid,amplitude of a state,0.68235,0.214922
+4 quinonoid,amplitude of a state,0.68627,0.222672
+4 quinonoid,amplitude of a state,0.6902,0.232594
+4 quinonoid,amplitude of a state,0.69412,0.24314
+4 quinonoid,amplitude of a state,0.69804,0.252454
+4 quinonoid,amplitude of a state,0.70196,0.258661
+4 quinonoid,amplitude of a state,0.70588,0.26019
+4 quinonoid,amplitude of a state,0.7098,0.256073
+4 quinonoid,amplitude of a state,0.71373,0.246128
+4 quinonoid,amplitude of a state,0.71765,0.230982
+4 quinonoid,amplitude of a state,0.72157,0.21192
+4 quinonoid,amplitude of a state,0.72549,0.1906
+4 quinonoid,amplitude of a state,0.72941,0.16871
+4 quinonoid,amplitude of a state,0.73333,0.147668
+4 quinonoid,amplitude of a state,0.73725,0.12842
+4 quinonoid,amplitude of a state,0.74118,0.111387
+4 quinonoid,amplitude of a state,0.7451,0.096538
+4 quinonoid,amplitude of a state,0.74902,0.083544
+4 quinonoid,amplitude of a state,0.75294,0.071963
+4 quinonoid,amplitude of a state,0.75686,0.061394
+4 quinonoid,amplitude of a state,0.76078,0.051577
+4 quinonoid,amplitude of a state,0.76471,0.042422
+4 quinonoid,amplitude of a state,0.76863,0.033984
+4 quinonoid,amplitude of a state,0.77255,0.0264
+4 quinonoid,amplitude of a state,0.77647,0.019815
+4 quinonoid,amplitude of a state,0.78039,0.01433
+4 quinonoid,amplitude of a state,0.78431,0.009961
+4 quinonoid,amplitude of a state,0.78824,0.006644
+4 quinonoid,amplitude of a state,0.79216,0.004246
+4 quinonoid,amplitude of a state,0.79608,0.002598
+4 quinonoid,amplitude of a state,0.8,0.001519
+4 quinonoid,amplitude of a state,0.80392,0.000849
+4 quinonoid,amplitude of a state,0.80784,0.000453
+4 quinonoid,amplitude of a state,0.81176,0.000231
+4 quinonoid,amplitude of a state,0.81569,0.000112
+4 quinonoid,amplitude of a state,0.81961,5.2e-05
+4 quinonoid,amplitude of a state,0.82353,2.3e-05
+4 quinonoid,amplitude of a state,0.82745,1e-05
+4 quinonoid,amplitude of a state,0.83137,4e-06
+4 quinonoid,amplitude of a state,0.83529,1e-06
+4 quinonoid,amplitude of a state,0.83922,1e-06
+4 quinonoid,amplitude of a state,0.84314,0.0
+4 quinonoid,amplitude of a state,0.84706,0.0
+4 quinonoid,amplitude of a state,0.85098,0.0
+4 quinonoid,amplitude of a state,0.8549,0.0
+4 quinonoid,amplitude of a state,0.85882,0.0
+4 quinonoid,amplitude of a state,0.86275,0.0
+4 quinonoid,amplitude of a state,0.86667,0.0
+4 quinonoid,amplitude of a state,0.87059,0.0
+4 quinonoid,amplitude of a state,0.87451,0.0
+4 quinonoid,amplitude of a state,0.87843,0.0
+4 quinonoid,amplitude of a state,0.88235,0.0
+4 quinonoid,amplitude of a state,0.88627,0.0
+4 quinonoid,amplitude of a state,0.8902,0.0
+4 quinonoid,amplitude of a state,0.89412,0.0
+4 quinonoid,amplitude of a state,0.89804,0.0
+4 quinonoid,amplitude of a state,0.90196,0.0
+4 quinonoid,amplitude of a state,0.90588,0.0
+4 quinonoid,amplitude of a state,0.9098,0.0
+4 quinonoid,amplitude of a state,0.91373,0.0
+4 quinonoid,amplitude of a state,0.91765,0.0
+4 quinonoid,amplitude of a state,0.92157,0.0
+4 quinonoid,amplitude of a state,0.92549,0.0
+4 quinonoid,amplitude of a state,0.92941,0.0
+4 quinonoid,amplitude of a state,0.93333,0.0
+4 quinonoid,amplitude of a state,0.93725,0.0
+4 quinonoid,amplitude of a state,0.94118,0.0
+4 quinonoid,amplitude of a state,0.9451,0.0
+4 quinonoid,amplitude of a state,0.94902,0.0
+4 quinonoid,amplitude of a state,0.95294,0.0
+4 quinonoid,amplitude of a state,0.95686,0.0
+4 quinonoid,amplitude of a state,0.96078,0.0
+4 quinonoid,amplitude of a state,0.96471,0.0
+4 quinonoid,amplitude of a state,0.96863,0.0
+4 quinonoid,amplitude of a state,0.97255,0.0
+4 quinonoid,amplitude of a state,0.97647,0.0
+4 quinonoid,amplitude of a state,0.98039,0.0
+4 quinonoid,amplitude of a state,0.98431,0.0
+4 quinonoid,amplitude of a state,0.98824,0.0
+4 quinonoid,amplitude of a state,0.99216,0.0
+4 quinonoid,amplitude of a state,0.99608,0.0
+4 quinonoid,amplitude of a state,1.0,0.0
+5 ketimine,amplitude of a state,0.0,0.0
+5 ketimine,amplitude of a state,0.00392,0.0
+5 ketimine,amplitude of a state,0.00784,0.0
+5 ketimine,amplitude of a state,0.01176,0.0
+5 ketimine,amplitude of a state,0.01569,0.0
+5 ketimine,amplitude of a state,0.01961,0.0
+5 ketimine,amplitude of a state,0.02353,0.0
+5 ketimine,amplitude of a state,0.02745,0.0
+5 ketimine,amplitude of a state,0.03137,0.0
+5 ketimine,amplitude of a state,0.03529,0.0
+5 ketimine,amplitude of a state,0.03922,0.0
+5 ketimine,amplitude of a state,0.04314,0.0
+5 ketimine,amplitude of a state,0.04706,0.0
+5 ketimine,amplitude of a state,0.05098,0.0
+5 ketimine,amplitude of a state,0.0549,0.0
+5 ketimine,amplitude of a state,0.05882,0.0
+5 ketimine,amplitude of a state,0.06275,0.0
+5 ketimine,amplitude of a state,0.06667,0.0
+5 ketimine,amplitude of a state,0.07059,0.0
+5 ketimine,amplitude of a state,0.07451,0.0
+5 ketimine,amplitude of a state,0.07843,0.0
+5 ketimine,amplitude of a state,0.08235,0.0
+5 ketimine,amplitude of a state,0.08627,0.0
+5 ketimine,amplitude of a state,0.0902,0.0
+5 ketimine,amplitude of a state,0.09412,0.0
+5 ketimine,amplitude of a state,0.09804,0.0
+5 ketimine,amplitude of a state,0.10196,0.0
+5 ketimine,amplitude of a state,0.10588,0.0
+5 ketimine,amplitude of a state,0.1098,0.0
+5 ketimine,amplitude of a state,0.11373,0.0
+5 ketimine,amplitude of a state,0.11765,0.0
+5 ketimine,amplitude of a state,0.12157,0.0
+5 ketimine,amplitude of a state,0.12549,0.0
+5 ketimine,amplitude of a state,0.12941,0.0
+5 ketimine,amplitude of a state,0.13333,0.0
+5 ketimine,amplitude of a state,0.13725,0.0
+5 ketimine,amplitude of a state,0.14118,0.0
+5 ketimine,amplitude of a state,0.1451,0.0
+5 ketimine,amplitude of a state,0.14902,0.0
+5 ketimine,amplitude of a state,0.15294,0.0
+5 ketimine,amplitude of a state,0.15686,0.0
+5 ketimine,amplitude of a state,0.16078,0.0
+5 ketimine,amplitude of a state,0.16471,0.0
+5 ketimine,amplitude of a state,0.16863,0.0
+5 ketimine,amplitude of a state,0.17255,0.0
+5 ketimine,amplitude of a state,0.17647,0.0
+5 ketimine,amplitude of a state,0.18039,0.0
+5 ketimine,amplitude of a state,0.18431,0.0
+5 ketimine,amplitude of a state,0.18824,0.0
+5 ketimine,amplitude of a state,0.19216,0.0
+5 ketimine,amplitude of a state,0.19608,1e-06
+5 ketimine,amplitude of a state,0.2,2e-06
+5 ketimine,amplitude of a state,0.20392,4e-06
+5 ketimine,amplitude of a state,0.20784,1.1e-05
+5 ketimine,amplitude of a state,0.21176,2.8e-05
+5 ketimine,amplitude of a state,0.21569,6.6e-05
+5 ketimine,amplitude of a state,0.21961,0.000151
+5 ketimine,amplitude of a state,0.22353,0.000331
+5 ketimine,amplitude of a state,0.22745,0.000692
+5 ketimine,amplitude of a state,0.23137,0.001385
+5 ketimine,amplitude of a state,0.23529,0.002649
+5 ketimine,amplitude of a state,0.23922,0.004851
+5 ketimine,amplitude of a state,0.24314,0.008509
+5 ketimine,amplitude of a state,0.24706,0.014306
+5 ketimine,amplitude of a state,0.25098,0.023081
+5 ketimine,amplitude of a state,0.2549,0.035771
+5 ketimine,amplitude of a state,0.25882,0.053316
+5 ketimine,amplitude of a state,0.26275,0.076532
+5 ketimine,amplitude of a state,0.26667,0.105953
+5 ketimine,amplitude of a state,0.27059,0.141692
+5 ketimine,amplitude of a state,0.27451,0.183333
+5 ketimine,amplitude of a state,0.27843,0.229883
+5 ketimine,amplitude of a state,0.28235,0.279803
+5 ketimine,amplitude of a state,0.28627,0.331118
+5 ketimine,amplitude of a state,0.2902,0.381603
+5 ketimine,amplitude of a state,0.29412,0.429044
+5 ketimine,amplitude of a state,0.29804,0.471542
+5 ketimine,amplitude of a state,0.30196,0.507859
+5 ketimine,amplitude of a state,0.30588,0.537743
+5 ketimine,amplitude of a state,0.3098,0.562186
+5 ketimine,amplitude of a state,0.31373,0.583509
+5 ketimine,amplitude of a state,0.31765,0.605201
+5 ketimine,amplitude of a state,0.32157,0.631406
+5 ketimine,amplitude of a state,0.32549,0.666052
+5 ketimine,amplitude of a state,0.32941,0.711708
+5 ketimine,amplitude of a state,0.33333,0.768412
+5 ketimine,amplitude of a state,0.33725,0.832812
+5 ketimine,amplitude of a state,0.34118,0.898021
+5 ketimine,amplitude of a state,0.3451,0.954433
+5 ketimine,amplitude of a state,0.34902,0.991485
+5 ketimine,amplitude of a state,0.35294,1.0
+5 ketimine,amplitude of a state,0.35686,0.974479
+5 ketimine,amplitude of a state,0.36078,0.914637
+5 ketimine,amplitude of a state,0.36471,0.825696
+5 ketimine,amplitude of a state,0.36863,0.71732
+5 ketimine,amplitude of a state,0.37255,0.601556
+5 ketimine,amplitude of a state,0.37647,0.490401
+5 ketimine,amplitude of a state,0.38039,0.393697
+5 ketimine,amplitude of a state,0.38431,0.317831
+5 ketimine,amplitude of a state,0.38824,0.265401
+5 ketimine,amplitude of a state,0.39216,0.235685
+5 ketimine,amplitude of a state,0.39608,0.22556
+5 ketimine,amplitude of a state,0.4,0.230498
+5 ketimine,amplitude of a state,0.40392,0.245385
+5 ketimine,amplitude of a state,0.40784,0.265076
+5 ketimine,amplitude of a state,0.41176,0.284748
+5 ketimine,amplitude of a state,0.41569,0.30017
+5 ketimine,amplitude of a state,0.41961,0.307987
+5 ketimine,amplitude of a state,0.42353,0.30603
+5 ketimine,amplitude of a state,0.42745,0.29358
+5 ketimine,amplitude of a state,0.43137,0.271491
+5 ketimine,amplitude of a state,0.43529,0.242061
+5 ketimine,amplitude of a state,0.43922,0.20867
+5 ketimine,amplitude of a state,0.44314,0.175242
+5 ketimine,amplitude of a state,0.44706,0.145664
+5 ketimine,amplitude of a state,0.45098,0.123293
+5 ketimine,amplitude of a state,0.4549,0.110646
+5 ketimine,amplitude of a state,0.45882,0.109267
+5 ketimine,amplitude of a state,0.46275,0.11976
+5 ketimine,amplitude of a state,0.46667,0.1419
+5 ketimine,amplitude of a state,0.47059,0.174782
+5 ketimine,amplitude of a state,0.47451,0.216943
+5 ketimine,amplitude of a state,0.47843,0.266478
+5 ketimine,amplitude of a state,0.48235,0.321122
+5 ketimine,amplitude of a state,0.48627,0.378335
+5 ketimine,amplitude of a state,0.4902,0.43539
+5 ketimine,amplitude of a state,0.49412,0.48949
+5 ketimine,amplitude of a state,0.49804,0.537917
+5 ketimine,amplitude of a state,0.50196,0.578234
+5 ketimine,amplitude of a state,0.50588,0.608515
+5 ketimine,amplitude of a state,0.5098,0.627578
+5 ketimine,amplitude of a state,0.51373,0.63514
+5 ketimine,amplitude of a state,0.51765,0.631848
+5 ketimine,amplitude of a state,0.52157,0.619124
+5 ketimine,amplitude of a state,0.52549,0.598864
+5 ketimine,amplitude of a state,0.52941,0.573052
+5 ketimine,amplitude of a state,0.53333,0.54343
+5 ketimine,amplitude of a state,0.53725,0.511308
+5 ketimine,amplitude of a state,0.54118,0.477588
+5 ketimine,amplitude of a state,0.5451,0.442944
+5 ketimine,amplitude of a state,0.54902,0.40806
+5 ketimine,amplitude of a state,0.55294,0.373821
+5 ketimine,amplitude of a state,0.55686,0.34136
+5 ketimine,amplitude of a state,0.56078,0.311963
+5 ketimine,amplitude of a state,0.56471,0.286871
+5 ketimine,amplitude of a state,0.56863,0.267067
+5 ketimine,amplitude of a state,0.57255,0.253096
+5 ketimine,amplitude of a state,0.57647,0.244971
+5 ketimine,amplitude of a state,0.58039,0.242157
+5 ketimine,amplitude of a state,0.58431,0.243638
+5 ketimine,amplitude of a state,0.58824,0.248039
+5 ketimine,amplitude of a state,0.59216,0.253832
+5 ketimine,amplitude of a state,0.59608,0.259572
+5 ketimine,amplitude of a state,0.6,0.264168
+5 ketimine,amplitude of a state,0.60392,0.267101
+5 ketimine,amplitude of a state,0.60784,0.268525
+5 ketimine,amplitude of a state,0.61176,0.269187
+5 ketimine,amplitude of a state,0.61569,0.270153
+5 ketimine,amplitude of a state,0.61961,0.272405
+5 ketimine,amplitude of a state,0.62353,0.276416
+5 ketimine,amplitude of a state,0.62745,0.281856
+5 ketimine,amplitude of a state,0.63137,0.287551
+5 ketimine,amplitude of a state,0.63529,0.291722
+5 ketimine,amplitude of a state,0.63922,0.292461
+5 ketimine,amplitude of a state,0.64314,0.288293
+5 ketimine,amplitude of a state,0.64706,0.278659
+5 ketimine,amplitude of a state,0.65098,0.264155
+5 ketimine,amplitude of a state,0.6549,0.24647
+5 ketimine,amplitude of a state,0.65882,0.228037
+5 ketimine,amplitude of a state,0.66275,0.211507
+5 ketimine,amplitude of a state,0.66667,0.199206
+5 ketimine,amplitude of a state,0.67059,0.192719
+5 ketimine,amplitude of a state,0.67451,0.19268
+5 ketimine,amplitude of a state,0.67843,0.198778
+5 ketimine,amplitude of a state,0.68235,0.209916
+5 ketimine,amplitude of a state,0.68627,0.224433
+5 ketimine,amplitude of a state,0.6902,0.24032
+5 ketimine,amplitude of a state,0.69412,0.255397
+5 ketimine,amplitude of a state,0.69804,0.267487
+5 ketimine,amplitude of a state,0.70196,0.274622
+5 ketimine,amplitude of a state,0.70588,0.275302
+5 ketimine,amplitude of a state,0.7098,0.268755
+5 ketimine,amplitude of a state,0.71373,0.255135
+5 ketimine,amplitude of a state,0.71765,0.235543
+5 ketimine,amplitude of a state,0.72157,0.21185
+5 ketimine,amplitude of a state,0.72549,0.186324
+5 ketimine,amplitude of a state,0.72941,0.161184
+5 ketimine,amplitude of a state,0.73333,0.13819
+5 ketimine,amplitude of a state,0.73725,0.118389
+5 ketimine,amplitude of a state,0.74118,0.102063
+5 ketimine,amplitude of a state,0.7451,0.088863
+5 ketimine,amplitude of a state,0.74902,0.078056
+5 ketimine,amplitude of a state,0.75294,0.068802
+5 ketimine,amplitude of a state,0.75686,0.060374
+5 ketimine,amplitude of a state,0.76078,0.052292
+5 ketimine,amplitude of a state,0.76471,0.044364
+5 ketimine,amplitude of a state,0.76863,0.036637
+5 ketimine,amplitude of a state,0.77255,0.029309
+5 ketimine,amplitude of a state,0.77647,0.022632
+5 ketimine,amplitude of a state,0.78039,0.016824
+5 ketimine,amplitude of a state,0.78431,0.012014
+5 ketimine,amplitude of a state,0.78824,0.008229
+5 ketimine,amplitude of a state,0.79216,0.0054
+5 ketimine,amplitude of a state,0.79608,0.003391
+5 ketimine,amplitude of a state,0.8,0.002037
+5 ketimine,amplitude of a state,0.80392,0.001169
+5 ketimine,amplitude of a state,0.80784,0.000641
+5 ketimine,amplitude of a state,0.81176,0.000335
+5 ketimine,amplitude of a state,0.81569,0.000167
+5 ketimine,amplitude of a state,0.81961,8e-05
+5 ketimine,amplitude of a state,0.82353,3.6e-05
+5 ketimine,amplitude of a state,0.82745,1.6e-05
+5 ketimine,amplitude of a state,0.83137,6e-06
+5 ketimine,amplitude of a state,0.83529,3e-06
+5 ketimine,amplitude of a state,0.83922,1e-06
+5 ketimine,amplitude of a state,0.84314,0.0
+5 ketimine,amplitude of a state,0.84706,0.0
+5 ketimine,amplitude of a state,0.85098,0.0
+5 ketimine,amplitude of a state,0.8549,0.0
+5 ketimine,amplitude of a state,0.85882,0.0
+5 ketimine,amplitude of a state,0.86275,0.0
+5 ketimine,amplitude of a state,0.86667,0.0
+5 ketimine,amplitude of a state,0.87059,0.0
+5 ketimine,amplitude of a state,0.87451,0.0
+5 ketimine,amplitude of a state,0.87843,0.0
+5 ketimine,amplitude of a state,0.88235,0.0
+5 ketimine,amplitude of a state,0.88627,0.0
+5 ketimine,amplitude of a state,0.8902,0.0
+5 ketimine,amplitude of a state,0.89412,0.0
+5 ketimine,amplitude of a state,0.89804,0.0
+5 ketimine,amplitude of a state,0.90196,0.0
+5 ketimine,amplitude of a state,0.90588,0.0
+5 ketimine,amplitude of a state,0.9098,0.0
+5 ketimine,amplitude of a state,0.91373,0.0
+5 ketimine,amplitude of a state,0.91765,0.0
+5 ketimine,amplitude of a state,0.92157,0.0
+5 ketimine,amplitude of a state,0.92549,0.0
+5 ketimine,amplitude of a state,0.92941,0.0
+5 ketimine,amplitude of a state,0.93333,0.0
+5 ketimine,amplitude of a state,0.93725,0.0
+5 ketimine,amplitude of a state,0.94118,0.0
+5 ketimine,amplitude of a state,0.9451,0.0
+5 ketimine,amplitude of a state,0.94902,0.0
+5 ketimine,amplitude of a state,0.95294,0.0
+5 ketimine,amplitude of a state,0.95686,0.0
+5 ketimine,amplitude of a state,0.96078,0.0
+5 ketimine,amplitude of a state,0.96471,0.0
+5 ketimine,amplitude of a state,0.96863,0.0
+5 ketimine,amplitude of a state,0.97255,0.0
+5 ketimine,amplitude of a state,0.97647,0.0
+5 ketimine,amplitude of a state,0.98039,0.0
+5 ketimine,amplitude of a state,0.98431,0.0
+5 ketimine,amplitude of a state,0.98824,0.0
+5 ketimine,amplitude of a state,0.99216,0.0
+5 ketimine,amplitude of a state,0.99608,0.0
+5 ketimine,amplitude of a state,1.0,0.0
+6 carbinolamine,amplitude of a state,0.0,0.0
+6 carbinolamine,amplitude of a state,0.00392,0.0
+6 carbinolamine,amplitude of a state,0.00784,0.0
+6 carbinolamine,amplitude of a state,0.01176,0.0
+6 carbinolamine,amplitude of a state,0.01569,0.0
+6 carbinolamine,amplitude of a state,0.01961,0.0
+6 carbinolamine,amplitude of a state,0.02353,0.0
+6 carbinolamine,amplitude of a state,0.02745,0.0
+6 carbinolamine,amplitude of a state,0.03137,0.0
+6 carbinolamine,amplitude of a state,0.03529,0.0
+6 carbinolamine,amplitude of a state,0.03922,0.0
+6 carbinolamine,amplitude of a state,0.04314,0.0
+6 carbinolamine,amplitude of a state,0.04706,0.0
+6 carbinolamine,amplitude of a state,0.05098,0.0
+6 carbinolamine,amplitude of a state,0.0549,0.0
+6 carbinolamine,amplitude of a state,0.05882,0.0
+6 carbinolamine,amplitude of a state,0.06275,0.0
+6 carbinolamine,amplitude of a state,0.06667,0.0
+6 carbinolamine,amplitude of a state,0.07059,0.0
+6 carbinolamine,amplitude of a state,0.07451,0.0
+6 carbinolamine,amplitude of a state,0.07843,0.0
+6 carbinolamine,amplitude of a state,0.08235,0.0
+6 carbinolamine,amplitude of a state,0.08627,0.0
+6 carbinolamine,amplitude of a state,0.0902,0.0
+6 carbinolamine,amplitude of a state,0.09412,0.0
+6 carbinolamine,amplitude of a state,0.09804,0.0
+6 carbinolamine,amplitude of a state,0.10196,0.0
+6 carbinolamine,amplitude of a state,0.10588,0.0
+6 carbinolamine,amplitude of a state,0.1098,0.0
+6 carbinolamine,amplitude of a state,0.11373,0.0
+6 carbinolamine,amplitude of a state,0.11765,0.0
+6 carbinolamine,amplitude of a state,0.12157,0.0
+6 carbinolamine,amplitude of a state,0.12549,0.0
+6 carbinolamine,amplitude of a state,0.12941,0.0
+6 carbinolamine,amplitude of a state,0.13333,0.0
+6 carbinolamine,amplitude of a state,0.13725,0.0
+6 carbinolamine,amplitude of a state,0.14118,0.0
+6 carbinolamine,amplitude of a state,0.1451,0.0
+6 carbinolamine,amplitude of a state,0.14902,0.0
+6 carbinolamine,amplitude of a state,0.15294,0.0
+6 carbinolamine,amplitude of a state,0.15686,0.0
+6 carbinolamine,amplitude of a state,0.16078,0.0
+6 carbinolamine,amplitude of a state,0.16471,0.0
+6 carbinolamine,amplitude of a state,0.16863,0.0
+6 carbinolamine,amplitude of a state,0.17255,0.0
+6 carbinolamine,amplitude of a state,0.17647,0.0
+6 carbinolamine,amplitude of a state,0.18039,0.0
+6 carbinolamine,amplitude of a state,0.18431,0.0
+6 carbinolamine,amplitude of a state,0.18824,0.0
+6 carbinolamine,amplitude of a state,0.19216,0.0
+6 carbinolamine,amplitude of a state,0.19608,1e-06
+6 carbinolamine,amplitude of a state,0.2,2e-06
+6 carbinolamine,amplitude of a state,0.20392,4e-06
+6 carbinolamine,amplitude of a state,0.20784,1.1e-05
+6 carbinolamine,amplitude of a state,0.21176,2.8e-05
+6 carbinolamine,amplitude of a state,0.21569,6.7e-05
+6 carbinolamine,amplitude of a state,0.21961,0.000153
+6 carbinolamine,amplitude of a state,0.22353,0.000334
+6 carbinolamine,amplitude of a state,0.22745,0.000699
+6 carbinolamine,amplitude of a state,0.23137,0.001399
+6 carbinolamine,amplitude of a state,0.23529,0.002677
+6 carbinolamine,amplitude of a state,0.23922,0.004899
+6 carbinolamine,amplitude of a state,0.24314,0.008583
+6 carbinolamine,amplitude of a state,0.24706,0.014405
+6 carbinolamine,amplitude of a state,0.25098,0.02318
+6 carbinolamine,amplitude of a state,0.2549,0.035797
+6 carbinolamine,amplitude of a state,0.25882,0.053117
+6 carbinolamine,amplitude of a state,0.26275,0.075835
+6 carbinolamine,amplitude of a state,0.26667,0.104338
+6 carbinolamine,amplitude of a state,0.27059,0.138597
+6 carbinolamine,amplitude of a state,0.27451,0.178115
+6 carbinolamine,amplitude of a state,0.27843,0.221954
+6 carbinolamine,amplitude of a state,0.28235,0.268832
+6 carbinolamine,amplitude of a state,0.28627,0.317264
+6 carbinolamine,amplitude of a state,0.2902,0.365702
+6 carbinolamine,amplitude of a state,0.29412,0.412663
+6 carbinolamine,amplitude of a state,0.29804,0.456838
+6 carbinolamine,amplitude of a state,0.30196,0.497222
+6 carbinolamine,amplitude of a state,0.30588,0.533285
+6 carbinolamine,amplitude of a state,0.3098,0.565221
+6 carbinolamine,amplitude of a state,0.31373,0.594178
+6 carbinolamine,amplitude of a state,0.31765,0.622376
+6 carbinolamine,amplitude of a state,0.32157,0.652914
+6 carbinolamine,amplitude of a state,0.32549,0.689164
+6 carbinolamine,amplitude of a state,0.32941,0.733736
+6 carbinolamine,amplitude of a state,0.33333,0.787235
+6 carbinolamine,amplitude of a state,0.33725,0.847198
+6 carbinolamine,amplitude of a state,0.34118,0.907688
+6 carbinolamine,amplitude of a state,0.3451,0.959871
+6 carbinolamine,amplitude of a state,0.34902,0.993653
+6 carbinolamine,amplitude of a state,0.35294,1.0
+6 carbinolamine,amplitude of a state,0.35686,0.973294
+6 carbinolamine,amplitude of a state,0.36078,0.912987
+6 carbinolamine,amplitude of a state,0.36471,0.823992
+6 carbinolamine,amplitude of a state,0.36863,0.715698
+6 carbinolamine,amplitude of a state,0.37255,0.599945
+6 carbinolamine,amplitude of a state,0.37647,0.488595
+6 carbinolamine,amplitude of a state,0.38039,0.391423
+6 carbinolamine,amplitude of a state,0.38431,0.314806
+6 carbinolamine,amplitude of a state,0.38824,0.261394
+6 carbinolamine,amplitude of a state,0.39216,0.230584
+6 carbinolamine,amplitude of a state,0.39608,0.219434
+6 carbinolamine,amplitude of a state,0.4,0.223647
+6 carbinolamine,amplitude of a state,0.40392,0.238344
+6 carbinolamine,amplitude of a state,0.40784,0.25857
+6 carbinolamine,amplitude of a state,0.41176,0.279578
+6 carbinolamine,amplitude of a state,0.41569,0.297064
+6 carbinolamine,amplitude of a state,0.41961,0.307438
+6 carbinolamine,amplitude of a state,0.42353,0.30818
+6 carbinolamine,amplitude of a state,0.42745,0.298177
+6 carbinolamine,amplitude of a state,0.43137,0.277924
+6 carbinolamine,amplitude of a state,0.43529,0.24947
+6 carbinolamine,amplitude of a state,0.43922,0.216076
+6 carbinolamine,amplitude of a state,0.44314,0.181657
+6 carbinolamine,amplitude of a state,0.44706,0.150138
+6 carbinolamine,amplitude of a state,0.45098,0.124905
+6 carbinolamine,amplitude of a state,0.4549,0.108443
+6 carbinolamine,amplitude of a state,0.45882,0.102213
+6 carbinolamine,amplitude of a state,0.46275,0.106743
+6 carbinolamine,amplitude of a state,0.46667,0.12185
+6 carbinolamine,amplitude of a state,0.47059,0.146902
+6 carbinolamine,amplitude of a state,0.47451,0.181039
+6 carbinolamine,amplitude of a state,0.47843,0.223287
+6 carbinolamine,amplitude of a state,0.48235,0.27255
+6 carbinolamine,amplitude of a state,0.48627,0.327477
+6 carbinolamine,amplitude of a state,0.4902,0.386285
+6 carbinolamine,amplitude of a state,0.49412,0.446613
+6 carbinolamine,amplitude of a state,0.49804,0.505512
+6 carbinolamine,amplitude of a state,0.50196,0.559639
+6 carbinolamine,amplitude of a state,0.50588,0.605635
+6 carbinolamine,amplitude of a state,0.5098,0.640619
+6 carbinolamine,amplitude of a state,0.51373,0.662648
+6 carbinolamine,amplitude of a state,0.51765,0.671002
+6 carbinolamine,amplitude of a state,0.52157,0.666204
+6 carbinolamine,amplitude of a state,0.52549,0.649788
+6 carbinolamine,amplitude of a state,0.52941,0.623903
+6 carbinolamine,amplitude of a state,0.53333,0.590892
+6 carbinolamine,amplitude of a state,0.53725,0.552984
+6 carbinolamine,amplitude of a state,0.54118,0.512158
+6 carbinolamine,amplitude of a state,0.5451,0.470149
+6 carbinolamine,amplitude of a state,0.54902,0.428546
+6 carbinolamine,amplitude of a state,0.55294,0.388855
+6 carbinolamine,amplitude of a state,0.55686,0.352506
+6 carbinolamine,amplitude of a state,0.56078,0.320762
+6 carbinolamine,amplitude of a state,0.56471,0.294595
+6 carbinolamine,amplitude of a state,0.56863,0.274566
+6 carbinolamine,amplitude of a state,0.57255,0.260756
+6 carbinolamine,amplitude of a state,0.57647,0.252749
+6 carbinolamine,amplitude of a state,0.58039,0.249678
+6 carbinolamine,amplitude of a state,0.58431,0.250299
+6 carbinolamine,amplitude of a state,0.58824,0.253111
+6 carbinolamine,amplitude of a state,0.59216,0.256529
+6 carbinolamine,amplitude of a state,0.59608,0.259107
+6 carbinolamine,amplitude of a state,0.6,0.259802
+6 carbinolamine,amplitude of a state,0.60392,0.258214
+6 carbinolamine,amplitude of a state,0.60784,0.254716
+6 carbinolamine,amplitude of a state,0.61176,0.250411
+6 carbinolamine,amplitude of a state,0.61569,0.246866
+6 carbinolamine,amplitude of a state,0.61961,0.245676
+6 carbinolamine,amplitude of a state,0.62353,0.24796
+6 carbinolamine,amplitude of a state,0.62745,0.253946
+6 carbinolamine,amplitude of a state,0.63137,0.262792
+6 carbinolamine,amplitude of a state,0.63529,0.272708
+6 carbinolamine,amplitude of a state,0.63922,0.281375
+6 carbinolamine,amplitude of a state,0.64314,0.286543
+6 carbinolamine,amplitude of a state,0.64706,0.286623
+6 carbinolamine,amplitude of a state,0.65098,0.281112
+6 carbinolamine,amplitude of a state,0.6549,0.270711
+6 carbinolamine,amplitude of a state,0.65882,0.257129
+6 carbinolamine,amplitude of a state,0.66275,0.242652
+6 carbinolamine,amplitude of a state,0.66667,0.22962
+6 carbinolamine,amplitude of a state,0.67059,0.219975
+6 carbinolamine,amplitude of a state,0.67451,0.214983
+6 carbinolamine,amplitude of a state,0.67843,0.215151
+6 carbinolamine,amplitude of a state,0.68235,0.22028
+6 carbinolamine,amplitude of a state,0.68627,0.229568
+6 carbinolamine,amplitude of a state,0.6902,0.241713
+6 carbinolamine,amplitude of a state,0.69412,0.25498
+6 carbinolamine,amplitude of a state,0.69804,0.26731
+6 carbinolamine,amplitude of a state,0.70196,0.276503
+6 carbinolamine,amplitude of a state,0.70588,0.280501
+6 carbinolamine,amplitude of a state,0.7098,0.277753
+6 carbinolamine,amplitude of a state,0.71373,0.267529
+6 carbinolamine,amplitude of a state,0.71765,0.250115
+6 carbinolamine,amplitude of a state,0.72157,0.226789
+6 carbinolamine,amplitude of a state,0.72549,0.199577
+6 carbinolamine,amplitude of a state,0.72941,0.17086
+6 carbinolamine,amplitude of a state,0.73333,0.142929
+6 carbinolamine,amplitude of a state,0.73725,0.117612
+6 carbinolamine,amplitude of a state,0.74118,0.096041
+6 carbinolamine,amplitude of a state,0.7451,0.078598
+6 carbinolamine,amplitude of a state,0.74902,0.065016
+6 carbinolamine,amplitude of a state,0.75294,0.054596
+6 carbinolamine,amplitude of a state,0.75686,0.046452
+6 carbinolamine,amplitude of a state,0.76078,0.039744
+6 carbinolamine,amplitude of a state,0.76471,0.033829
+6 carbinolamine,amplitude of a state,0.76863,0.028331
+6 carbinolamine,amplitude of a state,0.77255,0.023124
+6 carbinolamine,amplitude of a state,0.77647,0.018263
+6 carbinolamine,amplitude of a state,0.78039,0.013884
+6 carbinolamine,amplitude of a state,0.78431,0.010124
+6 carbinolamine,amplitude of a state,0.78824,0.007065
+6 carbinolamine,amplitude of a state,0.79216,0.00471
+6 carbinolamine,amplitude of a state,0.79608,0.002997
+6 carbinolamine,amplitude of a state,0.8,0.001819
+6 carbinolamine,amplitude of a state,0.80392,0.001053
+6 carbinolamine,amplitude of a state,0.80784,0.000581
+6 carbinolamine,amplitude of a state,0.81176,0.000305
+6 carbinolamine,amplitude of a state,0.81569,0.000153
+6 carbinolamine,amplitude of a state,0.81961,7.3e-05
+6 carbinolamine,amplitude of a state,0.82353,3.3e-05
+6 carbinolamine,amplitude of a state,0.82745,1.4e-05
+6 carbinolamine,amplitude of a state,0.83137,6e-06
+6 carbinolamine,amplitude of a state,0.83529,2e-06
+6 carbinolamine,amplitude of a state,0.83922,1e-06
+6 carbinolamine,amplitude of a state,0.84314,0.0
+6 carbinolamine,amplitude of a state,0.84706,0.0
+6 carbinolamine,amplitude of a state,0.85098,0.0
+6 carbinolamine,amplitude of a state,0.8549,0.0
+6 carbinolamine,amplitude of a state,0.85882,0.0
+6 carbinolamine,amplitude of a state,0.86275,0.0
+6 carbinolamine,amplitude of a state,0.86667,0.0
+6 carbinolamine,amplitude of a state,0.87059,0.0
+6 carbinolamine,amplitude of a state,0.87451,0.0
+6 carbinolamine,amplitude of a state,0.87843,0.0
+6 carbinolamine,amplitude of a state,0.88235,0.0
+6 carbinolamine,amplitude of a state,0.88627,0.0
+6 carbinolamine,amplitude of a state,0.8902,0.0
+6 carbinolamine,amplitude of a state,0.89412,0.0
+6 carbinolamine,amplitude of a state,0.89804,0.0
+6 carbinolamine,amplitude of a state,0.90196,0.0
+6 carbinolamine,amplitude of a state,0.90588,0.0
+6 carbinolamine,amplitude of a state,0.9098,0.0
+6 carbinolamine,amplitude of a state,0.91373,0.0
+6 carbinolamine,amplitude of a state,0.91765,0.0
+6 carbinolamine,amplitude of a state,0.92157,0.0
+6 carbinolamine,amplitude of a state,0.92549,0.0
+6 carbinolamine,amplitude of a state,0.92941,0.0
+6 carbinolamine,amplitude of a state,0.93333,0.0
+6 carbinolamine,amplitude of a state,0.93725,0.0
+6 carbinolamine,amplitude of a state,0.94118,0.0
+6 carbinolamine,amplitude of a state,0.9451,0.0
+6 carbinolamine,amplitude of a state,0.94902,0.0
+6 carbinolamine,amplitude of a state,0.95294,0.0
+6 carbinolamine,amplitude of a state,0.95686,0.0
+6 carbinolamine,amplitude of a state,0.96078,0.0
+6 carbinolamine,amplitude of a state,0.96471,0.0
+6 carbinolamine,amplitude of a state,0.96863,0.0
+6 carbinolamine,amplitude of a state,0.97255,0.0
+6 carbinolamine,amplitude of a state,0.97647,0.0
+6 carbinolamine,amplitude of a state,0.98039,0.0
+6 carbinolamine,amplitude of a state,0.98431,0.0
+6 carbinolamine,amplitude of a state,0.98824,0.0
+6 carbinolamine,amplitude of a state,0.99216,0.0
+6 carbinolamine,amplitude of a state,0.99608,0.0
+6 carbinolamine,amplitude of a state,1.0,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.0,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.00392,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.00784,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.01176,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.01569,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.01961,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.02353,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.02745,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.03137,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.03529,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.03922,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.04314,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.04706,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.05098,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.0549,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.05882,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.06275,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.06667,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.07059,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.07451,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.07843,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.08235,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.08627,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.0902,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.09412,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.09804,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.10196,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.10588,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.1098,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.11373,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.11765,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.12157,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.12549,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.12941,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.13333,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.13725,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.14118,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.1451,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.14902,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.15294,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.15686,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.16078,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.16471,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.16863,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.17255,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.17647,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.18039,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.18431,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.18824,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.19216,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.19608,1e-06
+7 PMP + oxaloacetate,amplitude of a state,0.2,2e-06
+7 PMP + oxaloacetate,amplitude of a state,0.20392,5e-06
+7 PMP + oxaloacetate,amplitude of a state,0.20784,1.4e-05
+7 PMP + oxaloacetate,amplitude of a state,0.21176,3.5e-05
+7 PMP + oxaloacetate,amplitude of a state,0.21569,8.5e-05
+7 PMP + oxaloacetate,amplitude of a state,0.21961,0.000194
+7 PMP + oxaloacetate,amplitude of a state,0.22353,0.000424
+7 PMP + oxaloacetate,amplitude of a state,0.22745,0.000883
+7 PMP + oxaloacetate,amplitude of a state,0.23137,0.001756
+7 PMP + oxaloacetate,amplitude of a state,0.23529,0.003334
+7 PMP + oxaloacetate,amplitude of a state,0.23922,0.006045
+7 PMP + oxaloacetate,amplitude of a state,0.24314,0.010477
+7 PMP + oxaloacetate,amplitude of a state,0.24706,0.017364
+7 PMP + oxaloacetate,amplitude of a state,0.25098,0.02754
+7 PMP + oxaloacetate,amplitude of a state,0.2549,0.04184
+7 PMP + oxaloacetate,amplitude of a state,0.25882,0.060957
+7 PMP + oxaloacetate,amplitude of a state,0.26275,0.085291
+7 PMP + oxaloacetate,amplitude of a state,0.26667,0.114806
+7 PMP + oxaloacetate,amplitude of a state,0.27059,0.148978
+7 PMP + oxaloacetate,amplitude of a state,0.27451,0.186819
+7 PMP + oxaloacetate,amplitude of a state,0.27843,0.227006
+7 PMP + oxaloacetate,amplitude of a state,0.28235,0.268068
+7 PMP + oxaloacetate,amplitude of a state,0.28627,0.308563
+7 PMP + oxaloacetate,amplitude of a state,0.2902,0.347221
+7 PMP + oxaloacetate,amplitude of a state,0.29412,0.38301
+7 PMP + oxaloacetate,amplitude of a state,0.29804,0.415187
+7 PMP + oxaloacetate,amplitude of a state,0.30196,0.443379
+7 PMP + oxaloacetate,amplitude of a state,0.30588,0.467758
+7 PMP + oxaloacetate,amplitude of a state,0.3098,0.489289
+7 PMP + oxaloacetate,amplitude of a state,0.31373,0.509977
+7 PMP + oxaloacetate,amplitude of a state,0.31765,0.53292
+7 PMP + oxaloacetate,amplitude of a state,0.32157,0.561995
+7 PMP + oxaloacetate,amplitude of a state,0.32549,0.601074
+7 PMP + oxaloacetate,amplitude of a state,0.32941,0.652822
+7 PMP + oxaloacetate,amplitude of a state,0.33333,0.717354
+7 PMP + oxaloacetate,amplitude of a state,0.33725,0.791201
+7 PMP + oxaloacetate,amplitude of a state,0.34118,0.867044
+7 PMP + oxaloacetate,amplitude of a state,0.3451,0.93454
+7 PMP + oxaloacetate,amplitude of a state,0.34902,0.982213
+7 PMP + oxaloacetate,amplitude of a state,0.35294,1.0
+7 PMP + oxaloacetate,amplitude of a state,0.35686,0.981745
+7 PMP + oxaloacetate,amplitude of a state,0.36078,0.926874
+7 PMP + oxaloacetate,amplitude of a state,0.36471,0.840719
+7 PMP + oxaloacetate,amplitude of a state,0.36863,0.733393
+7 PMP + oxaloacetate,amplitude of a state,0.37255,0.617583
+7 PMP + oxaloacetate,amplitude of a state,0.37647,0.505952
+7 PMP + oxaloacetate,amplitude of a state,0.38039,0.408863
+7 PMP + oxaloacetate,amplitude of a state,0.38431,0.332952
+7 PMP + oxaloacetate,amplitude of a state,0.38824,0.280742
+7 PMP + oxaloacetate,amplitude of a state,0.39216,0.25112
+7 PMP + oxaloacetate,amplitude of a state,0.39608,0.24037
+7 PMP + oxaloacetate,amplitude of a state,0.4,0.243333
+7 PMP + oxaloacetate,amplitude of a state,0.40392,0.254443
+7 PMP + oxaloacetate,amplitude of a state,0.40784,0.268475
+7 PMP + oxaloacetate,amplitude of a state,0.41176,0.281015
+7 PMP + oxaloacetate,amplitude of a state,0.41569,0.288719
+7 PMP + oxaloacetate,amplitude of a state,0.41961,0.289463
+7 PMP + oxaloacetate,amplitude of a state,0.42353,0.282417
+7 PMP + oxaloacetate,amplitude of a state,0.42745,0.26804
+7 PMP + oxaloacetate,amplitude of a state,0.43137,0.24798
+7 PMP + oxaloacetate,amplitude of a state,0.43529,0.224807
+7 PMP + oxaloacetate,amplitude of a state,0.43922,0.201607
+7 PMP + oxaloacetate,amplitude of a state,0.44314,0.181479
+7 PMP + oxaloacetate,amplitude of a state,0.44706,0.167018
+7 PMP + oxaloacetate,amplitude of a state,0.45098,0.159924
+7 PMP + oxaloacetate,amplitude of a state,0.4549,0.160808
+7 PMP + oxaloacetate,amplitude of a state,0.45882,0.169245
+7 PMP + oxaloacetate,amplitude of a state,0.46275,0.184059
+7 PMP + oxaloacetate,amplitude of a state,0.46667,0.203746
+7 PMP + oxaloacetate,amplitude of a state,0.47059,0.226921
+7 PMP + oxaloacetate,amplitude of a state,0.47451,0.25265
+7 PMP + oxaloacetate,amplitude of a state,0.47843,0.280593
+7 PMP + oxaloacetate,amplitude of a state,0.48235,0.310889
+7 PMP + oxaloacetate,amplitude of a state,0.48627,0.343839
+7 PMP + oxaloacetate,amplitude of a state,0.4902,0.379482
+7 PMP + oxaloacetate,amplitude of a state,0.49412,0.417198
+7 PMP + oxaloacetate,amplitude of a state,0.49804,0.455493
+7 PMP + oxaloacetate,amplitude of a state,0.50196,0.492065
+7 PMP + oxaloacetate,amplitude of a state,0.50588,0.524136
+7 PMP + oxaloacetate,amplitude of a state,0.5098,0.548994
+7 PMP + oxaloacetate,amplitude of a state,0.51373,0.564556
+7 PMP + oxaloacetate,amplitude of a state,0.51765,0.56978
+7 PMP + oxaloacetate,amplitude of a state,0.52157,0.564807
+7 PMP + oxaloacetate,amplitude of a state,0.52549,0.550785
+7 PMP + oxaloacetate,amplitude of a state,0.52941,0.529477
+7 PMP + oxaloacetate,amplitude of a state,0.53333,0.502797
+7 PMP + oxaloacetate,amplitude of a state,0.53725,0.472441
+7 PMP + oxaloacetate,amplitude of a state,0.54118,0.439719
+7 PMP + oxaloacetate,amplitude of a state,0.5451,0.40559
+7 PMP + oxaloacetate,amplitude of a state,0.54902,0.370841
+7 PMP + oxaloacetate,amplitude of a state,0.55294,0.336285
+7 PMP + oxaloacetate,amplitude of a state,0.55686,0.302911
+7 PMP + oxaloacetate,amplitude of a state,0.56078,0.271923
+7 PMP + oxaloacetate,amplitude of a state,0.56471,0.244684
+7 PMP + oxaloacetate,amplitude of a state,0.56863,0.222578
+7 PMP + oxaloacetate,amplitude of a state,0.57255,0.206817
+7 PMP + oxaloacetate,amplitude of a state,0.57647,0.198221
+7 PMP + oxaloacetate,amplitude of a state,0.58039,0.196986
+7 PMP + oxaloacetate,amplitude of a state,0.58431,0.202504
+7 PMP + oxaloacetate,amplitude of a state,0.58824,0.213303
+7 PMP + oxaloacetate,amplitude of a state,0.59216,0.22717
+7 PMP + oxaloacetate,amplitude of a state,0.59608,0.241484
+7 PMP + oxaloacetate,amplitude of a state,0.6,0.253698
+7 PMP + oxaloacetate,amplitude of a state,0.60392,0.261868
+7 PMP + oxaloacetate,amplitude of a state,0.60784,0.265054
+7 PMP + oxaloacetate,amplitude of a state,0.61176,0.263484
+7 PMP + oxaloacetate,amplitude of a state,0.61569,0.258407
+7 PMP + oxaloacetate,amplitude of a state,0.61961,0.251688
+7 PMP + oxaloacetate,amplitude of a state,0.62353,0.245269
+7 PMP + oxaloacetate,amplitude of a state,0.62745,0.240672
+7 PMP + oxaloacetate,amplitude of a state,0.63137,0.238678
+7 PMP + oxaloacetate,amplitude of a state,0.63529,0.239254
+7 PMP + oxaloacetate,amplitude of a state,0.63922,0.241721
+7 PMP + oxaloacetate,amplitude of a state,0.64314,0.245062
+7 PMP + oxaloacetate,amplitude of a state,0.64706,0.248254
+7 PMP + oxaloacetate,amplitude of a state,0.65098,0.250513
+7 PMP + oxaloacetate,amplitude of a state,0.6549,0.251408
+7 PMP + oxaloacetate,amplitude of a state,0.65882,0.250854
+7 PMP + oxaloacetate,amplitude of a state,0.66275,0.249036
+7 PMP + oxaloacetate,amplitude of a state,0.66667,0.246326
+7 PMP + oxaloacetate,amplitude of a state,0.67059,0.243243
+7 PMP + oxaloacetate,amplitude of a state,0.67451,0.240433
+7 PMP + oxaloacetate,amplitude of a state,0.67843,0.23863
+7 PMP + oxaloacetate,amplitude of a state,0.68235,0.238548
+7 PMP + oxaloacetate,amplitude of a state,0.68627,0.240691
+7 PMP + oxaloacetate,amplitude of a state,0.6902,0.245111
+7 PMP + oxaloacetate,amplitude of a state,0.69412,0.25122
+7 PMP + oxaloacetate,amplitude of a state,0.69804,0.257735
+7 PMP + oxaloacetate,amplitude of a state,0.70196,0.262842
+7 PMP + oxaloacetate,amplitude of a state,0.70588,0.264546
+7 PMP + oxaloacetate,amplitude of a state,0.7098,0.261134
+7 PMP + oxaloacetate,amplitude of a state,0.71373,0.251598
+7 PMP + oxaloacetate,amplitude of a state,0.71765,0.235894
+7 PMP + oxaloacetate,amplitude of a state,0.72157,0.214954
+7 PMP + oxaloacetate,amplitude of a state,0.72549,0.19047
+7 PMP + oxaloacetate,amplitude of a state,0.72941,0.164508
+7 PMP + oxaloacetate,amplitude of a state,0.73333,0.139086
+7 PMP + oxaloacetate,amplitude of a state,0.73725,0.115829
+7 PMP + oxaloacetate,amplitude of a state,0.74118,0.095749
+7 PMP + oxaloacetate,amplitude of a state,0.7451,0.079209
+7 PMP + oxaloacetate,amplitude of a state,0.74902,0.06601
+7 PMP + oxaloacetate,amplitude of a state,0.75294,0.055578
+7 PMP + oxaloacetate,amplitude of a state,0.75686,0.047184
+7 PMP + oxaloacetate,amplitude of a state,0.76078,0.040128
+7 PMP + oxaloacetate,amplitude of a state,0.76471,0.033878
+7 PMP + oxaloacetate,amplitude of a state,0.76863,0.028125
+7 PMP + oxaloacetate,amplitude of a state,0.77255,0.022767
+7 PMP + oxaloacetate,amplitude of a state,0.77647,0.01785
+7 PMP + oxaloacetate,amplitude of a state,0.78039,0.013488
+7 PMP + oxaloacetate,amplitude of a state,0.78431,0.009786
+7 PMP + oxaloacetate,amplitude of a state,0.78824,0.006802
+7 PMP + oxaloacetate,amplitude of a state,0.79216,0.00452
+7 PMP + oxaloacetate,amplitude of a state,0.79608,0.002869
+7 PMP + oxaloacetate,amplitude of a state,0.8,0.001738
+7 PMP + oxaloacetate,amplitude of a state,0.80392,0.001004
+7 PMP + oxaloacetate,amplitude of a state,0.80784,0.000553
+7 PMP + oxaloacetate,amplitude of a state,0.81176,0.00029
+7 PMP + oxaloacetate,amplitude of a state,0.81569,0.000145
+7 PMP + oxaloacetate,amplitude of a state,0.81961,6.9e-05
+7 PMP + oxaloacetate,amplitude of a state,0.82353,3.1e-05
+7 PMP + oxaloacetate,amplitude of a state,0.82745,1.4e-05
+7 PMP + oxaloacetate,amplitude of a state,0.83137,6e-06
+7 PMP + oxaloacetate,amplitude of a state,0.83529,2e-06
+7 PMP + oxaloacetate,amplitude of a state,0.83922,1e-06
+7 PMP + oxaloacetate,amplitude of a state,0.84314,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.84706,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.85098,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.8549,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.85882,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.86275,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.86667,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.87059,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.87451,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.87843,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.88235,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.88627,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.8902,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.89412,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.89804,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.90196,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.90588,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.9098,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.91373,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.91765,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.92157,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.92549,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.92941,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.93333,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.93725,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.94118,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.9451,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.94902,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.95294,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.95686,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.96078,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.96471,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.96863,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.97255,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.97647,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.98039,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.98431,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.98824,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.99216,0.0
+7 PMP + oxaloacetate,amplitude of a state,0.99608,0.0
+7 PMP + oxaloacetate,amplitude of a state,1.0,0.0
+1→2 attack,cross term of a transition,0.0,0.0
+1→2 attack,cross term of a transition,0.00392,0.0
+1→2 attack,cross term of a transition,0.00784,0.0
+1→2 attack,cross term of a transition,0.01176,0.0
+1→2 attack,cross term of a transition,0.01569,0.0
+1→2 attack,cross term of a transition,0.01961,0.0
+1→2 attack,cross term of a transition,0.02353,0.0
+1→2 attack,cross term of a transition,0.02745,0.0
+1→2 attack,cross term of a transition,0.03137,0.0
+1→2 attack,cross term of a transition,0.03529,0.0
+1→2 attack,cross term of a transition,0.03922,0.0
+1→2 attack,cross term of a transition,0.04314,0.0
+1→2 attack,cross term of a transition,0.04706,0.0
+1→2 attack,cross term of a transition,0.05098,0.0
+1→2 attack,cross term of a transition,0.0549,0.0
+1→2 attack,cross term of a transition,0.05882,0.0
+1→2 attack,cross term of a transition,0.06275,0.0
+1→2 attack,cross term of a transition,0.06667,0.0
+1→2 attack,cross term of a transition,0.07059,0.0
+1→2 attack,cross term of a transition,0.07451,0.0
+1→2 attack,cross term of a transition,0.07843,0.0
+1→2 attack,cross term of a transition,0.08235,0.0
+1→2 attack,cross term of a transition,0.08627,0.0
+1→2 attack,cross term of a transition,0.0902,0.0
+1→2 attack,cross term of a transition,0.09412,0.0
+1→2 attack,cross term of a transition,0.09804,0.0
+1→2 attack,cross term of a transition,0.10196,0.0
+1→2 attack,cross term of a transition,0.10588,0.0
+1→2 attack,cross term of a transition,0.1098,0.0
+1→2 attack,cross term of a transition,0.11373,0.0
+1→2 attack,cross term of a transition,0.11765,0.0
+1→2 attack,cross term of a transition,0.12157,0.0
+1→2 attack,cross term of a transition,0.12549,0.0
+1→2 attack,cross term of a transition,0.12941,0.0
+1→2 attack,cross term of a transition,0.13333,0.0
+1→2 attack,cross term of a transition,0.13725,0.0
+1→2 attack,cross term of a transition,0.14118,0.0
+1→2 attack,cross term of a transition,0.1451,0.0
+1→2 attack,cross term of a transition,0.14902,0.0
+1→2 attack,cross term of a transition,0.15294,0.0
+1→2 attack,cross term of a transition,0.15686,0.0
+1→2 attack,cross term of a transition,0.16078,0.0
+1→2 attack,cross term of a transition,0.16471,0.0
+1→2 attack,cross term of a transition,0.16863,0.0
+1→2 attack,cross term of a transition,0.17255,0.0
+1→2 attack,cross term of a transition,0.17647,0.0
+1→2 attack,cross term of a transition,0.18039,0.0
+1→2 attack,cross term of a transition,0.18431,0.0
+1→2 attack,cross term of a transition,0.18824,0.0
+1→2 attack,cross term of a transition,0.19216,0.0
+1→2 attack,cross term of a transition,0.19608,0.0
+1→2 attack,cross term of a transition,0.2,0.0
+1→2 attack,cross term of a transition,0.20392,0.0
+1→2 attack,cross term of a transition,0.20784,0.0
+1→2 attack,cross term of a transition,0.21176,0.0
+1→2 attack,cross term of a transition,0.21569,0.0
+1→2 attack,cross term of a transition,0.21961,0.0
+1→2 attack,cross term of a transition,0.22353,0.0
+1→2 attack,cross term of a transition,0.22745,0.0
+1→2 attack,cross term of a transition,0.23137,1e-06
+1→2 attack,cross term of a transition,0.23529,5e-06
+1→2 attack,cross term of a transition,0.23922,1.8e-05
+1→2 attack,cross term of a transition,0.24314,5.5e-05
+1→2 attack,cross term of a transition,0.24706,0.000159
+1→2 attack,cross term of a transition,0.25098,0.000422
+1→2 attack,cross term of a transition,0.2549,0.001034
+1→2 attack,cross term of a transition,0.25882,0.002343
+1→2 attack,cross term of a transition,0.26275,0.004919
+1→2 attack,cross term of a transition,0.26667,0.009598
+1→2 attack,cross term of a transition,0.27059,0.01745
+1→2 attack,cross term of a transition,0.27451,0.02965
+1→2 attack,cross term of a transition,0.27843,0.047227
+1→2 attack,cross term of a transition,0.28235,0.070756
+1→2 attack,cross term of a transition,0.28627,0.100076
+1→2 attack,cross term of a transition,0.2902,0.134158
+1→2 attack,cross term of a transition,0.29412,0.171235
+1→2 attack,cross term of a transition,0.29804,0.20918
+1→2 attack,cross term of a transition,0.30196,0.246079
+1→2 attack,cross term of a transition,0.30588,0.280848
+1→2 attack,cross term of a transition,0.3098,0.313699
+1→2 attack,cross term of a transition,0.31373,0.34636
+1→2 attack,cross term of a transition,0.31765,0.381965
+1→2 attack,cross term of a transition,0.32157,0.424617
+1→2 attack,cross term of a transition,0.32549,0.478621
+1→2 attack,cross term of a transition,0.32941,0.547276
+1→2 attack,cross term of a transition,0.33333,0.631157
+1→2 attack,cross term of a transition,0.33725,0.726032
+1→2 attack,cross term of a transition,0.34118,0.821207
+1→2 attack,cross term of a transition,0.3451,0.899748
+1→2 attack,cross term of a transition,0.34902,0.941846
+1→2 attack,cross term of a transition,0.35294,0.931215
+1→2 attack,cross term of a transition,0.35686,0.862054
+1→2 attack,cross term of a transition,0.36078,0.742802
+1→2 attack,cross term of a transition,0.36471,0.594051
+1→2 attack,cross term of a transition,0.36863,0.441295
+1→2 attack,cross term of a transition,0.37255,0.306283
+1→2 attack,cross term of a transition,0.37647,0.201316
+1→2 attack,cross term of a transition,0.38039,0.128516
+1→2 attack,cross term of a transition,0.38431,0.083021
+1→2 attack,cross term of a transition,0.38824,0.057385
+1→2 attack,cross term of a transition,0.39216,0.04489
+1→2 attack,cross term of a transition,0.39608,0.040907
+1→2 attack,cross term of a transition,0.4,0.042758
+1→2 attack,cross term of a transition,0.40392,0.048884
+1→2 attack,cross term of a transition,0.40784,0.057996
+1→2 attack,cross term of a transition,0.41176,0.0685
+1→2 attack,cross term of a transition,0.41569,0.078318
+1→2 attack,cross term of a transition,0.41961,0.085134
+1→2 attack,cross term of a transition,0.42353,0.086972
+1→2 attack,cross term of a transition,0.42745,0.08288
+1→2 attack,cross term of a transition,0.43137,0.073354
+1→2 attack,cross term of a transition,0.43529,0.06023
+1→2 attack,cross term of a transition,0.43922,0.046038
+1→2 attack,cross term of a transition,0.44314,0.033126
+1→2 attack,cross term of a transition,0.44706,0.022994
+1→2 attack,cross term of a transition,0.45098,0.016116
+1→2 attack,cross term of a transition,0.4549,0.012238
+1→2 attack,cross term of a transition,0.45882,0.010891
+1→2 attack,cross term of a transition,0.46275,0.011859
+1→2 attack,cross term of a transition,0.46667,0.015432
+1→2 attack,cross term of a transition,0.47059,0.022428
+1→2 attack,cross term of a transition,0.47451,0.034069
+1→2 attack,cross term of a transition,0.47843,0.051749
+1→2 attack,cross term of a transition,0.48235,0.076728
+1→2 attack,cross term of a transition,0.48627,0.109726
+1→2 attack,cross term of a transition,0.4902,0.150417
+1→2 attack,cross term of a transition,0.49412,0.196932
+1→2 attack,cross term of a transition,0.49804,0.245604
+1→2 attack,cross term of a transition,0.50196,0.291247
+1→2 attack,cross term of a transition,0.50588,0.328135
+1→2 attack,cross term of a transition,0.5098,0.351499
+1→2 attack,cross term of a transition,0.51373,0.358976
+1→2 attack,cross term of a transition,0.51765,0.351335
+1→2 attack,cross term of a transition,0.52157,0.332078
+1→2 attack,cross term of a transition,0.52549,0.306106
+1→2 attack,cross term of a transition,0.52941,0.278134
+1→2 attack,cross term of a transition,0.53333,0.251505
+1→2 attack,cross term of a transition,0.53725,0.227769
+1→2 attack,cross term of a transition,0.54118,0.206919
+1→2 attack,cross term of a transition,0.5451,0.188006
+1→2 attack,cross term of a transition,0.54902,0.169854
+1→2 attack,cross term of a transition,0.55294,0.151678
+1→2 attack,cross term of a transition,0.55686,0.133433
+1→2 attack,cross term of a transition,0.56078,0.115789
+1→2 attack,cross term of a transition,0.56471,0.099798
+1→2 attack,cross term of a transition,0.56863,0.086434
+1→2 attack,cross term of a transition,0.57255,0.076247
+1→2 attack,cross term of a transition,0.57647,0.069243
+1→2 attack,cross term of a transition,0.58039,0.064959
+1→2 attack,cross term of a transition,0.58431,0.062613
+1→2 attack,cross term of a transition,0.58824,0.061286
+1→2 attack,cross term of a transition,0.59216,0.06011
+1→2 attack,cross term of a transition,0.59608,0.058462
+1→2 attack,cross term of a transition,0.6,0.056111
+1→2 attack,cross term of a transition,0.60392,0.053243
+1→2 attack,cross term of a transition,0.60784,0.05034
+1→2 attack,cross term of a transition,0.61176,0.047989
+1→2 attack,cross term of a transition,0.61569,0.046698
+1→2 attack,cross term of a transition,0.61961,0.046774
+1→2 attack,cross term of a transition,0.62353,0.04827
+1→2 attack,cross term of a transition,0.62745,0.050962
+1→2 attack,cross term of a transition,0.63137,0.054347
+1→2 attack,cross term of a transition,0.63529,0.057697
+1→2 attack,cross term of a transition,0.63922,0.060194
+1→2 attack,cross term of a transition,0.64314,0.06113
+1→2 attack,cross term of a transition,0.64706,0.060115
+1→2 attack,cross term of a transition,0.65098,0.057189
+1→2 attack,cross term of a transition,0.6549,0.052806
+1→2 attack,cross term of a transition,0.65882,0.047679
+1→2 attack,cross term of a transition,0.66275,0.042586
+1→2 attack,cross term of a transition,0.66667,0.0382
+1→2 attack,cross term of a transition,0.67059,0.034998
+1→2 attack,cross term of a transition,0.67451,0.03327
+1→2 attack,cross term of a transition,0.67843,0.033158
+1→2 attack,cross term of a transition,0.68235,0.034708
+1→2 attack,cross term of a transition,0.68627,0.037855
+1→2 attack,cross term of a transition,0.6902,0.042361
+1→2 attack,cross term of a transition,0.69412,0.047725
+1→2 attack,cross term of a transition,0.69804,0.053138
+1→2 attack,cross term of a transition,0.70196,0.057549
+1→2 attack,cross term of a transition,0.70588,0.059877
+1→2 attack,cross term of a transition,0.7098,0.05932
+1→2 attack,cross term of a transition,0.71373,0.055627
+1→2 attack,cross term of a transition,0.71765,0.049216
+1→2 attack,cross term of a transition,0.72157,0.04105
+1→2 attack,cross term of a transition,0.72549,0.03233
+1→2 attack,cross term of a transition,0.72941,0.024145
+1→2 attack,cross term of a transition,0.73333,0.017229
+1→2 attack,cross term of a transition,0.73725,0.011879
+1→2 attack,cross term of a transition,0.74118,0.008032
+1→2 attack,cross term of a transition,0.7451,0.005417
+1→2 attack,cross term of a transition,0.74902,0.003701
+1→2 attack,cross term of a transition,0.75294,0.002586
+1→2 attack,cross term of a transition,0.75686,0.001846
+1→2 attack,cross term of a transition,0.76078,0.001331
+1→2 attack,cross term of a transition,0.76471,0.000953
+1→2 attack,cross term of a transition,0.76863,0.000663
+1→2 attack,cross term of a transition,0.77255,0.00044
+1→2 attack,cross term of a transition,0.77647,0.000275
+1→2 attack,cross term of a transition,0.78039,0.00016
+1→2 attack,cross term of a transition,0.78431,8.6e-05
+1→2 attack,cross term of a transition,0.78824,4.2e-05
+1→2 attack,cross term of a transition,0.79216,1.9e-05
+1→2 attack,cross term of a transition,0.79608,8e-06
+1→2 attack,cross term of a transition,0.8,3e-06
+1→2 attack,cross term of a transition,0.80392,1e-06
+1→2 attack,cross term of a transition,0.80784,0.0
+1→2 attack,cross term of a transition,0.81176,0.0
+1→2 attack,cross term of a transition,0.81569,0.0
+1→2 attack,cross term of a transition,0.81961,0.0
+1→2 attack,cross term of a transition,0.82353,0.0
+1→2 attack,cross term of a transition,0.82745,0.0
+1→2 attack,cross term of a transition,0.83137,0.0
+1→2 attack,cross term of a transition,0.83529,0.0
+1→2 attack,cross term of a transition,0.83922,0.0
+1→2 attack,cross term of a transition,0.84314,0.0
+1→2 attack,cross term of a transition,0.84706,0.0
+1→2 attack,cross term of a transition,0.85098,0.0
+1→2 attack,cross term of a transition,0.8549,0.0
+1→2 attack,cross term of a transition,0.85882,0.0
+1→2 attack,cross term of a transition,0.86275,0.0
+1→2 attack,cross term of a transition,0.86667,0.0
+1→2 attack,cross term of a transition,0.87059,0.0
+1→2 attack,cross term of a transition,0.87451,0.0
+1→2 attack,cross term of a transition,0.87843,0.0
+1→2 attack,cross term of a transition,0.88235,0.0
+1→2 attack,cross term of a transition,0.88627,0.0
+1→2 attack,cross term of a transition,0.8902,0.0
+1→2 attack,cross term of a transition,0.89412,0.0
+1→2 attack,cross term of a transition,0.89804,0.0
+1→2 attack,cross term of a transition,0.90196,0.0
+1→2 attack,cross term of a transition,0.90588,0.0
+1→2 attack,cross term of a transition,0.9098,0.0
+1→2 attack,cross term of a transition,0.91373,0.0
+1→2 attack,cross term of a transition,0.91765,0.0
+1→2 attack,cross term of a transition,0.92157,0.0
+1→2 attack,cross term of a transition,0.92549,0.0
+1→2 attack,cross term of a transition,0.92941,0.0
+1→2 attack,cross term of a transition,0.93333,0.0
+1→2 attack,cross term of a transition,0.93725,0.0
+1→2 attack,cross term of a transition,0.94118,0.0
+1→2 attack,cross term of a transition,0.9451,0.0
+1→2 attack,cross term of a transition,0.94902,0.0
+1→2 attack,cross term of a transition,0.95294,0.0
+1→2 attack,cross term of a transition,0.95686,0.0
+1→2 attack,cross term of a transition,0.96078,0.0
+1→2 attack,cross term of a transition,0.96471,0.0
+1→2 attack,cross term of a transition,0.96863,0.0
+1→2 attack,cross term of a transition,0.97255,0.0
+1→2 attack,cross term of a transition,0.97647,0.0
+1→2 attack,cross term of a transition,0.98039,0.0
+1→2 attack,cross term of a transition,0.98431,0.0
+1→2 attack,cross term of a transition,0.98824,0.0
+1→2 attack,cross term of a transition,0.99216,0.0
+1→2 attack,cross term of a transition,0.99608,0.0
+1→2 attack,cross term of a transition,1.0,0.0
+2→3 transimination,cross term of a transition,0.0,0.0
+2→3 transimination,cross term of a transition,0.00392,0.0
+2→3 transimination,cross term of a transition,0.00784,0.0
+2→3 transimination,cross term of a transition,0.01176,0.0
+2→3 transimination,cross term of a transition,0.01569,0.0
+2→3 transimination,cross term of a transition,0.01961,0.0
+2→3 transimination,cross term of a transition,0.02353,0.0
+2→3 transimination,cross term of a transition,0.02745,0.0
+2→3 transimination,cross term of a transition,0.03137,0.0
+2→3 transimination,cross term of a transition,0.03529,0.0
+2→3 transimination,cross term of a transition,0.03922,0.0
+2→3 transimination,cross term of a transition,0.04314,0.0
+2→3 transimination,cross term of a transition,0.04706,0.0
+2→3 transimination,cross term of a transition,0.05098,0.0
+2→3 transimination,cross term of a transition,0.0549,0.0
+2→3 transimination,cross term of a transition,0.05882,0.0
+2→3 transimination,cross term of a transition,0.06275,0.0
+2→3 transimination,cross term of a transition,0.06667,0.0
+2→3 transimination,cross term of a transition,0.07059,0.0
+2→3 transimination,cross term of a transition,0.07451,0.0
+2→3 transimination,cross term of a transition,0.07843,0.0
+2→3 transimination,cross term of a transition,0.08235,0.0
+2→3 transimination,cross term of a transition,0.08627,0.0
+2→3 transimination,cross term of a transition,0.0902,0.0
+2→3 transimination,cross term of a transition,0.09412,0.0
+2→3 transimination,cross term of a transition,0.09804,0.0
+2→3 transimination,cross term of a transition,0.10196,0.0
+2→3 transimination,cross term of a transition,0.10588,0.0
+2→3 transimination,cross term of a transition,0.1098,0.0
+2→3 transimination,cross term of a transition,0.11373,0.0
+2→3 transimination,cross term of a transition,0.11765,0.0
+2→3 transimination,cross term of a transition,0.12157,0.0
+2→3 transimination,cross term of a transition,0.12549,0.0
+2→3 transimination,cross term of a transition,0.12941,0.0
+2→3 transimination,cross term of a transition,0.13333,0.0
+2→3 transimination,cross term of a transition,0.13725,0.0
+2→3 transimination,cross term of a transition,0.14118,0.0
+2→3 transimination,cross term of a transition,0.1451,0.0
+2→3 transimination,cross term of a transition,0.14902,0.0
+2→3 transimination,cross term of a transition,0.15294,0.0
+2→3 transimination,cross term of a transition,0.15686,0.0
+2→3 transimination,cross term of a transition,0.16078,0.0
+2→3 transimination,cross term of a transition,0.16471,0.0
+2→3 transimination,cross term of a transition,0.16863,0.0
+2→3 transimination,cross term of a transition,0.17255,0.0
+2→3 transimination,cross term of a transition,0.17647,0.0
+2→3 transimination,cross term of a transition,0.18039,0.0
+2→3 transimination,cross term of a transition,0.18431,0.0
+2→3 transimination,cross term of a transition,0.18824,0.0
+2→3 transimination,cross term of a transition,0.19216,0.0
+2→3 transimination,cross term of a transition,0.19608,0.0
+2→3 transimination,cross term of a transition,0.2,0.0
+2→3 transimination,cross term of a transition,0.20392,0.0
+2→3 transimination,cross term of a transition,0.20784,0.0
+2→3 transimination,cross term of a transition,0.21176,0.0
+2→3 transimination,cross term of a transition,0.21569,0.0
+2→3 transimination,cross term of a transition,0.21961,0.0
+2→3 transimination,cross term of a transition,0.22353,0.0
+2→3 transimination,cross term of a transition,0.22745,0.0
+2→3 transimination,cross term of a transition,0.23137,2e-06
+2→3 transimination,cross term of a transition,0.23529,6e-06
+2→3 transimination,cross term of a transition,0.23922,1.9e-05
+2→3 transimination,cross term of a transition,0.24314,5.9e-05
+2→3 transimination,cross term of a transition,0.24706,0.000169
+2→3 transimination,cross term of a transition,0.25098,0.000441
+2→3 transimination,cross term of a transition,0.2549,0.001066
+2→3 transimination,cross term of a transition,0.25882,0.002382
+2→3 transimination,cross term of a transition,0.26275,0.00494
+2→3 transimination,cross term of a transition,0.26667,0.009529
+2→3 transimination,cross term of a transition,0.27059,0.017155
+2→3 transimination,cross term of a transition,0.27451,0.028916
+2→3 transimination,cross term of a transition,0.27843,0.045789
+2→3 transimination,cross term of a transition,0.28235,0.068358
+2→3 transimination,cross term of a transition,0.28627,0.096566
+2→3 transimination,cross term of a transition,0.2902,0.129575
+2→3 transimination,cross term of a transition,0.29412,0.165837
+2→3 transimination,cross term of a transition,0.29804,0.203392
+2→3 transimination,cross term of a transition,0.30196,0.240361
+2→3 transimination,cross term of a transition,0.30588,0.275528
+2→3 transimination,cross term of a transition,0.3098,0.308847
+2→3 transimination,cross term of a transition,0.31373,0.34173
+2→3 transimination,cross term of a transition,0.31765,0.377024
+2→3 transimination,cross term of a transition,0.32157,0.418622
+2→3 transimination,cross term of a transition,0.32549,0.470714
+2→3 transimination,cross term of a transition,0.32941,0.536589
+2→3 transimination,cross term of a transition,0.33333,0.616933
+2→3 transimination,cross term of a transition,0.33725,0.707788
+2→3 transimination,cross term of a transition,0.34118,0.798927
+2→3 transimination,cross term of a transition,0.3451,0.874041
+2→3 transimination,cross term of a transition,0.34902,0.913992
+2→3 transimination,cross term of a transition,0.35294,0.903013
+2→3 transimination,cross term of a transition,0.35686,0.835474
+2→3 transimination,cross term of a transition,0.36078,0.719546
+2→3 transimination,cross term of a transition,0.36471,0.575182
+2→3 transimination,cross term of a transition,0.36863,0.42707
+2→3 transimination,cross term of a transition,0.37255,0.296259
+2→3 transimination,cross term of a transition,0.37647,0.194626
+2→3 transimination,cross term of a transition,0.38039,0.124182
+2→3 transimination,cross term of a transition,0.38431,0.080183
+2→3 transimination,cross term of a transition,0.38824,0.055401
+2→3 transimination,cross term of a transition,0.39216,0.04332
+2→3 transimination,cross term of a transition,0.39608,0.039458
+2→3 transimination,cross term of a transition,0.4,0.041216
+2→3 transimination,cross term of a transition,0.40392,0.04708
+2→3 transimination,cross term of a transition,0.40784,0.055798
+2→3 transimination,cross term of a transition,0.41176,0.065824
+2→3 transimination,cross term of a transition,0.41569,0.07516
+2→3 transimination,cross term of a transition,0.41961,0.08159
+2→3 transimination,cross term of a transition,0.42353,0.083238
+2→3 transimination,cross term of a transition,0.42745,0.079212
+2→3 transimination,cross term of a transition,0.43137,0.070012
+2→3 transimination,cross term of a transition,0.43529,0.057412
+2→3 transimination,cross term of a transition,0.43922,0.043833
+2→3 transimination,cross term of a transition,0.44314,0.031511
+2→3 transimination,cross term of a transition,0.44706,0.021863
+2→3 transimination,cross term of a transition,0.45098,0.015329
+2→3 transimination,cross term of a transition,0.4549,0.011657
+2→3 transimination,cross term of a transition,0.45882,0.010398
+2→3 transimination,cross term of a transition,0.46275,0.011348
+2→3 transimination,cross term of a transition,0.46667,0.014782
+2→3 transimination,cross term of a transition,0.47059,0.021474
+2→3 transimination,cross term of a transition,0.47451,0.032559
+2→3 transimination,cross term of a transition,0.47843,0.049312
+2→3 transimination,cross term of a transition,0.48235,0.072853
+2→3 transimination,cross term of a transition,0.48627,0.103772
+2→3 transimination,cross term of a transition,0.4902,0.141677
+2→3 transimination,cross term of a transition,0.49412,0.184768
+2→3 transimination,cross term of a transition,0.49804,0.229635
+2→3 transimination,cross term of a transition,0.50196,0.271529
+2→3 transimination,cross term of a transition,0.50588,0.305248
+2→3 transimination,cross term of a transition,0.5098,0.326461
+2→3 transimination,cross term of a transition,0.51373,0.332997
+2→3 transimination,cross term of a transition,0.51765,0.325489
+2→3 transimination,cross term of a transition,0.52157,0.30705
+2→3 transimination,cross term of a transition,0.52549,0.282112
+2→3 transimination,cross term of a transition,0.52941,0.255032
+2→3 transimination,cross term of a transition,0.53333,0.22903
+2→3 transimination,cross term of a transition,0.53725,0.205779
+2→3 transimination,cross term of a transition,0.54118,0.185588
+2→3 transimination,cross term of a transition,0.5451,0.167908
+2→3 transimination,cross term of a transition,0.54902,0.151915
+2→3 transimination,cross term of a transition,0.55294,0.136971
+2→3 transimination,cross term of a transition,0.55686,0.12287
+2→3 transimination,cross term of a transition,0.56078,0.109819
+2→3 transimination,cross term of a transition,0.56471,0.09823
+2→3 transimination,cross term of a transition,0.56863,0.088468
+2→3 transimination,cross term of a transition,0.57255,0.080665
+2→3 transimination,cross term of a transition,0.57647,0.074658
+2→3 transimination,cross term of a transition,0.58039,0.07002
+2→3 transimination,cross term of a transition,0.58431,0.066156
+2→3 transimination,cross term of a transition,0.58824,0.062447
+2→3 transimination,cross term of a transition,0.59216,0.058416
+2→3 transimination,cross term of a transition,0.59608,0.053874
+2→3 transimination,cross term of a transition,0.6,0.048972
+2→3 transimination,cross term of a transition,0.60392,0.044144
+2→3 transimination,cross term of a transition,0.60784,0.039954
+2→3 transimination,cross term of a transition,0.61176,0.036933
+2→3 transimination,cross term of a transition,0.61569,0.035476
+2→3 transimination,cross term of a transition,0.61961,0.035793
+2→3 transimination,cross term of a transition,0.62353,0.037887
+2→3 transimination,cross term of a transition,0.62745,0.041512
+2→3 transimination,cross term of a transition,0.63137,0.046108
+2→3 transimination,cross term of a transition,0.63529,0.050803
+2→3 transimination,cross term of a transition,0.63922,0.054533
+2→3 transimination,cross term of a transition,0.64314,0.056321
+2→3 transimination,cross term of a transition,0.64706,0.055607
+2→3 transimination,cross term of a transition,0.65098,0.052452
+2→3 transimination,cross term of a transition,0.6549,0.047524
+2→3 transimination,cross term of a transition,0.65882,0.041845
+2→3 transimination,cross term of a transition,0.66275,0.036457
+2→3 transimination,cross term of a transition,0.66667,0.032154
+2→3 transimination,cross term of a transition,0.67059,0.029402
+2→3 transimination,cross term of a transition,0.67451,0.028378
+2→3 transimination,cross term of a transition,0.67843,0.029081
+2→3 transimination,cross term of a transition,0.68235,0.031399
+2→3 transimination,cross term of a transition,0.68627,0.035109
+2→3 transimination,cross term of a transition,0.6902,0.039827
+2→3 transimination,cross term of a transition,0.69412,0.044956
+2→3 transimination,cross term of a transition,0.69804,0.049685
+2→3 transimination,cross term of a transition,0.70196,0.053085
+2→3 transimination,cross term of a transition,0.70588,0.054302
+2→3 transimination,cross term of a transition,0.7098,0.05281
+2→3 transimination,cross term of a transition,0.71373,0.048597
+2→3 transimination,cross term of a transition,0.71765,0.042211
+2→3 transimination,cross term of a transition,0.72157,0.0346
+2→3 transimination,cross term of a transition,0.72549,0.026828
+2→3 transimination,cross term of a transition,0.72941,0.019782
+2→3 transimination,cross term of a transition,0.73333,0.013995
+2→3 transimination,cross term of a transition,0.73725,0.009618
+2→3 transimination,cross term of a transition,0.74118,0.006522
+2→3 transimination,cross term of a transition,0.7451,0.004437
+2→3 transimination,cross term of a transition,0.74902,0.003072
+2→3 transimination,cross term of a transition,0.75294,0.002179
+2→3 transimination,cross term of a transition,0.75686,0.001576
+2→3 transimination,cross term of a transition,0.76078,0.001148
+2→3 transimination,cross term of a transition,0.76471,0.000826
+2→3 transimination,cross term of a transition,0.76863,0.000575
+2→3 transimination,cross term of a transition,0.77255,0.000381
+2→3 transimination,cross term of a transition,0.77647,0.000237
+2→3 transimination,cross term of a transition,0.78039,0.000137
+2→3 transimination,cross term of a transition,0.78431,7.3e-05
+2→3 transimination,cross term of a transition,0.78824,3.6e-05
+2→3 transimination,cross term of a transition,0.79216,1.6e-05
+2→3 transimination,cross term of a transition,0.79608,7e-06
+2→3 transimination,cross term of a transition,0.8,2e-06
+2→3 transimination,cross term of a transition,0.80392,1e-06
+2→3 transimination,cross term of a transition,0.80784,0.0
+2→3 transimination,cross term of a transition,0.81176,0.0
+2→3 transimination,cross term of a transition,0.81569,0.0
+2→3 transimination,cross term of a transition,0.81961,0.0
+2→3 transimination,cross term of a transition,0.82353,0.0
+2→3 transimination,cross term of a transition,0.82745,0.0
+2→3 transimination,cross term of a transition,0.83137,0.0
+2→3 transimination,cross term of a transition,0.83529,0.0
+2→3 transimination,cross term of a transition,0.83922,0.0
+2→3 transimination,cross term of a transition,0.84314,0.0
+2→3 transimination,cross term of a transition,0.84706,0.0
+2→3 transimination,cross term of a transition,0.85098,0.0
+2→3 transimination,cross term of a transition,0.8549,0.0
+2→3 transimination,cross term of a transition,0.85882,0.0
+2→3 transimination,cross term of a transition,0.86275,0.0
+2→3 transimination,cross term of a transition,0.86667,0.0
+2→3 transimination,cross term of a transition,0.87059,0.0
+2→3 transimination,cross term of a transition,0.87451,0.0
+2→3 transimination,cross term of a transition,0.87843,0.0
+2→3 transimination,cross term of a transition,0.88235,0.0
+2→3 transimination,cross term of a transition,0.88627,0.0
+2→3 transimination,cross term of a transition,0.8902,0.0
+2→3 transimination,cross term of a transition,0.89412,0.0
+2→3 transimination,cross term of a transition,0.89804,0.0
+2→3 transimination,cross term of a transition,0.90196,0.0
+2→3 transimination,cross term of a transition,0.90588,0.0
+2→3 transimination,cross term of a transition,0.9098,0.0
+2→3 transimination,cross term of a transition,0.91373,0.0
+2→3 transimination,cross term of a transition,0.91765,0.0
+2→3 transimination,cross term of a transition,0.92157,0.0
+2→3 transimination,cross term of a transition,0.92549,0.0
+2→3 transimination,cross term of a transition,0.92941,0.0
+2→3 transimination,cross term of a transition,0.93333,0.0
+2→3 transimination,cross term of a transition,0.93725,0.0
+2→3 transimination,cross term of a transition,0.94118,0.0
+2→3 transimination,cross term of a transition,0.9451,0.0
+2→3 transimination,cross term of a transition,0.94902,0.0
+2→3 transimination,cross term of a transition,0.95294,0.0
+2→3 transimination,cross term of a transition,0.95686,0.0
+2→3 transimination,cross term of a transition,0.96078,0.0
+2→3 transimination,cross term of a transition,0.96471,0.0
+2→3 transimination,cross term of a transition,0.96863,0.0
+2→3 transimination,cross term of a transition,0.97255,0.0
+2→3 transimination,cross term of a transition,0.97647,0.0
+2→3 transimination,cross term of a transition,0.98039,0.0
+2→3 transimination,cross term of a transition,0.98431,0.0
+2→3 transimination,cross term of a transition,0.98824,0.0
+2→3 transimination,cross term of a transition,0.99216,0.0
+2→3 transimination,cross term of a transition,0.99608,0.0
+2→3 transimination,cross term of a transition,1.0,0.0
+3→4 Cα deprotonation,cross term of a transition,0.0,0.0
+3→4 Cα deprotonation,cross term of a transition,0.00392,0.0
+3→4 Cα deprotonation,cross term of a transition,0.00784,0.0
+3→4 Cα deprotonation,cross term of a transition,0.01176,0.0
+3→4 Cα deprotonation,cross term of a transition,0.01569,0.0
+3→4 Cα deprotonation,cross term of a transition,0.01961,0.0
+3→4 Cα deprotonation,cross term of a transition,0.02353,0.0
+3→4 Cα deprotonation,cross term of a transition,0.02745,0.0
+3→4 Cα deprotonation,cross term of a transition,0.03137,0.0
+3→4 Cα deprotonation,cross term of a transition,0.03529,0.0
+3→4 Cα deprotonation,cross term of a transition,0.03922,0.0
+3→4 Cα deprotonation,cross term of a transition,0.04314,0.0
+3→4 Cα deprotonation,cross term of a transition,0.04706,0.0
+3→4 Cα deprotonation,cross term of a transition,0.05098,0.0
+3→4 Cα deprotonation,cross term of a transition,0.0549,0.0
+3→4 Cα deprotonation,cross term of a transition,0.05882,0.0
+3→4 Cα deprotonation,cross term of a transition,0.06275,0.0
+3→4 Cα deprotonation,cross term of a transition,0.06667,0.0
+3→4 Cα deprotonation,cross term of a transition,0.07059,0.0
+3→4 Cα deprotonation,cross term of a transition,0.07451,0.0
+3→4 Cα deprotonation,cross term of a transition,0.07843,0.0
+3→4 Cα deprotonation,cross term of a transition,0.08235,0.0
+3→4 Cα deprotonation,cross term of a transition,0.08627,0.0
+3→4 Cα deprotonation,cross term of a transition,0.0902,0.0
+3→4 Cα deprotonation,cross term of a transition,0.09412,0.0
+3→4 Cα deprotonation,cross term of a transition,0.09804,0.0
+3→4 Cα deprotonation,cross term of a transition,0.10196,0.0
+3→4 Cα deprotonation,cross term of a transition,0.10588,0.0
+3→4 Cα deprotonation,cross term of a transition,0.1098,0.0
+3→4 Cα deprotonation,cross term of a transition,0.11373,0.0
+3→4 Cα deprotonation,cross term of a transition,0.11765,0.0
+3→4 Cα deprotonation,cross term of a transition,0.12157,0.0
+3→4 Cα deprotonation,cross term of a transition,0.12549,0.0
+3→4 Cα deprotonation,cross term of a transition,0.12941,0.0
+3→4 Cα deprotonation,cross term of a transition,0.13333,0.0
+3→4 Cα deprotonation,cross term of a transition,0.13725,0.0
+3→4 Cα deprotonation,cross term of a transition,0.14118,0.0
+3→4 Cα deprotonation,cross term of a transition,0.1451,0.0
+3→4 Cα deprotonation,cross term of a transition,0.14902,0.0
+3→4 Cα deprotonation,cross term of a transition,0.15294,0.0
+3→4 Cα deprotonation,cross term of a transition,0.15686,0.0
+3→4 Cα deprotonation,cross term of a transition,0.16078,0.0
+3→4 Cα deprotonation,cross term of a transition,0.16471,0.0
+3→4 Cα deprotonation,cross term of a transition,0.16863,0.0
+3→4 Cα deprotonation,cross term of a transition,0.17255,0.0
+3→4 Cα deprotonation,cross term of a transition,0.17647,0.0
+3→4 Cα deprotonation,cross term of a transition,0.18039,0.0
+3→4 Cα deprotonation,cross term of a transition,0.18431,0.0
+3→4 Cα deprotonation,cross term of a transition,0.18824,0.0
+3→4 Cα deprotonation,cross term of a transition,0.19216,0.0
+3→4 Cα deprotonation,cross term of a transition,0.19608,0.0
+3→4 Cα deprotonation,cross term of a transition,0.2,0.0
+3→4 Cα deprotonation,cross term of a transition,0.20392,0.0
+3→4 Cα deprotonation,cross term of a transition,0.20784,0.0
+3→4 Cα deprotonation,cross term of a transition,0.21176,0.0
+3→4 Cα deprotonation,cross term of a transition,0.21569,0.0
+3→4 Cα deprotonation,cross term of a transition,0.21961,0.0
+3→4 Cα deprotonation,cross term of a transition,0.22353,0.0
+3→4 Cα deprotonation,cross term of a transition,0.22745,1e-06
+3→4 Cα deprotonation,cross term of a transition,0.23137,2e-06
+3→4 Cα deprotonation,cross term of a transition,0.23529,8e-06
+3→4 Cα deprotonation,cross term of a transition,0.23922,2.7e-05
+3→4 Cα deprotonation,cross term of a transition,0.24314,8.1e-05
+3→4 Cα deprotonation,cross term of a transition,0.24706,0.000225
+3→4 Cα deprotonation,cross term of a transition,0.25098,0.000573
+3→4 Cα deprotonation,cross term of a transition,0.2549,0.001346
+3→4 Cα deprotonation,cross term of a transition,0.25882,0.002928
+3→4 Cα deprotonation,cross term of a transition,0.26275,0.005907
+3→4 Cα deprotonation,cross term of a transition,0.26667,0.011093
+3→4 Cα deprotonation,cross term of a transition,0.27059,0.019464
+3→4 Cα deprotonation,cross term of a transition,0.27451,0.032037
+3→4 Cα deprotonation,cross term of a transition,0.27843,0.049666
+3→4 Cα deprotonation,cross term of a transition,0.28235,0.072811
+3→4 Cα deprotonation,cross term of a transition,0.28627,0.101341
+3→4 Cα deprotonation,cross term of a transition,0.2902,0.134418
+3→4 Cα deprotonation,cross term of a transition,0.29412,0.170546
+3→4 Cα deprotonation,cross term of a transition,0.29804,0.2078
+3→4 Cα deprotonation,cross term of a transition,0.30196,0.244256
+3→4 Cα deprotonation,cross term of a transition,0.30588,0.278558
+3→4 Cα deprotonation,cross term of a transition,0.3098,0.310508
+3→4 Cα deprotonation,cross term of a transition,0.31373,0.341489
+3→4 Cα deprotonation,cross term of a transition,0.31765,0.374576
+3→4 Cα deprotonation,cross term of a transition,0.32157,0.414236
+3→4 Cα deprotonation,cross term of a transition,0.32549,0.465595
+3→4 Cα deprotonation,cross term of a transition,0.32941,0.533183
+3→4 Cα deprotonation,cross term of a transition,0.33333,0.619047
+3→4 Cα deprotonation,cross term of a transition,0.33725,0.720265
+3→4 Cα deprotonation,cross term of a transition,0.34118,0.826656
+3→4 Cα deprotonation,cross term of a transition,0.3451,0.920329
+3→4 Cα deprotonation,cross term of a transition,0.34902,0.978848
+3→4 Cα deprotonation,cross term of a transition,0.35294,0.982261
+3→4 Cα deprotonation,cross term of a transition,0.35686,0.921407
+3→4 Cα deprotonation,cross term of a transition,0.36078,0.803069
+3→4 Cα deprotonation,cross term of a transition,0.36471,0.648494
+3→4 Cα deprotonation,cross term of a transition,0.36863,0.485641
+3→4 Cα deprotonation,cross term of a transition,0.37255,0.339315
+3→4 Cα deprotonation,cross term of a transition,0.37647,0.224257
+3→4 Cα deprotonation,cross term of a transition,0.38039,0.143824
+3→4 Cα deprotonation,cross term of a transition,0.38431,0.093289
+3→4 Cα deprotonation,cross term of a transition,0.38824,0.064725
+3→4 Cα deprotonation,cross term of a transition,0.39216,0.050791
+3→4 Cα deprotonation,cross term of a transition,0.39608,0.046355
+3→4 Cα deprotonation,cross term of a transition,0.4,0.048389
+3→4 Cα deprotonation,cross term of a transition,0.40392,0.055059
+3→4 Cα deprotonation,cross term of a transition,0.40784,0.064796
+3→4 Cα deprotonation,cross term of a transition,0.41176,0.075718
+3→4 Cα deprotonation,cross term of a transition,0.41569,0.08551
+3→4 Cα deprotonation,cross term of a transition,0.41961,0.091762
+3→4 Cα deprotonation,cross term of a transition,0.42353,0.092608
+3→4 Cα deprotonation,cross term of a transition,0.42745,0.087374
+3→4 Cα deprotonation,cross term of a transition,0.43137,0.076891
+3→4 Cα deprotonation,cross term of a transition,0.43529,0.063234
+3→4 Cα deprotonation,cross term of a transition,0.43922,0.048983
+3→4 Cα deprotonation,cross term of a transition,0.44314,0.036356
+3→4 Cα deprotonation,cross term of a transition,0.44706,0.026661
+3→4 Cα deprotonation,cross term of a transition,0.45098,0.02025
+3→4 Cα deprotonation,cross term of a transition,0.4549,0.016901
+3→4 Cα deprotonation,cross term of a transition,0.45882,0.016315
+3→4 Cα deprotonation,cross term of a transition,0.46275,0.018479
+3→4 Cα deprotonation,cross term of a transition,0.46667,0.023789
+3→4 Cα deprotonation,cross term of a transition,0.47059,0.032976
+3→4 Cα deprotonation,cross term of a transition,0.47451,0.046951
+3→4 Cα deprotonation,cross term of a transition,0.47843,0.066656
+3→4 Cα deprotonation,cross term of a transition,0.48235,0.09289
+3→4 Cα deprotonation,cross term of a transition,0.48627,0.126086
+3→4 Cα deprotonation,cross term of a transition,0.4902,0.165982
+3→4 Cα deprotonation,cross term of a transition,0.49412,0.211219
+3→4 Cα deprotonation,cross term of a transition,0.49804,0.259025
+3→4 Cα deprotonation,cross term of a transition,0.50196,0.305221
+3→4 Cα deprotonation,cross term of a transition,0.50588,0.344747
+3→4 Cα deprotonation,cross term of a transition,0.5098,0.372732
+3→4 Cα deprotonation,cross term of a transition,0.51373,0.385786
+3→4 Cα deprotonation,cross term of a transition,0.51765,0.382987
+3→4 Cα deprotonation,cross term of a transition,0.52157,0.366076
+3→4 Cα deprotonation,cross term of a transition,0.52549,0.338764
+3→4 Cα deprotonation,cross term of a transition,0.52941,0.30549
+3→4 Cα deprotonation,cross term of a transition,0.53333,0.270238
+3→4 Cα deprotonation,cross term of a transition,0.53725,0.235875
+3→4 Cα deprotonation,cross term of a transition,0.54118,0.204097
+3→4 Cα deprotonation,cross term of a transition,0.5451,0.175774
+3→4 Cα deprotonation,cross term of a transition,0.54902,0.151358
+3→4 Cα deprotonation,cross term of a transition,0.55294,0.131144
+3→4 Cα deprotonation,cross term of a transition,0.55686,0.115321
+3→4 Cα deprotonation,cross term of a transition,0.56078,0.103905
+3→4 Cα deprotonation,cross term of a transition,0.56471,0.096642
+3→4 Cα deprotonation,cross term of a transition,0.56863,0.092965
+3→4 Cα deprotonation,cross term of a transition,0.57255,0.091991
+3→4 Cα deprotonation,cross term of a transition,0.57647,0.092565
+3→4 Cα deprotonation,cross term of a transition,0.58039,0.093369
+3→4 Cα deprotonation,cross term of a transition,0.58431,0.093135
+3→4 Cα deprotonation,cross term of a transition,0.58824,0.09094
+3→4 Cα deprotonation,cross term of a transition,0.59216,0.086468
+3→4 Cα deprotonation,cross term of a transition,0.59608,0.080086
+3→4 Cα deprotonation,cross term of a transition,0.6,0.072678
+3→4 Cα deprotonation,cross term of a transition,0.60392,0.065328
+3→4 Cα deprotonation,cross term of a transition,0.60784,0.059014
+3→4 Cα deprotonation,cross term of a transition,0.61176,0.054434
+3→4 Cα deprotonation,cross term of a transition,0.61569,0.051967
+3→4 Cα deprotonation,cross term of a transition,0.61961,0.051697
+3→4 Cα deprotonation,cross term of a transition,0.62353,0.053429
+3→4 Cα deprotonation,cross term of a transition,0.62745,0.056688
+3→4 Cα deprotonation,cross term of a transition,0.63137,0.060751
+3→4 Cα deprotonation,cross term of a transition,0.63529,0.064728
+3→4 Cα deprotonation,cross term of a transition,0.63922,0.067706
+3→4 Cα deprotonation,cross term of a transition,0.64314,0.068921
+3→4 Cα deprotonation,cross term of a transition,0.64706,0.067929
+3→4 Cα deprotonation,cross term of a transition,0.65098,0.06474
+3→4 Cα deprotonation,cross term of a transition,0.6549,0.05983
+3→4 Cα deprotonation,cross term of a transition,0.65882,0.054045
+3→4 Cα deprotonation,cross term of a transition,0.66275,0.048371
+3→4 Cα deprotonation,cross term of a transition,0.66667,0.043704
+3→4 Cα deprotonation,cross term of a transition,0.67059,0.040692
+3→4 Cα deprotonation,cross term of a transition,0.67451,0.039692
+3→4 Cα deprotonation,cross term of a transition,0.67843,0.040821
+3→4 Cα deprotonation,cross term of a transition,0.68235,0.044002
+3→4 Cα deprotonation,cross term of a transition,0.68627,0.048965
+3→4 Cα deprotonation,cross term of a transition,0.6902,0.05519
+3→4 Cα deprotonation,cross term of a transition,0.69412,0.061855
+3→4 Cα deprotonation,cross term of a transition,0.69804,0.067867
+3→4 Cα deprotonation,cross term of a transition,0.70196,0.072021
+3→4 Cα deprotonation,cross term of a transition,0.70588,0.073276
+3→4 Cα deprotonation,cross term of a transition,0.7098,0.071069
+3→4 Cα deprotonation,cross term of a transition,0.71373,0.065504
+3→4 Cα deprotonation,cross term of a transition,0.71765,0.057347
+3→4 Cα deprotonation,cross term of a transition,0.72157,0.047784
+3→4 Cα deprotonation,cross term of a transition,0.72549,0.03807
+3→4 Cα deprotonation,cross term of a transition,0.72941,0.029209
+3→4 Cα deprotonation,cross term of a transition,0.73333,0.021783
+3→4 Cα deprotonation,cross term of a transition,0.73725,0.015959
+3→4 Cα deprotonation,cross term of a transition,0.74118,0.011608
+3→4 Cα deprotonation,cross term of a transition,0.7451,0.00845
+3→4 Cα deprotonation,cross term of a transition,0.74902,0.006181
+3→4 Cα deprotonation,cross term of a transition,0.75294,0.004534
+3→4 Cα deprotonation,cross term of a transition,0.75686,0.003311
+3→4 Cα deprotonation,cross term of a transition,0.76078,0.002379
+3→4 Cα deprotonation,cross term of a transition,0.76471,0.00166
+3→4 Cα deprotonation,cross term of a transition,0.76863,0.001109
+3→4 Cα deprotonation,cross term of a transition,0.77255,0.000702
+3→4 Cα deprotonation,cross term of a transition,0.77647,0.000416
+3→4 Cα deprotonation,cross term of a transition,0.78039,0.00023
+3→4 Cα deprotonation,cross term of a transition,0.78431,0.000117
+3→4 Cα deprotonation,cross term of a transition,0.78824,5.5e-05
+3→4 Cα deprotonation,cross term of a transition,0.79216,2.4e-05
+3→4 Cα deprotonation,cross term of a transition,0.79608,9e-06
+3→4 Cα deprotonation,cross term of a transition,0.8,3e-06
+3→4 Cα deprotonation,cross term of a transition,0.80392,1e-06
+3→4 Cα deprotonation,cross term of a transition,0.80784,0.0
+3→4 Cα deprotonation,cross term of a transition,0.81176,0.0
+3→4 Cα deprotonation,cross term of a transition,0.81569,0.0
+3→4 Cα deprotonation,cross term of a transition,0.81961,0.0
+3→4 Cα deprotonation,cross term of a transition,0.82353,0.0
+3→4 Cα deprotonation,cross term of a transition,0.82745,0.0
+3→4 Cα deprotonation,cross term of a transition,0.83137,0.0
+3→4 Cα deprotonation,cross term of a transition,0.83529,0.0
+3→4 Cα deprotonation,cross term of a transition,0.83922,0.0
+3→4 Cα deprotonation,cross term of a transition,0.84314,0.0
+3→4 Cα deprotonation,cross term of a transition,0.84706,0.0
+3→4 Cα deprotonation,cross term of a transition,0.85098,0.0
+3→4 Cα deprotonation,cross term of a transition,0.8549,0.0
+3→4 Cα deprotonation,cross term of a transition,0.85882,0.0
+3→4 Cα deprotonation,cross term of a transition,0.86275,0.0
+3→4 Cα deprotonation,cross term of a transition,0.86667,0.0
+3→4 Cα deprotonation,cross term of a transition,0.87059,0.0
+3→4 Cα deprotonation,cross term of a transition,0.87451,0.0
+3→4 Cα deprotonation,cross term of a transition,0.87843,0.0
+3→4 Cα deprotonation,cross term of a transition,0.88235,0.0
+3→4 Cα deprotonation,cross term of a transition,0.88627,0.0
+3→4 Cα deprotonation,cross term of a transition,0.8902,0.0
+3→4 Cα deprotonation,cross term of a transition,0.89412,0.0
+3→4 Cα deprotonation,cross term of a transition,0.89804,0.0
+3→4 Cα deprotonation,cross term of a transition,0.90196,0.0
+3→4 Cα deprotonation,cross term of a transition,0.90588,0.0
+3→4 Cα deprotonation,cross term of a transition,0.9098,0.0
+3→4 Cα deprotonation,cross term of a transition,0.91373,0.0
+3→4 Cα deprotonation,cross term of a transition,0.91765,0.0
+3→4 Cα deprotonation,cross term of a transition,0.92157,0.0
+3→4 Cα deprotonation,cross term of a transition,0.92549,0.0
+3→4 Cα deprotonation,cross term of a transition,0.92941,0.0
+3→4 Cα deprotonation,cross term of a transition,0.93333,0.0
+3→4 Cα deprotonation,cross term of a transition,0.93725,0.0
+3→4 Cα deprotonation,cross term of a transition,0.94118,0.0
+3→4 Cα deprotonation,cross term of a transition,0.9451,0.0
+3→4 Cα deprotonation,cross term of a transition,0.94902,0.0
+3→4 Cα deprotonation,cross term of a transition,0.95294,0.0
+3→4 Cα deprotonation,cross term of a transition,0.95686,0.0
+3→4 Cα deprotonation,cross term of a transition,0.96078,0.0
+3→4 Cα deprotonation,cross term of a transition,0.96471,0.0
+3→4 Cα deprotonation,cross term of a transition,0.96863,0.0
+3→4 Cα deprotonation,cross term of a transition,0.97255,0.0
+3→4 Cα deprotonation,cross term of a transition,0.97647,0.0
+3→4 Cα deprotonation,cross term of a transition,0.98039,0.0
+3→4 Cα deprotonation,cross term of a transition,0.98431,0.0
+3→4 Cα deprotonation,cross term of a transition,0.98824,0.0
+3→4 Cα deprotonation,cross term of a transition,0.99216,0.0
+3→4 Cα deprotonation,cross term of a transition,0.99608,0.0
+3→4 Cα deprotonation,cross term of a transition,1.0,0.0
+4→5 C4′ protonation,cross term of a transition,0.0,0.0
+4→5 C4′ protonation,cross term of a transition,0.00392,0.0
+4→5 C4′ protonation,cross term of a transition,0.00784,0.0
+4→5 C4′ protonation,cross term of a transition,0.01176,0.0
+4→5 C4′ protonation,cross term of a transition,0.01569,0.0
+4→5 C4′ protonation,cross term of a transition,0.01961,0.0
+4→5 C4′ protonation,cross term of a transition,0.02353,0.0
+4→5 C4′ protonation,cross term of a transition,0.02745,0.0
+4→5 C4′ protonation,cross term of a transition,0.03137,0.0
+4→5 C4′ protonation,cross term of a transition,0.03529,0.0
+4→5 C4′ protonation,cross term of a transition,0.03922,0.0
+4→5 C4′ protonation,cross term of a transition,0.04314,0.0
+4→5 C4′ protonation,cross term of a transition,0.04706,0.0
+4→5 C4′ protonation,cross term of a transition,0.05098,0.0
+4→5 C4′ protonation,cross term of a transition,0.0549,0.0
+4→5 C4′ protonation,cross term of a transition,0.05882,0.0
+4→5 C4′ protonation,cross term of a transition,0.06275,0.0
+4→5 C4′ protonation,cross term of a transition,0.06667,0.0
+4→5 C4′ protonation,cross term of a transition,0.07059,0.0
+4→5 C4′ protonation,cross term of a transition,0.07451,0.0
+4→5 C4′ protonation,cross term of a transition,0.07843,0.0
+4→5 C4′ protonation,cross term of a transition,0.08235,0.0
+4→5 C4′ protonation,cross term of a transition,0.08627,0.0
+4→5 C4′ protonation,cross term of a transition,0.0902,0.0
+4→5 C4′ protonation,cross term of a transition,0.09412,0.0
+4→5 C4′ protonation,cross term of a transition,0.09804,0.0
+4→5 C4′ protonation,cross term of a transition,0.10196,0.0
+4→5 C4′ protonation,cross term of a transition,0.10588,0.0
+4→5 C4′ protonation,cross term of a transition,0.1098,0.0
+4→5 C4′ protonation,cross term of a transition,0.11373,0.0
+4→5 C4′ protonation,cross term of a transition,0.11765,0.0
+4→5 C4′ protonation,cross term of a transition,0.12157,0.0
+4→5 C4′ protonation,cross term of a transition,0.12549,0.0
+4→5 C4′ protonation,cross term of a transition,0.12941,0.0
+4→5 C4′ protonation,cross term of a transition,0.13333,0.0
+4→5 C4′ protonation,cross term of a transition,0.13725,0.0
+4→5 C4′ protonation,cross term of a transition,0.14118,0.0
+4→5 C4′ protonation,cross term of a transition,0.1451,0.0
+4→5 C4′ protonation,cross term of a transition,0.14902,0.0
+4→5 C4′ protonation,cross term of a transition,0.15294,0.0
+4→5 C4′ protonation,cross term of a transition,0.15686,0.0
+4→5 C4′ protonation,cross term of a transition,0.16078,0.0
+4→5 C4′ protonation,cross term of a transition,0.16471,0.0
+4→5 C4′ protonation,cross term of a transition,0.16863,0.0
+4→5 C4′ protonation,cross term of a transition,0.17255,0.0
+4→5 C4′ protonation,cross term of a transition,0.17647,0.0
+4→5 C4′ protonation,cross term of a transition,0.18039,0.0
+4→5 C4′ protonation,cross term of a transition,0.18431,0.0
+4→5 C4′ protonation,cross term of a transition,0.18824,0.0
+4→5 C4′ protonation,cross term of a transition,0.19216,0.0
+4→5 C4′ protonation,cross term of a transition,0.19608,0.0
+4→5 C4′ protonation,cross term of a transition,0.2,0.0
+4→5 C4′ protonation,cross term of a transition,0.20392,0.0
+4→5 C4′ protonation,cross term of a transition,0.20784,0.0
+4→5 C4′ protonation,cross term of a transition,0.21176,0.0
+4→5 C4′ protonation,cross term of a transition,0.21569,0.0
+4→5 C4′ protonation,cross term of a transition,0.21961,0.0
+4→5 C4′ protonation,cross term of a transition,0.22353,0.0
+4→5 C4′ protonation,cross term of a transition,0.22745,1e-06
+4→5 C4′ protonation,cross term of a transition,0.23137,2e-06
+4→5 C4′ protonation,cross term of a transition,0.23529,8e-06
+4→5 C4′ protonation,cross term of a transition,0.23922,2.7e-05
+4→5 C4′ protonation,cross term of a transition,0.24314,8.2e-05
+4→5 C4′ protonation,cross term of a transition,0.24706,0.000227
+4→5 C4′ protonation,cross term of a transition,0.25098,0.000579
+4→5 C4′ protonation,cross term of a transition,0.2549,0.001363
+4→5 C4′ protonation,cross term of a transition,0.25882,0.002971
+4→5 C4′ protonation,cross term of a transition,0.26275,0.006007
+4→5 C4′ protonation,cross term of a transition,0.26667,0.011306
+4→5 C4′ protonation,cross term of a transition,0.27059,0.019878
+4→5 C4′ protonation,cross term of a transition,0.27451,0.032772
+4→5 C4′ protonation,cross term of a transition,0.27843,0.050857
+4→5 C4′ protonation,cross term of a transition,0.28235,0.07457
+4→5 C4′ protonation,cross term of a transition,0.28627,0.103688
+4→5 C4′ protonation,cross term of a transition,0.2902,0.137209
+4→5 C4′ protonation,cross term of a transition,0.29412,0.173404
+4→5 C4′ protonation,cross term of a transition,0.29804,0.210082
+4→5 C4′ protonation,cross term of a transition,0.30196,0.245087
+4→5 C4′ protonation,cross term of a transition,0.30588,0.27693
+4→5 C4′ protonation,cross term of a transition,0.3098,0.305421
+4→5 C4′ protonation,cross term of a transition,0.31373,0.332108
+4→5 C4′ protonation,cross term of a transition,0.31765,0.360362
+4→5 C4′ protonation,cross term of a transition,0.32157,0.395043
+4→5 C4′ protonation,cross term of a transition,0.32549,0.441778
+4→5 C4′ protonation,cross term of a transition,0.32941,0.505769
+4→5 C4′ protonation,cross term of a transition,0.33333,0.589948
+4→5 C4′ protonation,cross term of a transition,0.33725,0.692405
+4→5 C4′ protonation,cross term of a transition,0.34118,0.80374
+4→5 C4′ protonation,cross term of a transition,0.3451,0.906077
+4→5 C4′ protonation,cross term of a transition,0.34902,0.97583
+4→5 C4′ protonation,cross term of a transition,0.35294,0.990833
+4→5 C4′ protonation,cross term of a transition,0.35686,0.939381
+4→5 C4′ protonation,cross term of a transition,0.36078,0.826405
+4→5 C4′ protonation,cross term of a transition,0.36471,0.672704
+4→5 C4′ protonation,cross term of a transition,0.36863,0.507187
+4→5 C4′ protonation,cross term of a transition,0.37255,0.356367
+4→5 C4′ protonation,cross term of a transition,0.37647,0.236621
+4→5 C4′ protonation,cross term of a transition,0.38039,0.152343
+4→5 C4′ protonation,cross term of a transition,0.38431,0.09915
+4→5 C4′ protonation,cross term of a transition,0.38824,0.069006
+4→5 C4′ protonation,cross term of a transition,0.39216,0.054291
+4→5 C4′ protonation,cross term of a transition,0.39608,0.049607
+4→5 C4′ protonation,cross term of a transition,0.4,0.051706
+4→5 C4′ protonation,cross term of a transition,0.40392,0.058545
+4→5 C4′ protonation,cross term of a transition,0.40784,0.068328
+4→5 C4′ protonation,cross term of a transition,0.41176,0.078947
+4→5 C4′ protonation,cross term of a transition,0.41569,0.087948
+4→5 C4′ protonation,cross term of a transition,0.41961,0.092945
+4→5 C4′ protonation,cross term of a transition,0.42353,0.092284
+4→5 C4′ protonation,cross term of a transition,0.42745,0.085624
+4→5 C4′ protonation,cross term of a transition,0.43137,0.074112
+4→5 C4′ protonation,cross term of a transition,0.43529,0.059993
+4→5 C4′ protonation,cross term of a transition,0.43922,0.04582
+4→5 C4′ protonation,cross term of a transition,0.44314,0.033641
+4→5 C4′ protonation,cross term of a transition,0.44706,0.024553
+4→5 C4′ protonation,cross term of a transition,0.45098,0.018758
+4→5 C4′ protonation,cross term of a transition,0.4549,0.015976
+4→5 C4′ protonation,cross term of a transition,0.45882,0.015935
+4→5 C4′ protonation,cross term of a transition,0.46275,0.018689
+4→5 C4′ protonation,cross term of a transition,0.46667,0.0247
+4→5 C4′ protonation,cross term of a transition,0.47059,0.034729
+4→5 C4′ protonation,cross term of a transition,0.47451,0.049659
+4→5 C4′ protonation,cross term of a transition,0.47843,0.070329
+4→5 C4′ protonation,cross term of a transition,0.48235,0.097372
+4→5 C4′ protonation,cross term of a transition,0.48627,0.131024
+4→5 C4′ protonation,cross term of a transition,0.4902,0.170863
+4→5 C4′ protonation,cross term of a transition,0.49412,0.215514
+4→5 C4′ protonation,cross term of a transition,0.49804,0.262411
+4→5 C4′ protonation,cross term of a transition,0.50196,0.307822
+4→5 C4′ protonation,cross term of a transition,0.50588,0.347256
+4→5 C4′ protonation,cross term of a transition,0.5098,0.376281
+4→5 C4′ protonation,cross term of a transition,0.51373,0.39153
+4→5 C4′ protonation,cross term of a transition,0.51765,0.391554
+4→5 C4′ protonation,cross term of a transition,0.52157,0.377137
+4→5 C4′ protonation,cross term of a transition,0.52549,0.35097
+4→5 C4′ protonation,cross term of a transition,0.52941,0.316835
+4→5 C4′ protonation,cross term of a transition,0.53333,0.278674
+4→5 C4′ protonation,cross term of a transition,0.53725,0.239896
+4→5 C4′ protonation,cross term of a transition,0.54118,0.203054
+4→5 C4′ protonation,cross term of a transition,0.5451,0.169849
+4→5 C4′ protonation,cross term of a transition,0.54902,0.141282
+4→5 C4′ protonation,cross term of a transition,0.55294,0.117828
+4→5 C4′ protonation,cross term of a transition,0.55686,0.099551
+4→5 C4′ protonation,cross term of a transition,0.56078,0.086181
+4→5 C4′ protonation,cross term of a transition,0.56471,0.0772
+4→5 C4′ protonation,cross term of a transition,0.56863,0.071937
+4→5 C4′ protonation,cross term of a transition,0.57255,0.069659
+4→5 C4′ protonation,cross term of a transition,0.57647,0.069621
+4→5 C4′ protonation,cross term of a transition,0.58039,0.071058
+4→5 C4′ protonation,cross term of a transition,0.58431,0.073179
+4→5 C4′ protonation,cross term of a transition,0.58824,0.075211
+4→5 C4′ protonation,cross term of a transition,0.59216,0.076518
+4→5 C4′ protonation,cross term of a transition,0.59608,0.076751
+4→5 C4′ protonation,cross term of a transition,0.6,0.075929
+4→5 C4′ protonation,cross term of a transition,0.60392,0.074395
+4→5 C4′ protonation,cross term of a transition,0.60784,0.072661
+4→5 C4′ protonation,cross term of a transition,0.61176,0.071232
+4→5 C4′ protonation,cross term of a transition,0.61569,0.070472
+4→5 C4′ protonation,cross term of a transition,0.61961,0.070546
+4→5 C4′ protonation,cross term of a transition,0.62353,0.071399
+4→5 C4′ protonation,cross term of a transition,0.62745,0.072759
+4→5 C4′ protonation,cross term of a transition,0.63137,0.074169
+4→5 C4′ protonation,cross term of a transition,0.63529,0.075051
+4→5 C4′ protonation,cross term of a transition,0.63922,0.074825
+4→5 C4′ protonation,cross term of a transition,0.64314,0.073049
+4→5 C4′ protonation,cross term of a transition,0.64706,0.069564
+4→5 C4′ protonation,cross term of a transition,0.65098,0.064574
+4→5 C4′ protonation,cross term of a transition,0.6549,0.058632
+4→5 C4′ protonation,cross term of a transition,0.65882,0.052522
+4→5 C4′ protonation,cross term of a transition,0.66275,0.047054
+4→5 C4′ protonation,cross term of a transition,0.66667,0.042895
+4→5 C4′ protonation,cross term of a transition,0.67059,0.040468
+4→5 C4′ protonation,cross term of a transition,0.67451,0.039967
+4→5 C4′ protonation,cross term of a transition,0.67843,0.041407
+4→5 C4′ protonation,cross term of a transition,0.68235,0.044669
+4→5 C4′ protonation,cross term of a transition,0.68627,0.04948
+4→5 C4′ protonation,cross term of a transition,0.6902,0.055343
+4→5 C4′ protonation,cross term of a transition,0.69412,0.061481
+4→5 C4′ protonation,cross term of a transition,0.69804,0.066858
+4→5 C4′ protonation,cross term of a transition,0.70196,0.070328
+4→5 C4′ protonation,cross term of a transition,0.70588,0.070917
+4→5 C4′ protonation,cross term of a transition,0.7098,0.068135
+4→5 C4′ protonation,cross term of a transition,0.71373,0.062169
+4→5 C4′ protonation,cross term of a transition,0.71765,0.053863
+4→5 C4′ protonation,cross term of a transition,0.72157,0.044446
+4→5 C4′ protonation,cross term of a transition,0.72549,0.035158
+4→5 C4′ protonation,cross term of a transition,0.72941,0.026921
+4→5 C4′ protonation,cross term of a transition,0.73333,0.020201
+4→5 C4′ protonation,cross term of a transition,0.73725,0.015051
+4→5 C4′ protonation,cross term of a transition,0.74118,0.011254
+4→5 C4′ protonation,cross term of a transition,0.7451,0.008492
+4→5 C4′ protonation,cross term of a transition,0.74902,0.006455
+4→5 C4′ protonation,cross term of a transition,0.75294,0.004901
+4→5 C4′ protonation,cross term of a transition,0.75686,0.003669
+4→5 C4′ protonation,cross term of a transition,0.76078,0.00267
+4→5 C4′ protonation,cross term of a transition,0.76471,0.001863
+4→5 C4′ protonation,cross term of a transition,0.76863,0.001232
+4→5 C4′ protonation,cross term of a transition,0.77255,0.000766
+4→5 C4′ protonation,cross term of a transition,0.77647,0.000444
+4→5 C4′ protonation,cross term of a transition,0.78039,0.000239
+4→5 C4′ protonation,cross term of a transition,0.78431,0.000118
+4→5 C4′ protonation,cross term of a transition,0.78824,5.4e-05
+4→5 C4′ protonation,cross term of a transition,0.79216,2.3e-05
+4→5 C4′ protonation,cross term of a transition,0.79608,9e-06
+4→5 C4′ protonation,cross term of a transition,0.8,3e-06
+4→5 C4′ protonation,cross term of a transition,0.80392,1e-06
+4→5 C4′ protonation,cross term of a transition,0.80784,0.0
+4→5 C4′ protonation,cross term of a transition,0.81176,0.0
+4→5 C4′ protonation,cross term of a transition,0.81569,0.0
+4→5 C4′ protonation,cross term of a transition,0.81961,0.0
+4→5 C4′ protonation,cross term of a transition,0.82353,0.0
+4→5 C4′ protonation,cross term of a transition,0.82745,0.0
+4→5 C4′ protonation,cross term of a transition,0.83137,0.0
+4→5 C4′ protonation,cross term of a transition,0.83529,0.0
+4→5 C4′ protonation,cross term of a transition,0.83922,0.0
+4→5 C4′ protonation,cross term of a transition,0.84314,0.0
+4→5 C4′ protonation,cross term of a transition,0.84706,0.0
+4→5 C4′ protonation,cross term of a transition,0.85098,0.0
+4→5 C4′ protonation,cross term of a transition,0.8549,0.0
+4→5 C4′ protonation,cross term of a transition,0.85882,0.0
+4→5 C4′ protonation,cross term of a transition,0.86275,0.0
+4→5 C4′ protonation,cross term of a transition,0.86667,0.0
+4→5 C4′ protonation,cross term of a transition,0.87059,0.0
+4→5 C4′ protonation,cross term of a transition,0.87451,0.0
+4→5 C4′ protonation,cross term of a transition,0.87843,0.0
+4→5 C4′ protonation,cross term of a transition,0.88235,0.0
+4→5 C4′ protonation,cross term of a transition,0.88627,0.0
+4→5 C4′ protonation,cross term of a transition,0.8902,0.0
+4→5 C4′ protonation,cross term of a transition,0.89412,0.0
+4→5 C4′ protonation,cross term of a transition,0.89804,0.0
+4→5 C4′ protonation,cross term of a transition,0.90196,0.0
+4→5 C4′ protonation,cross term of a transition,0.90588,0.0
+4→5 C4′ protonation,cross term of a transition,0.9098,0.0
+4→5 C4′ protonation,cross term of a transition,0.91373,0.0
+4→5 C4′ protonation,cross term of a transition,0.91765,0.0
+4→5 C4′ protonation,cross term of a transition,0.92157,0.0
+4→5 C4′ protonation,cross term of a transition,0.92549,0.0
+4→5 C4′ protonation,cross term of a transition,0.92941,0.0
+4→5 C4′ protonation,cross term of a transition,0.93333,0.0
+4→5 C4′ protonation,cross term of a transition,0.93725,0.0
+4→5 C4′ protonation,cross term of a transition,0.94118,0.0
+4→5 C4′ protonation,cross term of a transition,0.9451,0.0
+4→5 C4′ protonation,cross term of a transition,0.94902,0.0
+4→5 C4′ protonation,cross term of a transition,0.95294,0.0
+4→5 C4′ protonation,cross term of a transition,0.95686,0.0
+4→5 C4′ protonation,cross term of a transition,0.96078,0.0
+4→5 C4′ protonation,cross term of a transition,0.96471,0.0
+4→5 C4′ protonation,cross term of a transition,0.96863,0.0
+4→5 C4′ protonation,cross term of a transition,0.97255,0.0
+4→5 C4′ protonation,cross term of a transition,0.97647,0.0
+4→5 C4′ protonation,cross term of a transition,0.98039,0.0
+4→5 C4′ protonation,cross term of a transition,0.98431,0.0
+4→5 C4′ protonation,cross term of a transition,0.98824,0.0
+4→5 C4′ protonation,cross term of a transition,0.99216,0.0
+4→5 C4′ protonation,cross term of a transition,0.99608,0.0
+4→5 C4′ protonation,cross term of a transition,1.0,0.0
+5→6 water addition,cross term of a transition,0.0,0.0
+5→6 water addition,cross term of a transition,0.00392,0.0
+5→6 water addition,cross term of a transition,0.00784,0.0
+5→6 water addition,cross term of a transition,0.01176,0.0
+5→6 water addition,cross term of a transition,0.01569,0.0
+5→6 water addition,cross term of a transition,0.01961,0.0
+5→6 water addition,cross term of a transition,0.02353,0.0
+5→6 water addition,cross term of a transition,0.02745,0.0
+5→6 water addition,cross term of a transition,0.03137,0.0
+5→6 water addition,cross term of a transition,0.03529,0.0
+5→6 water addition,cross term of a transition,0.03922,0.0
+5→6 water addition,cross term of a transition,0.04314,0.0
+5→6 water addition,cross term of a transition,0.04706,0.0
+5→6 water addition,cross term of a transition,0.05098,0.0
+5→6 water addition,cross term of a transition,0.0549,0.0
+5→6 water addition,cross term of a transition,0.05882,0.0
+5→6 water addition,cross term of a transition,0.06275,0.0
+5→6 water addition,cross term of a transition,0.06667,0.0
+5→6 water addition,cross term of a transition,0.07059,0.0
+5→6 water addition,cross term of a transition,0.07451,0.0
+5→6 water addition,cross term of a transition,0.07843,0.0
+5→6 water addition,cross term of a transition,0.08235,0.0
+5→6 water addition,cross term of a transition,0.08627,0.0
+5→6 water addition,cross term of a transition,0.0902,0.0
+5→6 water addition,cross term of a transition,0.09412,0.0
+5→6 water addition,cross term of a transition,0.09804,0.0
+5→6 water addition,cross term of a transition,0.10196,0.0
+5→6 water addition,cross term of a transition,0.10588,0.0
+5→6 water addition,cross term of a transition,0.1098,0.0
+5→6 water addition,cross term of a transition,0.11373,0.0
+5→6 water addition,cross term of a transition,0.11765,0.0
+5→6 water addition,cross term of a transition,0.12157,0.0
+5→6 water addition,cross term of a transition,0.12549,0.0
+5→6 water addition,cross term of a transition,0.12941,0.0
+5→6 water addition,cross term of a transition,0.13333,0.0
+5→6 water addition,cross term of a transition,0.13725,0.0
+5→6 water addition,cross term of a transition,0.14118,0.0
+5→6 water addition,cross term of a transition,0.1451,0.0
+5→6 water addition,cross term of a transition,0.14902,0.0
+5→6 water addition,cross term of a transition,0.15294,0.0
+5→6 water addition,cross term of a transition,0.15686,0.0
+5→6 water addition,cross term of a transition,0.16078,0.0
+5→6 water addition,cross term of a transition,0.16471,0.0
+5→6 water addition,cross term of a transition,0.16863,0.0
+5→6 water addition,cross term of a transition,0.17255,0.0
+5→6 water addition,cross term of a transition,0.17647,0.0
+5→6 water addition,cross term of a transition,0.18039,0.0
+5→6 water addition,cross term of a transition,0.18431,0.0
+5→6 water addition,cross term of a transition,0.18824,0.0
+5→6 water addition,cross term of a transition,0.19216,0.0
+5→6 water addition,cross term of a transition,0.19608,0.0
+5→6 water addition,cross term of a transition,0.2,0.0
+5→6 water addition,cross term of a transition,0.20392,0.0
+5→6 water addition,cross term of a transition,0.20784,0.0
+5→6 water addition,cross term of a transition,0.21176,0.0
+5→6 water addition,cross term of a transition,0.21569,0.0
+5→6 water addition,cross term of a transition,0.21961,0.0
+5→6 water addition,cross term of a transition,0.22353,0.0
+5→6 water addition,cross term of a transition,0.22745,0.0
+5→6 water addition,cross term of a transition,0.23137,2e-06
+5→6 water addition,cross term of a transition,0.23529,7e-06
+5→6 water addition,cross term of a transition,0.23922,2.4e-05
+5→6 water addition,cross term of a transition,0.24314,7.3e-05
+5→6 water addition,cross term of a transition,0.24706,0.000205
+5→6 water addition,cross term of a transition,0.25098,0.000533
+5→6 water addition,cross term of a transition,0.2549,0.001274
+5→6 water addition,cross term of a transition,0.25882,0.002818
+5→6 water addition,cross term of a transition,0.26275,0.005774
+5→6 water addition,cross term of a transition,0.26667,0.010998
+5→6 water addition,cross term of a transition,0.27059,0.019534
+5→6 water addition,cross term of a transition,0.27451,0.032477
+5→6 water addition,cross term of a transition,0.27843,0.050739
+5→6 water addition,cross term of a transition,0.28235,0.07479
+5→6 water addition,cross term of a transition,0.28627,0.104436
+5→6 water addition,cross term of a transition,0.2902,0.138714
+5→6 water addition,cross term of a transition,0.29412,0.175961
+5→6 water addition,cross term of a transition,0.29804,0.21406
+5→6 water addition,cross term of a transition,0.30196,0.250889
+5→6 water addition,cross term of a transition,0.30588,0.284876
+5→6 water addition,cross term of a transition,0.3098,0.315611
+5→6 water addition,cross term of a transition,0.31373,0.34431
+5→6 water addition,cross term of a transition,0.31765,0.373997
+5→6 water addition,cross term of a transition,0.32157,0.409271
+5→6 water addition,cross term of a transition,0.32549,0.455623
+5→6 water addition,cross term of a transition,0.32941,0.518257
+5→6 water addition,cross term of a transition,0.33333,0.600245
+5→6 water addition,cross term of a transition,0.33725,0.699985
+5→6 water addition,cross term of a transition,0.34118,0.808547
+5→6 water addition,cross term of a transition,0.3451,0.908585
+5→6 water addition,cross term of a transition,0.34902,0.976905
+5→6 water addition,cross term of a transition,0.35294,0.991412
+5→6 water addition,cross term of a transition,0.35686,0.94014
+5→6 water addition,cross term of a transition,0.36078,0.827582
+5→6 water addition,cross term of a transition,0.36471,0.674157
+5→6 water addition,cross term of a transition,0.36863,0.508604
+5→6 water addition,cross term of a transition,0.37255,0.357473
+5→6 water addition,cross term of a transition,0.37647,0.237287
+5→6 water addition,cross term of a transition,0.38039,0.15258
+5→6 water addition,cross term of a transition,0.38431,0.099048
+5→6 water addition,cross term of a transition,0.38824,0.068663
+5→6 water addition,cross term of a transition,0.39216,0.053777
+5→6 water addition,cross term of a transition,0.39608,0.048968
+5→6 water addition,cross term of a transition,0.4,0.050991
+5→6 water addition,cross term of a transition,0.40392,0.05784
+5→6 water addition,cross term of a transition,0.40784,0.067769
+5→6 water addition,cross term of a transition,0.41176,0.078697
+5→6 water addition,cross term of a transition,0.41569,0.088129
+5→6 water addition,cross term of a transition,0.41961,0.093562
+5→6 water addition,cross term of a transition,0.42353,0.093172
+5→6 water addition,cross term of a transition,0.42745,0.086462
+5→6 water addition,cross term of a transition,0.43137,0.074509
+5→6 water addition,cross term of a transition,0.43529,0.059618
+5→6 water addition,cross term of a transition,0.43922,0.044505
+5→6 water addition,cross term of a transition,0.44314,0.031415
+5→6 water addition,cross term of a transition,0.44706,0.021577
+5→6 water addition,cross term of a transition,0.45098,0.01519
+5→6 water addition,cross term of a transition,0.4549,0.011833
+5→6 water addition,cross term of a transition,0.45882,0.011011
+5→6 water addition,cross term of a transition,0.46275,0.012601
+5→6 water addition,cross term of a transition,0.46667,0.017039
+5→6 water addition,cross term of a transition,0.47059,0.025297
+5→6 water addition,cross term of a transition,0.47451,0.038686
+5→6 water addition,cross term of a transition,0.47843,0.058594
+5→6 water addition,cross term of a transition,0.48235,0.086166
+5→6 water addition,cross term of a transition,0.48627,0.121947
+5→6 water addition,cross term of a transition,0.4902,0.165498
+5→6 water addition,cross term of a transition,0.49412,0.215067
+5→6 water addition,cross term of a transition,0.49804,0.267446
+5→6 water addition,cross term of a transition,0.50196,0.318192
+5→6 water addition,cross term of a transition,0.50588,0.362284
+5→6 water addition,cross term of a transition,0.5098,0.395113
+5→6 water addition,cross term of a transition,0.51373,0.413518
+5→6 water addition,cross term of a transition,0.51765,0.416451
+5→6 water addition,cross term of a transition,0.52157,0.40504
+5→6 water addition,cross term of a transition,0.52549,0.38203
+5→6 water addition,cross term of a transition,0.52941,0.350907
+5→6 water addition,cross term of a transition,0.53333,0.315075
+5→6 water addition,cross term of a transition,0.53725,0.277358
+5→6 water addition,cross term of a transition,0.54118,0.239874
+5→6 water addition,cross term of a transition,0.5451,0.204169
+5→6 water addition,cross term of a transition,0.54902,0.171398
+5→6 water addition,cross term of a transition,0.55294,0.142434
+5→6 water addition,cross term of a transition,0.55686,0.117874
+5→6 water addition,cross term of a transition,0.56078,0.097994
+5→6 water addition,cross term of a transition,0.56471,0.082738
+5→6 water addition,cross term of a transition,0.56863,0.071769
+5→6 water addition,cross term of a transition,0.57255,0.064574
+5→6 water addition,cross term of a transition,0.57647,0.060564
+5→6 water addition,cross term of a transition,0.58039,0.059124
+5→6 water addition,cross term of a transition,0.58431,0.059615
+5→6 water addition,cross term of a transition,0.58824,0.061356
+5→6 water addition,cross term of a transition,0.59216,0.063618
+5→6 water addition,cross term of a transition,0.59608,0.06569
+5→6 water addition,cross term of a transition,0.6,0.067012
+5→6 water addition,cross term of a transition,0.60392,0.067321
+5→6 water addition,cross term of a transition,0.60784,0.066743
+5→6 water addition,cross term of a transition,0.61176,0.065756
+5→6 water addition,cross term of a transition,0.61569,0.065037
+5→6 water addition,cross term of a transition,0.61961,0.065243
+5→6 water addition,cross term of a transition,0.62353,0.066797
+5→6 water addition,cross term of a transition,0.62745,0.069734
+5→6 water addition,cross term of a transition,0.63137,0.073598
+5→6 water addition,cross term of a transition,0.63529,0.077458
+5→6 water addition,cross term of a transition,0.63922,0.080096
+5→6 water addition,cross term of a transition,0.64314,0.080378
+5→6 water addition,cross term of a transition,0.64706,0.077688
+5→6 water addition,cross term of a transition,0.65098,0.072204
+5→6 water addition,cross term of a transition,0.6549,0.064856
+5→6 water addition,cross term of a transition,0.65882,0.056976
+5→6 water addition,cross term of a transition,0.66275,0.049853
+5→6 water addition,cross term of a transition,0.66667,0.044417
+5→6 water addition,cross term of a transition,0.67059,0.041152
+5→6 water addition,cross term of a transition,0.67451,0.040196
+5→6 water addition,cross term of a transition,0.67843,0.041486
+5→6 water addition,cross term of a transition,0.68235,0.044839
+5→6 water addition,cross term of a transition,0.68627,0.049944
+5→6 water addition,cross term of a transition,0.6902,0.056289
+5→6 water addition,cross term of a transition,0.69412,0.063081
+5→6 water addition,cross term of a transition,0.69804,0.069237
+5→6 water addition,cross term of a transition,0.70196,0.073502
+5→6 water addition,cross term of a transition,0.70588,0.074723
+5→6 water addition,cross term of a transition,0.7098,0.072205
+5→6 water addition,cross term of a transition,0.71373,0.065998
+5→6 water addition,cross term of a transition,0.71765,0.056943
+5→6 water addition,cross term of a transition,0.72157,0.046422
+5→6 water addition,cross term of a transition,0.72549,0.035916
+5→6 water addition,cross term of a transition,0.72941,0.026589
+5→6 water addition,cross term of a transition,0.73333,0.019062
+5→6 water addition,cross term of a transition,0.73725,0.013433
+5→6 water addition,cross term of a transition,0.74118,0.009453
+5→6 water addition,cross term of a transition,0.7451,0.006733
+5→6 water addition,cross term of a transition,0.74902,0.00489
+5→6 water addition,cross term of a transition,0.75294,0.003618
+5→6 water addition,cross term of a transition,0.75686,0.0027
+5→6 water addition,cross term of a transition,0.76078,0.002
+5→6 water addition,cross term of a transition,0.76471,0.001444
+5→6 water addition,cross term of a transition,0.76863,0.000998
+5→6 water addition,cross term of a transition,0.77255,0.000652
+5→6 water addition,cross term of a transition,0.77647,0.000397
+5→6 water addition,cross term of a transition,0.78039,0.000224
+5→6 water addition,cross term of a transition,0.78431,0.000117
+5→6 water addition,cross term of a transition,0.78824,5.6e-05
+5→6 water addition,cross term of a transition,0.79216,2.4e-05
+5→6 water addition,cross term of a transition,0.79608,1e-05
+5→6 water addition,cross term of a transition,0.8,4e-06
+5→6 water addition,cross term of a transition,0.80392,1e-06
+5→6 water addition,cross term of a transition,0.80784,0.0
+5→6 water addition,cross term of a transition,0.81176,0.0
+5→6 water addition,cross term of a transition,0.81569,0.0
+5→6 water addition,cross term of a transition,0.81961,0.0
+5→6 water addition,cross term of a transition,0.82353,0.0
+5→6 water addition,cross term of a transition,0.82745,0.0
+5→6 water addition,cross term of a transition,0.83137,0.0
+5→6 water addition,cross term of a transition,0.83529,0.0
+5→6 water addition,cross term of a transition,0.83922,0.0
+5→6 water addition,cross term of a transition,0.84314,0.0
+5→6 water addition,cross term of a transition,0.84706,0.0
+5→6 water addition,cross term of a transition,0.85098,0.0
+5→6 water addition,cross term of a transition,0.8549,0.0
+5→6 water addition,cross term of a transition,0.85882,0.0
+5→6 water addition,cross term of a transition,0.86275,0.0
+5→6 water addition,cross term of a transition,0.86667,0.0
+5→6 water addition,cross term of a transition,0.87059,0.0
+5→6 water addition,cross term of a transition,0.87451,0.0
+5→6 water addition,cross term of a transition,0.87843,0.0
+5→6 water addition,cross term of a transition,0.88235,0.0
+5→6 water addition,cross term of a transition,0.88627,0.0
+5→6 water addition,cross term of a transition,0.8902,0.0
+5→6 water addition,cross term of a transition,0.89412,0.0
+5→6 water addition,cross term of a transition,0.89804,0.0
+5→6 water addition,cross term of a transition,0.90196,0.0
+5→6 water addition,cross term of a transition,0.90588,0.0
+5→6 water addition,cross term of a transition,0.9098,0.0
+5→6 water addition,cross term of a transition,0.91373,0.0
+5→6 water addition,cross term of a transition,0.91765,0.0
+5→6 water addition,cross term of a transition,0.92157,0.0
+5→6 water addition,cross term of a transition,0.92549,0.0
+5→6 water addition,cross term of a transition,0.92941,0.0
+5→6 water addition,cross term of a transition,0.93333,0.0
+5→6 water addition,cross term of a transition,0.93725,0.0
+5→6 water addition,cross term of a transition,0.94118,0.0
+5→6 water addition,cross term of a transition,0.9451,0.0
+5→6 water addition,cross term of a transition,0.94902,0.0
+5→6 water addition,cross term of a transition,0.95294,0.0
+5→6 water addition,cross term of a transition,0.95686,0.0
+5→6 water addition,cross term of a transition,0.96078,0.0
+5→6 water addition,cross term of a transition,0.96471,0.0
+5→6 water addition,cross term of a transition,0.96863,0.0
+5→6 water addition,cross term of a transition,0.97255,0.0
+5→6 water addition,cross term of a transition,0.97647,0.0
+5→6 water addition,cross term of a transition,0.98039,0.0
+5→6 water addition,cross term of a transition,0.98431,0.0
+5→6 water addition,cross term of a transition,0.98824,0.0
+5→6 water addition,cross term of a transition,0.99216,0.0
+5→6 water addition,cross term of a transition,0.99608,0.0
+5→6 water addition,cross term of a transition,1.0,0.0
+6→7 collapse,cross term of a transition,0.0,0.0
+6→7 collapse,cross term of a transition,0.00392,0.0
+6→7 collapse,cross term of a transition,0.00784,0.0
+6→7 collapse,cross term of a transition,0.01176,0.0
+6→7 collapse,cross term of a transition,0.01569,0.0
+6→7 collapse,cross term of a transition,0.01961,0.0
+6→7 collapse,cross term of a transition,0.02353,0.0
+6→7 collapse,cross term of a transition,0.02745,0.0
+6→7 collapse,cross term of a transition,0.03137,0.0
+6→7 collapse,cross term of a transition,0.03529,0.0
+6→7 collapse,cross term of a transition,0.03922,0.0
+6→7 collapse,cross term of a transition,0.04314,0.0
+6→7 collapse,cross term of a transition,0.04706,0.0
+6→7 collapse,cross term of a transition,0.05098,0.0
+6→7 collapse,cross term of a transition,0.0549,0.0
+6→7 collapse,cross term of a transition,0.05882,0.0
+6→7 collapse,cross term of a transition,0.06275,0.0
+6→7 collapse,cross term of a transition,0.06667,0.0
+6→7 collapse,cross term of a transition,0.07059,0.0
+6→7 collapse,cross term of a transition,0.07451,0.0
+6→7 collapse,cross term of a transition,0.07843,0.0
+6→7 collapse,cross term of a transition,0.08235,0.0
+6→7 collapse,cross term of a transition,0.08627,0.0
+6→7 collapse,cross term of a transition,0.0902,0.0
+6→7 collapse,cross term of a transition,0.09412,0.0
+6→7 collapse,cross term of a transition,0.09804,0.0
+6→7 collapse,cross term of a transition,0.10196,0.0
+6→7 collapse,cross term of a transition,0.10588,0.0
+6→7 collapse,cross term of a transition,0.1098,0.0
+6→7 collapse,cross term of a transition,0.11373,0.0
+6→7 collapse,cross term of a transition,0.11765,0.0
+6→7 collapse,cross term of a transition,0.12157,0.0
+6→7 collapse,cross term of a transition,0.12549,0.0
+6→7 collapse,cross term of a transition,0.12941,0.0
+6→7 collapse,cross term of a transition,0.13333,0.0
+6→7 collapse,cross term of a transition,0.13725,0.0
+6→7 collapse,cross term of a transition,0.14118,0.0
+6→7 collapse,cross term of a transition,0.1451,0.0
+6→7 collapse,cross term of a transition,0.14902,0.0
+6→7 collapse,cross term of a transition,0.15294,0.0
+6→7 collapse,cross term of a transition,0.15686,0.0
+6→7 collapse,cross term of a transition,0.16078,0.0
+6→7 collapse,cross term of a transition,0.16471,0.0
+6→7 collapse,cross term of a transition,0.16863,0.0
+6→7 collapse,cross term of a transition,0.17255,0.0
+6→7 collapse,cross term of a transition,0.17647,0.0
+6→7 collapse,cross term of a transition,0.18039,0.0
+6→7 collapse,cross term of a transition,0.18431,0.0
+6→7 collapse,cross term of a transition,0.18824,0.0
+6→7 collapse,cross term of a transition,0.19216,0.0
+6→7 collapse,cross term of a transition,0.19608,0.0
+6→7 collapse,cross term of a transition,0.2,0.0
+6→7 collapse,cross term of a transition,0.20392,0.0
+6→7 collapse,cross term of a transition,0.20784,0.0
+6→7 collapse,cross term of a transition,0.21176,0.0
+6→7 collapse,cross term of a transition,0.21569,0.0
+6→7 collapse,cross term of a transition,0.21961,0.0
+6→7 collapse,cross term of a transition,0.22353,0.0
+6→7 collapse,cross term of a transition,0.22745,1e-06
+6→7 collapse,cross term of a transition,0.23137,2e-06
+6→7 collapse,cross term of a transition,0.23529,8e-06
+6→7 collapse,cross term of a transition,0.23922,2.8e-05
+6→7 collapse,cross term of a transition,0.24314,8.5e-05
+6→7 collapse,cross term of a transition,0.24706,0.000237
+6→7 collapse,cross term of a transition,0.25098,0.000604
+6→7 collapse,cross term of a transition,0.2549,0.001417
+6→7 collapse,cross term of a transition,0.25882,0.003063
+6→7 collapse,cross term of a transition,0.26275,0.006116
+6→7 collapse,cross term of a transition,0.26667,0.011323
+6→7 collapse,cross term of a transition,0.27059,0.01951
+6→7 collapse,cross term of a transition,0.27451,0.031431
+6→7 collapse,cross term of a transition,0.27843,0.047575
+6→7 collapse,cross term of a transition,0.28235,0.068022
+6→7 collapse,cross term of a transition,0.28627,0.092369
+6→7 collapse,cross term of a transition,0.2902,0.119766
+6→7 collapse,cross term of a transition,0.29412,0.149019
+6→7 collapse,cross term of a transition,0.29804,0.178762
+6→7 collapse,cross term of a transition,0.30196,0.207695
+6→7 collapse,cross term of a transition,0.30588,0.234915
+6→7 collapse,cross term of a transition,0.3098,0.260339
+6→7 collapse,cross term of a transition,0.31373,0.285133
+6→7 collapse,cross term of a transition,0.31765,0.311973
+6→7 collapse,cross term of a transition,0.32157,0.344993
+6→7 collapse,cross term of a transition,0.32549,0.389306
+6→7 collapse,cross term of a transition,0.32941,0.449977
+6→7 collapse,cross term of a transition,0.33333,0.530281
+6→7 collapse,cross term of a transition,0.33725,0.629146
+6→7 collapse,cross term of a transition,0.34118,0.738356
+6→7 collapse,cross term of a transition,0.3451,0.841212
+6→7 collapse,cross term of a transition,0.34902,0.914827
+6→7 collapse,cross term of a transition,0.35294,0.936915
+6→7 collapse,cross term of a transition,0.35686,0.894834
+6→7 collapse,cross term of a transition,0.36078,0.792104
+6→7 collapse,cross term of a transition,0.36471,0.648135
+6→7 collapse,cross term of a transition,0.36863,0.490852
+6→7 collapse,cross term of a transition,0.37255,0.346323
+6→7 collapse,cross term of a transition,0.37647,0.230952
+6→7 collapse,cross term of a transition,0.38039,0.149442
+6→7 collapse,cross term of a transition,0.38431,0.097827
+6→7 collapse,cross term of a transition,0.38824,0.068457
+6→7 collapse,cross term of a transition,0.39216,0.053989
+6→7 collapse,cross term of a transition,0.39608,0.049153
+6→7 collapse,cross term of a transition,0.4,0.050688
+6→7 collapse,cross term of a transition,0.40392,0.056456
+6→7 collapse,cross term of a transition,0.40784,0.06459
+6→7 collapse,cross term of a transition,0.41176,0.073061
+6→7 collapse,cross term of a transition,0.41569,0.079715
+6→7 collapse,cross term of a transition,0.41961,0.082667
+6→7 collapse,cross term of a transition,0.42353,0.080804
+6→7 collapse,cross term of a transition,0.42745,0.074161
+6→7 collapse,cross term of a transition,0.43137,0.063914
+6→7 collapse,cross term of a transition,0.43529,0.05198
+6→7 collapse,cross term of a transition,0.43922,0.040353
+6→7 collapse,cross term of a transition,0.44314,0.03052
+6→7 collapse,cross term of a transition,0.44706,0.023201
+6→7 collapse,cross term of a transition,0.45098,0.018471
+6→7 collapse,cross term of a transition,0.4549,0.016116
+6→7 collapse,cross term of a transition,0.45882,0.015977
+6→7 collapse,cross term of a transition,0.46275,0.018135
+6→7 collapse,cross term of a transition,0.46667,0.022902
+6→7 collapse,cross term of a transition,0.47059,0.030732
+6→7 collapse,cross term of a transition,0.47451,0.042141
+6→7 collapse,cross term of a transition,0.47843,0.057688
+6→7 collapse,cross term of a transition,0.48235,0.077968
+6→7 collapse,cross term of a transition,0.48627,0.103544
+6→7 collapse,cross term of a transition,0.4902,0.134713
+6→7 collapse,cross term of a transition,0.49412,0.171121
+6→7 collapse,cross term of a transition,0.49804,0.211329
+6→7 collapse,cross term of a transition,0.50196,0.252574
+6→7 collapse,cross term of a transition,0.50588,0.290954
+6→7 collapse,cross term of a transition,0.5098,0.322141
+6→7 collapse,cross term of a transition,0.51373,0.342432
+6→7 collapse,cross term of a transition,0.51765,0.34972
+6→7 collapse,cross term of a transition,0.52157,0.343952
+6→7 collapse,cross term of a transition,0.52549,0.326922
+6→7 collapse,cross term of a transition,0.52941,0.301544
+6→7 collapse,cross term of a transition,0.53333,0.271008
+6→7 collapse,cross term of a transition,0.53725,0.238141
+6→7 collapse,cross term of a transition,0.54118,0.205136
+6→7 collapse,cross term of a transition,0.5451,0.173569
+6→7 collapse,cross term of a transition,0.54902,0.14455
+6→7 collapse,cross term of a transition,0.55294,0.118854
+6→7 collapse,cross term of a transition,0.55686,0.096979
+6→7 collapse,cross term of a transition,0.56078,0.07916
+6→7 collapse,cross term of a transition,0.56471,0.06537
+6→7 collapse,cross term of a transition,0.56863,0.05538
+6→7 collapse,cross term of a transition,0.57255,0.048833
+6→7 collapse,cross term of a transition,0.57647,0.045331
+6→7 collapse,cross term of a transition,0.58039,0.044467
+6→7 collapse,cross term of a transition,0.58431,0.045791
+6→7 collapse,cross term of a transition,0.58824,0.048737
+6→7 collapse,cross term of a transition,0.59216,0.052565
+6→7 collapse,cross term of a transition,0.59608,0.056394
+6→7 collapse,cross term of a transition,0.6,0.059358
+6→7 collapse,cross term of a transition,0.60392,0.060845
+6→7 collapse,cross term of a transition,0.60784,0.060702
+6→7 collapse,cross term of a transition,0.61176,0.059275
+6→7 collapse,cross term of a transition,0.61569,0.057263
+6→7 collapse,cross term of a transition,0.61961,0.055459
+6→7 collapse,cross term of a transition,0.62353,0.054501
+6→7 collapse,cross term of a transition,0.62745,0.054725
+6→7 collapse,cross term of a transition,0.63137,0.056115
+6→7 collapse,cross term of a transition,0.63529,0.058323
+6→7 collapse,cross term of a transition,0.63922,0.060745
+6→7 collapse,cross term of a transition,0.64314,0.062662
+6→7 collapse,cross term of a transition,0.64706,0.063441
+6→7 collapse,cross term of a transition,0.65098,0.062732
+6→7 collapse,cross term of a transition,0.6549,0.060574
+6→7 collapse,cross term of a transition,0.65882,0.057357
+6→7 collapse,cross term of a transition,0.66275,0.053688
+6→7 collapse,cross term of a transition,0.66667,0.050206
+6→7 collapse,cross term of a transition,0.67059,0.047453
+6→7 collapse,cross term of a transition,0.67451,0.045799
+6→7 collapse,cross term of a transition,0.67843,0.045449
+6→7 collapse,cross term of a transition,0.68235,0.046474
+6→7 collapse,cross term of a transition,0.68627,0.048823
+6→7 collapse,cross term of a transition,0.6902,0.052301
+6→7 collapse,cross term of a transition,0.69412,0.056494
+6→7 collapse,cross term of a transition,0.69804,0.060705
+6→7 collapse,cross term of a transition,0.70196,0.063976
+6→7 collapse,cross term of a transition,0.70588,0.065259
+6→7 collapse,cross term of a transition,0.7098,0.063725
+6→7 collapse,cross term of a transition,0.71373,0.059081
+6→7 collapse,cross term of a transition,0.71765,0.051737
+6→7 collapse,cross term of a transition,0.72157,0.042706
+6→7 collapse,cross term of a transition,0.72549,0.033268
+6→7 collapse,cross term of a transition,0.72941,0.024575
+6→7 collapse,cross term of a transition,0.73333,0.017363
+6→7 collapse,cross term of a transition,0.73725,0.011887
+6→7 collapse,cross term of a transition,0.74118,0.008016
+6→7 collapse,cross term of a transition,0.7451,0.005421
+6→7 collapse,cross term of a transition,0.74902,0.003733
+6→7 collapse,cross term of a transition,0.75294,0.002637
+6→7 collapse,cross term of a transition,0.75686,0.001903
+6→7 collapse,cross term of a transition,0.76078,0.001383
+6→7 collapse,cross term of a transition,0.76471,0.000993
+6→7 collapse,cross term of a transition,0.76863,0.00069
+6→7 collapse,cross term of a transition,0.77255,0.000455
+6→7 collapse,cross term of a transition,0.77647,0.000282
+6→7 collapse,cross term of a transition,0.78039,0.000162
+6→7 collapse,cross term of a transition,0.78431,8.5e-05
+6→7 collapse,cross term of a transition,0.78824,4.1e-05
+6→7 collapse,cross term of a transition,0.79216,1.8e-05
+6→7 collapse,cross term of a transition,0.79608,7e-06
+6→7 collapse,cross term of a transition,0.8,3e-06
+6→7 collapse,cross term of a transition,0.80392,1e-06
+6→7 collapse,cross term of a transition,0.80784,0.0
+6→7 collapse,cross term of a transition,0.81176,0.0
+6→7 collapse,cross term of a transition,0.81569,0.0
+6→7 collapse,cross term of a transition,0.81961,0.0
+6→7 collapse,cross term of a transition,0.82353,0.0
+6→7 collapse,cross term of a transition,0.82745,0.0
+6→7 collapse,cross term of a transition,0.83137,0.0
+6→7 collapse,cross term of a transition,0.83529,0.0
+6→7 collapse,cross term of a transition,0.83922,0.0
+6→7 collapse,cross term of a transition,0.84314,0.0
+6→7 collapse,cross term of a transition,0.84706,0.0
+6→7 collapse,cross term of a transition,0.85098,0.0
+6→7 collapse,cross term of a transition,0.8549,0.0
+6→7 collapse,cross term of a transition,0.85882,0.0
+6→7 collapse,cross term of a transition,0.86275,0.0
+6→7 collapse,cross term of a transition,0.86667,0.0
+6→7 collapse,cross term of a transition,0.87059,0.0
+6→7 collapse,cross term of a transition,0.87451,0.0
+6→7 collapse,cross term of a transition,0.87843,0.0
+6→7 collapse,cross term of a transition,0.88235,0.0
+6→7 collapse,cross term of a transition,0.88627,0.0
+6→7 collapse,cross term of a transition,0.8902,0.0
+6→7 collapse,cross term of a transition,0.89412,0.0
+6→7 collapse,cross term of a transition,0.89804,0.0
+6→7 collapse,cross term of a transition,0.90196,0.0
+6→7 collapse,cross term of a transition,0.90588,0.0
+6→7 collapse,cross term of a transition,0.9098,0.0
+6→7 collapse,cross term of a transition,0.91373,0.0
+6→7 collapse,cross term of a transition,0.91765,0.0
+6→7 collapse,cross term of a transition,0.92157,0.0
+6→7 collapse,cross term of a transition,0.92549,0.0
+6→7 collapse,cross term of a transition,0.92941,0.0
+6→7 collapse,cross term of a transition,0.93333,0.0
+6→7 collapse,cross term of a transition,0.93725,0.0
+6→7 collapse,cross term of a transition,0.94118,0.0
+6→7 collapse,cross term of a transition,0.9451,0.0
+6→7 collapse,cross term of a transition,0.94902,0.0
+6→7 collapse,cross term of a transition,0.95294,0.0
+6→7 collapse,cross term of a transition,0.95686,0.0
+6→7 collapse,cross term of a transition,0.96078,0.0
+6→7 collapse,cross term of a transition,0.96471,0.0
+6→7 collapse,cross term of a transition,0.96863,0.0
+6→7 collapse,cross term of a transition,0.97255,0.0
+6→7 collapse,cross term of a transition,0.97647,0.0
+6→7 collapse,cross term of a transition,0.98039,0.0
+6→7 collapse,cross term of a transition,0.98431,0.0
+6→7 collapse,cross term of a transition,0.98824,0.0
+6→7 collapse,cross term of a transition,0.99216,0.0
+6→7 collapse,cross term of a transition,0.99608,0.0
+6→7 collapse,cross term of a transition,1.0,0.0

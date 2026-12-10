@@ -1,0 +1,26 @@
+case,band,system,sensors,low_s,high_s,role,margin,status,verdict
+A two sensors agree,A hum,hum,microphone,195,235,corroborating,,solved,consistent
+A two sensors agree,A shadow,shadow bearing,image sensor,150,290,corroborating,,solved,consistent
+A two sensors agree,A stars,star position,image sensor,204,216,corroborating,,solved,consistent
+A two sensors agree,A value V,value,,204,216,"value, holds the truth",,solved,consistent
+B one sensor only,B hum,hum,microphone,195,235,open,,undecided,undecided
+"C two systems, one sensor",C shadow,shadow bearing,image sensor,150,290,open,,undecided,undecided
+"C two systems, one sensor",C stars,star position,image sensor,204,216,open,,undecided,undecided
+D an outlier declined,D hum,hum,microphone,195,235,corroborating,,solved,consistent
+D an outlier declined,D stars,star position,image sensor,204,216,corroborating,,solved,consistent
+D an outlier declined,"D hum, other lag",hum,microphone,470,520,declined,8.2,solved,consistent
+D an outlier declined,D value V,value,,204,216,"value, holds the truth",,solved,consistent
+E common shift of 40 s,E hum,hum,microphone,235,275,corroborating,,solved,consistent
+E common shift of 40 s,E shadow,shadow bearing,image sensor,190,330,corroborating,,solved,consistent
+E common shift of 40 s,E stars,star position,image sensor,244,256,corroborating,,solved,consistent
+E common shift of 40 s,E value V,value,,244,256,"value, misses the truth",,solved,consistent
+F solved outside the window,F hum,hum,microphone,690,730,corroborating,,solved,contradicted
+F solved outside the window,F stars,star position,image sensor,702,714,corroborating,,solved,contradicted
+F solved outside the window,F value V,value,,702,714,"value, holds the truth",,solved,contradicted
+G a wide partner passes an error,G shadow,shadow bearing,image sensor,150,290,corroborating,,solved,consistent
+G a wide partner passes an error,G hum,hum,microphone,238,248,corroborating,,solved,consistent
+G a wide partner passes an error,G value V,value,,238,248,"value, misses the truth",,solved,consistent
+H two cliques tie,H hum,hum,microphone,100,130,open,,undecided,undecided
+H two cliques tie,H stars,star position,image sensor,110,122,open,,undecided,undecided
+H two cliques tie,"H hum, other lag",hum,microphone,400,430,open,,undecided,undecided
+H two cliques tie,H shadow,shadow bearing,image sensor,405,470,open,,undecided,undecided

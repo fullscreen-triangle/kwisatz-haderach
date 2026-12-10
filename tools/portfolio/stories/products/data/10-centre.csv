@@ -1,0 +1,99 @@
+transition,event,where,before,after
+1→2 attack,bond formed,C4A–N(Asp),none,single
+1→2 attack,bond reordered,C4A–NZ,double,single
+1→2 attack,cut key changed,NZ (Lys258),,
+1→2 attack,cut key changed,N (Asp),,
+1→2 attack,radius-1 label changed,C4A,,
+1→2 attack,radius-1 label changed,NZ (Lys258),,
+1→2 attack,radius-1 label changed,CE (Lys258),,
+1→2 attack,radius-1 label changed,N (Asp),,
+1→2 attack,radius-1 label changed,H42 (Asp amine H),,
+1→2 attack,radius-1 label changed,CA (Asp),,
+1→2 attack,radius-1 label changed,H on NZ (Lys258),,
+1→2 attack,radius-1 label changed,H on N (Asp),,
+2→3 transimination,bond formed,NZ–H42,none,single
+2→3 transimination,bond broken,C4A–NZ,single,none
+2→3 transimination,bond broken,N(Asp)–H42,single,none
+2→3 transimination,bond reordered,C4A–N(Asp),single,double
+2→3 transimination,cut key changed,NZ (Lys258),,
+2→3 transimination,cut key changed,N (Asp),,
+2→3 transimination,radius-1 label changed,C4A,,
+2→3 transimination,radius-1 label changed,NZ (Lys258),,
+2→3 transimination,radius-1 label changed,CE (Lys258),,
+2→3 transimination,radius-1 label changed,N (Asp),,
+2→3 transimination,radius-1 label changed,H42 (Asp amine H),,
+2→3 transimination,radius-1 label changed,CA (Asp),,
+2→3 transimination,radius-1 label changed,H on NZ (Lys258),,
+2→3 transimination,radius-1 label changed,H on N (Asp),,
+3→4 Cα deprotonation,bond formed,NZ–H40,none,single
+3→4 Cα deprotonation,bond broken,CA(Asp)–H40,single,none
+3→4 Cα deprotonation,bond reordered,N1–C2,double,single
+3→4 Cα deprotonation,bond reordered,C2–C3,single,double
+3→4 Cα deprotonation,bond reordered,C3–C4,double,single
+3→4 Cα deprotonation,bond reordered,C4–C4A,single,double
+3→4 Cα deprotonation,bond reordered,C4A–N(Asp),double,single
+3→4 Cα deprotonation,bond reordered,N(Asp)–CA(Asp),single,double
+3→4 Cα deprotonation,cut key changed,N1,,
+3→4 Cα deprotonation,cut key changed,CA (Asp),,
+3→4 Cα deprotonation,cut key changed,NZ (Lys258),,
+3→4 Cα deprotonation,radius-1 label changed,N1,,
+3→4 Cα deprotonation,radius-1 label changed,C2,,
+3→4 Cα deprotonation,radius-1 label changed,N (Asp),,
+3→4 Cα deprotonation,radius-1 label changed,CA (Asp),,
+3→4 Cα deprotonation,radius-1 label changed,H40 (Asp Cα H),,
+3→4 Cα deprotonation,radius-1 label changed,CB (Asp),,
+3→4 Cα deprotonation,radius-1 label changed,C (Asp),,
+3→4 Cα deprotonation,radius-1 label changed,C6,,
+3→4 Cα deprotonation,radius-1 label changed,NZ (Lys258),,
+3→4 Cα deprotonation,radius-1 label changed,H42 (Asp amine H),,
+3→4 Cα deprotonation,radius-1 label changed,CE (Lys258),,
+3→4 Cα deprotonation,radius-1 label changed,H on N1,,
+3→4 Cα deprotonation,radius-1 label changed,H on NZ (Lys258),,
+4→5 C4′ protonation,bond formed,C4A–H40,none,single
+4→5 C4′ protonation,bond broken,NZ–H40,single,none
+4→5 C4′ protonation,bond reordered,N1–C2,single,double
+4→5 C4′ protonation,bond reordered,C2–C3,double,single
+4→5 C4′ protonation,bond reordered,C3–C4,single,double
+4→5 C4′ protonation,bond reordered,C4–C4A,double,single
+4→5 C4′ protonation,cut key changed,N1,,
+4→5 C4′ protonation,cut key changed,C4A,,
+4→5 C4′ protonation,cut key changed,NZ (Lys258),,
+4→5 C4′ protonation,radius-1 label changed,N1,,
+4→5 C4′ protonation,radius-1 label changed,C2,,
+4→5 C4′ protonation,radius-1 label changed,C4,,
+4→5 C4′ protonation,radius-1 label changed,C4A,,
+4→5 C4′ protonation,radius-1 label changed,N (Asp),,
+4→5 C4′ protonation,radius-1 label changed,C6,,
+4→5 C4′ protonation,radius-1 label changed,NZ (Lys258),,
+4→5 C4′ protonation,radius-1 label changed,H42 (Asp amine H),,
+4→5 C4′ protonation,radius-1 label changed,H40 (Asp Cα H),,
+4→5 C4′ protonation,radius-1 label changed,CE (Lys258),,
+4→5 C4′ protonation,radius-1 label changed,H on N1,,
+4→5 C4′ protonation,radius-1 label changed,H on C4A,,
+4→5 C4′ protonation,radius-1 label changed,H on NZ (Lys258),,
+5→6 water addition,bond formed,N(Asp)–H51,none,single
+5→6 water addition,bond formed,CA(Asp)–O(w),none,single
+5→6 water addition,bond broken,O(w)–H51,single,none
+5→6 water addition,bond reordered,N(Asp)–CA(Asp),double,single
+5→6 water addition,cut key changed,N (Asp),,
+5→6 water addition,cut key changed,O (water),,
+5→6 water addition,radius-1 label changed,C4A,,
+5→6 water addition,radius-1 label changed,N (Asp),,
+5→6 water addition,radius-1 label changed,CA (Asp),,
+5→6 water addition,radius-1 label changed,O (water),,
+5→6 water addition,radius-1 label changed,H51 (water),,
+5→6 water addition,radius-1 label changed,H52 (water),,
+5→6 water addition,radius-1 label changed,H on N (Asp),,
+6→7 collapse,bond formed,N(Asp)–H52,none,single
+6→7 collapse,bond broken,N(Asp)–CA(Asp),single,none
+6→7 collapse,bond broken,O(w)–H52,single,none
+6→7 collapse,bond reordered,CA(Asp)–O(w),single,double
+6→7 collapse,cut key changed,N (Asp),,
+6→7 collapse,cut key changed,O (water),,
+6→7 collapse,radius-1 label changed,C4A,,
+6→7 collapse,radius-1 label changed,N (Asp),,
+6→7 collapse,radius-1 label changed,H51 (water),,
+6→7 collapse,radius-1 label changed,CA (Asp),,
+6→7 collapse,radius-1 label changed,O (water),,
+6→7 collapse,radius-1 label changed,H52 (water),,
+6→7 collapse,radius-1 label changed,H on N (Asp),,

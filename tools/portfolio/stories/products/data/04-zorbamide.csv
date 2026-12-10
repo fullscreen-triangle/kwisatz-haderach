@@ -1,0 +1,17 @@
+claim,document,origin,use,ground,counted,nats,claim_margin,verdict
+zorbamide metabolised by ZYP1,p10-review,plain search's document,support,symbol,yes,1.8326,13.6048,supported
+zorbamide metabolised by ZYP1,p01-zyp1,paper naming both,support,index,yes,2.4849,13.6048,supported
+zorbamide metabolised by ZYP1,p02-recombinant,paper naming both,support,index,yes,2.4849,13.6048,supported
+zorbamide metabolised by ZYP1,p03-zyp1-copy,paper naming both,support,index,same source as p01,0.0,13.6048,supported
+zorbamide metabolised by ZYP1,p05-alias,paper naming both,support,index,yes,2.4849,13.6048,supported
+zorbamide metabolised by ZYP1,doi:10.9999/zorb.1,source cited by model A,support,index,yes,2.4849,13.6048,supported
+zorbamide metabolised by ZYP1,Wikidata Q1–Q2,Wikidata statement,support,symbol,yes,1.8326,13.6048,supported
+zorbamide metabolised by ZYP2,p10-review,plain search's document,silent,symbol,no,0.0,-5.3753,contradicted
+zorbamide metabolised by ZYP2,p04-zyp2-not,paper naming both,dissent,index,yes,-1.7918,-5.3753,contradicted
+zorbamide metabolised by ZYP2,p07-table,paper naming both,silent,index,no,0.0,-5.3753,contradicted
+zorbamide metabolised by ZYP2,p08-zyp2-panel,paper naming both,dissent,index,yes,-1.7918,-5.3753,contradicted
+zorbamide metabolised by ZYP2,p09-zyp2-substrate,paper naming both,dissent,index,yes,-1.7918,-5.3753,contradicted
+zorbamide metabolised by ZYP2,doi:10.9999/zorb.1,source cited by model A,silent,index,no,0.0,-5.3753,contradicted
+zorbamide metabolised by ZYP9,p10-review,plain search's document,silent,symbol,no,0.0,0.0,unread
+zorbamide metabolised by ZYP9,p06-mention,paper naming both,mention,symbol,no,0.0,0.0,unread
+zorbamide metabolised by ZYP9,p07-table,paper naming both,silent,index,no,0.0,0.0,unread

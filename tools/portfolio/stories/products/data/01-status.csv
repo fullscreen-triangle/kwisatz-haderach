@@ -1,0 +1,27 @@
+part,state,area,phase
+Sources located by digest,built,sources and record,existing
+"Module registry, 23 modules",built,modules and runtime,existing
+"Portable module rule (no imports, fuel)",partly built,modules and runtime,3
+Causal runtime (CKG),built,modules and runtime,existing
+"Record, ideas, lineages",built,sources and record,existing
+Profiles and semantic pipeline,built,semantics,existing
+Respects with grids and floors,partly built,semantics,4
+Enthalpy standings engine,partly built,enthalpy,3
+Enthalpy node side,new,enthalpy,3
+Gateway accounts and tokens,built,accounts and devices,existing
+"Pairing, relay, router",built,accounts and devices,existing
+"Passkeys, recovery codes, sessions, audit",built,accounts and devices,2
+Device keys and signed acts,new,accounts and devices,4
+Projects and membership,new,enthalpy,5
+Hosted homes and scheduler,new,hosting,6
+Contract mixer,new,hosting,6
+Contract to CKG bridge,new,modules and runtime,7
+"Project, policy and schedule pages",new,pages,8
+"Kernel: PVE, CMM, PSS, DIC, TEM",built,modules and runtime,existing
+Conductor on the blank screen,built,conductor,existing
+Web and literature search as a holder,built,conductor,existing
+First group: keys held in the browser,built,first group,G1
+"First group: roles, material, validation acts, threads",built,first group,G2-G3
+First group: compute queue and worker,built,first group,G5
+Personal AI reading questions,partly built,conductor,9
+Public service at buhera.groupbench.com,built,hosting,1

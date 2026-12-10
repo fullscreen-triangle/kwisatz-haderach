@@ -1,0 +1,1351 @@
+case,trial,pair,rms_mhz,slope,steadier_sd_mhz,weaker_noise_mhz,outcome,wander,reading
+one grid,0,harmonic 1 vs 2,13.15,0.8762,19.586,12.447,moves with it (noise in the weaker),wanders,present
+one grid,0,harmonic 1 vs 3,12.269,1.0747,19.586,13.246,moves with it (noise in the weaker),wanders,present
+one grid,0,harmonic 1 vs 4,16.974,0.9905,19.586,15.447,moves with it (noise in the weaker),wanders,present
+one grid,1,harmonic 1 vs 2,18.288,0.9408,13.684,20.008,moves with it (noise in the weaker),wanders,present
+one grid,1,harmonic 1 vs 3,11.998,1.2132,13.684,13.01,moves with it (noise in the weaker),wanders,present
+one grid,1,harmonic 1 vs 4,2.265,0.9895,13.648,2.156,agrees (RMS within 10 mHz),wanders,present
+one grid,2,harmonic 1 vs 2,17.915,1.0175,12.725,18.467,moves with it (noise in the weaker),wanders,present
+one grid,2,harmonic 1 vs 3,4.361,0.9741,12.725,4.36,agrees (RMS within 10 mHz),wanders,present
+one grid,2,harmonic 1 vs 4,8.988,1.0691,12.725,8.507,agrees (RMS within 10 mHz),wanders,present
+one grid,3,harmonic 1 vs 2,2.916,0.8954,5.092,2.973,agrees (RMS within 10 mHz),wanders,present
+one grid,3,harmonic 1 vs 3,3.678,0.8581,5.092,3.317,agrees (RMS within 10 mHz),wanders,present
+one grid,3,harmonic 1 vs 4,10.684,1.0424,5.092,12.065,moves with it (noise in the weaker),wanders,present
+one grid,4,harmonic 1 vs 2,6.818,0.7736,6.732,7.906,agrees (RMS within 10 mHz),wanders,present
+one grid,4,harmonic 1 vs 3,11.636,0.8869,6.732,11.725,moves with it (noise in the weaker),wanders,present
+one grid,4,harmonic 1 vs 4,15.234,1.1728,6.732,14.468,moves with it (noise in the weaker),wanders,present
+one grid,5,harmonic 1 vs 2,2.462,0.9596,6.208,2.342,agrees (RMS within 10 mHz),wanders,present
+one grid,5,harmonic 1 vs 3,0.972,1.0009,6.208,1.106,agrees (RMS within 10 mHz),wanders,present
+one grid,5,harmonic 1 vs 4,0.507,1.0024,6.208,0.334,agrees (RMS within 10 mHz),wanders,present
+one grid,6,harmonic 1 vs 2,2.539,0.9616,7.72,2.293,agrees (RMS within 10 mHz),wanders,present
+one grid,6,harmonic 1 vs 3,1.474,0.9927,7.72,1.3,agrees (RMS within 10 mHz),wanders,present
+one grid,6,harmonic 1 vs 4,3.532,0.9938,7.72,3.044,agrees (RMS within 10 mHz),wanders,present
+one grid,7,harmonic 1 vs 2,5.739,0.9054,7.618,5.306,agrees (RMS within 10 mHz),wanders,present
+one grid,7,harmonic 1 vs 3,4.721,0.9335,7.618,4.254,agrees (RMS within 10 mHz),wanders,present
+one grid,7,harmonic 1 vs 4,5.66,0.9972,7.618,5.561,agrees (RMS within 10 mHz),wanders,present
+one grid,8,harmonic 1 vs 2,11.426,1.0488,9.502,10.782,moves with it (noise in the weaker),wanders,present
+one grid,8,harmonic 1 vs 3,12.802,1.2192,9.502,13.261,moves with it (noise in the weaker),wanders,present
+one grid,8,harmonic 1 vs 4,8.275,1.2063,9.502,10.029,agrees (RMS within 10 mHz),wanders,present
+one grid,9,harmonic 1 vs 2,3.936,0.9783,13.026,3.596,agrees (RMS within 10 mHz),wanders,present
+one grid,9,harmonic 1 vs 3,6.658,0.9815,13.026,6.84,agrees (RMS within 10 mHz),wanders,present
+one grid,9,harmonic 1 vs 4,5.791,0.9982,13.026,6.145,agrees (RMS within 10 mHz),wanders,present
+one grid,10,harmonic 1 vs 2,24.819,1.1341,11.724,20.283,moves with it (noise in the weaker),wanders,present
+one grid,10,harmonic 1 vs 3,4.692,0.9468,11.367,3.738,agrees (RMS within 10 mHz),wanders,present
+one grid,10,harmonic 1 vs 4,3.434,1.0364,11.724,3.117,agrees (RMS within 10 mHz),wanders,present
+one grid,11,harmonic 1 vs 2,6.418,0.9908,4.277,6.715,agrees (RMS within 10 mHz),wanders,present
+one grid,11,harmonic 1 vs 3,2.808,1.0283,4.277,2.149,agrees (RMS within 10 mHz),wanders,present
+one grid,11,harmonic 1 vs 4,0.953,1.0096,4.277,0.767,agrees (RMS within 10 mHz),wanders,present
+one grid,12,harmonic 1 vs 2,5.851,1.0436,11.707,5.001,agrees (RMS within 10 mHz),wanders,present
+one grid,12,harmonic 1 vs 3,12.451,0.9478,11.707,11.164,moves with it (noise in the weaker),wanders,present
+one grid,12,harmonic 1 vs 4,20.228,1.1462,11.707,22.225,moves with it (noise in the weaker),wanders,present
+one grid,13,harmonic 1 vs 2,1.674,0.9789,6.049,1.423,agrees (RMS within 10 mHz),wanders,present
+one grid,13,harmonic 1 vs 3,4.47,1.0072,6.049,4.73,agrees (RMS within 10 mHz),wanders,present
+one grid,13,harmonic 1 vs 4,8.7,0.9912,6.049,7.431,agrees (RMS within 10 mHz),wanders,present
+one grid,14,harmonic 1 vs 2,3.16,1.0349,9.447,3.29,agrees (RMS within 10 mHz),wanders,present
+one grid,14,harmonic 1 vs 3,0.956,0.9992,9.406,0.876,agrees (RMS within 10 mHz),wanders,present
+one grid,14,harmonic 1 vs 4,3.113,0.9998,8.924,2.691,agrees (RMS within 10 mHz),wanders,present
+one grid,15,harmonic 1 vs 2,4.845,0.8736,4.532,4.798,agrees (RMS within 10 mHz),wanders,present
+one grid,15,harmonic 1 vs 3,3.597,0.9618,4.532,3.517,agrees (RMS within 10 mHz),wanders,present
+one grid,15,harmonic 1 vs 4,5.692,0.8258,4.532,5.926,agrees (RMS within 10 mHz),wanders,present
+one grid,16,harmonic 1 vs 2,5.184,0.9611,12.517,4.978,agrees (RMS within 10 mHz),wanders,present
+one grid,16,harmonic 1 vs 3,2.678,0.9894,12.517,2.984,agrees (RMS within 10 mHz),wanders,present
+one grid,16,harmonic 1 vs 4,2.696,1.0495,12.517,2.442,agrees (RMS within 10 mHz),wanders,present
+one grid,17,harmonic 1 vs 2,10.379,0.8111,9.774,10.292,moves with it (noise in the weaker),wanders,present
+one grid,17,harmonic 1 vs 3,5.351,0.9385,9.774,4.985,agrees (RMS within 10 mHz),wanders,present
+one grid,17,harmonic 1 vs 4,10.425,1.108,9.774,9.467,moves with it (noise in the weaker),wanders,present
+one grid,18,harmonic 1 vs 2,2.721,1.043,8.851,2.578,agrees (RMS within 10 mHz),wanders,present
+one grid,18,harmonic 1 vs 3,2.191,0.9853,8.851,2.319,agrees (RMS within 10 mHz),wanders,present
+one grid,18,harmonic 1 vs 4,2.634,1.0257,8.851,2.816,agrees (RMS within 10 mHz),wanders,present
+one grid,19,harmonic 1 vs 2,2.259,0.987,10.733,2.478,agrees (RMS within 10 mHz),wanders,present
+one grid,19,harmonic 1 vs 3,1.188,0.9981,10.829,1.4,agrees (RMS within 10 mHz),wanders,present
+one grid,19,harmonic 1 vs 4,2.691,0.9909,10.829,2.497,agrees (RMS within 10 mHz),wanders,present
+one grid,20,harmonic 1 vs 2,14.884,0.8344,8.738,13.701,moves with it (noise in the weaker),wanders,present
+one grid,20,harmonic 1 vs 3,2.271,0.9993,8.457,1.831,agrees (RMS within 10 mHz),wanders,present
+one grid,20,harmonic 1 vs 4,7.632,0.9317,8.738,6.937,agrees (RMS within 10 mHz),wanders,present
+one grid,21,harmonic 1 vs 2,0.869,1.0047,13.516,0.774,agrees (RMS within 10 mHz),wanders,present
+one grid,21,harmonic 1 vs 3,4.527,1.0048,13.516,5.182,agrees (RMS within 10 mHz),wanders,present
+one grid,21,harmonic 1 vs 4,2.625,1.003,13.516,2.488,agrees (RMS within 10 mHz),wanders,present
+one grid,22,harmonic 1 vs 2,8.015,1.2209,8.352,7.35,agrees (RMS within 10 mHz),wanders,present
+one grid,22,harmonic 1 vs 3,8.225,1.0593,8.352,9.559,agrees (RMS within 10 mHz),wanders,present
+one grid,22,harmonic 1 vs 4,8.197,1.0774,8.352,8.205,agrees (RMS within 10 mHz),wanders,present
+one grid,23,harmonic 1 vs 2,0.871,1.0183,13.99,0.682,agrees (RMS within 10 mHz),wanders,present
+one grid,23,harmonic 1 vs 3,3.403,1.0029,13.533,3.034,agrees (RMS within 10 mHz),wanders,present
+one grid,23,harmonic 1 vs 4,2.894,1.0136,13.99,2.983,agrees (RMS within 10 mHz),wanders,present
+one grid,24,harmonic 1 vs 2,11.962,1.1406,13.853,10.831,moves with it (noise in the weaker),wanders,present
+one grid,24,harmonic 1 vs 3,2.007,1.0082,13.853,1.729,agrees (RMS within 10 mHz),wanders,present
+one grid,24,harmonic 1 vs 4,6.661,0.9496,13.853,7.258,agrees (RMS within 10 mHz),wanders,present
+one grid,25,harmonic 1 vs 2,14.839,0.7227,10.929,14.499,moves with it (noise in the weaker),wanders,present
+one grid,25,harmonic 1 vs 3,14.239,0.9298,10.929,15.803,moves with it (noise in the weaker),wanders,present
+one grid,25,harmonic 1 vs 4,3.808,1.0349,10.929,3.366,agrees (RMS within 10 mHz),wanders,present
+one grid,26,harmonic 1 vs 2,6.457,1.0394,8.141,6.925,agrees (RMS within 10 mHz),wanders,present
+one grid,26,harmonic 1 vs 3,2.052,0.9711,8.141,1.77,agrees (RMS within 10 mHz),wanders,present
+one grid,26,harmonic 1 vs 4,7.657,0.821,8.141,7.577,agrees (RMS within 10 mHz),wanders,present
+one grid,27,harmonic 1 vs 2,13.634,1.073,12.981,12.186,moves with it (noise in the weaker),wanders,present
+one grid,27,harmonic 1 vs 3,8.599,1.0964,12.981,9.096,agrees (RMS within 10 mHz),wanders,present
+one grid,27,harmonic 1 vs 4,4.423,1.1139,12.981,4.925,agrees (RMS within 10 mHz),wanders,present
+one grid,28,harmonic 1 vs 2,3.682,1.0576,5.786,3.379,agrees (RMS within 10 mHz),wanders,present
+one grid,28,harmonic 1 vs 3,5.714,1.1332,5.786,5.607,agrees (RMS within 10 mHz),wanders,present
+one grid,28,harmonic 1 vs 4,1.802,0.9877,5.786,1.688,agrees (RMS within 10 mHz),wanders,present
+one grid,29,harmonic 1 vs 2,2.504,0.9368,6.253,2.078,agrees (RMS within 10 mHz),wanders,present
+one grid,29,harmonic 1 vs 3,3.337,0.88,6.234,2.534,agrees (RMS within 10 mHz),wanders,present
+one grid,29,harmonic 1 vs 4,9.398,0.888,6.359,9.36,agrees (RMS within 10 mHz),wanders,present
+one grid,30,harmonic 1 vs 2,7.523,0.9735,15.587,6.371,agrees (RMS within 10 mHz),wanders,present
+one grid,30,harmonic 1 vs 3,13.222,1.1208,15.587,13.968,moves with it (noise in the weaker),wanders,present
+one grid,30,harmonic 1 vs 4,13.164,0.9519,15.587,12.684,moves with it (noise in the weaker),wanders,present
+one grid,31,harmonic 1 vs 2,2.761,0.9712,11.289,2.649,agrees (RMS within 10 mHz),wanders,present
+one grid,31,harmonic 1 vs 3,11.375,1.1124,11.289,10.991,moves with it (noise in the weaker),wanders,present
+one grid,31,harmonic 1 vs 4,12.396,0.8212,11.289,12.6,moves with it (noise in the weaker),wanders,present
+one grid,32,harmonic 1 vs 2,13.236,0.9268,16.191,14.238,moves with it (noise in the weaker),wanders,present
+one grid,32,harmonic 1 vs 3,3.409,1.003,16.191,3.347,agrees (RMS within 10 mHz),wanders,present
+one grid,32,harmonic 1 vs 4,17.241,0.9281,16.191,16.474,moves with it (noise in the weaker),wanders,present
+one grid,33,harmonic 1 vs 2,10.679,0.9721,6.343,8.762,moves with it (noise in the weaker),wanders,present
+one grid,33,harmonic 1 vs 3,9.118,1.0945,6.343,8.969,agrees (RMS within 10 mHz),wanders,present
+one grid,33,harmonic 1 vs 4,12.33,0.7768,6.343,12.647,moves with it (noise in the weaker),wanders,present
+one grid,34,harmonic 1 vs 2,1.413,0.9905,10.049,1.107,agrees (RMS within 10 mHz),wanders,present
+one grid,34,harmonic 1 vs 3,7.07,1.0121,10.05,6.787,agrees (RMS within 10 mHz),wanders,present
+one grid,34,harmonic 1 vs 4,1.14,1.0123,10.05,0.992,agrees (RMS within 10 mHz),wanders,present
+one grid,35,harmonic 1 vs 2,13.368,0.9974,8.768,12.904,moves with it (noise in the weaker),wanders,present
+one grid,35,harmonic 1 vs 3,2.056,1.0167,8.768,1.684,agrees (RMS within 10 mHz),wanders,present
+one grid,35,harmonic 1 vs 4,5.443,0.9731,8.768,5.635,agrees (RMS within 10 mHz),wanders,present
+one grid,36,harmonic 1 vs 2,8.345,1.1182,19.026,7.562,agrees (RMS within 10 mHz),wanders,present
+one grid,36,harmonic 1 vs 3,3.372,0.9897,19.026,3.465,agrees (RMS within 10 mHz),wanders,present
+one grid,36,harmonic 1 vs 4,3.946,1.0089,19.026,3.476,agrees (RMS within 10 mHz),wanders,present
+one grid,37,harmonic 1 vs 2,4.781,0.9796,11.226,5.204,agrees (RMS within 10 mHz),wanders,present
+one grid,37,harmonic 1 vs 3,0.873,1.011,11.226,0.774,agrees (RMS within 10 mHz),wanders,present
+one grid,37,harmonic 1 vs 4,2.371,1.0537,11.226,1.95,agrees (RMS within 10 mHz),wanders,present
+one grid,38,harmonic 1 vs 2,11.647,0.8991,6.657,14.485,moves with it (noise in the weaker),wanders,present
+one grid,38,harmonic 1 vs 3,17.755,0.6448,6.657,13.834,moves with it (noise in the weaker),wanders,present
+one grid,38,harmonic 1 vs 4,11.954,1.0966,6.657,11.688,moves with it (noise in the weaker),wanders,present
+one grid,39,harmonic 1 vs 2,9.731,1.1442,7.481,12.49,agrees (RMS within 10 mHz),wanders,present
+one grid,39,harmonic 1 vs 3,5.761,1.0662,7.481,5.911,agrees (RMS within 10 mHz),wanders,present
+one grid,39,harmonic 1 vs 4,17.742,0.9328,7.481,17.468,moves with it (noise in the weaker),wanders,present
+one grid,40,harmonic 1 vs 2,6.297,1.0599,4.976,6.207,agrees (RMS within 10 mHz),wanders,present
+one grid,40,harmonic 1 vs 3,5.596,0.6656,4.976,6.022,agrees (RMS within 10 mHz),wanders,present
+one grid,40,harmonic 1 vs 4,4.38,0.847,4.976,4.44,agrees (RMS within 10 mHz),wanders,present
+one grid,41,harmonic 1 vs 2,4.639,1.0332,15.197,4.99,agrees (RMS within 10 mHz),wanders,present
+one grid,41,harmonic 1 vs 3,1.632,1.0134,15.197,1.589,agrees (RMS within 10 mHz),wanders,present
+one grid,41,harmonic 1 vs 4,0.872,0.9991,15.197,0.826,agrees (RMS within 10 mHz),wanders,present
+one grid,42,harmonic 1 vs 2,8.47,0.8845,16.934,8.907,agrees (RMS within 10 mHz),wanders,present
+one grid,42,harmonic 1 vs 3,7.033,0.9608,16.934,7.981,agrees (RMS within 10 mHz),wanders,present
+one grid,42,harmonic 1 vs 4,13.54,0.992,16.934,13.999,moves with it (noise in the weaker),wanders,present
+one grid,43,harmonic 1 vs 2,13.467,1.1815,4.007,13.526,untested (steadier varies < 5 mHz),wanders,present
+one grid,43,harmonic 1 vs 3,20.16,1.0335,4.007,19.236,untested (steadier varies < 5 mHz),wanders,present
+one grid,43,harmonic 1 vs 4,2.395,0.8283,3.993,1.854,agrees (RMS within 10 mHz),wanders,present
+one grid,44,harmonic 1 vs 2,1.627,1.0297,13.812,1.896,agrees (RMS within 10 mHz),wanders,present
+one grid,44,harmonic 1 vs 3,2.79,0.9882,13.812,2.862,agrees (RMS within 10 mHz),wanders,present
+one grid,44,harmonic 1 vs 4,3.431,1.0172,13.812,3.565,agrees (RMS within 10 mHz),wanders,present
+one grid,45,harmonic 1 vs 2,10.972,1.145,5.107,11.75,moves with it (noise in the weaker),wanders,present
+one grid,45,harmonic 1 vs 3,9.343,0.2974,5.107,8.014,agrees (RMS within 10 mHz),wanders,present
+one grid,45,harmonic 1 vs 4,8.121,0.7599,5.107,7.687,agrees (RMS within 10 mHz),wanders,present
+one grid,46,harmonic 1 vs 2,1.788,1.0504,4.619,1.942,agrees (RMS within 10 mHz),wanders,present
+one grid,46,harmonic 1 vs 3,4.57,1.0044,4.619,4.789,agrees (RMS within 10 mHz),wanders,present
+one grid,46,harmonic 1 vs 4,3.113,0.8442,4.619,3.426,agrees (RMS within 10 mHz),wanders,present
+one grid,47,harmonic 1 vs 2,14.072,0.6167,8.911,12.727,moves with it (noise in the weaker),wanders,present
+one grid,47,harmonic 1 vs 3,4.131,1.02,8.911,5.152,agrees (RMS within 10 mHz),wanders,present
+one grid,47,harmonic 1 vs 4,8.846,0.8692,8.911,9.908,agrees (RMS within 10 mHz),wanders,present
+one grid,48,harmonic 1 vs 2,3.421,1.0301,11.063,3.761,agrees (RMS within 10 mHz),wanders,present
+one grid,48,harmonic 1 vs 3,2.258,1.0115,11.063,2.244,agrees (RMS within 10 mHz),wanders,present
+one grid,48,harmonic 1 vs 4,2.801,1.0255,11.063,2.368,agrees (RMS within 10 mHz),wanders,present
+one grid,49,harmonic 1 vs 2,13.987,1.146,12.492,13.948,moves with it (noise in the weaker),wanders,present
+one grid,49,harmonic 1 vs 3,10.273,1.0727,12.492,11.048,moves with it (noise in the weaker),wanders,present
+one grid,49,harmonic 1 vs 4,7.727,1.0127,12.492,7.653,agrees (RMS within 10 mHz),wanders,present
+one grid,50,harmonic 1 vs 2,3.065,0.9507,9.174,3.153,agrees (RMS within 10 mHz),wanders,present
+one grid,50,harmonic 1 vs 3,6.563,0.9824,9.174,6.617,agrees (RMS within 10 mHz),wanders,present
+one grid,50,harmonic 1 vs 4,5.883,0.9961,9.174,6.145,agrees (RMS within 10 mHz),wanders,present
+one grid,51,harmonic 1 vs 2,5.161,1.0062,9.133,5.582,agrees (RMS within 10 mHz),wanders,present
+one grid,51,harmonic 1 vs 3,5.61,0.9634,9.133,5.209,agrees (RMS within 10 mHz),wanders,present
+one grid,51,harmonic 1 vs 4,6.133,1.0559,9.133,5.416,agrees (RMS within 10 mHz),wanders,present
+one grid,52,harmonic 1 vs 2,5.32,1.1434,4.642,4.59,agrees (RMS within 10 mHz),wanders,present
+one grid,52,harmonic 1 vs 3,9.038,1.0058,4.642,9.92,agrees (RMS within 10 mHz),wanders,present
+one grid,52,harmonic 1 vs 4,15.969,0.9945,4.642,14.147,untested (steadier varies < 5 mHz),wanders,present
+one grid,53,harmonic 1 vs 2,4.814,1.0703,7.951,4.248,agrees (RMS within 10 mHz),wanders,present
+one grid,53,harmonic 1 vs 3,6.365,0.9806,7.951,6.847,agrees (RMS within 10 mHz),wanders,present
+one grid,53,harmonic 1 vs 4,4.046,1.0386,7.951,4.454,agrees (RMS within 10 mHz),wanders,present
+one grid,54,harmonic 1 vs 2,22.014,0.73,8.828,20.099,moves with it (noise in the weaker),wanders,present
+one grid,54,harmonic 1 vs 3,4.171,0.9534,8.828,4.726,agrees (RMS within 10 mHz),wanders,present
+one grid,54,harmonic 1 vs 4,11.4,0.7755,8.828,11.093,moves with it (noise in the weaker),wanders,present
+one grid,55,harmonic 1 vs 2,10.06,1.1851,5.215,10.538,moves with it (noise in the weaker),wanders,present
+one grid,55,harmonic 1 vs 3,6.542,0.7802,5.215,6.389,agrees (RMS within 10 mHz),wanders,present
+one grid,55,harmonic 1 vs 4,2.998,0.9841,5.215,3.367,agrees (RMS within 10 mHz),wanders,present
+one grid,56,harmonic 1 vs 2,10.899,1.0874,12.402,9.526,moves with it (noise in the weaker),wanders,present
+one grid,56,harmonic 1 vs 3,5.523,1.0456,12.402,5.734,agrees (RMS within 10 mHz),wanders,present
+one grid,56,harmonic 1 vs 4,9.578,0.917,12.402,8.773,agrees (RMS within 10 mHz),wanders,present
+one grid,57,harmonic 1 vs 2,13.311,1.0009,8.652,11.928,moves with it (noise in the weaker),wanders,present
+one grid,57,harmonic 1 vs 3,6.917,0.8648,8.652,6.019,agrees (RMS within 10 mHz),wanders,present
+one grid,57,harmonic 1 vs 4,3.46,0.9524,8.338,2.715,agrees (RMS within 10 mHz),wanders,present
+one grid,58,harmonic 1 vs 2,17.546,1.048,15.333,18.062,moves with it (noise in the weaker),wanders,present
+one grid,58,harmonic 1 vs 3,5.789,0.9608,15.333,6.148,agrees (RMS within 10 mHz),wanders,present
+one grid,58,harmonic 1 vs 4,11.927,1.0444,15.333,9.673,moves with it (noise in the weaker),wanders,present
+one grid,59,harmonic 1 vs 2,11.909,1.0065,12.244,12.687,moves with it (noise in the weaker),wanders,present
+one grid,59,harmonic 1 vs 3,10.466,1.0796,12.244,10.953,moves with it (noise in the weaker),wanders,present
+one grid,59,harmonic 1 vs 4,3.296,1.0446,12.244,3.412,agrees (RMS within 10 mHz),wanders,present
+one grid,60,harmonic 1 vs 2,5.611,1.0037,11.51,6.092,agrees (RMS within 10 mHz),wanders,present
+one grid,60,harmonic 1 vs 3,8.311,1.0846,11.51,9.7,agrees (RMS within 10 mHz),wanders,present
+one grid,60,harmonic 1 vs 4,10.322,0.9728,11.51,10.31,moves with it (noise in the weaker),wanders,present
+one grid,61,harmonic 1 vs 2,2.348,0.9948,9.078,1.686,agrees (RMS within 10 mHz),wanders,present
+one grid,61,harmonic 1 vs 3,6.266,1.0508,9.326,7.319,agrees (RMS within 10 mHz),wanders,present
+one grid,61,harmonic 1 vs 4,12.67,1.1233,9.326,14.82,moves with it (noise in the weaker),wanders,present
+one grid,62,harmonic 1 vs 2,6.696,0.6754,3.829,6.12,agrees (RMS within 10 mHz),wanders,present
+one grid,62,harmonic 1 vs 3,4.384,0.8552,3.829,3.428,agrees (RMS within 10 mHz),wanders,present
+one grid,62,harmonic 1 vs 4,2.512,0.8995,3.829,2.192,agrees (RMS within 10 mHz),wanders,present
+one grid,63,harmonic 1 vs 2,4.03,0.9576,7.795,3.881,agrees (RMS within 10 mHz),wanders,present
+one grid,63,harmonic 1 vs 3,11.972,1.2847,7.795,14.679,moves with it (noise in the weaker),wanders,present
+one grid,63,harmonic 1 vs 4,3.017,0.9332,7.727,2.139,agrees (RMS within 10 mHz),wanders,present
+one grid,64,harmonic 1 vs 2,19.405,0.6405,6.001,19.035,moves with it (noise in the weaker),wanders,present
+one grid,64,harmonic 1 vs 3,6.189,0.9773,6.001,5.124,agrees (RMS within 10 mHz),wanders,present
+one grid,64,harmonic 1 vs 4,13.573,0.8639,6.001,16.038,moves with it (noise in the weaker),wanders,present
+one grid,65,harmonic 1 vs 2,1.029,0.9993,8.613,1.047,agrees (RMS within 10 mHz),wanders,present
+one grid,65,harmonic 1 vs 3,3.989,1.0001,8.613,4.014,agrees (RMS within 10 mHz),wanders,present
+one grid,65,harmonic 1 vs 4,1.717,1.0147,8.613,1.504,agrees (RMS within 10 mHz),wanders,present
+one grid,66,harmonic 1 vs 2,2.169,0.9243,4.099,1.982,agrees (RMS within 10 mHz),wanders,present
+one grid,66,harmonic 1 vs 3,2.123,1.011,4.099,1.911,agrees (RMS within 10 mHz),wanders,present
+one grid,66,harmonic 1 vs 4,1.669,1.0639,4.099,1.643,agrees (RMS within 10 mHz),wanders,present
+one grid,67,harmonic 1 vs 2,8.912,1.0208,11.625,9.418,agrees (RMS within 10 mHz),wanders,present
+one grid,67,harmonic 1 vs 3,4.966,0.9599,11.625,4.216,agrees (RMS within 10 mHz),wanders,present
+one grid,67,harmonic 1 vs 4,7.134,1.0442,11.625,6.463,agrees (RMS within 10 mHz),wanders,present
+one grid,68,harmonic 1 vs 2,11.658,1.1929,10.987,10.424,moves with it (noise in the weaker),wanders,present
+one grid,68,harmonic 1 vs 3,13.625,0.789,10.987,15.678,moves with it (noise in the weaker),wanders,present
+one grid,68,harmonic 1 vs 4,16.358,1.3182,10.987,16.872,moves with it (noise in the weaker),wanders,present
+one grid,69,harmonic 1 vs 2,7.252,1.0663,8.075,8.158,agrees (RMS within 10 mHz),wanders,present
+one grid,69,harmonic 1 vs 3,14.491,0.7142,8.075,12.792,moves with it (noise in the weaker),wanders,present
+one grid,69,harmonic 1 vs 4,2.945,1.0689,8.075,3.287,agrees (RMS within 10 mHz),wanders,present
+one grid,70,harmonic 1 vs 2,4.296,1.0041,4.775,3.933,agrees (RMS within 10 mHz),wanders,present
+one grid,70,harmonic 1 vs 3,1.97,1.0279,4.775,2.207,agrees (RMS within 10 mHz),wanders,present
+one grid,70,harmonic 1 vs 4,1.084,0.9846,4.724,0.997,agrees (RMS within 10 mHz),wanders,present
+one grid,71,harmonic 1 vs 2,6.962,1.2455,4.087,6.772,agrees (RMS within 10 mHz),wanders,present
+one grid,71,harmonic 1 vs 3,7.035,0.8076,4.087,6.084,agrees (RMS within 10 mHz),wanders,present
+one grid,71,harmonic 1 vs 4,3.911,0.9647,4.087,3.566,agrees (RMS within 10 mHz),wanders,present
+one grid,72,harmonic 1 vs 2,17.965,0.9684,5.51,16.929,moves with it (noise in the weaker),wanders,present
+one grid,72,harmonic 1 vs 3,7.574,0.8711,5.51,6.708,agrees (RMS within 10 mHz),wanders,present
+one grid,72,harmonic 1 vs 4,10.969,0.9911,5.51,9.784,moves with it (noise in the weaker),wanders,present
+one grid,73,harmonic 1 vs 2,18.432,1.2735,9.716,15.946,moves with it (noise in the weaker),wanders,present
+one grid,73,harmonic 1 vs 3,23.99,1.5435,9.716,19.671,moves with it (noise in the weaker),wanders,present
+one grid,73,harmonic 1 vs 4,14.789,0.9446,9.716,14.271,moves with it (noise in the weaker),wanders,present
+one grid,74,harmonic 1 vs 2,3.871,0.9878,9.259,4.823,agrees (RMS within 10 mHz),wanders,present
+one grid,74,harmonic 1 vs 3,3.549,0.9656,9.259,3.444,agrees (RMS within 10 mHz),wanders,present
+one grid,74,harmonic 1 vs 4,12.116,1.0392,9.259,10.702,moves with it (noise in the weaker),wanders,present
+one grid,75,harmonic 1 vs 2,6.875,0.8222,6.003,6.871,agrees (RMS within 10 mHz),wanders,present
+one grid,75,harmonic 1 vs 3,13.709,1.0547,6.003,11.93,moves with it (noise in the weaker),wanders,present
+one grid,75,harmonic 1 vs 4,4.174,0.948,6.003,3.817,agrees (RMS within 10 mHz),wanders,present
+one grid,76,harmonic 1 vs 2,1.718,1.0176,13.86,1.697,agrees (RMS within 10 mHz),wanders,present
+one grid,76,harmonic 1 vs 3,1.197,1.0017,13.86,1.033,agrees (RMS within 10 mHz),wanders,present
+one grid,76,harmonic 1 vs 4,6.098,1.0889,13.86,7.423,agrees (RMS within 10 mHz),wanders,present
+one grid,77,harmonic 1 vs 2,7.297,0.8202,8.323,7.583,agrees (RMS within 10 mHz),wanders,present
+one grid,77,harmonic 1 vs 3,7.33,0.8889,8.323,7.824,agrees (RMS within 10 mHz),wanders,present
+one grid,77,harmonic 1 vs 4,10.024,1.0063,8.323,9.458,moves with it (noise in the weaker),wanders,present
+one grid,78,harmonic 1 vs 2,1.107,1.0128,6.193,1.07,agrees (RMS within 10 mHz),wanders,present
+one grid,78,harmonic 1 vs 3,0.631,1.0028,6.144,0.527,agrees (RMS within 10 mHz),wanders,present
+one grid,78,harmonic 1 vs 4,1.792,1.012,6.193,1.53,agrees (RMS within 10 mHz),wanders,present
+one grid,79,harmonic 1 vs 2,3.912,0.8912,4.752,3.421,agrees (RMS within 10 mHz),wanders,present
+one grid,79,harmonic 1 vs 3,2.247,0.9167,4.752,2.075,agrees (RMS within 10 mHz),wanders,present
+one grid,79,harmonic 1 vs 4,11.974,0.8712,4.752,12.07,untested (steadier varies < 5 mHz),wanders,present
+one grid,80,harmonic 1 vs 2,2.118,0.9982,10.586,1.633,agrees (RMS within 10 mHz),wanders,present
+one grid,80,harmonic 1 vs 3,12.138,0.846,10.776,11.162,moves with it (noise in the weaker),wanders,present
+one grid,80,harmonic 1 vs 4,17.288,1.1218,10.776,16.749,moves with it (noise in the weaker),wanders,present
+one grid,81,harmonic 1 vs 2,10.058,0.8604,7.194,8.98,moves with it (noise in the weaker),wanders,present
+one grid,81,harmonic 1 vs 3,7.112,0.9872,7.194,6.625,agrees (RMS within 10 mHz),wanders,present
+one grid,81,harmonic 1 vs 4,9.775,0.9926,7.194,13.095,agrees (RMS within 10 mHz),wanders,present
+one grid,82,harmonic 1 vs 2,4.734,1.0111,21.283,4.439,agrees (RMS within 10 mHz),wanders,present
+one grid,82,harmonic 1 vs 3,3.111,1.0211,21.283,3.014,agrees (RMS within 10 mHz),wanders,present
+one grid,82,harmonic 1 vs 4,9.529,0.9997,21.283,9.058,agrees (RMS within 10 mHz),wanders,present
+one grid,83,harmonic 1 vs 2,6.025,0.916,8.659,5.478,agrees (RMS within 10 mHz),wanders,present
+one grid,83,harmonic 1 vs 3,12.948,1.0513,8.659,12.075,moves with it (noise in the weaker),wanders,present
+one grid,83,harmonic 1 vs 4,1.914,1.0073,8.385,1.397,agrees (RMS within 10 mHz),wanders,present
+one grid,84,harmonic 1 vs 2,11.886,0.9239,8.964,11.765,moves with it (noise in the weaker),wanders,present
+one grid,84,harmonic 1 vs 3,1.822,0.9874,8.89,1.368,agrees (RMS within 10 mHz),wanders,present
+one grid,84,harmonic 1 vs 4,7.171,1.0615,8.964,7.364,agrees (RMS within 10 mHz),wanders,present
+one grid,85,harmonic 1 vs 2,13.057,0.5083,5.165,14.438,moves with it (noise in the weaker),wanders,present
+one grid,85,harmonic 1 vs 3,4.602,1.0292,5.165,4.665,agrees (RMS within 10 mHz),wanders,present
+one grid,85,harmonic 1 vs 4,19.746,1.0181,5.165,17.361,moves with it (noise in the weaker),wanders,present
+one grid,86,harmonic 1 vs 2,4.173,1.0282,14.767,3.576,agrees (RMS within 10 mHz),wanders,present
+one grid,86,harmonic 1 vs 3,5.949,1.0666,14.767,6.258,agrees (RMS within 10 mHz),wanders,present
+one grid,86,harmonic 1 vs 4,8.014,0.9929,14.767,6.956,agrees (RMS within 10 mHz),wanders,present
+one grid,87,harmonic 1 vs 2,19.024,1.0717,6.632,17.352,moves with it (noise in the weaker),wanders,present
+one grid,87,harmonic 1 vs 3,14.003,0.8676,6.632,14.904,moves with it (noise in the weaker),wanders,present
+one grid,87,harmonic 1 vs 4,8.801,0.9731,6.632,9.565,agrees (RMS within 10 mHz),wanders,present
+one grid,88,harmonic 1 vs 2,13.55,0.8405,11.334,14.182,moves with it (noise in the weaker),wanders,present
+one grid,88,harmonic 1 vs 3,4.205,1.0015,11.334,2.995,agrees (RMS within 10 mHz),wanders,present
+one grid,88,harmonic 1 vs 4,6.73,1.0202,11.334,6.402,agrees (RMS within 10 mHz),wanders,present
+one grid,89,harmonic 1 vs 2,6.921,0.7575,8.699,8.099,agrees (RMS within 10 mHz),wanders,present
+one grid,89,harmonic 1 vs 3,17.338,1.0027,8.699,16.395,moves with it (noise in the weaker),wanders,present
+one grid,89,harmonic 1 vs 4,11.972,0.9373,8.699,12.501,moves with it (noise in the weaker),wanders,present
+one grid,90,harmonic 1 vs 2,19.684,0.5614,6.384,16.857,moves with it (noise in the weaker),wanders,present
+one grid,90,harmonic 1 vs 3,4.512,1.0672,6.384,3.956,agrees (RMS within 10 mHz),wanders,present
+one grid,90,harmonic 1 vs 4,11.123,1.076,6.384,12.686,moves with it (noise in the weaker),wanders,present
+one grid,91,harmonic 1 vs 2,5.149,0.9881,10.304,4.422,agrees (RMS within 10 mHz),wanders,present
+one grid,91,harmonic 1 vs 3,1.319,1.0233,10.304,1.435,agrees (RMS within 10 mHz),wanders,present
+one grid,91,harmonic 1 vs 4,1.175,1.0064,10.304,0.931,agrees (RMS within 10 mHz),wanders,present
+one grid,92,harmonic 1 vs 2,2.659,1.0079,9.922,3.013,agrees (RMS within 10 mHz),wanders,present
+one grid,92,harmonic 1 vs 3,3.108,0.9576,10.315,3.535,agrees (RMS within 10 mHz),wanders,present
+one grid,92,harmonic 1 vs 4,3.169,0.9567,10.294,3.161,agrees (RMS within 10 mHz),wanders,present
+one grid,93,harmonic 1 vs 2,2.227,1.0233,10.486,2.133,agrees (RMS within 10 mHz),wanders,present
+one grid,93,harmonic 1 vs 3,9.164,0.9153,10.486,10.275,agrees (RMS within 10 mHz),wanders,present
+one grid,93,harmonic 1 vs 4,10.666,1.2589,10.486,12.028,moves with it (noise in the weaker),wanders,present
+one grid,94,harmonic 1 vs 2,3.121,0.9997,14.69,2.927,agrees (RMS within 10 mHz),wanders,present
+one grid,94,harmonic 1 vs 3,9.285,0.9427,14.69,12.033,agrees (RMS within 10 mHz),wanders,present
+one grid,94,harmonic 1 vs 4,8.99,0.9831,14.69,8.893,agrees (RMS within 10 mHz),wanders,present
+one grid,95,harmonic 1 vs 2,2.966,0.9458,5.747,3.134,agrees (RMS within 10 mHz),wanders,present
+one grid,95,harmonic 1 vs 3,0.904,0.9985,5.684,0.727,agrees (RMS within 10 mHz),wanders,present
+one grid,95,harmonic 1 vs 4,1.094,0.9924,5.685,1.059,agrees (RMS within 10 mHz),wanders,present
+one grid,96,harmonic 1 vs 2,2.266,0.954,5.578,2.162,agrees (RMS within 10 mHz),wanders,present
+one grid,96,harmonic 1 vs 3,6.709,1.1831,5.578,6.35,agrees (RMS within 10 mHz),wanders,present
+one grid,96,harmonic 1 vs 4,10.104,0.9398,5.578,9.837,moves with it (noise in the weaker),wanders,present
+one grid,97,harmonic 1 vs 2,9.847,0.9116,5.572,9.404,agrees (RMS within 10 mHz),wanders,present
+one grid,97,harmonic 1 vs 3,3.573,0.894,5.572,3.098,agrees (RMS within 10 mHz),wanders,present
+one grid,97,harmonic 1 vs 4,13.484,0.6066,5.572,13.339,moves with it (noise in the weaker),wanders,present
+one grid,98,harmonic 1 vs 2,11.24,1.0158,11.342,10.036,moves with it (noise in the weaker),wanders,present
+one grid,98,harmonic 1 vs 3,17.499,1.2182,11.342,15.863,moves with it (noise in the weaker),wanders,present
+one grid,98,harmonic 1 vs 4,2.574,1.0403,11.342,1.951,agrees (RMS within 10 mHz),wanders,present
+one grid,99,harmonic 1 vs 2,17.028,0.9172,7.898,14.075,moves with it (noise in the weaker),wanders,present
+one grid,99,harmonic 1 vs 3,3.934,0.9437,7.898,3.616,agrees (RMS within 10 mHz),wanders,present
+one grid,99,harmonic 1 vs 4,12.589,0.6238,7.898,12.761,moves with it (noise in the weaker),wanders,present
+one grid,100,harmonic 1 vs 2,12.192,1.143,13.621,12.789,moves with it (noise in the weaker),wanders,present
+one grid,100,harmonic 1 vs 3,10.213,0.9954,13.621,10.829,moves with it (noise in the weaker),wanders,present
+one grid,100,harmonic 1 vs 4,3.321,1.0237,13.621,2.877,agrees (RMS within 10 mHz),wanders,present
+one grid,101,harmonic 1 vs 2,3.011,0.9834,6.915,2.94,agrees (RMS within 10 mHz),wanders,present
+one grid,101,harmonic 1 vs 3,10.568,1.0515,6.915,10.89,moves with it (noise in the weaker),wanders,present
+one grid,101,harmonic 1 vs 4,10.374,1.2184,6.915,9.634,moves with it (noise in the weaker),wanders,present
+one grid,102,harmonic 1 vs 2,4.746,1.0578,6.597,4.432,agrees (RMS within 10 mHz),wanders,present
+one grid,102,harmonic 1 vs 3,4.856,0.8381,6.597,4.431,agrees (RMS within 10 mHz),wanders,present
+one grid,102,harmonic 1 vs 4,6.646,1.0587,6.597,6.237,agrees (RMS within 10 mHz),wanders,present
+one grid,103,harmonic 1 vs 2,8.807,0.9683,11.963,7.828,agrees (RMS within 10 mHz),wanders,present
+one grid,103,harmonic 1 vs 3,9.086,0.9778,11.963,10.793,agrees (RMS within 10 mHz),wanders,present
+one grid,103,harmonic 1 vs 4,9.721,1.0607,11.963,10.26,agrees (RMS within 10 mHz),wanders,present
+one grid,104,harmonic 1 vs 2,21.572,1.0033,18.223,19.193,moves with it (noise in the weaker),wanders,present
+one grid,104,harmonic 1 vs 3,14.595,0.9132,18.223,16.303,moves with it (noise in the weaker),wanders,present
+one grid,104,harmonic 1 vs 4,8.627,0.9266,18.223,9.035,agrees (RMS within 10 mHz),wanders,present
+one grid,105,harmonic 1 vs 2,5.131,1.0339,14.276,5.05,agrees (RMS within 10 mHz),wanders,present
+one grid,105,harmonic 1 vs 3,10.049,0.9326,14.276,8.361,moves with it (noise in the weaker),wanders,present
+one grid,105,harmonic 1 vs 4,16.266,1.0675,14.276,17.47,moves with it (noise in the weaker),wanders,present
+one grid,106,harmonic 1 vs 2,2.589,0.9817,10.048,3.111,agrees (RMS within 10 mHz),wanders,present
+one grid,106,harmonic 1 vs 3,13.671,1.307,10.048,12.315,moves with it (noise in the weaker),wanders,present
+one grid,106,harmonic 1 vs 4,8.939,0.9873,10.048,9.797,agrees (RMS within 10 mHz),wanders,present
+one grid,107,harmonic 1 vs 2,8.02,0.9621,6.027,8.345,agrees (RMS within 10 mHz),wanders,present
+one grid,107,harmonic 1 vs 3,12.603,0.8109,6.027,13.255,moves with it (noise in the weaker),wanders,present
+one grid,107,harmonic 1 vs 4,3.034,1.0158,6.027,2.695,agrees (RMS within 10 mHz),wanders,present
+one grid,108,harmonic 1 vs 2,2.06,0.9933,13.659,1.812,agrees (RMS within 10 mHz),wanders,present
+one grid,108,harmonic 1 vs 3,8.802,0.9834,13.718,8.523,agrees (RMS within 10 mHz),wanders,present
+one grid,108,harmonic 1 vs 4,6.68,0.997,13.718,6.273,agrees (RMS within 10 mHz),wanders,present
+one grid,109,harmonic 1 vs 2,10.365,0.283,5.803,9.728,moves independently,wanders,incoherent
+one grid,109,harmonic 1 vs 3,20.793,1.0231,5.803,20.368,moves with it (noise in the weaker),wanders,incoherent
+one grid,109,harmonic 1 vs 4,9.3,0.9671,5.803,8.773,agrees (RMS within 10 mHz),wanders,incoherent
+one grid,110,harmonic 1 vs 2,8.831,0.5115,6.241,9.367,agrees (RMS within 10 mHz),wanders,present
+one grid,110,harmonic 1 vs 3,13.841,0.944,6.241,13.896,moves with it (noise in the weaker),wanders,present
+one grid,110,harmonic 1 vs 4,12.235,0.8218,6.241,11.733,moves with it (noise in the weaker),wanders,present
+one grid,111,harmonic 1 vs 2,6.88,1.1749,7.108,6.602,agrees (RMS within 10 mHz),wanders,present
+one grid,111,harmonic 1 vs 3,4.825,1.1881,7.108,4.797,agrees (RMS within 10 mHz),wanders,present
+one grid,111,harmonic 1 vs 4,3.463,1.0214,7.108,3.011,agrees (RMS within 10 mHz),wanders,present
+one grid,112,harmonic 1 vs 2,7.876,1.0197,9.446,8.696,agrees (RMS within 10 mHz),wanders,present
+one grid,112,harmonic 1 vs 3,9.877,0.9594,9.446,8.376,agrees (RMS within 10 mHz),wanders,present
+one grid,112,harmonic 1 vs 4,7.164,1.1334,9.446,7.778,agrees (RMS within 10 mHz),wanders,present
+one grid,113,harmonic 1 vs 2,6.963,1.0418,11.423,7.352,agrees (RMS within 10 mHz),wanders,present
+one grid,113,harmonic 1 vs 3,2.791,0.9873,11.423,2.815,agrees (RMS within 10 mHz),wanders,present
+one grid,113,harmonic 1 vs 4,1.668,0.9977,11.328,1.375,agrees (RMS within 10 mHz),wanders,present
+one grid,114,harmonic 1 vs 2,3.259,1.0107,13.539,2.907,agrees (RMS within 10 mHz),wanders,present
+one grid,114,harmonic 1 vs 3,3.708,0.9679,13.539,4.5,agrees (RMS within 10 mHz),wanders,present
+one grid,114,harmonic 1 vs 4,4.14,1.031,13.539,4.611,agrees (RMS within 10 mHz),wanders,present
+one grid,115,harmonic 1 vs 2,3.488,1.0807,4.347,3.654,agrees (RMS within 10 mHz),wanders,present
+one grid,115,harmonic 1 vs 3,1.394,0.9799,4.347,1.517,agrees (RMS within 10 mHz),wanders,present
+one grid,115,harmonic 1 vs 4,3.17,1.1367,4.347,3.252,agrees (RMS within 10 mHz),wanders,present
+one grid,116,harmonic 1 vs 2,4.097,1.0231,11.556,3.867,agrees (RMS within 10 mHz),wanders,present
+one grid,116,harmonic 1 vs 3,15.068,1.003,11.556,14.233,moves with it (noise in the weaker),wanders,present
+one grid,116,harmonic 1 vs 4,6.817,1.0443,11.556,6.045,agrees (RMS within 10 mHz),wanders,present
+one grid,117,harmonic 1 vs 2,8.895,0.9364,11.833,8.619,agrees (RMS within 10 mHz),wanders,present
+one grid,117,harmonic 1 vs 3,2.098,0.9928,11.833,2.054,agrees (RMS within 10 mHz),wanders,present
+one grid,117,harmonic 1 vs 4,2.33,0.9954,11.833,2.275,agrees (RMS within 10 mHz),wanders,present
+one grid,118,harmonic 1 vs 2,5.594,0.8266,4.373,5.94,agrees (RMS within 10 mHz),wanders,present
+one grid,118,harmonic 1 vs 3,6.029,0.9786,4.373,4.804,agrees (RMS within 10 mHz),wanders,present
+one grid,118,harmonic 1 vs 4,7.589,1.1143,4.373,8.668,agrees (RMS within 10 mHz),wanders,present
+one grid,119,harmonic 1 vs 2,5.795,0.8286,4.619,5.513,agrees (RMS within 10 mHz),wanders,present
+one grid,119,harmonic 1 vs 3,4.703,1.0725,4.619,4.766,agrees (RMS within 10 mHz),wanders,present
+one grid,119,harmonic 1 vs 4,7.008,1.0233,4.619,7.386,agrees (RMS within 10 mHz),wanders,present
+one grid,120,harmonic 1 vs 2,1.387,0.9991,12.551,1.353,agrees (RMS within 10 mHz),wanders,present
+one grid,120,harmonic 1 vs 3,7.711,1.0378,12.616,8.743,agrees (RMS within 10 mHz),wanders,present
+one grid,120,harmonic 1 vs 4,8.864,1.1161,12.616,9.133,agrees (RMS within 10 mHz),wanders,present
+one grid,121,harmonic 1 vs 2,2.039,0.9819,9.708,1.707,agrees (RMS within 10 mHz),wanders,present
+one grid,121,harmonic 1 vs 3,4.093,0.9791,9.737,3.482,agrees (RMS within 10 mHz),wanders,present
+one grid,121,harmonic 1 vs 4,13.533,0.9719,9.737,10.443,moves with it (noise in the weaker),wanders,present
+one grid,122,harmonic 1 vs 2,5.889,0.8759,11.238,5.562,agrees (RMS within 10 mHz),wanders,present
+one grid,122,harmonic 1 vs 3,9.92,0.9449,11.379,10.776,agrees (RMS within 10 mHz),wanders,present
+one grid,122,harmonic 1 vs 4,6.443,1.0792,11.379,7.648,agrees (RMS within 10 mHz),wanders,present
+one grid,123,harmonic 1 vs 2,3.296,0.9836,11.43,3.684,agrees (RMS within 10 mHz),wanders,present
+one grid,123,harmonic 1 vs 3,2.507,0.9914,11.43,2.667,agrees (RMS within 10 mHz),wanders,present
+one grid,123,harmonic 1 vs 4,1.815,1.0143,11.43,1.794,agrees (RMS within 10 mHz),wanders,present
+one grid,124,harmonic 1 vs 2,21.67,1.0631,8.571,21.921,moves with it (noise in the weaker),wanders,present
+one grid,124,harmonic 1 vs 3,7.727,0.8249,8.571,6.339,agrees (RMS within 10 mHz),wanders,present
+one grid,124,harmonic 1 vs 4,4.615,0.9042,8.571,3.767,agrees (RMS within 10 mHz),wanders,present
+one grid,125,harmonic 1 vs 2,4.762,0.9406,12.29,4.975,agrees (RMS within 10 mHz),wanders,present
+one grid,125,harmonic 1 vs 3,15.793,1.0131,12.29,18.339,moves with it (noise in the weaker),wanders,present
+one grid,125,harmonic 1 vs 4,6.929,0.9369,12.29,7.071,agrees (RMS within 10 mHz),wanders,present
+one grid,126,harmonic 1 vs 2,7.668,0.9949,10.419,8.111,agrees (RMS within 10 mHz),wanders,present
+one grid,126,harmonic 1 vs 3,13.985,1.1412,10.419,13.821,moves with it (noise in the weaker),wanders,present
+one grid,126,harmonic 1 vs 4,11.608,0.7704,10.419,11.472,moves with it (noise in the weaker),wanders,present
+one grid,127,harmonic 1 vs 2,7.622,1.029,11.616,8.453,agrees (RMS within 10 mHz),wanders,present
+one grid,127,harmonic 1 vs 3,6.513,0.9799,11.616,7.397,agrees (RMS within 10 mHz),wanders,present
+one grid,127,harmonic 1 vs 4,9.595,1.1385,11.616,9.545,agrees (RMS within 10 mHz),wanders,present
+one grid,128,harmonic 1 vs 2,3.191,1.0261,10.408,3.245,agrees (RMS within 10 mHz),wanders,present
+one grid,128,harmonic 1 vs 3,1.435,0.9946,10.365,1.034,agrees (RMS within 10 mHz),wanders,present
+one grid,128,harmonic 1 vs 4,4.373,1.0141,10.408,4.568,agrees (RMS within 10 mHz),wanders,present
+one grid,129,harmonic 1 vs 2,2.689,0.992,10.457,2.543,agrees (RMS within 10 mHz),wanders,present
+one grid,129,harmonic 1 vs 3,4.722,0.9265,10.457,5.15,agrees (RMS within 10 mHz),wanders,present
+one grid,129,harmonic 1 vs 4,4.956,1.0133,10.457,5.323,agrees (RMS within 10 mHz),wanders,present
+one grid,130,harmonic 1 vs 2,21.653,0.1625,6.434,18.929,moves independently,wanders,incoherent
+one grid,130,harmonic 1 vs 3,5.823,0.8094,6.434,5.186,agrees (RMS within 10 mHz),wanders,incoherent
+one grid,130,harmonic 1 vs 4,4.45,0.9041,6.434,3.99,agrees (RMS within 10 mHz),wanders,incoherent
+one grid,131,harmonic 1 vs 2,14.62,0.5096,5.979,13.481,moves with it (noise in the weaker),wanders,present
+one grid,131,harmonic 1 vs 3,10.532,1.3299,5.979,11.972,moves with it (noise in the weaker),wanders,present
+one grid,131,harmonic 1 vs 4,3.607,0.903,5.979,3.768,agrees (RMS within 10 mHz),wanders,present
+one grid,132,harmonic 1 vs 2,4.34,0.9641,11.731,5.289,agrees (RMS within 10 mHz),wanders,present
+one grid,132,harmonic 1 vs 3,13.106,1.3462,12.073,13.324,moves with it (noise in the weaker),wanders,present
+one grid,132,harmonic 1 vs 4,15.448,1.0457,12.073,15.695,moves with it (noise in the weaker),wanders,present
+one grid,133,harmonic 1 vs 2,10.035,0.9753,15.863,9.523,moves with it (noise in the weaker),wanders,present
+one grid,133,harmonic 1 vs 3,12.085,0.979,15.863,9.854,moves with it (noise in the weaker),wanders,present
+one grid,133,harmonic 1 vs 4,13.153,1.0917,15.863,13.293,moves with it (noise in the weaker),wanders,present
+one grid,134,harmonic 1 vs 2,3.007,1.019,8.004,2.739,agrees (RMS within 10 mHz),wanders,present
+one grid,134,harmonic 1 vs 3,1.332,1.0152,7.786,1.318,agrees (RMS within 10 mHz),wanders,present
+one grid,134,harmonic 1 vs 4,1.462,1.0051,7.834,1.384,agrees (RMS within 10 mHz),wanders,present
+one grid,135,harmonic 1 vs 2,5.414,0.8584,6.53,4.554,agrees (RMS within 10 mHz),wanders,present
+one grid,135,harmonic 1 vs 3,11.383,0.615,6.53,13.699,moves with it (noise in the weaker),wanders,present
+one grid,135,harmonic 1 vs 4,6.025,0.8004,6.53,5.737,agrees (RMS within 10 mHz),wanders,present
+one grid,136,harmonic 1 vs 2,3.201,1.0194,8.268,2.865,agrees (RMS within 10 mHz),wanders,present
+one grid,136,harmonic 1 vs 3,8.164,1.0657,8.268,8.065,agrees (RMS within 10 mHz),wanders,present
+one grid,136,harmonic 1 vs 4,1.99,1.0057,8.268,1.621,agrees (RMS within 10 mHz),wanders,present
+one grid,137,harmonic 1 vs 2,16.353,0.8906,12.758,16.224,moves with it (noise in the weaker),wanders,present
+one grid,137,harmonic 1 vs 3,4.488,0.9424,12.758,4.129,agrees (RMS within 10 mHz),wanders,present
+one grid,137,harmonic 1 vs 4,14.424,0.9917,12.758,15.014,moves with it (noise in the weaker),wanders,present
+one grid,138,harmonic 1 vs 2,3.437,0.895,5.723,2.891,agrees (RMS within 10 mHz),wanders,present
+one grid,138,harmonic 1 vs 3,7.556,0.8944,5.723,6.024,agrees (RMS within 10 mHz),wanders,present
+one grid,138,harmonic 1 vs 4,17.651,0.8145,5.723,16.485,moves with it (noise in the weaker),wanders,present
+one grid,139,harmonic 1 vs 2,6.824,1.0125,8.693,7.079,agrees (RMS within 10 mHz),wanders,present
+one grid,139,harmonic 1 vs 3,2.274,1.0005,8.693,2.059,agrees (RMS within 10 mHz),wanders,present
+one grid,139,harmonic 1 vs 4,10.294,1.1605,8.693,10.732,moves with it (noise in the weaker),wanders,present
+one grid,140,harmonic 1 vs 2,3.554,0.9866,6.595,4.065,agrees (RMS within 10 mHz),wanders,present
+one grid,140,harmonic 1 vs 3,5.069,1.0735,6.595,5.096,agrees (RMS within 10 mHz),wanders,present
+one grid,140,harmonic 1 vs 4,7.409,0.8527,6.595,6.498,agrees (RMS within 10 mHz),wanders,present
+one grid,141,harmonic 1 vs 2,9.977,0.8786,11.575,9.58,agrees (RMS within 10 mHz),wanders,present
+one grid,141,harmonic 1 vs 3,3.795,1.0087,11.575,3.274,agrees (RMS within 10 mHz),wanders,present
+one grid,141,harmonic 1 vs 4,8.941,0.9269,11.575,8.177,agrees (RMS within 10 mHz),wanders,present
+one grid,142,harmonic 1 vs 2,5.022,0.984,6.642,4.441,agrees (RMS within 10 mHz),wanders,present
+one grid,142,harmonic 1 vs 3,4.165,0.9431,6.642,4.77,agrees (RMS within 10 mHz),wanders,present
+one grid,142,harmonic 1 vs 4,3.632,0.9353,6.642,3.585,agrees (RMS within 10 mHz),wanders,present
+one grid,143,harmonic 1 vs 2,2.31,1.0,9.536,2.039,agrees (RMS within 10 mHz),wanders,present
+one grid,143,harmonic 1 vs 3,10.052,1.0137,9.805,10.588,moves with it (noise in the weaker),wanders,present
+one grid,143,harmonic 1 vs 4,2.655,0.981,9.624,3.068,agrees (RMS within 10 mHz),wanders,present
+one grid,144,harmonic 1 vs 2,4.994,1.0852,9.249,4.908,agrees (RMS within 10 mHz),wanders,present
+one grid,144,harmonic 1 vs 3,7.329,1.0891,9.249,6.434,agrees (RMS within 10 mHz),wanders,present
+one grid,144,harmonic 1 vs 4,2.376,0.9924,9.012,2.257,agrees (RMS within 10 mHz),wanders,present
+one grid,145,harmonic 1 vs 2,8.205,0.9161,15.659,7.324,agrees (RMS within 10 mHz),wanders,present
+one grid,145,harmonic 1 vs 3,13.121,0.863,15.659,14.249,moves with it (noise in the weaker),wanders,present
+one grid,145,harmonic 1 vs 4,3.731,1.0122,15.659,3.394,agrees (RMS within 10 mHz),wanders,present
+one grid,146,harmonic 1 vs 2,2.895,1.0427,11.769,2.509,agrees (RMS within 10 mHz),wanders,present
+one grid,146,harmonic 1 vs 3,5.229,1.0265,11.769,4.626,agrees (RMS within 10 mHz),wanders,present
+one grid,146,harmonic 1 vs 4,1.219,1.0031,11.672,1.199,agrees (RMS within 10 mHz),wanders,present
+one grid,147,harmonic 1 vs 2,1.631,0.9997,8.247,1.267,agrees (RMS within 10 mHz),wanders,present
+one grid,147,harmonic 1 vs 3,4.762,1.1273,8.247,4.734,agrees (RMS within 10 mHz),wanders,present
+one grid,147,harmonic 1 vs 4,7.073,0.9668,8.247,7.055,agrees (RMS within 10 mHz),wanders,present
+one grid,148,harmonic 1 vs 2,23.727,0.8663,8.938,21.475,moves with it (noise in the weaker),wanders,present
+one grid,148,harmonic 1 vs 3,14.267,1.1868,8.938,15.714,moves with it (noise in the weaker),wanders,present
+one grid,148,harmonic 1 vs 4,16.177,0.6143,8.938,18.779,moves with it (noise in the weaker),wanders,present
+one grid,149,harmonic 1 vs 2,4.577,0.9791,7.312,4.135,agrees (RMS within 10 mHz),wanders,present
+one grid,149,harmonic 1 vs 3,2.518,1.0139,7.312,2.712,agrees (RMS within 10 mHz),wanders,present
+one grid,149,harmonic 1 vs 4,9.802,0.8781,7.312,9.734,agrees (RMS within 10 mHz),wanders,present
+independent tones,0,harmonic 1 vs 2,14.602,-0.812,6.739,0.675,moves independently,wanders,incoherent
+independent tones,0,harmonic 1 vs 3,9.971,0.0673,5.63,4.799,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,0,harmonic 1 vs 4,10.184,0.0928,6.24,4.252,moves independently,wanders,incoherent
+independent tones,1,harmonic 1 vs 2,17.454,-0.1582,5.323,4.927,moves independently,wanders,incoherent
+independent tones,1,harmonic 1 vs 3,9.449,0.3796,5.323,0.783,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,1,harmonic 1 vs 4,10.573,-0.1199,5.323,6.301,moves independently,wanders,incoherent
+independent tones,2,harmonic 1 vs 2,18.645,0.3439,5.796,1.99,moves independently,wanders,incoherent
+independent tones,2,harmonic 1 vs 3,19.884,0.7218,5.796,9.505,moves with it (noise in the weaker),wanders,incoherent
+independent tones,2,harmonic 1 vs 4,31.754,-1.5,5.796,8.971,moves independently,wanders,incoherent
+independent tones,3,harmonic 1 vs 2,23.068,-0.9182,7.205,9.163,moves independently,wanders,incoherent
+independent tones,3,harmonic 1 vs 3,24.704,-0.0503,7.205,10.752,moves independently,wanders,incoherent
+independent tones,3,harmonic 1 vs 4,24.001,0.3075,7.205,10.702,moves independently,wanders,incoherent
+independent tones,4,harmonic 1 vs 2,25.034,0.3168,12.115,10.802,moves independently,wanders,incoherent
+independent tones,4,harmonic 1 vs 3,31.364,-0.1154,11.024,11.395,moves independently,wanders,incoherent
+independent tones,4,harmonic 1 vs 4,30.293,-0.5763,14.302,12.172,moves independently,wanders,incoherent
+independent tones,5,harmonic 1 vs 2,23.133,0.4243,10.498,13.703,moves independently,wanders,incoherent
+independent tones,5,harmonic 1 vs 3,19.26,0.0621,9.836,9.907,moves independently,wanders,incoherent
+independent tones,5,harmonic 1 vs 4,34.654,-0.3886,8.223,6.56,moves independently,wanders,incoherent
+independent tones,6,harmonic 1 vs 2,23.057,-0.8547,7.398,5.611,moves independently,wanders,incoherent
+independent tones,6,harmonic 1 vs 3,29.879,-1.5,7.398,7.973,moves independently,wanders,incoherent
+independent tones,6,harmonic 1 vs 4,11.675,-0.0041,5.622,3.634,moves independently,wanders,incoherent
+independent tones,7,harmonic 1 vs 2,51.429,-0.2488,18.333,20.804,moves independently,wanders,incoherent
+independent tones,7,harmonic 1 vs 3,26.507,1.3789,7.588,4.849,moves with it (noise in the weaker),wanders,incoherent
+independent tones,7,harmonic 1 vs 4,58.213,-0.3641,18.282,11.018,moves independently,wanders,incoherent
+independent tones,8,harmonic 1 vs 2,18.493,0.8322,7.664,2.287,moves with it (noise in the weaker),wanders,incoherent
+independent tones,8,harmonic 1 vs 3,13.779,-0.4881,7.664,4.025,moves independently,wanders,incoherent
+independent tones,8,harmonic 1 vs 4,10.953,-0.0234,7.436,3.983,moves independently,wanders,incoherent
+independent tones,9,harmonic 1 vs 2,20.696,-0.463,6.759,14.744,moves independently,wanders,incoherent
+independent tones,9,harmonic 1 vs 3,20.404,-0.3897,6.759,16.365,moves independently,wanders,incoherent
+independent tones,9,harmonic 1 vs 4,25.796,-0.715,6.759,11.218,moves independently,wanders,incoherent
+independent tones,10,harmonic 1 vs 2,18.36,0.4296,15.837,12.586,moves independently,wanders,incoherent
+independent tones,10,harmonic 1 vs 3,26.34,0.2639,15.837,19.184,moves independently,wanders,incoherent
+independent tones,10,harmonic 1 vs 4,36.616,0.4683,15.837,16.274,moves independently,wanders,incoherent
+independent tones,11,harmonic 1 vs 2,23.575,-1.199,5.456,3.496,moves independently,wanders,incoherent
+independent tones,11,harmonic 1 vs 3,16.975,-0.7377,5.456,6.567,moves independently,wanders,incoherent
+independent tones,11,harmonic 1 vs 4,20.247,-0.0209,5.456,5.663,moves independently,wanders,incoherent
+independent tones,12,harmonic 1 vs 2,15.571,-0.2227,9.007,1.26,moves independently,wanders,incoherent
+independent tones,12,harmonic 1 vs 3,17.538,0.0287,7.474,3.66,moves independently,wanders,incoherent
+independent tones,12,harmonic 1 vs 4,22.01,-0.8485,9.007,4.299,moves independently,wanders,incoherent
+independent tones,13,harmonic 1 vs 2,11.39,-0.5962,5.439,3.427,moves independently,wanders,incoherent
+independent tones,13,harmonic 1 vs 3,12.721,0.2714,8.045,6.01,moves independently,wanders,incoherent
+independent tones,13,harmonic 1 vs 4,30.656,0.4761,8.045,6.611,moves independently,wanders,incoherent
+independent tones,14,harmonic 1 vs 2,23.561,-0.3626,5.939,20.553,moves independently,wanders,incoherent
+independent tones,14,harmonic 1 vs 3,24.006,0.0892,5.939,21.124,moves independently,wanders,incoherent
+independent tones,14,harmonic 1 vs 4,17.954,0.6707,5.939,12.629,moves with it (noise in the weaker),wanders,incoherent
+independent tones,15,harmonic 1 vs 2,12.0,0.5781,7.55,9.093,moves with it (noise in the weaker),wanders,present
+independent tones,15,harmonic 1 vs 3,18.267,0.545,7.55,11.704,moves with it (noise in the weaker),wanders,present
+independent tones,15,harmonic 1 vs 4,7.793,0.4847,6.078,2.939,agrees (RMS within 10 mHz),wanders,present
+independent tones,16,harmonic 1 vs 2,20.489,0.5813,9.534,7.518,moves with it (noise in the weaker),wanders,incoherent
+independent tones,16,harmonic 1 vs 3,11.845,0.8778,9.534,3.9,moves with it (noise in the weaker),wanders,incoherent
+independent tones,16,harmonic 1 vs 4,20.773,-0.1019,9.534,7.849,moves independently,wanders,incoherent
+independent tones,17,harmonic 1 vs 2,31.81,-0.6972,9.54,4.37,moves independently,wanders,incoherent
+independent tones,17,harmonic 1 vs 3,12.869,0.7168,4.994,2.621,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,17,harmonic 1 vs 4,15.854,0.4079,9.54,12.603,moves independently,wanders,incoherent
+independent tones,18,harmonic 1 vs 2,13.002,-0.3758,7.69,2.204,moves independently,wanders,incoherent
+independent tones,18,harmonic 1 vs 3,12.421,-0.2101,7.836,4.115,moves independently,wanders,incoherent
+independent tones,18,harmonic 1 vs 4,19.682,-0.3698,7.836,2.721,moves independently,wanders,incoherent
+independent tones,19,harmonic 1 vs 2,19.471,-0.3695,11.624,4.993,moves independently,wanders,incoherent
+independent tones,19,harmonic 1 vs 3,12.347,0.5758,9.929,5.149,moves with it (noise in the weaker),wanders,incoherent
+independent tones,19,harmonic 1 vs 4,16.613,-0.7732,6.798,1.995,moves independently,wanders,incoherent
+independent tones,20,harmonic 1 vs 2,12.147,-0.2499,6.74,5.091,moves independently,wanders,incoherent
+independent tones,20,harmonic 1 vs 3,30.098,1.6299,8.594,6.519,moves with it (noise in the weaker),wanders,incoherent
+independent tones,20,harmonic 1 vs 4,13.627,0.093,8.594,4.308,moves independently,wanders,incoherent
+independent tones,21,harmonic 1 vs 2,9.45,0.5588,6.92,4.87,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,21,harmonic 1 vs 3,17.241,-0.1242,8.067,7.237,moves independently,wanders,incoherent
+independent tones,21,harmonic 1 vs 4,14.295,-0.1302,8.067,7.389,moves independently,wanders,incoherent
+independent tones,22,harmonic 1 vs 2,23.662,-0.7958,6.763,5.874,moves independently,wanders,incoherent
+independent tones,22,harmonic 1 vs 3,16.623,0.0934,6.763,5.685,moves independently,wanders,incoherent
+independent tones,22,harmonic 1 vs 4,14.914,-0.4671,6.763,5.793,moves independently,wanders,incoherent
+independent tones,23,harmonic 1 vs 2,13.922,0.9417,4.471,3.363,untested (steadier varies < 5 mHz),wanders,present
+independent tones,23,harmonic 1 vs 3,11.941,0.6245,4.471,7.063,untested (steadier varies < 5 mHz),wanders,present
+independent tones,23,harmonic 1 vs 4,36.352,1.0009,4.471,13.05,untested (steadier varies < 5 mHz),wanders,present
+independent tones,24,harmonic 1 vs 2,14.274,-0.7789,3.213,10.81,untested (steadier varies < 5 mHz),wanders,present
+independent tones,24,harmonic 1 vs 3,12.549,0.1572,3.213,8.701,untested (steadier varies < 5 mHz),wanders,present
+independent tones,24,harmonic 1 vs 4,10.35,-0.0415,3.213,6.851,untested (steadier varies < 5 mHz),wanders,present
+independent tones,25,harmonic 1 vs 2,14.183,0.0105,3.091,1.079,untested (steadier varies < 5 mHz),wanders,present
+independent tones,25,harmonic 1 vs 3,12.282,0.1984,3.091,11.063,untested (steadier varies < 5 mHz),wanders,present
+independent tones,25,harmonic 1 vs 4,19.515,0.2994,3.091,1.351,untested (steadier varies < 5 mHz),wanders,present
+independent tones,26,harmonic 1 vs 2,48.021,-0.5811,8.977,4.762,moves independently,wanders,incoherent
+independent tones,26,harmonic 1 vs 3,26.177,0.3344,8.977,9.84,moves independently,wanders,incoherent
+independent tones,26,harmonic 1 vs 4,30.066,-1.0752,8.977,9.696,moves independently,wanders,incoherent
+independent tones,27,harmonic 1 vs 2,11.476,0.1033,7.158,5.262,moves independently,wanders,incoherent
+independent tones,27,harmonic 1 vs 3,19.196,-0.2716,7.158,5.162,moves independently,wanders,incoherent
+independent tones,27,harmonic 1 vs 4,11.155,0.51,7.158,1.691,moves with it (noise in the weaker),wanders,incoherent
+independent tones,28,harmonic 1 vs 2,8.806,-0.7567,4.101,2.615,agrees (RMS within 10 mHz),wanders,present
+independent tones,28,harmonic 1 vs 3,26.848,-0.7901,4.101,4.175,untested (steadier varies < 5 mHz),wanders,present
+independent tones,28,harmonic 1 vs 4,17.043,-1.5,4.101,4.385,untested (steadier varies < 5 mHz),wanders,present
+independent tones,29,harmonic 1 vs 2,21.031,0.0548,4.949,3.294,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,29,harmonic 1 vs 3,19.281,-0.1248,8.58,9.897,moves independently,wanders,incoherent
+independent tones,29,harmonic 1 vs 4,13.155,1.2208,8.58,8.757,moves with it (noise in the weaker),wanders,incoherent
+independent tones,30,harmonic 1 vs 2,13.69,1.4864,6.321,2.085,moves with it (noise in the weaker),wanders,incoherent
+independent tones,30,harmonic 1 vs 3,14.773,0.6897,13.417,6.578,moves with it (noise in the weaker),wanders,incoherent
+independent tones,30,harmonic 1 vs 4,18.97,0.3301,14.713,5.36,moves independently,wanders,incoherent
+independent tones,31,harmonic 1 vs 2,8.234,0.914,7.053,4.196,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,31,harmonic 1 vs 3,13.278,0.4786,9.34,8.566,moves independently,wanders,incoherent
+independent tones,31,harmonic 1 vs 4,14.921,-0.004,9.34,12.925,moves independently,wanders,incoherent
+independent tones,32,harmonic 1 vs 2,15.993,0.2895,6.937,8.095,moves independently,wanders,incoherent
+independent tones,32,harmonic 1 vs 3,14.62,-0.6293,6.187,1.899,moves independently,wanders,incoherent
+independent tones,32,harmonic 1 vs 4,21.146,-0.4716,6.937,12.928,moves independently,wanders,incoherent
+independent tones,33,harmonic 1 vs 2,16.103,-0.5036,6.384,6.188,moves independently,wanders,incoherent
+independent tones,33,harmonic 1 vs 3,21.009,0.0947,6.384,8.42,moves independently,wanders,incoherent
+independent tones,33,harmonic 1 vs 4,12.338,-0.1602,6.208,1.265,moves independently,wanders,incoherent
+independent tones,34,harmonic 1 vs 2,23.742,0.7653,9.13,5.456,moves with it (noise in the weaker),wanders,incoherent
+independent tones,34,harmonic 1 vs 3,21.649,0.0133,6.047,3.03,moves independently,wanders,incoherent
+independent tones,34,harmonic 1 vs 4,25.532,-0.0978,9.851,8.064,moves independently,wanders,incoherent
+independent tones,35,harmonic 1 vs 2,19.259,0.1741,6.57,11.01,moves independently,wanders,incoherent
+independent tones,35,harmonic 1 vs 3,8.592,0.5616,6.57,4.465,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,35,harmonic 1 vs 4,16.107,-0.1646,6.57,13.779,moves independently,wanders,incoherent
+independent tones,36,harmonic 1 vs 2,33.51,-0.0895,10.405,11.306,moves independently,wanders,incoherent
+independent tones,36,harmonic 1 vs 3,42.407,-0.2589,10.405,11.09,moves independently,wanders,incoherent
+independent tones,36,harmonic 1 vs 4,47.764,-0.3765,10.405,9.375,moves independently,wanders,incoherent
+independent tones,37,harmonic 1 vs 2,19.393,1.0176,3.503,1.851,untested (steadier varies < 5 mHz),wanders,present
+independent tones,37,harmonic 1 vs 3,17.361,-0.9806,3.503,14.911,untested (steadier varies < 5 mHz),wanders,present
+independent tones,37,harmonic 1 vs 4,14.845,0.6558,3.503,9.521,untested (steadier varies < 5 mHz),wanders,present
+independent tones,38,harmonic 1 vs 2,19.596,0.9562,4.462,1.259,untested (steadier varies < 5 mHz),wanders,present
+independent tones,38,harmonic 1 vs 3,14.718,1.1466,8.079,2.435,moves with it (noise in the weaker),wanders,present
+independent tones,38,harmonic 1 vs 4,17.798,0.8899,14.245,8.942,moves with it (noise in the weaker),wanders,present
+independent tones,39,harmonic 1 vs 2,25.644,-0.0355,10.433,11.17,moves independently,wanders,incoherent
+independent tones,39,harmonic 1 vs 3,25.523,0.169,10.433,12.274,moves independently,wanders,incoherent
+independent tones,39,harmonic 1 vs 4,21.406,0.0019,10.433,10.36,moves independently,wanders,incoherent
+independent tones,40,harmonic 1 vs 2,13.875,-0.0545,8.651,9.087,moves independently,wanders,incoherent
+independent tones,40,harmonic 1 vs 3,42.892,-1.4353,8.651,1.34,moves independently,wanders,incoherent
+independent tones,40,harmonic 1 vs 4,19.729,-0.5602,8.651,4.274,moves independently,wanders,incoherent
+independent tones,41,harmonic 1 vs 2,9.578,0.0047,2.903,3.673,agrees (RMS within 10 mHz),wanders,present
+independent tones,41,harmonic 1 vs 3,12.368,0.1783,2.903,3.328,untested (steadier varies < 5 mHz),wanders,present
+independent tones,41,harmonic 1 vs 4,20.186,0.5476,2.903,2.516,untested (steadier varies < 5 mHz),wanders,present
+independent tones,42,harmonic 1 vs 2,28.857,-0.3016,9.107,8.092,moves independently,wanders,incoherent
+independent tones,42,harmonic 1 vs 3,25.01,0.3259,9.107,14.756,moves independently,wanders,incoherent
+independent tones,42,harmonic 1 vs 4,29.391,-0.3405,9.107,6.523,moves independently,wanders,incoherent
+independent tones,43,harmonic 1 vs 2,31.108,0.5067,6.492,2.991,moves with it (noise in the weaker),wanders,incoherent
+independent tones,43,harmonic 1 vs 3,54.575,-0.8372,8.55,3.021,moves independently,wanders,incoherent
+independent tones,43,harmonic 1 vs 4,25.433,0.045,8.55,5.219,moves independently,wanders,incoherent
+independent tones,44,harmonic 1 vs 2,15.509,0.1521,6.969,13.981,moves independently,wanders,incoherent
+independent tones,44,harmonic 1 vs 3,26.981,-0.5853,6.969,13.631,moves independently,wanders,incoherent
+independent tones,44,harmonic 1 vs 4,14.527,0.3338,6.969,8.101,moves independently,wanders,incoherent
+independent tones,45,harmonic 1 vs 2,16.844,1.5172,5.483,13.55,moves with it (noise in the weaker),wanders,incoherent
+independent tones,45,harmonic 1 vs 3,13.066,0.1371,5.483,10.659,moves independently,wanders,incoherent
+independent tones,45,harmonic 1 vs 4,22.451,0.3017,5.483,22.135,moves independently,wanders,incoherent
+independent tones,46,harmonic 1 vs 2,28.53,-0.3975,10.363,2.251,moves independently,wanders,incoherent
+independent tones,46,harmonic 1 vs 3,16.085,-0.0277,10.363,10.56,moves independently,wanders,incoherent
+independent tones,46,harmonic 1 vs 4,22.127,-0.4038,10.363,13.483,moves independently,wanders,incoherent
+independent tones,47,harmonic 1 vs 2,20.483,0.7051,5.029,16.708,moves with it (noise in the weaker),wanders,incoherent
+independent tones,47,harmonic 1 vs 3,24.638,-0.3571,5.029,9.518,moves independently,wanders,incoherent
+independent tones,47,harmonic 1 vs 4,34.463,2.1947,5.029,16.97,moves with it (noise in the weaker),wanders,incoherent
+independent tones,48,harmonic 1 vs 2,22.497,-1.0361,6.242,2.215,moves independently,wanders,incoherent
+independent tones,48,harmonic 1 vs 3,11.38,0.3106,6.242,1.792,moves independently,wanders,incoherent
+independent tones,48,harmonic 1 vs 4,24.525,0.3557,6.242,5.541,moves independently,wanders,incoherent
+independent tones,49,harmonic 1 vs 2,28.597,-0.3559,7.745,23.357,moves independently,wanders,incoherent
+independent tones,49,harmonic 1 vs 3,38.375,-1.1821,7.745,21.653,moves independently,wanders,incoherent
+independent tones,49,harmonic 1 vs 4,32.635,-0.2322,7.745,14.047,moves independently,wanders,incoherent
+independent tones,50,harmonic 1 vs 2,10.918,1.4015,3.681,0.616,untested (steadier varies < 5 mHz),wanders,present
+independent tones,50,harmonic 1 vs 3,9.767,-0.0235,3.681,1.233,agrees (RMS within 10 mHz),wanders,present
+independent tones,50,harmonic 1 vs 4,5.311,0.3338,3.681,1.936,agrees (RMS within 10 mHz),wanders,present
+independent tones,51,harmonic 1 vs 2,23.031,-0.244,8.872,18.491,moves independently,wanders,incoherent
+independent tones,51,harmonic 1 vs 3,24.492,0.073,8.872,5.74,moves independently,wanders,incoherent
+independent tones,51,harmonic 1 vs 4,42.165,-0.1871,8.872,3.677,moves independently,wanders,incoherent
+independent tones,52,harmonic 1 vs 2,18.7,-0.5783,8.768,9.501,moves independently,wanders,incoherent
+independent tones,52,harmonic 1 vs 3,12.893,0.224,8.768,5.96,moves independently,wanders,incoherent
+independent tones,52,harmonic 1 vs 4,7.591,0.6471,8.523,5.946,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,53,harmonic 1 vs 2,25.704,0.0193,11.161,21.605,moves independently,wanders,incoherent
+independent tones,53,harmonic 1 vs 3,20.9,-0.1702,11.161,12.168,moves independently,wanders,incoherent
+independent tones,53,harmonic 1 vs 4,13.893,0.7028,11.161,10.427,moves with it (noise in the weaker),wanders,incoherent
+independent tones,54,harmonic 1 vs 2,13.481,-0.4442,6.03,5.218,moves independently,wanders,incoherent
+independent tones,54,harmonic 1 vs 3,14.49,0.8661,6.03,6.591,moves with it (noise in the weaker),wanders,incoherent
+independent tones,54,harmonic 1 vs 4,15.803,-0.4925,6.03,8.714,moves independently,wanders,incoherent
+independent tones,55,harmonic 1 vs 2,22.534,-0.3425,12.287,8.762,moves independently,wanders,incoherent
+independent tones,55,harmonic 1 vs 3,24.495,-0.2064,5.799,3.087,moves independently,wanders,incoherent
+independent tones,55,harmonic 1 vs 4,25.582,-0.2562,11.359,5.156,moves independently,wanders,incoherent
+independent tones,56,harmonic 1 vs 2,12.573,-0.1114,6.011,8.69,moves independently,wanders,incoherent
+independent tones,56,harmonic 1 vs 3,12.532,0.2288,6.011,7.936,moves independently,wanders,incoherent
+independent tones,56,harmonic 1 vs 4,11.776,-0.0984,6.011,10.796,moves independently,wanders,incoherent
+independent tones,57,harmonic 1 vs 2,18.484,0.0635,6.83,11.37,moves independently,wanders,incoherent
+independent tones,57,harmonic 1 vs 3,11.044,0.631,6.83,7.173,moves with it (noise in the weaker),wanders,incoherent
+independent tones,57,harmonic 1 vs 4,21.611,0.6064,6.83,12.487,moves with it (noise in the weaker),wanders,incoherent
+independent tones,58,harmonic 1 vs 2,20.658,0.754,7.741,19.505,moves with it (noise in the weaker),wanders,incoherent
+independent tones,58,harmonic 1 vs 3,16.926,0.6555,7.741,17.114,moves with it (noise in the weaker),wanders,incoherent
+independent tones,58,harmonic 1 vs 4,22.721,-0.1151,7.741,10.364,moves independently,wanders,incoherent
+independent tones,59,harmonic 1 vs 2,32.01,-0.1137,10.018,2.55,moves independently,wanders,incoherent
+independent tones,59,harmonic 1 vs 3,31.628,0.3179,10.069,16.002,moves independently,wanders,incoherent
+independent tones,59,harmonic 1 vs 4,17.886,-0.2169,9.326,4.707,moves independently,wanders,incoherent
+independent tones,60,harmonic 1 vs 2,34.933,-0.5574,16.347,13.72,moves independently,wanders,incoherent
+independent tones,60,harmonic 1 vs 3,36.905,0.2867,19.903,16.466,moves independently,wanders,incoherent
+independent tones,60,harmonic 1 vs 4,31.006,-0.9635,8.745,7.053,moves independently,wanders,incoherent
+independent tones,61,harmonic 1 vs 2,26.892,-0.8268,12.556,2.337,moves independently,wanders,incoherent
+independent tones,61,harmonic 1 vs 3,29.959,-0.1954,9.392,5.678,moves independently,wanders,incoherent
+independent tones,61,harmonic 1 vs 4,34.92,-0.1825,17.344,5.658,moves independently,wanders,incoherent
+independent tones,62,harmonic 1 vs 2,37.062,0.3108,10.301,13.752,moves independently,wanders,incoherent
+independent tones,62,harmonic 1 vs 3,40.157,-0.1893,10.301,16.322,moves independently,wanders,incoherent
+independent tones,62,harmonic 1 vs 4,31.07,-0.7466,10.301,4.541,moves independently,wanders,incoherent
+independent tones,63,harmonic 1 vs 2,9.828,0.8351,4.796,4.374,agrees (RMS within 10 mHz),wanders,present
+independent tones,63,harmonic 1 vs 3,16.262,0.2611,4.796,3.206,untested (steadier varies < 5 mHz),wanders,present
+independent tones,63,harmonic 1 vs 4,12.426,-0.3421,4.796,3.959,untested (steadier varies < 5 mHz),wanders,present
+independent tones,64,harmonic 1 vs 2,22.019,-0.3441,7.264,3.428,moves independently,wanders,incoherent
+independent tones,64,harmonic 1 vs 3,15.95,-0.0233,4.74,3.607,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,64,harmonic 1 vs 4,43.193,-0.8971,11.159,5.635,moves independently,wanders,incoherent
+independent tones,65,harmonic 1 vs 2,30.238,-0.5704,6.191,8.121,moves independently,wanders,incoherent
+independent tones,65,harmonic 1 vs 3,24.139,0.3435,6.191,15.612,moves independently,wanders,incoherent
+independent tones,65,harmonic 1 vs 4,31.685,0.3024,6.191,14.873,moves independently,wanders,incoherent
+independent tones,66,harmonic 1 vs 2,17.929,0.1089,9.449,5.084,moves independently,wanders,incoherent
+independent tones,66,harmonic 1 vs 3,11.849,0.2971,7.858,7.234,moves independently,wanders,incoherent
+independent tones,66,harmonic 1 vs 4,16.577,0.3819,9.449,7.827,moves independently,wanders,incoherent
+independent tones,67,harmonic 1 vs 2,13.236,0.6024,10.798,4.962,moves with it (noise in the weaker),wanders,incoherent
+independent tones,67,harmonic 1 vs 3,25.908,-0.3811,12.275,8.287,moves independently,wanders,incoherent
+independent tones,67,harmonic 1 vs 4,20.243,-0.2454,8.605,7.118,moves independently,wanders,incoherent
+independent tones,68,harmonic 1 vs 2,29.007,-0.4693,7.326,4.762,moves independently,wanders,incoherent
+independent tones,68,harmonic 1 vs 3,34.38,-0.6355,7.326,1.328,moves independently,wanders,incoherent
+independent tones,68,harmonic 1 vs 4,23.266,0.4827,7.326,13.598,moves independently,wanders,incoherent
+independent tones,69,harmonic 1 vs 2,19.474,0.0061,7.263,5.86,moves independently,wanders,incoherent
+independent tones,69,harmonic 1 vs 3,15.073,0.948,7.263,3.506,moves with it (noise in the weaker),wanders,incoherent
+independent tones,69,harmonic 1 vs 4,15.899,0.3395,7.263,8.526,moves independently,wanders,incoherent
+independent tones,70,harmonic 1 vs 2,40.978,0.0113,5.987,8.765,moves independently,wanders,incoherent
+independent tones,70,harmonic 1 vs 3,16.033,0.1061,5.987,5.41,moves independently,wanders,incoherent
+independent tones,70,harmonic 1 vs 4,20.765,-0.1846,5.987,4.069,moves independently,wanders,incoherent
+independent tones,71,harmonic 1 vs 2,19.217,-0.2945,6.07,6.411,moves independently,wanders,incoherent
+independent tones,71,harmonic 1 vs 3,9.271,-0.0521,6.07,3.545,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,71,harmonic 1 vs 4,13.903,-0.3304,6.07,10.273,moves independently,wanders,incoherent
+independent tones,72,harmonic 1 vs 2,9.474,0.5562,7.586,3.612,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,72,harmonic 1 vs 3,18.733,-0.2377,9.514,3.998,moves independently,wanders,incoherent
+independent tones,72,harmonic 1 vs 4,14.384,-0.2712,5.764,3.736,moves independently,wanders,incoherent
+independent tones,73,harmonic 1 vs 2,40.298,-0.3735,15.118,11.818,moves independently,wanders,incoherent
+independent tones,73,harmonic 1 vs 3,30.055,-0.1029,15.325,15.726,moves independently,wanders,incoherent
+independent tones,73,harmonic 1 vs 4,23.527,-0.5757,9.538,6.388,moves independently,wanders,incoherent
+independent tones,74,harmonic 1 vs 2,43.027,-0.6001,8.156,1.847,moves independently,wanders,incoherent
+independent tones,74,harmonic 1 vs 3,26.793,-0.7593,6.351,3.162,moves independently,wanders,incoherent
+independent tones,74,harmonic 1 vs 4,27.984,-0.9415,6.604,1.744,moves independently,wanders,incoherent
+independent tones,75,harmonic 1 vs 2,22.208,-0.077,13.282,10.405,moves independently,wanders,incoherent
+independent tones,75,harmonic 1 vs 3,20.356,0.172,13.282,15.27,moves independently,wanders,incoherent
+independent tones,75,harmonic 1 vs 4,21.316,-0.0866,13.282,13.672,moves independently,wanders,incoherent
+independent tones,76,harmonic 1 vs 2,10.298,-0.0754,6.4,4.386,moves independently,wanders,incoherent
+independent tones,76,harmonic 1 vs 3,22.027,0.1023,6.4,19.393,moves independently,wanders,incoherent
+independent tones,76,harmonic 1 vs 4,21.902,-0.1633,6.4,18.414,moves independently,wanders,incoherent
+independent tones,77,harmonic 1 vs 2,21.977,0.1363,9.699,8.159,moves independently,wanders,incoherent
+independent tones,77,harmonic 1 vs 3,14.058,-0.1791,7.587,3.82,moves independently,wanders,incoherent
+independent tones,77,harmonic 1 vs 4,13.595,-0.6096,6.021,2.118,moves independently,wanders,incoherent
+independent tones,78,harmonic 1 vs 2,23.493,0.5048,10.979,7.605,moves with it (noise in the weaker),wanders,incoherent
+independent tones,78,harmonic 1 vs 3,20.06,-0.1408,10.562,7.295,moves independently,wanders,incoherent
+independent tones,78,harmonic 1 vs 4,30.992,0.0745,10.979,2.628,moves independently,wanders,incoherent
+independent tones,79,harmonic 1 vs 2,23.922,0.1902,9.745,6.925,moves independently,wanders,incoherent
+independent tones,79,harmonic 1 vs 3,25.984,-0.2328,9.745,10.977,moves independently,wanders,incoherent
+independent tones,79,harmonic 1 vs 4,26.017,0.3396,9.745,12.241,moves independently,wanders,incoherent
+independent tones,80,harmonic 1 vs 2,17.013,-0.0589,9.785,3.76,moves independently,wanders,incoherent
+independent tones,80,harmonic 1 vs 3,12.937,0.4478,9.785,4.415,moves independently,wanders,incoherent
+independent tones,80,harmonic 1 vs 4,18.419,-0.7316,7.928,2.034,moves independently,wanders,incoherent
+independent tones,81,harmonic 1 vs 2,15.634,0.3211,9.063,8.676,moves independently,wanders,incoherent
+independent tones,81,harmonic 1 vs 3,30.353,-0.24,9.063,6.757,moves independently,wanders,incoherent
+independent tones,81,harmonic 1 vs 4,11.537,0.4731,7.289,2.479,moves independently,wanders,incoherent
+independent tones,82,harmonic 1 vs 2,11.558,-0.079,5.183,5.79,moves independently,wanders,incoherent
+independent tones,82,harmonic 1 vs 3,19.499,-0.3285,5.183,10.202,moves independently,wanders,incoherent
+independent tones,82,harmonic 1 vs 4,11.524,0.0248,5.183,4.206,moves independently,wanders,incoherent
+independent tones,83,harmonic 1 vs 2,14.295,1.4007,6.581,4.577,moves with it (noise in the weaker),wanders,incoherent
+independent tones,83,harmonic 1 vs 3,31.573,-0.0576,6.581,2.481,moves independently,wanders,incoherent
+independent tones,83,harmonic 1 vs 4,20.351,-1.0704,6.581,4.441,moves independently,wanders,incoherent
+independent tones,84,harmonic 1 vs 2,20.707,-0.8895,7.512,8.357,moves independently,wanders,incoherent
+independent tones,84,harmonic 1 vs 3,15.053,0.0719,7.512,5.93,moves independently,wanders,incoherent
+independent tones,84,harmonic 1 vs 4,16.682,-0.0477,7.512,3.39,moves independently,wanders,incoherent
+independent tones,85,harmonic 1 vs 2,21.292,1.1254,8.957,9.084,moves with it (noise in the weaker),wanders,incoherent
+independent tones,85,harmonic 1 vs 3,18.243,-0.1736,8.957,15.273,moves independently,wanders,incoherent
+independent tones,85,harmonic 1 vs 4,32.181,-0.8798,8.957,15.904,moves independently,wanders,incoherent
+independent tones,86,harmonic 1 vs 2,11.236,0.9111,4.949,2.874,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,86,harmonic 1 vs 3,32.591,-0.8409,11.773,1.273,moves independently,wanders,incoherent
+independent tones,86,harmonic 1 vs 4,13.398,0.0988,6.62,2.206,moves independently,wanders,incoherent
+independent tones,87,harmonic 1 vs 2,26.253,-0.0333,10.739,2.064,moves independently,wanders,incoherent
+independent tones,87,harmonic 1 vs 3,36.857,-1.2275,10.739,7.503,moves independently,wanders,incoherent
+independent tones,87,harmonic 1 vs 4,14.47,0.0145,7.165,6.572,moves independently,wanders,incoherent
+independent tones,88,harmonic 1 vs 2,26.42,-0.8631,9.509,3.701,moves independently,wanders,incoherent
+independent tones,88,harmonic 1 vs 3,39.056,-0.3361,7.925,7.835,moves independently,wanders,incoherent
+independent tones,88,harmonic 1 vs 4,29.093,-0.1068,12.445,13.13,moves independently,wanders,incoherent
+independent tones,89,harmonic 1 vs 2,13.71,0.1833,4.317,4.74,untested (steadier varies < 5 mHz),wanders,present
+independent tones,89,harmonic 1 vs 3,8.295,0.6693,4.317,5.714,agrees (RMS within 10 mHz),wanders,present
+independent tones,89,harmonic 1 vs 4,11.92,1.2001,4.317,2.47,untested (steadier varies < 5 mHz),wanders,present
+independent tones,90,harmonic 1 vs 2,10.983,0.5952,9.29,9.381,moves with it (noise in the weaker),wanders,incoherent
+independent tones,90,harmonic 1 vs 3,17.568,-0.2361,7.164,2.658,moves independently,wanders,incoherent
+independent tones,90,harmonic 1 vs 4,25.346,-0.2709,9.29,10.642,moves independently,wanders,incoherent
+independent tones,91,harmonic 1 vs 2,16.964,0.1638,8.052,9.421,moves independently,wanders,incoherent
+independent tones,91,harmonic 1 vs 3,18.702,-0.2214,7.605,3.468,moves independently,wanders,incoherent
+independent tones,91,harmonic 1 vs 4,28.586,0.4458,8.052,6.895,moves independently,wanders,incoherent
+independent tones,92,harmonic 1 vs 2,34.473,0.4836,9.507,1.543,moves independently,wanders,incoherent
+independent tones,92,harmonic 1 vs 3,14.859,0.1849,9.507,11.386,moves independently,wanders,incoherent
+independent tones,92,harmonic 1 vs 4,11.826,0.2311,6.766,3.292,moves independently,wanders,incoherent
+independent tones,93,harmonic 1 vs 2,19.495,0.6967,6.648,1.705,moves with it (noise in the weaker),wanders,incoherent
+independent tones,93,harmonic 1 vs 3,26.074,0.0175,13.341,1.528,moves independently,wanders,incoherent
+independent tones,93,harmonic 1 vs 4,25.972,-0.0431,12.213,10.192,moves independently,wanders,incoherent
+independent tones,94,harmonic 1 vs 2,27.064,-0.7104,10.753,14.042,moves independently,wanders,incoherent
+independent tones,94,harmonic 1 vs 3,20.133,0.3373,10.753,7.315,moves independently,wanders,incoherent
+independent tones,94,harmonic 1 vs 4,20.142,0.0417,10.753,15.628,moves independently,wanders,incoherent
+independent tones,95,harmonic 1 vs 2,17.805,-0.1747,5.605,8.979,moves independently,wanders,incoherent
+independent tones,95,harmonic 1 vs 3,22.33,0.4313,5.605,14.368,moves independently,wanders,incoherent
+independent tones,95,harmonic 1 vs 4,29.227,-0.7223,5.605,10.05,moves independently,wanders,incoherent
+independent tones,96,harmonic 1 vs 2,28.383,-1.0483,10.104,7.343,moves independently,wanders,incoherent
+independent tones,96,harmonic 1 vs 3,13.684,0.4963,8.204,5.802,moves independently,wanders,incoherent
+independent tones,96,harmonic 1 vs 4,13.894,0.4665,10.104,5.263,moves independently,wanders,incoherent
+independent tones,97,harmonic 1 vs 2,14.204,0.7902,5.877,8.563,moves with it (noise in the weaker),wanders,incoherent
+independent tones,97,harmonic 1 vs 3,16.803,-0.8662,5.877,6.802,moves independently,wanders,incoherent
+independent tones,97,harmonic 1 vs 4,20.762,-0.7934,5.877,3.966,moves independently,wanders,incoherent
+independent tones,98,harmonic 1 vs 2,15.519,0.2758,10.573,12.047,moves independently,wanders,incoherent
+independent tones,98,harmonic 1 vs 3,18.991,0.2998,10.573,12.409,moves independently,wanders,incoherent
+independent tones,98,harmonic 1 vs 4,15.48,-0.5069,7.703,3.393,moves independently,wanders,incoherent
+independent tones,99,harmonic 1 vs 2,21.988,-0.9758,5.997,2.576,moves independently,wanders,incoherent
+independent tones,99,harmonic 1 vs 3,11.259,1.0145,5.997,1.147,moves with it (noise in the weaker),wanders,incoherent
+independent tones,99,harmonic 1 vs 4,15.037,0.2271,5.26,1.251,moves independently,wanders,incoherent
+independent tones,100,harmonic 1 vs 2,23.092,-0.384,10.803,7.239,moves independently,wanders,incoherent
+independent tones,100,harmonic 1 vs 3,26.348,-0.3139,14.074,4.723,moves independently,wanders,incoherent
+independent tones,100,harmonic 1 vs 4,23.883,0.081,12.832,10.262,moves independently,wanders,incoherent
+independent tones,101,harmonic 1 vs 2,36.502,-0.429,13.923,15.916,moves independently,wanders,incoherent
+independent tones,101,harmonic 1 vs 3,43.376,0.2835,13.923,17.483,moves independently,wanders,incoherent
+independent tones,101,harmonic 1 vs 4,28.288,-0.1711,13.663,9.834,moves independently,wanders,incoherent
+independent tones,102,harmonic 1 vs 2,9.331,-0.0915,5.818,4.21,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,102,harmonic 1 vs 3,15.383,0.3622,5.818,5.891,moves independently,wanders,incoherent
+independent tones,102,harmonic 1 vs 4,18.242,-0.3842,5.818,5.285,moves independently,wanders,incoherent
+independent tones,103,harmonic 1 vs 2,12.454,0.0922,7.746,2.714,moves independently,wanders,incoherent
+independent tones,103,harmonic 1 vs 3,30.014,-0.0044,6.782,4.447,moves independently,wanders,incoherent
+independent tones,103,harmonic 1 vs 4,10.074,0.2761,5.835,3.91,moves independently,wanders,incoherent
+independent tones,104,harmonic 1 vs 2,13.357,1.169,6.044,0.768,moves with it (noise in the weaker),wanders,incoherent
+independent tones,104,harmonic 1 vs 3,26.903,0.2698,6.044,5.059,moves independently,wanders,incoherent
+independent tones,104,harmonic 1 vs 4,23.947,-0.647,6.044,3.873,moves independently,wanders,incoherent
+independent tones,105,harmonic 1 vs 2,15.834,-0.0339,10.282,6.536,moves independently,wanders,incoherent
+independent tones,105,harmonic 1 vs 3,22.596,-0.0051,10.282,10.799,moves independently,wanders,incoherent
+independent tones,105,harmonic 1 vs 4,22.72,0.0095,10.282,17.908,moves independently,wanders,incoherent
+independent tones,106,harmonic 1 vs 2,17.987,0.7673,8.075,9.723,moves with it (noise in the weaker),wanders,incoherent
+independent tones,106,harmonic 1 vs 3,13.839,-0.766,6.588,3.58,moves independently,wanders,incoherent
+independent tones,106,harmonic 1 vs 4,10.814,0.9574,8.075,3.635,moves with it (noise in the weaker),wanders,incoherent
+independent tones,107,harmonic 1 vs 2,21.815,0.5298,12.489,8.463,moves with it (noise in the weaker),wanders,incoherent
+independent tones,107,harmonic 1 vs 3,15.476,0.273,10.081,6.864,moves independently,wanders,incoherent
+independent tones,107,harmonic 1 vs 4,38.8,0.1847,12.489,4.424,moves independently,wanders,incoherent
+independent tones,108,harmonic 1 vs 2,18.325,0.556,5.887,1.114,moves with it (noise in the weaker),wanders,incoherent
+independent tones,108,harmonic 1 vs 3,16.314,0.3296,5.887,10.789,moves independently,wanders,incoherent
+independent tones,108,harmonic 1 vs 4,24.864,-0.6055,5.887,5.968,moves independently,wanders,incoherent
+independent tones,109,harmonic 1 vs 2,17.694,-0.0574,8.546,4.755,moves independently,wanders,incoherent
+independent tones,109,harmonic 1 vs 3,27.062,-0.2589,14.261,14.489,moves independently,wanders,incoherent
+independent tones,109,harmonic 1 vs 4,21.229,0.1705,11.769,5.121,moves independently,wanders,incoherent
+independent tones,110,harmonic 1 vs 2,29.388,0.21,13.437,14.524,moves independently,wanders,incoherent
+independent tones,110,harmonic 1 vs 3,22.594,0.519,13.437,10.194,moves with it (noise in the weaker),wanders,incoherent
+independent tones,110,harmonic 1 vs 4,34.21,-0.0518,13.437,15.903,moves independently,wanders,incoherent
+independent tones,111,harmonic 1 vs 2,18.955,0.6824,9.726,3.978,moves with it (noise in the weaker),wanders,incoherent
+independent tones,111,harmonic 1 vs 3,20.803,-0.6834,9.726,2.671,moves independently,wanders,incoherent
+independent tones,111,harmonic 1 vs 4,16.071,-0.2889,8.744,6.008,moves independently,wanders,incoherent
+independent tones,112,harmonic 1 vs 2,18.23,-0.0089,6.055,8.803,moves independently,wanders,incoherent
+independent tones,112,harmonic 1 vs 3,22.459,-0.2386,6.055,17.132,moves independently,wanders,incoherent
+independent tones,112,harmonic 1 vs 4,17.986,-0.4872,6.055,3.185,moves independently,wanders,incoherent
+independent tones,113,harmonic 1 vs 2,22.662,0.0716,6.708,4.486,moves independently,wanders,incoherent
+independent tones,113,harmonic 1 vs 3,16.237,-0.8694,6.866,1.157,moves independently,wanders,incoherent
+independent tones,113,harmonic 1 vs 4,15.229,0.4974,6.725,4.385,moves independently,wanders,incoherent
+independent tones,114,harmonic 1 vs 2,25.085,0.177,5.055,15.625,moves independently,wanders,incoherent
+independent tones,114,harmonic 1 vs 3,8.575,0.2245,5.055,4.079,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,114,harmonic 1 vs 4,12.833,-0.3008,5.055,10.437,moves independently,wanders,incoherent
+independent tones,115,harmonic 1 vs 2,10.498,0.6699,8.25,4.998,moves with it (noise in the weaker),wanders,incoherent
+independent tones,115,harmonic 1 vs 3,20.089,0.2767,11.488,12.88,moves independently,wanders,incoherent
+independent tones,115,harmonic 1 vs 4,24.58,0.4403,11.488,7.602,moves independently,wanders,incoherent
+independent tones,116,harmonic 1 vs 2,27.348,-0.2311,10.046,2.366,moves independently,wanders,incoherent
+independent tones,116,harmonic 1 vs 3,16.491,0.4142,10.046,13.343,moves independently,wanders,incoherent
+independent tones,116,harmonic 1 vs 4,17.366,0.6941,9.432,4.668,moves with it (noise in the weaker),wanders,incoherent
+independent tones,117,harmonic 1 vs 2,8.842,0.1879,6.884,6.999,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,117,harmonic 1 vs 3,18.95,0.2256,6.95,5.75,moves independently,wanders,incoherent
+independent tones,117,harmonic 1 vs 4,28.44,-0.113,6.95,6.319,moves independently,wanders,incoherent
+independent tones,118,harmonic 1 vs 2,10.531,0.6344,4.032,0.962,untested (steadier varies < 5 mHz),wanders,present
+independent tones,118,harmonic 1 vs 3,16.272,-1.2674,4.032,0.382,untested (steadier varies < 5 mHz),wanders,present
+independent tones,118,harmonic 1 vs 4,8.751,1.3178,4.032,3.056,agrees (RMS within 10 mHz),wanders,present
+independent tones,119,harmonic 1 vs 2,17.619,0.1084,8.697,13.174,moves independently,wanders,incoherent
+independent tones,119,harmonic 1 vs 3,20.933,0.0813,8.697,3.375,moves independently,wanders,incoherent
+independent tones,119,harmonic 1 vs 4,12.84,-0.1828,8.079,4.734,moves independently,wanders,incoherent
+independent tones,120,harmonic 1 vs 2,21.126,-0.3008,10.529,8.414,moves independently,wanders,incoherent
+independent tones,120,harmonic 1 vs 3,33.353,-1.0155,11.448,18.05,moves independently,wanders,incoherent
+independent tones,120,harmonic 1 vs 4,23.583,-0.3824,11.448,17.309,moves independently,wanders,incoherent
+independent tones,121,harmonic 1 vs 2,11.163,0.0636,4.308,2.925,untested (steadier varies < 5 mHz),wanders,present
+independent tones,121,harmonic 1 vs 3,9.058,-0.4357,4.809,2.311,agrees (RMS within 10 mHz),wanders,present
+independent tones,121,harmonic 1 vs 4,7.444,0.1107,4.809,3.72,agrees (RMS within 10 mHz),wanders,present
+independent tones,122,harmonic 1 vs 2,15.736,0.8169,6.301,1.7,moves with it (noise in the weaker),wanders,incoherent
+independent tones,122,harmonic 1 vs 3,13.705,0.72,4.753,0.942,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,122,harmonic 1 vs 4,32.416,-0.3047,11.725,2.439,moves independently,wanders,incoherent
+independent tones,123,harmonic 1 vs 2,12.898,1.2115,8.019,2.475,moves with it (noise in the weaker),wanders,incoherent
+independent tones,123,harmonic 1 vs 3,18.119,0.4057,8.568,0.708,moves independently,wanders,incoherent
+independent tones,123,harmonic 1 vs 4,15.113,1.4275,8.139,1.482,moves with it (noise in the weaker),wanders,incoherent
+independent tones,124,harmonic 1 vs 2,17.455,0.3292,8.176,16.829,moves independently,wanders,incoherent
+independent tones,124,harmonic 1 vs 3,12.467,1.1629,8.176,4.969,moves with it (noise in the weaker),wanders,incoherent
+independent tones,124,harmonic 1 vs 4,42.839,-1.3378,8.176,15.702,moves independently,wanders,incoherent
+independent tones,125,harmonic 1 vs 2,19.168,0.3047,8.771,5.571,moves independently,wanders,incoherent
+independent tones,125,harmonic 1 vs 3,10.843,-0.5224,4.252,3.135,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,125,harmonic 1 vs 4,21.861,-0.3994,7.904,2.047,moves independently,wanders,incoherent
+independent tones,126,harmonic 1 vs 2,12.88,0.5588,3.855,6.523,untested (steadier varies < 5 mHz),wanders,present
+independent tones,126,harmonic 1 vs 3,16.626,-1.1783,3.855,3.023,untested (steadier varies < 5 mHz),wanders,present
+independent tones,126,harmonic 1 vs 4,14.486,0.2436,3.855,10.689,untested (steadier varies < 5 mHz),wanders,present
+independent tones,127,harmonic 1 vs 2,18.529,-0.5439,4.839,9.144,untested (steadier varies < 5 mHz),wanders,present
+independent tones,127,harmonic 1 vs 3,18.316,-0.3846,4.839,11.979,untested (steadier varies < 5 mHz),wanders,present
+independent tones,127,harmonic 1 vs 4,21.356,0.6992,4.839,3.689,untested (steadier varies < 5 mHz),wanders,present
+independent tones,128,harmonic 1 vs 2,29.915,-0.275,5.776,13.774,moves independently,wanders,incoherent
+independent tones,128,harmonic 1 vs 3,19.765,-0.1316,5.776,11.041,moves independently,wanders,incoherent
+independent tones,128,harmonic 1 vs 4,18.138,-0.4502,5.776,13.651,moves independently,wanders,incoherent
+independent tones,129,harmonic 1 vs 2,33.502,0.2614,11.05,9.404,moves independently,wanders,incoherent
+independent tones,129,harmonic 1 vs 3,27.965,1.0121,8.326,4.603,moves with it (noise in the weaker),wanders,incoherent
+independent tones,129,harmonic 1 vs 4,21.11,0.0223,5.748,3.278,moves independently,wanders,incoherent
+independent tones,130,harmonic 1 vs 2,17.386,-0.2984,6.637,14.115,moves independently,wanders,incoherent
+independent tones,130,harmonic 1 vs 3,11.889,0.0774,6.637,7.109,moves independently,wanders,incoherent
+independent tones,130,harmonic 1 vs 4,22.587,-0.7878,6.637,9.452,moves independently,wanders,incoherent
+independent tones,131,harmonic 1 vs 2,15.845,0.6478,6.391,13.31,moves with it (noise in the weaker),wanders,incoherent
+independent tones,131,harmonic 1 vs 3,25.211,0.1821,6.391,17.95,moves independently,wanders,incoherent
+independent tones,131,harmonic 1 vs 4,13.497,0.3715,6.391,7.932,moves independently,wanders,incoherent
+independent tones,132,harmonic 1 vs 2,21.143,0.4563,8.938,1.118,moves independently,wanders,incoherent
+independent tones,132,harmonic 1 vs 3,42.928,-0.8277,8.938,3.328,moves independently,wanders,incoherent
+independent tones,132,harmonic 1 vs 4,21.771,0.6374,5.381,4.062,moves with it (noise in the weaker),wanders,incoherent
+independent tones,133,harmonic 1 vs 2,13.041,-0.1457,5.3,10.6,moves independently,wanders,incoherent
+independent tones,133,harmonic 1 vs 3,7.509,0.6516,5.3,2.045,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,133,harmonic 1 vs 4,17.637,0.7686,5.3,17.64,moves with it (noise in the weaker),wanders,incoherent
+independent tones,134,harmonic 1 vs 2,24.5,0.5759,13.596,8.897,moves with it (noise in the weaker),wanders,incoherent
+independent tones,134,harmonic 1 vs 3,23.949,-0.0929,7.504,5.013,moves independently,wanders,incoherent
+independent tones,134,harmonic 1 vs 4,19.65,0.324,11.4,8.822,moves independently,wanders,incoherent
+independent tones,135,harmonic 1 vs 2,10.405,0.247,7.687,1.457,moves independently,wanders,incoherent
+independent tones,135,harmonic 1 vs 3,16.147,-0.2997,7.687,3.539,moves independently,wanders,incoherent
+independent tones,135,harmonic 1 vs 4,12.499,-0.0932,7.687,6.256,moves independently,wanders,incoherent
+independent tones,136,harmonic 1 vs 2,34.587,0.2939,13.474,13.539,moves independently,wanders,incoherent
+independent tones,136,harmonic 1 vs 3,47.015,-0.5081,13.474,10.446,moves independently,wanders,incoherent
+independent tones,136,harmonic 1 vs 4,31.805,-0.0958,10.832,10.452,moves independently,wanders,incoherent
+independent tones,137,harmonic 1 vs 2,24.446,-0.0906,13.698,11.732,moves independently,wanders,incoherent
+independent tones,137,harmonic 1 vs 3,29.452,-0.2166,13.648,9.425,moves independently,wanders,incoherent
+independent tones,137,harmonic 1 vs 4,22.026,0.5643,15.108,6.733,moves with it (noise in the weaker),wanders,incoherent
+independent tones,138,harmonic 1 vs 2,10.55,1.2778,4.625,5.643,untested (steadier varies < 5 mHz),wanders,present
+independent tones,138,harmonic 1 vs 3,14.021,-0.128,4.625,8.312,untested (steadier varies < 5 mHz),wanders,present
+independent tones,138,harmonic 1 vs 4,15.606,0.318,4.625,7.192,untested (steadier varies < 5 mHz),wanders,present
+independent tones,139,harmonic 1 vs 2,14.103,-0.2619,7.399,8.575,moves independently,wanders,incoherent
+independent tones,139,harmonic 1 vs 3,16.558,-0.1233,7.399,5.091,moves independently,wanders,incoherent
+independent tones,139,harmonic 1 vs 4,14.066,-0.0709,6.13,1.39,moves independently,wanders,incoherent
+independent tones,140,harmonic 1 vs 2,22.284,-0.9074,6.599,6.908,moves independently,wanders,incoherent
+independent tones,140,harmonic 1 vs 3,16.561,0.2091,6.599,3.435,moves independently,wanders,incoherent
+independent tones,140,harmonic 1 vs 4,23.363,-0.5573,6.599,16.328,moves independently,wanders,incoherent
+independent tones,141,harmonic 1 vs 2,20.284,-0.3164,4.242,1.773,untested (steadier varies < 5 mHz),wanders,present
+independent tones,141,harmonic 1 vs 3,23.159,0.0428,4.242,0.904,untested (steadier varies < 5 mHz),wanders,present
+independent tones,141,harmonic 1 vs 4,10.328,0.4258,4.242,4.586,untested (steadier varies < 5 mHz),wanders,present
+independent tones,142,harmonic 1 vs 2,9.537,0.4879,8.444,1.341,agrees (RMS within 10 mHz),wanders,incoherent
+independent tones,142,harmonic 1 vs 3,22.408,-0.2932,9.335,3.923,moves independently,wanders,incoherent
+independent tones,142,harmonic 1 vs 4,29.95,-0.1524,9.335,2.188,moves independently,wanders,incoherent
+independent tones,143,harmonic 1 vs 2,29.459,-1.0559,9.37,6.47,moves independently,wanders,incoherent
+independent tones,143,harmonic 1 vs 3,18.298,0.0713,9.37,4.09,moves independently,wanders,incoherent
+independent tones,143,harmonic 1 vs 4,22.985,-0.2083,9.37,9.358,moves independently,wanders,incoherent
+independent tones,144,harmonic 1 vs 2,32.182,-0.2202,9.901,5.702,moves independently,wanders,incoherent
+independent tones,144,harmonic 1 vs 3,22.216,-0.2912,9.901,16.27,moves independently,wanders,incoherent
+independent tones,144,harmonic 1 vs 4,18.99,-0.5269,9.901,13.574,moves independently,wanders,incoherent
+independent tones,145,harmonic 1 vs 2,13.062,-0.1383,6.042,7.988,moves independently,wanders,incoherent
+independent tones,145,harmonic 1 vs 3,30.808,1.2746,6.042,8.865,moves with it (noise in the weaker),wanders,incoherent
+independent tones,145,harmonic 1 vs 4,24.031,-0.5605,6.042,5.745,moves independently,wanders,incoherent
+independent tones,146,harmonic 1 vs 2,9.664,-0.06,3.906,1.642,agrees (RMS within 10 mHz),wanders,present
+independent tones,146,harmonic 1 vs 3,6.863,1.1313,3.906,0.448,agrees (RMS within 10 mHz),wanders,present
+independent tones,146,harmonic 1 vs 4,17.822,0.9844,3.906,2.625,untested (steadier varies < 5 mHz),wanders,present
+independent tones,147,harmonic 1 vs 2,11.828,0.2019,5.609,1.339,moves independently,wanders,incoherent
+independent tones,147,harmonic 1 vs 3,22.03,-0.1865,5.609,5.713,moves independently,wanders,incoherent
+independent tones,147,harmonic 1 vs 4,13.728,-0.2228,5.609,5.554,moves independently,wanders,incoherent
+independent tones,148,harmonic 1 vs 2,21.859,-0.3773,4.767,19.415,untested (steadier varies < 5 mHz),wanders,present
+independent tones,148,harmonic 1 vs 3,25.647,0.7286,4.767,15.448,untested (steadier varies < 5 mHz),wanders,present
+independent tones,148,harmonic 1 vs 4,22.23,0.7711,4.767,19.18,untested (steadier varies < 5 mHz),wanders,present
+independent tones,149,harmonic 1 vs 2,18.613,-0.2465,10.786,9.814,moves independently,wanders,incoherent
+independent tones,149,harmonic 1 vs 3,12.444,1.1238,3.466,1.245,untested (steadier varies < 5 mHz),wanders,incoherent
+independent tones,149,harmonic 1 vs 4,24.796,-0.5871,12.947,5.246,moves independently,wanders,incoherent
+held constant,0,harmonic 1 vs 2,0.144,0.4122,0.031,3.341,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,0,harmonic 1 vs 3,0.061,-0.0192,0.031,0.84,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,0,harmonic 1 vs 4,0.054,0.0571,0.031,1.066,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,1,harmonic 1 vs 2,0.512,-0.2272,0.073,10.994,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,1,harmonic 1 vs 3,0.102,0.231,0.073,1.891,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,1,harmonic 1 vs 4,0.249,0.027,0.073,4.641,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,2,harmonic 1 vs 2,0.29,0.7293,0.079,6.086,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,2,harmonic 1 vs 3,0.727,2.5,0.079,12.551,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,2,harmonic 1 vs 4,0.74,2.5,0.079,14.768,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,3,harmonic 1 vs 2,0.029,0.3069,0.021,0.574,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,3,harmonic 1 vs 3,0.208,-0.8526,0.021,4.24,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,3,harmonic 1 vs 4,0.207,0.846,0.021,4.555,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,4,harmonic 1 vs 2,0.065,0.284,0.04,1.241,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,4,harmonic 1 vs 3,0.098,0.7799,0.04,1.859,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,4,harmonic 1 vs 4,0.3,0.0409,0.04,5.966,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,5,harmonic 1 vs 2,0.116,0.8815,0.025,2.627,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,5,harmonic 1 vs 3,0.056,0.1637,0.025,1.1,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,5,harmonic 1 vs 4,0.271,1.4641,0.025,6.037,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,6,harmonic 1 vs 2,0.127,0.0059,0.089,1.722,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,6,harmonic 1 vs 3,0.431,0.6019,0.089,9.693,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,6,harmonic 1 vs 4,0.58,0.638,0.089,11.776,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,7,harmonic 1 vs 2,0.72,0.1181,0.1,14.486,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,7,harmonic 1 vs 3,1.229,0.4332,0.1,21.609,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,7,harmonic 1 vs 4,0.599,-0.2041,0.1,11.954,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,8,harmonic 1 vs 2,0.257,0.3115,0.098,4.588,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,8,harmonic 1 vs 3,0.702,1.5849,0.098,14.138,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,8,harmonic 1 vs 4,0.264,0.3907,0.098,5.121,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,9,harmonic 1 vs 2,0.39,-0.913,0.057,7.311,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,9,harmonic 1 vs 3,0.446,-1.0965,0.057,8.256,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,9,harmonic 1 vs 4,0.157,-0.0894,0.057,2.821,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,10,harmonic 1 vs 2,0.115,0.0027,0.062,1.806,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,10,harmonic 1 vs 3,0.137,0.2099,0.062,2.559,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,10,harmonic 1 vs 4,0.189,0.1736,0.062,3.674,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,11,harmonic 1 vs 2,0.067,-0.0481,0.045,0.943,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,11,harmonic 1 vs 3,0.235,1.1957,0.046,4.668,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,11,harmonic 1 vs 4,0.447,1.0264,0.046,8.237,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,12,harmonic 1 vs 2,0.119,0.2447,0.021,2.595,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,12,harmonic 1 vs 3,0.129,-0.0917,0.021,2.623,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,12,harmonic 1 vs 4,0.247,0.5863,0.021,4.916,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,13,harmonic 1 vs 2,0.687,0.4954,0.064,12.177,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,13,harmonic 1 vs 3,0.261,-0.3138,0.064,5.804,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,13,harmonic 1 vs 4,0.458,-1.2533,0.064,8.46,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,14,harmonic 1 vs 2,0.778,-0.0906,0.088,16.089,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,14,harmonic 1 vs 3,0.135,0.2383,0.088,2.316,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,14,harmonic 1 vs 4,0.341,0.656,0.088,8.066,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,15,harmonic 1 vs 2,0.517,-0.5222,0.057,11.238,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,15,harmonic 1 vs 3,0.717,-0.7611,0.057,12.684,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,15,harmonic 1 vs 4,0.403,0.4601,0.057,8.488,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,16,harmonic 1 vs 2,0.143,-0.1342,0.086,2.012,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,16,harmonic 1 vs 3,0.823,-0.0166,0.086,15.533,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,16,harmonic 1 vs 4,0.773,-0.7541,0.086,18.135,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,17,harmonic 1 vs 2,0.268,1.9832,0.023,4.373,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,17,harmonic 1 vs 3,0.173,-0.2723,0.023,3.682,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,17,harmonic 1 vs 4,0.058,0.5746,0.023,1.198,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,18,harmonic 1 vs 2,0.166,0.1412,0.059,3.253,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,18,harmonic 1 vs 3,0.529,2.5,0.059,11.798,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,18,harmonic 1 vs 4,0.279,-0.2909,0.059,5.487,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,19,harmonic 1 vs 2,0.179,1.3836,0.023,3.986,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,19,harmonic 1 vs 3,0.198,0.8345,0.023,3.665,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,19,harmonic 1 vs 4,0.125,-0.663,0.023,2.429,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,20,harmonic 1 vs 2,0.327,0.8078,0.056,6.969,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,20,harmonic 1 vs 3,0.457,1.1106,0.056,9.073,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,20,harmonic 1 vs 4,0.269,0.7763,0.056,5.152,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,21,harmonic 1 vs 2,0.109,1.6411,0.014,2.363,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,21,harmonic 1 vs 3,0.038,-0.3969,0.014,0.739,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,21,harmonic 1 vs 4,0.099,0.7082,0.014,2.072,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,22,harmonic 1 vs 2,0.11,0.0837,0.063,1.545,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,22,harmonic 1 vs 3,0.67,2.5,0.063,14.117,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,22,harmonic 1 vs 4,0.442,0.3825,0.063,9.539,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,23,harmonic 1 vs 2,0.068,0.2505,0.022,1.242,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,23,harmonic 1 vs 3,0.198,-0.324,0.022,4.03,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,23,harmonic 1 vs 4,0.062,-0.0855,0.022,1.017,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,24,harmonic 1 vs 2,0.068,0.3262,0.015,1.403,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,24,harmonic 1 vs 3,0.064,-0.1484,0.015,1.234,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,24,harmonic 1 vs 4,0.079,-0.0125,0.015,1.621,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,25,harmonic 1 vs 2,0.19,0.2528,0.016,3.299,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,25,harmonic 1 vs 3,0.217,-0.2498,0.016,3.907,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,25,harmonic 1 vs 4,0.153,-1.5,0.016,3.664,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,26,harmonic 1 vs 2,0.199,-0.0737,0.045,3.756,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,26,harmonic 1 vs 3,0.269,0.2092,0.045,5.26,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,26,harmonic 1 vs 4,0.264,0.4063,0.045,4.233,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,27,harmonic 1 vs 2,0.246,-0.4284,0.032,5.016,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,27,harmonic 1 vs 3,0.245,1.285,0.032,5.177,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,27,harmonic 1 vs 4,0.274,-0.4955,0.032,4.925,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,28,harmonic 1 vs 2,0.538,0.3536,0.091,11.057,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,28,harmonic 1 vs 3,0.488,0.0932,0.091,11.37,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,28,harmonic 1 vs 4,0.655,0.8696,0.091,13.104,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,29,harmonic 1 vs 2,0.093,-0.1264,0.044,1.504,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,29,harmonic 1 vs 3,0.436,-0.7471,0.044,9.004,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,29,harmonic 1 vs 4,0.065,0.3299,0.044,1.254,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,30,harmonic 1 vs 2,0.247,0.4428,0.047,5.03,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,30,harmonic 1 vs 3,0.535,-1.0181,0.047,10.258,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,30,harmonic 1 vs 4,0.365,0.146,0.047,6.951,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,31,harmonic 1 vs 2,1.013,0.4811,0.074,18.64,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,31,harmonic 1 vs 3,0.238,0.5652,0.074,5.032,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,31,harmonic 1 vs 4,0.149,0.0129,0.074,2.187,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,32,harmonic 1 vs 2,0.379,1.44,0.073,7.658,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,32,harmonic 1 vs 3,0.517,-0.8743,0.073,9.038,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,32,harmonic 1 vs 4,0.67,-0.5944,0.073,14.075,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,33,harmonic 1 vs 2,0.587,0.0803,0.072,11.508,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,33,harmonic 1 vs 3,0.713,-0.9971,0.072,14.635,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,33,harmonic 1 vs 4,0.732,0.985,0.072,14.042,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,34,harmonic 1 vs 2,0.401,1.4501,0.041,7.429,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,34,harmonic 1 vs 3,0.467,-1.5,0.041,8.95,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,34,harmonic 1 vs 4,0.287,0.4703,0.041,5.411,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,35,harmonic 1 vs 2,0.551,-1.5,0.073,11.438,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,35,harmonic 1 vs 3,0.206,0.1385,0.073,4.31,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,35,harmonic 1 vs 4,0.721,1.1263,0.073,13.103,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,36,harmonic 1 vs 2,0.502,0.3423,0.059,10.468,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,36,harmonic 1 vs 3,0.203,-0.3863,0.059,3.311,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,36,harmonic 1 vs 4,0.382,0.0884,0.059,6.99,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,37,harmonic 1 vs 2,0.092,0.387,0.044,1.909,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,37,harmonic 1 vs 3,0.09,0.3653,0.044,1.706,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,37,harmonic 1 vs 4,0.088,-0.0753,0.044,1.462,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,38,harmonic 1 vs 2,0.089,-0.0727,0.034,1.862,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,38,harmonic 1 vs 3,0.143,0.0456,0.034,2.457,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,38,harmonic 1 vs 4,0.163,0.3335,0.034,3.228,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,39,harmonic 1 vs 2,0.599,0.8619,0.086,11.768,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,39,harmonic 1 vs 3,0.355,-0.6233,0.086,7.228,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,39,harmonic 1 vs 4,0.391,-0.3741,0.086,7.685,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,40,harmonic 1 vs 2,0.22,0.5344,0.042,4.26,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,40,harmonic 1 vs 3,0.421,-1.4249,0.042,7.998,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,40,harmonic 1 vs 4,0.49,-0.1622,0.042,8.551,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,41,harmonic 1 vs 2,0.299,-0.3101,0.049,4.934,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,41,harmonic 1 vs 3,0.316,-0.3371,0.049,6.815,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,41,harmonic 1 vs 4,0.261,-0.6355,0.049,5.336,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,42,harmonic 1 vs 2,0.095,-0.5419,0.018,1.785,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,42,harmonic 1 vs 3,0.166,0.7077,0.018,3.304,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,42,harmonic 1 vs 4,0.207,-0.1858,0.018,4.825,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,43,harmonic 1 vs 2,0.247,1.8245,0.021,4.578,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,43,harmonic 1 vs 3,0.226,-0.3235,0.021,3.992,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,43,harmonic 1 vs 4,0.194,1.1097,0.021,3.97,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,44,harmonic 1 vs 2,0.214,0.2211,0.064,4.232,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,44,harmonic 1 vs 3,0.516,0.3877,0.064,9.949,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,44,harmonic 1 vs 4,0.55,1.0539,0.064,11.075,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,45,harmonic 1 vs 2,0.359,-1.2287,0.043,6.546,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,45,harmonic 1 vs 3,0.141,-0.5555,0.043,2.674,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,45,harmonic 1 vs 4,0.496,0.1554,0.043,9.398,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,46,harmonic 1 vs 2,0.211,0.0623,0.077,3.367,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,46,harmonic 1 vs 3,0.811,-1.3287,0.077,17.134,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,46,harmonic 1 vs 4,0.667,-0.6985,0.077,13.091,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,47,harmonic 1 vs 2,0.223,-0.334,0.031,4.442,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,47,harmonic 1 vs 3,0.213,-0.5221,0.031,3.716,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,47,harmonic 1 vs 4,0.212,1.4564,0.031,4.832,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,48,harmonic 1 vs 2,0.816,0.53,0.081,15.647,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,48,harmonic 1 vs 3,0.866,0.6832,0.081,17.771,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,48,harmonic 1 vs 4,0.859,-0.3039,0.081,14.966,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,49,harmonic 1 vs 2,0.73,1.5523,0.088,13.848,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,49,harmonic 1 vs 3,0.379,-0.0529,0.088,7.959,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,49,harmonic 1 vs 4,0.49,0.3307,0.088,10.028,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,50,harmonic 1 vs 2,0.582,0.3828,0.106,11.137,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,50,harmonic 1 vs 3,1.099,-0.6155,0.106,21.791,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,50,harmonic 1 vs 4,0.201,0.0842,0.106,3.259,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,51,harmonic 1 vs 2,0.487,-1.1842,0.054,8.408,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,51,harmonic 1 vs 3,0.292,0.5252,0.054,5.471,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,51,harmonic 1 vs 4,0.686,0.6726,0.054,12.926,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,52,harmonic 1 vs 2,0.159,-0.2037,0.077,2.496,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,52,harmonic 1 vs 3,0.153,-0.444,0.077,2.253,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,52,harmonic 1 vs 4,0.304,0.2267,0.077,6.218,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,53,harmonic 1 vs 2,0.142,0.5591,0.019,2.692,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,53,harmonic 1 vs 3,0.175,1.8312,0.019,3.718,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,53,harmonic 1 vs 4,0.186,-0.379,0.019,3.512,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,54,harmonic 1 vs 2,0.164,1.4653,0.018,3.59,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,54,harmonic 1 vs 3,0.142,-1.5,0.018,2.816,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,54,harmonic 1 vs 4,0.047,-0.2795,0.018,0.819,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,55,harmonic 1 vs 2,0.162,-0.4577,0.023,3.183,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,55,harmonic 1 vs 3,0.199,0.0033,0.023,3.812,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,55,harmonic 1 vs 4,0.176,-0.1351,0.023,3.324,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,56,harmonic 1 vs 2,0.195,0.7323,0.063,3.766,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,56,harmonic 1 vs 3,0.433,1.5894,0.063,9.502,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,56,harmonic 1 vs 4,0.474,0.0929,0.063,10.384,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,57,harmonic 1 vs 2,0.208,-0.2422,0.061,4.511,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,57,harmonic 1 vs 3,0.086,0.0719,0.061,1.306,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,57,harmonic 1 vs 4,0.211,-0.3193,0.061,4.332,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,58,harmonic 1 vs 2,0.097,-0.1803,0.051,1.605,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,58,harmonic 1 vs 3,0.432,0.7471,0.051,8.089,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,58,harmonic 1 vs 4,0.448,-1.349,0.051,8.909,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,59,harmonic 1 vs 2,0.745,-0.2141,0.11,13.555,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,59,harmonic 1 vs 3,0.707,-0.9266,0.11,13.881,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,59,harmonic 1 vs 4,0.744,-0.0619,0.11,14.815,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,60,harmonic 1 vs 2,0.126,-0.5118,0.033,2.318,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,60,harmonic 1 vs 3,0.181,-0.3349,0.033,3.472,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,60,harmonic 1 vs 4,0.201,-0.0372,0.033,4.285,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,61,harmonic 1 vs 2,0.288,0.574,0.069,6.168,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,61,harmonic 1 vs 3,0.609,1.3811,0.069,13.054,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,61,harmonic 1 vs 4,1.002,0.0653,0.069,19.405,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,62,harmonic 1 vs 2,0.351,0.2658,0.079,5.638,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,62,harmonic 1 vs 3,0.756,-0.0042,0.079,13.935,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,62,harmonic 1 vs 4,0.505,-0.5758,0.079,9.511,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,63,harmonic 1 vs 2,0.693,0.9885,0.087,15.652,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,63,harmonic 1 vs 3,0.576,0.5895,0.087,12.231,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,63,harmonic 1 vs 4,0.852,-0.3496,0.087,16.029,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,64,harmonic 1 vs 2,0.086,-0.2124,0.028,1.903,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,64,harmonic 1 vs 3,0.084,0.3026,0.028,1.658,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,64,harmonic 1 vs 4,0.097,-0.6638,0.028,1.735,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,65,harmonic 1 vs 2,0.036,-0.2938,0.021,0.513,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,65,harmonic 1 vs 3,0.102,0.2969,0.021,2.216,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,65,harmonic 1 vs 4,0.153,-0.8209,0.021,2.845,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,66,harmonic 1 vs 2,0.925,0.9669,0.069,17.805,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,66,harmonic 1 vs 3,0.603,-1.5,0.069,11.314,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,66,harmonic 1 vs 4,0.694,-0.0683,0.069,13.198,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,67,harmonic 1 vs 2,0.734,-1.2122,0.07,12.553,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,67,harmonic 1 vs 3,0.403,-1.0006,0.07,8.512,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,67,harmonic 1 vs 4,0.824,-1.5,0.07,17.024,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,68,harmonic 1 vs 2,0.348,1.6357,0.061,6.975,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,68,harmonic 1 vs 3,0.157,-0.3504,0.061,2.498,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,68,harmonic 1 vs 4,0.428,-1.1216,0.061,8.863,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,69,harmonic 1 vs 2,0.608,0.9836,0.071,12.106,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,69,harmonic 1 vs 3,0.548,-0.8308,0.071,10.343,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,69,harmonic 1 vs 4,0.331,0.0441,0.071,7.585,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,70,harmonic 1 vs 2,0.415,-0.367,0.057,8.686,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,70,harmonic 1 vs 3,0.115,0.0358,0.057,2.334,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,70,harmonic 1 vs 4,0.47,-1.0214,0.057,10.245,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,71,harmonic 1 vs 2,0.62,-0.2843,0.096,11.622,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,71,harmonic 1 vs 3,0.365,-0.399,0.096,7.942,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,71,harmonic 1 vs 4,0.857,1.6565,0.096,18.254,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,72,harmonic 1 vs 2,0.628,1.4038,0.065,14.045,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,72,harmonic 1 vs 3,0.154,0.332,0.065,3.206,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,72,harmonic 1 vs 4,0.33,-0.0166,0.065,5.898,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,73,harmonic 1 vs 2,0.509,0.3187,0.079,11.683,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,73,harmonic 1 vs 3,0.682,1.5212,0.079,15.354,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,73,harmonic 1 vs 4,0.83,1.4104,0.079,15.554,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,74,harmonic 1 vs 2,0.27,0.2302,0.097,6.443,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,74,harmonic 1 vs 3,0.812,2.5,0.097,18.766,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,74,harmonic 1 vs 4,1.092,-0.6591,0.097,19.605,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,75,harmonic 1 vs 2,0.308,0.305,0.084,9.155,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,75,harmonic 1 vs 3,0.356,0.4434,0.084,7.582,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,75,harmonic 1 vs 4,0.188,-0.2774,0.084,3.212,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,76,harmonic 1 vs 2,0.936,0.7177,0.097,16.642,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,76,harmonic 1 vs 3,0.714,0.066,0.097,11.838,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,76,harmonic 1 vs 4,0.334,-0.3412,0.097,5.94,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,77,harmonic 1 vs 2,0.338,1.8652,0.046,5.825,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,77,harmonic 1 vs 3,0.126,-0.5507,0.046,2.777,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,77,harmonic 1 vs 4,0.097,-0.3491,0.046,1.503,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,78,harmonic 1 vs 2,0.416,0.3343,0.094,8.753,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,78,harmonic 1 vs 3,0.631,0.4065,0.094,11.904,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,78,harmonic 1 vs 4,0.339,-0.0377,0.094,7.24,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,79,harmonic 1 vs 2,0.136,-0.5841,0.021,2.899,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,79,harmonic 1 vs 3,0.17,0.9069,0.021,3.379,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,79,harmonic 1 vs 4,0.063,0.0984,0.021,1.319,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,80,harmonic 1 vs 2,0.178,0.8573,0.022,3.466,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,80,harmonic 1 vs 3,0.104,0.3577,0.022,2.138,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,80,harmonic 1 vs 4,0.057,0.6264,0.022,1.261,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,81,harmonic 1 vs 2,0.238,0.6603,0.054,4.891,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,81,harmonic 1 vs 3,0.277,-0.4512,0.054,5.817,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,81,harmonic 1 vs 4,0.181,-0.6226,0.054,3.035,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,82,harmonic 1 vs 2,0.574,-1.5,0.044,10.45,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,82,harmonic 1 vs 3,0.085,0.2903,0.044,1.695,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,82,harmonic 1 vs 4,0.357,0.4017,0.044,7.115,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,83,harmonic 1 vs 2,0.112,0.428,0.021,2.216,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,83,harmonic 1 vs 3,0.206,-1.5,0.021,4.43,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,83,harmonic 1 vs 4,0.038,0.6411,0.021,0.942,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,84,harmonic 1 vs 2,0.738,0.2598,0.061,13.992,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,84,harmonic 1 vs 3,0.466,-1.0128,0.061,9.674,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,84,harmonic 1 vs 4,0.629,-1.5,0.061,12.996,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,85,harmonic 1 vs 2,0.052,0.2904,0.018,0.908,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,85,harmonic 1 vs 3,0.038,0.1688,0.018,0.762,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,85,harmonic 1 vs 4,0.113,-0.7165,0.018,2.066,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,86,harmonic 1 vs 2,0.252,-0.0333,0.094,4.646,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,86,harmonic 1 vs 3,0.619,-0.4678,0.094,13.426,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,86,harmonic 1 vs 4,0.592,0.0888,0.094,11.5,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,87,harmonic 1 vs 2,0.218,0.3543,0.023,4.126,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,87,harmonic 1 vs 3,0.254,2.5,0.023,4.84,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,87,harmonic 1 vs 4,0.202,1.2186,0.023,4.593,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,88,harmonic 1 vs 2,0.894,-0.6292,0.105,17.785,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,88,harmonic 1 vs 3,0.421,-0.0709,0.105,8.937,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,88,harmonic 1 vs 4,0.239,0.0925,0.105,4.373,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,89,harmonic 1 vs 2,0.56,1.6929,0.061,11.737,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,89,harmonic 1 vs 3,0.397,0.0447,0.061,8.35,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,89,harmonic 1 vs 4,0.633,1.788,0.061,12.177,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,90,harmonic 1 vs 2,0.155,-0.0134,0.02,2.923,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,90,harmonic 1 vs 3,0.046,0.3972,0.02,0.879,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,90,harmonic 1 vs 4,0.126,0.8026,0.02,2.674,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,91,harmonic 1 vs 2,0.637,1.0081,0.101,10.48,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,91,harmonic 1 vs 3,0.655,-1.5,0.101,10.755,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,91,harmonic 1 vs 4,0.451,0.85,0.101,8.178,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,92,harmonic 1 vs 2,0.577,-0.9827,0.09,12.78,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,92,harmonic 1 vs 3,0.807,-1.1777,0.09,15.486,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,92,harmonic 1 vs 4,1.016,1.074,0.09,19.867,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,93,harmonic 1 vs 2,0.451,-0.5599,0.046,9.839,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,93,harmonic 1 vs 3,0.545,1.3851,0.046,10.718,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,93,harmonic 1 vs 4,0.364,-1.1363,0.046,6.925,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,94,harmonic 1 vs 2,0.362,-1.061,0.064,7.488,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,94,harmonic 1 vs 3,0.738,-1.5,0.064,13.177,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,94,harmonic 1 vs 4,0.635,0.8975,0.064,13.724,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,95,harmonic 1 vs 2,0.324,0.1155,0.081,6.572,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,95,harmonic 1 vs 3,0.135,-0.1467,0.081,1.747,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,95,harmonic 1 vs 4,0.844,0.3716,0.081,15.218,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,96,harmonic 1 vs 2,0.356,-0.1443,0.081,7.649,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,96,harmonic 1 vs 3,0.728,0.708,0.081,13.432,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,96,harmonic 1 vs 4,0.382,0.07,0.081,7.411,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,97,harmonic 1 vs 2,0.855,0.7046,0.091,17.503,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,97,harmonic 1 vs 3,0.504,-0.5739,0.091,10.392,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,97,harmonic 1 vs 4,0.461,-0.6537,0.091,8.515,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,98,harmonic 1 vs 2,0.141,0.9135,0.024,2.669,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,98,harmonic 1 vs 3,0.092,0.2916,0.024,1.521,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,98,harmonic 1 vs 4,0.312,-0.8142,0.024,5.893,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,99,harmonic 1 vs 2,0.601,0.6861,0.103,11.354,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,99,harmonic 1 vs 3,0.442,-0.7025,0.103,7.893,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,99,harmonic 1 vs 4,0.187,0.4594,0.103,3.795,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,100,harmonic 1 vs 2,0.962,0.5368,0.087,15.724,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,100,harmonic 1 vs 3,0.71,-0.4894,0.087,14.928,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,100,harmonic 1 vs 4,0.131,0.1864,0.087,2.388,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,101,harmonic 1 vs 2,0.099,0.1355,0.032,1.905,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,101,harmonic 1 vs 3,0.278,0.5708,0.032,5.946,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,101,harmonic 1 vs 4,0.208,1.0413,0.032,3.967,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,102,harmonic 1 vs 2,0.556,-1.1595,0.077,11.592,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,102,harmonic 1 vs 3,0.429,-1.4923,0.077,6.162,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,102,harmonic 1 vs 4,0.692,0.4302,0.077,11.894,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,103,harmonic 1 vs 2,0.235,-0.5555,0.03,4.778,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,103,harmonic 1 vs 3,0.269,1.0022,0.03,5.277,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,103,harmonic 1 vs 4,0.298,-0.2898,0.03,6.039,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,104,harmonic 1 vs 2,0.821,1.9092,0.075,17.606,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,104,harmonic 1 vs 3,0.371,0.1705,0.075,6.769,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,104,harmonic 1 vs 4,0.713,-0.0557,0.075,15.951,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,105,harmonic 1 vs 2,0.31,0.5933,0.039,6.222,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,105,harmonic 1 vs 3,0.316,0.9417,0.039,7.021,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,105,harmonic 1 vs 4,0.073,-0.0152,0.039,1.234,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,106,harmonic 1 vs 2,0.756,0.1374,0.083,14.187,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,106,harmonic 1 vs 3,0.218,-0.1876,0.083,4.035,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,106,harmonic 1 vs 4,0.535,0.0896,0.083,10.626,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,107,harmonic 1 vs 2,0.821,0.9012,0.078,15.557,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,107,harmonic 1 vs 3,0.733,0.1737,0.078,14.681,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,107,harmonic 1 vs 4,1.02,-0.4006,0.078,17.105,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,108,harmonic 1 vs 2,0.067,-0.2841,0.036,1.247,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,108,harmonic 1 vs 3,0.378,0.3086,0.036,8.394,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,108,harmonic 1 vs 4,0.366,1.1193,0.036,8.088,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,109,harmonic 1 vs 2,0.191,0.4875,0.081,4.092,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,109,harmonic 1 vs 3,0.119,-0.0541,0.081,1.585,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,109,harmonic 1 vs 4,1.042,-0.8646,0.081,17.262,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,110,harmonic 1 vs 2,0.527,-0.449,0.077,10.552,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,110,harmonic 1 vs 3,0.464,-0.8224,0.077,8.223,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,110,harmonic 1 vs 4,0.503,0.373,0.077,9.873,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,111,harmonic 1 vs 2,0.674,-1.063,0.098,14.504,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,111,harmonic 1 vs 3,0.353,0.2916,0.098,5.962,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,111,harmonic 1 vs 4,0.181,0.0778,0.098,4.476,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,112,harmonic 1 vs 2,0.211,0.5269,0.039,3.597,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,112,harmonic 1 vs 3,0.106,-0.0422,0.039,1.701,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,112,harmonic 1 vs 4,0.24,0.0272,0.039,5.531,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,113,harmonic 1 vs 2,0.185,-0.0816,0.031,4.275,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,113,harmonic 1 vs 3,0.1,-0.4257,0.031,1.924,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,113,harmonic 1 vs 4,0.288,0.0473,0.031,6.055,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,114,harmonic 1 vs 2,0.621,0.9318,0.054,13.458,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,114,harmonic 1 vs 3,0.072,0.2461,0.054,1.224,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,114,harmonic 1 vs 4,0.553,-1.2345,0.054,9.711,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,115,harmonic 1 vs 2,0.399,0.1926,0.071,8.221,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,115,harmonic 1 vs 3,0.117,-0.128,0.071,1.836,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,115,harmonic 1 vs 4,0.319,-0.3541,0.071,6.528,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,116,harmonic 1 vs 2,0.123,0.2555,0.036,2.535,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,116,harmonic 1 vs 3,0.297,2.4267,0.036,6.591,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,116,harmonic 1 vs 4,0.118,-0.1975,0.036,2.012,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,117,harmonic 1 vs 2,0.702,-0.0857,0.069,12.232,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,117,harmonic 1 vs 3,0.65,0.6627,0.069,13.482,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,117,harmonic 1 vs 4,0.157,0.2318,0.069,2.932,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,118,harmonic 1 vs 2,0.629,-1.5,0.074,13.758,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,118,harmonic 1 vs 3,0.641,0.7558,0.074,14.599,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,118,harmonic 1 vs 4,0.172,-0.0136,0.074,3.031,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,119,harmonic 1 vs 2,0.207,-0.227,0.081,4.109,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,119,harmonic 1 vs 3,0.827,-0.3893,0.081,19.503,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,119,harmonic 1 vs 4,0.623,0.8489,0.081,12.472,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,120,harmonic 1 vs 2,0.531,-0.7079,0.046,10.844,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,120,harmonic 1 vs 3,0.371,2.5,0.046,8.025,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,120,harmonic 1 vs 4,0.604,1.1544,0.046,10.788,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,121,harmonic 1 vs 2,0.082,-0.1005,0.051,1.045,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,121,harmonic 1 vs 3,0.166,0.2904,0.051,3.685,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,121,harmonic 1 vs 4,0.207,0.4275,0.051,3.484,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,122,harmonic 1 vs 2,0.295,0.2351,0.047,6.735,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,122,harmonic 1 vs 3,0.261,-0.9698,0.047,5.094,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,122,harmonic 1 vs 4,0.611,-0.16,0.047,12.616,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,123,harmonic 1 vs 2,0.15,0.513,0.03,2.768,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,123,harmonic 1 vs 3,0.269,0.4727,0.03,6.818,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,123,harmonic 1 vs 4,0.253,-0.1608,0.03,4.865,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,124,harmonic 1 vs 2,0.915,-0.041,0.08,18.573,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,124,harmonic 1 vs 3,0.409,1.1478,0.08,7.555,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,124,harmonic 1 vs 4,0.613,0.5753,0.08,12.918,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,125,harmonic 1 vs 2,0.629,1.1355,0.085,13.045,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,125,harmonic 1 vs 3,0.212,0.1179,0.085,4.526,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,125,harmonic 1 vs 4,0.932,-0.7172,0.085,18.795,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,126,harmonic 1 vs 2,0.22,-0.4196,0.023,4.667,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,126,harmonic 1 vs 3,0.095,1.0083,0.023,2.461,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,126,harmonic 1 vs 4,0.312,-1.5,0.023,5.695,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,127,harmonic 1 vs 2,0.138,-0.0245,0.05,2.57,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,127,harmonic 1 vs 3,0.4,-1.5,0.05,7.384,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,127,harmonic 1 vs 4,0.221,-0.5532,0.05,4.245,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,128,harmonic 1 vs 2,0.278,0.3672,0.053,6.09,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,128,harmonic 1 vs 3,0.56,-1.5,0.053,10.64,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,128,harmonic 1 vs 4,0.348,1.3998,0.053,6.96,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,129,harmonic 1 vs 2,0.769,1.2304,0.088,16.017,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,129,harmonic 1 vs 3,0.682,-0.127,0.088,12.292,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,129,harmonic 1 vs 4,0.601,0.7643,0.088,12.146,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,130,harmonic 1 vs 2,0.769,1.2416,0.096,15.705,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,130,harmonic 1 vs 3,0.789,1.8791,0.096,16.916,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,130,harmonic 1 vs 4,0.355,-0.3915,0.096,7.061,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,131,harmonic 1 vs 2,0.203,0.2467,0.065,4.354,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,131,harmonic 1 vs 3,0.398,-0.2092,0.065,7.317,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,131,harmonic 1 vs 4,0.596,-0.1745,0.065,12.153,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,132,harmonic 1 vs 2,0.203,-0.6896,0.04,3.88,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,132,harmonic 1 vs 3,0.39,-1.1674,0.04,7.349,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,132,harmonic 1 vs 4,0.16,0.4699,0.04,3.182,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,133,harmonic 1 vs 2,0.382,0.5378,0.078,9.12,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,133,harmonic 1 vs 3,0.716,0.1901,0.078,15.572,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,133,harmonic 1 vs 4,0.138,-0.1306,0.078,1.945,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,134,harmonic 1 vs 2,1.031,-0.5783,0.097,20.373,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,134,harmonic 1 vs 3,0.265,0.4298,0.097,6.326,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,134,harmonic 1 vs 4,0.959,-1.5,0.097,17.281,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,135,harmonic 1 vs 2,0.514,-0.1664,0.076,8.874,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,135,harmonic 1 vs 3,0.427,0.4388,0.076,8.677,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,135,harmonic 1 vs 4,0.122,-0.0802,0.076,1.95,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,136,harmonic 1 vs 2,1.04,-0.0929,0.095,21.57,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,136,harmonic 1 vs 3,0.721,1.0373,0.095,17.143,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,136,harmonic 1 vs 4,1.074,2.3198,0.095,20.94,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,137,harmonic 1 vs 2,0.151,-1.0178,0.023,3.235,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,137,harmonic 1 vs 3,0.043,0.3895,0.023,0.837,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,137,harmonic 1 vs 4,0.132,0.4691,0.023,2.493,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,138,harmonic 1 vs 2,0.187,0.044,0.024,3.667,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,138,harmonic 1 vs 3,0.058,-0.4119,0.024,1.061,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,138,harmonic 1 vs 4,0.087,1.053,0.024,1.949,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,139,harmonic 1 vs 2,0.182,-0.1936,0.081,3.181,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,139,harmonic 1 vs 3,0.889,-1.5,0.081,16.716,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,139,harmonic 1 vs 4,0.682,-0.2587,0.081,15.117,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,140,harmonic 1 vs 2,0.244,-0.2838,0.046,4.881,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,140,harmonic 1 vs 3,0.073,0.0759,0.046,1.471,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,140,harmonic 1 vs 4,0.441,1.6724,0.046,6.664,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,141,harmonic 1 vs 2,0.788,-0.8704,0.087,13.977,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,141,harmonic 1 vs 3,0.719,0.2983,0.087,14.952,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,141,harmonic 1 vs 4,0.474,-0.8461,0.087,10.324,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,142,harmonic 1 vs 2,0.131,0.199,0.079,2.236,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,142,harmonic 1 vs 3,0.621,-0.1637,0.079,15.215,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,142,harmonic 1 vs 4,0.413,-0.9692,0.079,7.792,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,143,harmonic 1 vs 2,0.092,-0.1482,0.051,1.243,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,143,harmonic 1 vs 3,0.331,0.4344,0.051,7.116,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,143,harmonic 1 vs 4,0.14,0.2543,0.051,2.867,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,144,harmonic 1 vs 2,0.106,-0.0675,0.026,2.011,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,144,harmonic 1 vs 3,0.066,0.3652,0.026,1.37,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,144,harmonic 1 vs 4,0.073,0.2875,0.026,1.612,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,145,harmonic 1 vs 2,1.054,-1.3091,0.085,18.866,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,145,harmonic 1 vs 3,0.336,0.604,0.085,5.959,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,145,harmonic 1 vs 4,0.673,-0.8961,0.085,15.152,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,146,harmonic 1 vs 2,0.332,1.536,0.031,7.642,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,146,harmonic 1 vs 3,0.238,1.3611,0.031,4.528,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,146,harmonic 1 vs 4,0.21,0.0119,0.031,3.754,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,147,harmonic 1 vs 2,0.243,-0.0013,0.036,5.154,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,147,harmonic 1 vs 3,0.237,-0.6992,0.036,4.475,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,147,harmonic 1 vs 4,0.338,0.42,0.036,5.946,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,148,harmonic 1 vs 2,0.264,1.1617,0.045,5.245,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,148,harmonic 1 vs 3,0.07,-0.1154,0.045,1.021,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,148,harmonic 1 vs 4,0.148,0.8125,0.045,3.0,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,149,harmonic 1 vs 2,0.074,0.1523,0.032,1.346,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,149,harmonic 1 vs 3,0.127,-0.0956,0.032,2.726,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent
+held constant,149,harmonic 1 vs 4,0.21,-0.1893,0.032,4.466,agrees (RMS within 10 mHz),held still (< 1 mHz over 60 s),incoherent

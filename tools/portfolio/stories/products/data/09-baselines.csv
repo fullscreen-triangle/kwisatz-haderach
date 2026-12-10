@@ -1,0 +1,36 @@
+design,test_flow,model,mae_s,median_s,n
+interpolation,0.25 mL/min,contact ladder (2 numbers),3.385,0.898,360
+interpolation,0.25 mL/min,same time as nearest flow,11.042,6.267,360
+interpolation,0.25 mL/min,same volume as nearest flow,19.466,0.91,360
+interpolation,0.25 mL/min,affine in F (2 numbers),7.346,4.75,360
+interpolation,0.25 mL/min,affine in 1/F (2 numbers),3.443,0.9,360
+interpolation,0.35 mL/min,contact ladder (2 numbers),4.141,1.032,360
+interpolation,0.35 mL/min,same time as nearest flow,19.048,12.2,360
+interpolation,0.35 mL/min,same volume as nearest flow,15.503,0.91,360
+interpolation,0.35 mL/min,affine in F (2 numbers),5.77,2.417,360
+interpolation,0.35 mL/min,affine in 1/F (2 numbers),4.122,0.559,360
+extrapolation,0.35 mL/min,contact ladder (2 numbers),4.212,1.208,360
+extrapolation,0.35 mL/min,same time as nearest flow,30.59,19.767,360
+extrapolation,0.35 mL/min,same volume as nearest flow,27.515,1.224,360
+extrapolation,0.35 mL/min,affine in F (2 numbers),13.051,7.217,360
+extrapolation,0.35 mL/min,affine in 1/F (2 numbers),6.348,1.332,360
+extrapolation,0.40 mL/min,contact ladder (2 numbers),5.041,1.585,360
+extrapolation,0.40 mL/min,same time as nearest flow,40.116,26.1,360
+extrapolation,0.40 mL/min,same volume as nearest flow,36.595,1.558,360
+extrapolation,0.40 mL/min,affine in F (2 numbers),23.716,15.15,360
+extrapolation,0.40 mL/min,affine in 1/F (2 numbers),8.095,1.521,360
+far extrapolation,0.30 mL/min,contact ladder (2 numbers),4.851,1.102,360
+far extrapolation,0.30 mL/min,same time as nearest flow,28.324,19.1,360
+far extrapolation,0.30 mL/min,same volume as nearest flow,26.494,0.942,360
+far extrapolation,0.30 mL/min,affine in F (2 numbers),12.663,7.2,360
+far extrapolation,0.30 mL/min,affine in 1/F (2 numbers),6.0,1.4,360
+far extrapolation,0.35 mL/min,contact ladder (2 numbers),4.205,1.285,360
+far extrapolation,0.35 mL/min,same time as nearest flow,39.234,26.15,360
+far extrapolation,0.35 mL/min,same volume as nearest flow,34.33,1.179,360
+far extrapolation,0.35 mL/min,affine in F (2 numbers),25.66,16.2,360
+far extrapolation,0.35 mL/min,affine in 1/F (2 numbers),8.116,1.929,360
+far extrapolation,0.40 mL/min,contact ladder (2 numbers),4.521,1.672,360
+far extrapolation,0.40 mL/min,same time as nearest flow,49.061,32.75,360
+far extrapolation,0.40 mL/min,same volume as nearest flow,42.357,1.612,360
+far extrapolation,0.40 mL/min,affine in F (2 numbers),39.166,27.2,360
+far extrapolation,0.40 mL/min,affine in 1/F (2 numbers),9.085,2.4,360

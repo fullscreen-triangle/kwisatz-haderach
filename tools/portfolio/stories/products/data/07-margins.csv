@@ -1,0 +1,316 @@
+situation,run,fixes,margin_on_minus_none,status,theta
+"on the segment, 3 m fixes",1,0,4.861,undecided,7.601
+"on the segment, 3 m fixes",1,1,10.311,solved,7.601
+"on the segment, 3 m fixes",1,2,14.207,solved,7.601
+"on the segment, 3 m fixes",1,3,19.781,solved,7.601
+"on the segment, 3 m fixes",1,4,25.441,solved,7.601
+"on the segment, 3 m fixes",1,5,31.115,solved,7.601
+"on the segment, 3 m fixes",1,6,35.329,solved,7.601
+"on the segment, 3 m fixes",1,7,41.025,solved,7.601
+"on the segment, 3 m fixes",1,8,46.561,solved,7.601
+"on the segment, 3 m fixes",1,9,51.939,solved,7.601
+"on the segment, 3 m fixes",1,10,57.369,solved,7.601
+"on the segment, 3 m fixes",1,11,63.049,solved,7.601
+"on the segment, 3 m fixes",1,12,68.722,solved,7.601
+"on the segment, 3 m fixes",1,13,73.835,solved,7.601
+"on the segment, 3 m fixes",1,14,79.276,solved,7.601
+"on the segment, 3 m fixes",1,15,83.54,solved,7.601
+"on the segment, 3 m fixes",1,16,88.81,solved,7.601
+"on the segment, 3 m fixes",1,17,94.48,solved,7.601
+"on the segment, 3 m fixes",1,18,100.209,solved,7.601
+"on the segment, 3 m fixes",1,19,105.838,solved,7.601
+"on the segment, 3 m fixes",1,20,110.862,solved,7.601
+"on the segment, 3 m fixes",2,0,3.866,undecided,7.601
+"on the segment, 3 m fixes",2,1,9.371,solved,7.601
+"on the segment, 3 m fixes",2,2,14.846,solved,7.601
+"on the segment, 3 m fixes",2,3,20.242,solved,7.601
+"on the segment, 3 m fixes",2,4,24.754,solved,7.601
+"on the segment, 3 m fixes",2,5,28.881,solved,7.601
+"on the segment, 3 m fixes",2,6,34.458,solved,7.601
+"on the segment, 3 m fixes",2,7,39.99,solved,7.601
+"on the segment, 3 m fixes",2,8,44.603,solved,7.601
+"on the segment, 3 m fixes",2,9,50.33,solved,7.601
+"on the segment, 3 m fixes",2,10,55.827,solved,7.601
+"on the segment, 3 m fixes",2,11,61.446,solved,7.601
+"on the segment, 3 m fixes",2,12,66.848,solved,7.601
+"on the segment, 3 m fixes",2,13,72.299,solved,7.601
+"on the segment, 3 m fixes",2,14,76.503,solved,7.601
+"on the segment, 3 m fixes",2,15,80.751,solved,7.601
+"on the segment, 3 m fixes",2,16,86.405,solved,7.601
+"on the segment, 3 m fixes",2,17,89.495,solved,7.601
+"on the segment, 3 m fixes",2,18,95.124,solved,7.601
+"on the segment, 3 m fixes",2,19,98.617,solved,7.601
+"on the segment, 3 m fixes",2,20,103.123,solved,7.601
+"on the segment, 3 m fixes",3,0,5.001,undecided,7.601
+"on the segment, 3 m fixes",3,1,10.606,solved,7.601
+"on the segment, 3 m fixes",3,2,14.713,solved,7.601
+"on the segment, 3 m fixes",3,3,20.285,solved,7.601
+"on the segment, 3 m fixes",3,4,25.56,solved,7.601
+"on the segment, 3 m fixes",3,5,31.145,solved,7.601
+"on the segment, 3 m fixes",3,6,36.412,solved,7.601
+"on the segment, 3 m fixes",3,7,41.021,solved,7.601
+"on the segment, 3 m fixes",3,8,44.651,solved,7.601
+"on the segment, 3 m fixes",3,9,50.27,solved,7.601
+"on the segment, 3 m fixes",3,10,55.245,solved,7.601
+"on the segment, 3 m fixes",3,11,59.565,solved,7.601
+"on the segment, 3 m fixes",3,12,65.047,solved,7.601
+"on the segment, 3 m fixes",3,13,70.671,solved,7.601
+"on the segment, 3 m fixes",3,14,75.242,solved,7.601
+"on the segment, 3 m fixes",3,15,80.653,solved,7.601
+"on the segment, 3 m fixes",3,16,86.323,solved,7.601
+"on the segment, 3 m fixes",3,17,91.839,solved,7.601
+"on the segment, 3 m fixes",3,18,97.099,solved,7.601
+"on the segment, 3 m fixes",3,19,102.771,solved,7.601
+"on the segment, 3 m fixes",3,20,106.869,solved,7.601
+"on the segment, 3 m fixes",4,0,4.34,undecided,7.601
+"on the segment, 3 m fixes",4,1,8.37,solved,7.601
+"on the segment, 3 m fixes",4,2,12.161,solved,7.601
+"on the segment, 3 m fixes",4,3,17.333,solved,7.601
+"on the segment, 3 m fixes",4,4,22.885,solved,7.601
+"on the segment, 3 m fixes",4,5,28.084,solved,7.601
+"on the segment, 3 m fixes",4,6,32.958,solved,7.601
+"on the segment, 3 m fixes",4,7,38.646,solved,7.601
+"on the segment, 3 m fixes",4,8,44.128,solved,7.601
+"on the segment, 3 m fixes",4,9,49.708,solved,7.601
+"on the segment, 3 m fixes",4,10,55.102,solved,7.601
+"on the segment, 3 m fixes",4,11,60.517,solved,7.601
+"on the segment, 3 m fixes",4,12,66.185,solved,7.601
+"on the segment, 3 m fixes",4,13,71.81,solved,7.601
+"on the segment, 3 m fixes",4,14,77.275,solved,7.601
+"on the segment, 3 m fixes",4,15,82.88,solved,7.601
+"on the segment, 3 m fixes",4,16,86.968,solved,7.601
+"on the segment, 3 m fixes",4,17,92.331,solved,7.601
+"on the segment, 3 m fixes",4,18,96.25,solved,7.601
+"on the segment, 3 m fixes",4,19,101.909,solved,7.601
+"on the segment, 3 m fixes",4,20,106.632,solved,7.601
+"on the segment, 3 m fixes",5,0,5.006,undecided,7.601
+"on the segment, 3 m fixes",5,1,10.39,solved,7.601
+"on the segment, 3 m fixes",5,2,14.884,solved,7.601
+"on the segment, 3 m fixes",5,3,20.341,solved,7.601
+"on the segment, 3 m fixes",5,4,25.794,solved,7.601
+"on the segment, 3 m fixes",5,5,31.075,solved,7.601
+"on the segment, 3 m fixes",5,6,36.672,solved,7.601
+"on the segment, 3 m fixes",5,7,42.057,solved,7.601
+"on the segment, 3 m fixes",5,8,47.721,solved,7.601
+"on the segment, 3 m fixes",5,9,53.426,solved,7.601
+"on the segment, 3 m fixes",5,10,58.783,solved,7.601
+"on the segment, 3 m fixes",5,11,64.46,solved,7.601
+"on the segment, 3 m fixes",5,12,69.07,solved,7.601
+"on the segment, 3 m fixes",5,13,73.884,solved,7.601
+"on the segment, 3 m fixes",5,14,79.124,solved,7.601
+"on the segment, 3 m fixes",5,15,84.821,solved,7.601
+"on the segment, 3 m fixes",5,16,90.31,solved,7.601
+"on the segment, 3 m fixes",5,17,95.94,solved,7.601
+"on the segment, 3 m fixes",5,18,101.663,solved,7.601
+"on the segment, 3 m fixes",5,19,107.09,solved,7.601
+"on the segment, 3 m fixes",5,20,112.547,solved,7.601
+"on the segment, 10 m fixes",1,0,4.701,undecided,7.601
+"on the segment, 10 m fixes",1,1,7.434,undecided,7.601
+"on the segment, 10 m fixes",1,2,11.296,solved,7.601
+"on the segment, 10 m fixes",1,3,16.32,solved,7.601
+"on the segment, 10 m fixes",1,4,21.086,solved,7.601
+"on the segment, 10 m fixes",1,5,25.6,solved,7.601
+"on the segment, 10 m fixes",1,6,29.619,solved,7.601
+"on the segment, 10 m fixes",1,7,34.593,solved,7.601
+"on the segment, 10 m fixes",1,8,39.635,solved,7.601
+"on the segment, 10 m fixes",1,9,42.753,solved,7.601
+"on the segment, 10 m fixes",1,10,47.191,solved,7.601
+"on the segment, 10 m fixes",1,11,52.05,solved,7.601
+"on the segment, 10 m fixes",1,12,56.443,solved,7.601
+"on the segment, 10 m fixes",1,13,61.106,solved,7.601
+"on the segment, 10 m fixes",1,14,65.401,solved,7.601
+"on the segment, 10 m fixes",1,15,70.328,solved,7.601
+"on the segment, 10 m fixes",1,16,74.652,solved,7.601
+"on the segment, 10 m fixes",1,17,79.16,solved,7.601
+"on the segment, 10 m fixes",1,18,84.133,solved,7.601
+"on the segment, 10 m fixes",1,19,87.948,solved,7.601
+"on the segment, 10 m fixes",1,20,92.555,solved,7.601
+"on the segment, 10 m fixes",2,0,4.436,undecided,7.601
+"on the segment, 10 m fixes",2,1,9.184,solved,7.601
+"on the segment, 10 m fixes",2,2,13.753,solved,7.601
+"on the segment, 10 m fixes",2,3,18.572,solved,7.601
+"on the segment, 10 m fixes",2,4,22.127,solved,7.601
+"on the segment, 10 m fixes",2,5,26.992,solved,7.601
+"on the segment, 10 m fixes",2,6,31.767,solved,7.601
+"on the segment, 10 m fixes",2,7,35.676,solved,7.601
+"on the segment, 10 m fixes",2,8,39.99,solved,7.601
+"on the segment, 10 m fixes",2,9,43.952,solved,7.601
+"on the segment, 10 m fixes",2,10,48.26,solved,7.601
+"on the segment, 10 m fixes",2,11,53.024,solved,7.601
+"on the segment, 10 m fixes",2,12,57.64,solved,7.601
+"on the segment, 10 m fixes",2,13,62.047,solved,7.601
+"on the segment, 10 m fixes",2,14,67.071,solved,7.601
+"on the segment, 10 m fixes",2,15,71.726,solved,7.601
+"on the segment, 10 m fixes",2,16,76.71,solved,7.601
+"on the segment, 10 m fixes",2,17,81.19,solved,7.601
+"on the segment, 10 m fixes",2,18,86.217,solved,7.601
+"on the segment, 10 m fixes",2,19,91.009,solved,7.601
+"on the segment, 10 m fixes",2,20,95.674,solved,7.601
+"on the segment, 10 m fixes",3,0,5.007,undecided,7.601
+"on the segment, 10 m fixes",3,1,9.114,solved,7.601
+"on the segment, 10 m fixes",3,2,13.888,solved,7.601
+"on the segment, 10 m fixes",3,3,18.488,solved,7.601
+"on the segment, 10 m fixes",3,4,23.549,solved,7.601
+"on the segment, 10 m fixes",3,5,28.524,solved,7.601
+"on the segment, 10 m fixes",3,6,32.684,solved,7.601
+"on the segment, 10 m fixes",3,7,37.378,solved,7.601
+"on the segment, 10 m fixes",3,8,42.372,solved,7.601
+"on the segment, 10 m fixes",3,9,47.391,solved,7.601
+"on the segment, 10 m fixes",3,10,50.96,solved,7.601
+"on the segment, 10 m fixes",3,11,55.913,solved,7.601
+"on the segment, 10 m fixes",3,12,60.864,solved,7.601
+"on the segment, 10 m fixes",3,13,62.552,solved,7.601
+"on the segment, 10 m fixes",3,14,65.154,solved,7.601
+"on the segment, 10 m fixes",3,15,69.914,solved,7.601
+"on the segment, 10 m fixes",3,16,74.683,solved,7.601
+"on the segment, 10 m fixes",3,17,78.521,solved,7.601
+"on the segment, 10 m fixes",3,18,83.092,solved,7.601
+"on the segment, 10 m fixes",3,19,87.538,solved,7.601
+"on the segment, 10 m fixes",3,20,90.936,solved,7.601
+"on the segment, 10 m fixes",4,0,4.059,undecided,7.601
+"on the segment, 10 m fixes",4,1,8.943,solved,7.601
+"on the segment, 10 m fixes",4,2,13.781,solved,7.601
+"on the segment, 10 m fixes",4,3,17.884,solved,7.601
+"on the segment, 10 m fixes",4,4,22.827,solved,7.601
+"on the segment, 10 m fixes",4,5,27.863,solved,7.601
+"on the segment, 10 m fixes",4,6,32.903,solved,7.601
+"on the segment, 10 m fixes",4,7,37.738,solved,7.601
+"on the segment, 10 m fixes",4,8,41.919,solved,7.601
+"on the segment, 10 m fixes",4,9,45.453,solved,7.601
+"on the segment, 10 m fixes",4,10,49.968,solved,7.601
+"on the segment, 10 m fixes",4,11,54.986,solved,7.601
+"on the segment, 10 m fixes",4,12,60.051,solved,7.601
+"on the segment, 10 m fixes",4,13,64.475,solved,7.601
+"on the segment, 10 m fixes",4,14,69.22,solved,7.601
+"on the segment, 10 m fixes",4,15,73.142,solved,7.601
+"on the segment, 10 m fixes",4,16,76.627,solved,7.601
+"on the segment, 10 m fixes",4,17,81.035,solved,7.601
+"on the segment, 10 m fixes",4,18,86.002,solved,7.601
+"on the segment, 10 m fixes",4,19,90.081,solved,7.601
+"on the segment, 10 m fixes",4,20,95.107,solved,7.601
+"on the segment, 10 m fixes",5,0,4.247,undecided,7.601
+"on the segment, 10 m fixes",5,1,9.192,solved,7.601
+"on the segment, 10 m fixes",5,2,13.147,solved,7.601
+"on the segment, 10 m fixes",5,3,16.674,solved,7.601
+"on the segment, 10 m fixes",5,4,21.37,solved,7.601
+"on the segment, 10 m fixes",5,5,26.221,solved,7.601
+"on the segment, 10 m fixes",5,6,27.537,solved,7.601
+"on the segment, 10 m fixes",5,7,32.575,solved,7.601
+"on the segment, 10 m fixes",5,8,37.488,solved,7.601
+"on the segment, 10 m fixes",5,9,42.356,solved,7.601
+"on the segment, 10 m fixes",5,10,46.929,solved,7.601
+"on the segment, 10 m fixes",5,11,51.955,solved,7.601
+"on the segment, 10 m fixes",5,12,56.913,solved,7.601
+"on the segment, 10 m fixes",5,13,61.177,solved,7.601
+"on the segment, 10 m fixes",5,14,65.233,solved,7.601
+"on the segment, 10 m fixes",5,15,70.23,solved,7.601
+"on the segment, 10 m fixes",5,16,75.261,solved,7.601
+"on the segment, 10 m fixes",5,17,80.26,solved,7.601
+"on the segment, 10 m fixes",5,18,84.663,solved,7.601
+"on the segment, 10 m fixes",5,19,89.553,solved,7.601
+"on the segment, 10 m fixes",5,20,94.613,solved,7.601
+"same length, 20 m beside, 3 m fixes",1,0,4.923,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,1,6.908,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,2,-4.242,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,3,-2.071,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,4,-1.83,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,5,-2.712,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,6,-9.739,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,7,-9.802,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,8,-12.824,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,9,-13.244,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,10,-12.016,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,11,-11.866,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,12,-12.61,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,13,-10.87,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,14,-5.721,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,15,-9.427,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,16,-7.321,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,17,-8.664,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,18,-10.79,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,19,-10.891,undecided,7.601
+"same length, 20 m beside, 3 m fixes",1,20,-8.966,undecided,7.601
+"same length, 20 m beside, 3 m fixes",2,0,3.61,undecided,7.601
+"same length, 20 m beside, 3 m fixes",2,1,3.6,undecided,7.601
+"same length, 20 m beside, 3 m fixes",2,2,6.438,undecided,7.601
+"same length, 20 m beside, 3 m fixes",2,3,10.147,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,4,11.35,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,5,15.079,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,6,16.399,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,7,16.772,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,8,17.016,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,9,18.547,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,10,20.262,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,11,14.245,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,12,15.141,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,13,11.511,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,14,13.938,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,15,15.959,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,16,18.097,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,17,18.076,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,18,17.307,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,19,12.203,solved,7.601
+"same length, 20 m beside, 3 m fixes",2,20,10.213,solved,7.601
+"same length, 20 m beside, 3 m fixes",3,0,4.961,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,1,-1.76,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,2,-2.885,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,3,-2.933,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,4,-7.014,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,5,-2.024,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,6,-8.078,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,7,-6.553,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,8,-5.713,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,9,-8.365,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,10,-5.657,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,11,-3.067,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,12,-1.535,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,13,-3.164,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,14,-6.884,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,15,-1.963,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,16,-9.442,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,17,-8.465,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,18,-11.58,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,19,-10.488,undecided,7.601
+"same length, 20 m beside, 3 m fixes",3,20,-9.363,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,0,4.95,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,1,5.393,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,2,-2.111,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,3,0.4,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,4,3.931,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,5,-1.276,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,6,-0.167,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,7,-6.934,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,8,-17.417,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,9,-18.6,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,10,-22.288,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,11,-22.442,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,12,-20.601,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,13,-22.748,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,14,-30.582,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,15,-29.902,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,16,-31.293,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,17,-30.85,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,18,-27.225,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,19,-29.505,undecided,7.601
+"same length, 20 m beside, 3 m fixes",4,20,-25.498,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,0,2.825,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,1,5.681,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,2,10.858,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,3,12.816,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,4,14.952,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,5,13.988,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,6,12.151,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,7,12.153,solved,7.601
+"same length, 20 m beside, 3 m fixes",5,8,2.944,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,9,3.805,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,10,-0.065,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,11,2.318,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,12,3.865,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,13,-0.905,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,14,-0.607,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,15,-0.713,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,16,1.259,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,17,5.264,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,18,-4.582,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,19,-0.647,undecided,7.601
+"same length, 20 m beside, 3 m fixes",5,20,-4.205,undecided,7.601

@@ -6,6 +6,9 @@
 # From the laptop:
 #     tar czf - -C tools/portfolio $(cat tools/portfolio/SHIPPED) #       | ssh olduvai 'rm -rf /root/portfolio-upload && mkdir -p /root/portfolio-upload && tar xzf - -C /root/portfolio-upload'
 #     ssh olduvai 'bash -s' < deploy/server2-portfolio.sh
+# Installers offered for download (never in git) go beside the upload first:
+#     ssh olduvai 'mkdir -p /root/portfolio-upload/downloads' && scp <file> olduvai:/root/portfolio-upload/downloads/
+# They are kept in the state dir and published under /download/ by every build.
 #
 # Isolation, deliberately:
 #   - the builder runs as its own user `portfolio` (not smith); systemd also makes the desk's
@@ -42,6 +45,10 @@ done
 chown -R root:root "$APP"; chmod -R a+rX,go-w "$APP"
 install -d -m 755 -o $U -g $U "$WWW"
 install -d -m 700 -o $U -g $U "$STATE"
+install -d -m 755 -o $U -g $U "$STATE/downloads"
+if [ -d "$UP/downloads" ]; then
+  for f in "$UP"/downloads/*; do [ -f "$f" ] && install -m 644 -o $U -g $U "$f" "$STATE/downloads/"; done
+fi
 
 say "systemd units (hourly build)"
 cat > /etc/systemd/system/portfolio-build.service <<UNIT

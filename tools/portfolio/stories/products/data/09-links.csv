@@ -1,0 +1,21 @@
+source,target,edge,status
+"stated structure (SMILES, InChI, molfile)",parse,chain,built
+parse,standardise (rdkit-cleanup@1),chain,specified
+standardise (rdkit-cleanup@1),InChIKey,chain,specified
+InChIKey,check against stated formula,chain,built
+InChIKey,ChEBI (CC BY 4.0),link out,open
+InChIKey,PubChem (public domain),link out,open
+InChIKey,Wikidata (CC0),link out,open
+InChIKey,ChEMBL (CC BY-SA 3.0),link out,open
+InChIKey,MassBank (CC BY 4.0),link out,open
+InChIKey,RepoRT (CC BY-SA 4.0),link out,open
+InChIKey,KEGG (restricted),link out,restricted
+InChIKey,HMDB (licence to confirm),link out,to confirm
+InChIKey,UniChem (licence to confirm),link out,to confirm
+reaction identifier,Rhea (licence to confirm),link out,to confirm
+reaction identifier,MetaNetX (licence to confirm),link out,to confirm
+reaction identifier,TECRDB (public domain),link out,open
+reaction identifier,eQuilibrator (CC BY 4.0),link out,open
+reaction identifier,Reactome (CC BY 4.0),link out,open
+check against stated formula,elution position (chromatography),consumer,built
+InChIKey,reaction identifier,chain,specified

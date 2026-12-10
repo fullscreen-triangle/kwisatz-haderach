@@ -1,0 +1,8 @@
+ledger_seq,lexeme,attempt,text,demand_to_headword,demand_to_definition,total_demand,distance,foreign_contrasts,uncarried_contrasts,status,proposed_by
+3,mhuri,1,vanhu vezita rimwe,212.682,0.0,212.682,0.8125,59,0,virtual (demand),language model
+4,mhuri,2,vanhu vezita,0.0,0.0,0.0,0.0,0,0,admitted (quiescent),language model
+5,nzvimbo,1,nyika kana musha,0.0,0.872,0.872,0.3552,0,1,virtual (demand),language model
+6,nzvimbo,2,nyika kana musha wevanhu,0.0,0.0,0.0,0.0,0,0,admitted (quiescent),language model
+7,penyu,1,nguva yevanhu vasati vafa,159.815,0.0,159.815,0.7792,53,0,virtual (demand),language model
+8,penyu,2,nguva yevanhu pasi pano,0.0,0.0,0.0,0.0,0,0,admitted (quiescent),language model
+9,tyor,1,kusateva mutemo,0.218,0.0,0.218,0.0578,1,0,virtual (demand),language model

@@ -1,0 +1,43 @@
+state,state_index,pair,arginine,substrate group,distance_A
+1 internal aldimine,1,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.37
+1 internal aldimine,1,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,5.479
+1 internal aldimine,1,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.554
+1 internal aldimine,1,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.091
+1 internal aldimine,1,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.292
+1 internal aldimine,1,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.697
+2 gem-diamine,2,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.375
+2 gem-diamine,2,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,5.391
+2 gem-diamine,2,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.582
+2 gem-diamine,2,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.045
+2 gem-diamine,2,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.297
+2 gem-diamine,2,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.659
+3 external aldimine,3,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.255
+3 external aldimine,3,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,5.401
+3 external aldimine,3,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.449
+3 external aldimine,3,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,10.987
+3 external aldimine,3,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.54
+3 external aldimine,3,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.669
+4 quinonoid,4,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.14
+4 quinonoid,4,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,5.418
+4 quinonoid,4,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.24
+4 quinonoid,4,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.067
+4 quinonoid,4,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.492
+4 quinonoid,4,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.792
+5 ketimine,5,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.07
+5 ketimine,5,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,5.187
+5 ketimine,5,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.145
+5 ketimine,5,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.093
+5 ketimine,5,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.373
+5 ketimine,5,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.836
+6 carbinolamine,6,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.228
+6 carbinolamine,6,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,4.938
+6 carbinolamine,6,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.519
+6 carbinolamine,6,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.124
+6 carbinolamine,6,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,9.146
+6 carbinolamine,6,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.743
+7 PMP + oxaloacetate,7,β-carboxylate O · Arg386 N,Arg386,β-carboxylate,3.204
+7 PMP + oxaloacetate,7,α-carboxylate O · Arg386 N,Arg386,α-carboxylate,4.997
+7 PMP + oxaloacetate,7,Asp CG · Arg386 CZ,Arg386,β carbon CG,4.408
+7 PMP + oxaloacetate,7,β-carboxylate O · Arg292* N,Arg292*,β-carboxylate,11.134
+7 PMP + oxaloacetate,7,α-carboxylate O · Arg292* N,Arg292*,α-carboxylate,8.561
+7 PMP + oxaloacetate,7,Asp CG · Arg292* CZ,Arg292*,β carbon CG,12.754

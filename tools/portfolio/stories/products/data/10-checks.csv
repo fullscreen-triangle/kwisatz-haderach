@@ -1,0 +1,37 @@
+transition,check,status
+1→2 attack,elements,conserved
+1→2 attack,charge,conserved
+1→2 attack,sigma,conserved
+1→2 attack,mapping,complete
+1→2 attack,stereo,conserved
+1→2 attack,hydrogens,conserved
+2→3 transimination,elements,conserved
+2→3 transimination,charge,conserved
+2→3 transimination,sigma,conserved
+2→3 transimination,mapping,complete
+2→3 transimination,stereo,conserved
+2→3 transimination,hydrogens,conserved
+3→4 Cα deprotonation,elements,conserved
+3→4 Cα deprotonation,charge,conserved
+3→4 Cα deprotonation,sigma,conserved
+3→4 Cα deprotonation,mapping,complete
+3→4 Cα deprotonation,stereo,allowed
+3→4 Cα deprotonation,hydrogens,conserved
+4→5 C4′ protonation,elements,conserved
+4→5 C4′ protonation,charge,conserved
+4→5 C4′ protonation,sigma,conserved
+4→5 C4′ protonation,mapping,complete
+4→5 C4′ protonation,stereo,conserved
+4→5 C4′ protonation,hydrogens,conserved
+5→6 water addition,elements,conserved
+5→6 water addition,charge,conserved
+5→6 water addition,sigma,conserved
+5→6 water addition,mapping,complete
+5→6 water addition,stereo,conserved
+5→6 water addition,hydrogens,conserved
+6→7 collapse,elements,conserved
+6→7 collapse,charge,conserved
+6→7 collapse,sigma,conserved
+6→7 collapse,mapping,complete
+6→7 collapse,stereo,conserved
+6→7 collapse,hydrogens,conserved

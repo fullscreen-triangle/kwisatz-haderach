@@ -1,0 +1,67 @@
+source,target,edge,lane,state
+D1,ART1,waits on a decision,ART (artefact),waiting
+ART1,ART2,waits on a step,ART (artefact),waiting
+ART1,ART3,waits on a step,ART (artefact),waiting
+D4,ART3,waits on a decision,ART (artefact),waiting
+ART1,ART4,waits on a step,ART (artefact),waiting
+D2,ART4,waits on a decision,ART (artefact),waiting
+ART1,ART5,waits on a step,ART (artefact),waiting
+D3,ART5,waits on a decision,ART (artefact),waiting
+ART1,ART6,waits on a step,ART (artefact),waiting
+ART1,ART7,waits on a step,ART (artefact),waiting
+start,SVAR1,nothing to wait on,SVAR (svar),ready
+start,SVAR2,nothing to wait on,SVAR (svar),ready
+start,SVAR3,nothing to wait on,SVAR (svar),ready
+start,SVAR4,nothing to wait on,SVAR (svar),ready
+SVAR1,SVAR5,waits on a step,SVAR (svar),waiting
+SVAR2,SVAR5,waits on a step,SVAR (svar),waiting
+SVAR3,SVAR5,waits on a step,SVAR (svar),waiting
+SVAR4,SVAR5,waits on a step,SVAR (svar),waiting
+D8,SVAR5,waits on a decision,SVAR (svar),waiting
+start,CIRC1,nothing to wait on,CIRC (reaction circuit and reaction network),ready
+CIRC1,CIRC2,waits on a step,CIRC (reaction circuit and reaction network),waiting
+ART1,CIRC3,waits on a step,CIRC (reaction circuit and reaction network),waiting
+CIRC1,CIRC3,waits on a step,CIRC (reaction circuit and reaction network),waiting
+CIRC3,CIRC4,waits on a step,CIRC (reaction circuit and reaction network),waiting
+start,MIC1,nothing to wait on,MIC (microbiology),ready
+ART1,MIC2,waits on a step,MIC (microbiology),waiting
+MIC2,MIC3,waits on a step,MIC (microbiology),waiting
+CIRC2,MIC4,waits on a step,MIC (microbiology),waiting
+D5,MIC4,waits on a decision,MIC (microbiology),waiting
+start,ENZ1,nothing to wait on,ENZ (enzyme),ready
+ART1,ENZ2,waits on a step,ENZ (enzyme),waiting
+start,ENZ3,nothing to wait on,ENZ (enzyme),ready
+start,ENZ4,nothing to wait on,ENZ (enzyme),ready
+CIRC2,ENZ5,waits on a step,ENZ (enzyme),waiting
+D5,ENZ5,waits on a decision,ENZ (enzyme),waiting
+start,PX-a,nothing to wait on,PX (P450),ready
+ART1,CHR1,waits on a step,CHR (chromatography),waiting
+CHR1,CHR2,waits on a step,CHR (chromatography),waiting
+CHR1,CHR3,waits on a step,CHR (chromatography),waiting
+D7,CHR3,waits on a decision,CHR (chromatography),waiting
+start,CMP1,nothing to wait on,CMP (compound),ready
+start,CMP2,nothing to wait on,CMP (compound),ready
+CMP2,CMP3,waits on a step,CMP (compound),waiting
+start,LAV1,nothing to wait on,LAV (metabolomics and proteomics),ready
+ART1,LAV2,waits on a step,LAV (metabolomics and proteomics),waiting
+start,LAV3,nothing to wait on,LAV (metabolomics and proteomics),ready
+ART1,LAV4,waits on a step,LAV (metabolomics and proteomics),waiting
+start,CAT1,nothing to wait on,CAT (catalysis),ready
+ART1,CAT2,waits on a step,CAT (catalysis),waiting
+start,CAT3,nothing to wait on,CAT (catalysis),ready
+start,TRN1,nothing to wait on,TRN (transaminase),ready
+start,TRN2,nothing to wait on,TRN (transaminase),ready
+D9,TRN3,waits on a decision,TRN (transaminase),waiting
+start,FIN1,nothing to wait on,FIN (finance),ready
+start,FIN2,nothing to wait on,FIN (finance),ready
+ART1,FIN3,waits on a step,FIN (finance),waiting
+FIN3,FIN4,waits on a step,FIN (finance),waiting
+start,HINDE1,nothing to wait on,HINDE (the coordinator),passed
+HINDE1,HINDE2,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE3,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE4,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE5,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE6,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE7,waits on a step,HINDE (the coordinator),passed
+HINDE1,HINDE8,waits on a step,HINDE (the coordinator),passed
+HINDE8,HINDE9,waits on a step,HINDE (the coordinator),passed

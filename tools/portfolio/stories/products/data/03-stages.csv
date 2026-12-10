@@ -1,0 +1,1345 @@
+rule,stage,node,truth,margin,status,observations
+readings only,1,node 01,true value,2.485,open,1
+readings only,1,node 02,true value,2.485,open,1
+readings only,1,node 03,not a value,0.0,open,0
+readings only,1,node 04,not a value,0.0,open,0
+readings only,1,node 05,not a value,0.0,open,0
+readings only,1,node 06,not a value,0.0,open,0
+readings only,1,node 07,not a value,-1.792,open,1
+readings only,1,node 08,not a value,0.0,open,0
+readings only,1,node 09,not a value,0.0,open,0
+readings only,1,node 10,not a value,0.0,open,0
+readings only,1,node 11,not a value,-1.792,open,1
+readings only,1,node 12,not a value,-1.792,open,1
+readings only,1,node 13,not a value,-1.792,open,1
+readings only,1,node 14,not a value,0.0,open,0
+readings only,1,node 15,not a value,0.0,open,0
+readings only,1,node 16,not a value,2.485,open,1
+readings only,1,node 17,not a value,0.0,open,0
+readings only,1,node 18,not a value,0.0,open,0
+readings only,1,node 19,not a value,0.0,open,0
+readings only,1,node 20,not a value,0.0,open,0
+readings only,1,node 21,not a value,-1.792,open,1
+readings only,1,node 22,not a value,2.485,open,1
+readings only,1,node 23,not a value,0.0,open,0
+readings only,1,node 24,not a value,-1.792,open,1
+readings only,1,node 25,not a value,-1.792,open,1
+readings only,1,node 26,not a value,-1.792,open,1
+readings only,1,node 27,not a value,2.485,open,1
+readings only,1,node 28,not a value,0.0,open,0
+readings only,1,node 29,not a value,0.0,open,0
+readings only,1,node 30,not a value,0.0,open,0
+readings only,1,node 31,not a value,0.0,open,0
+readings only,1,node 32,not a value,0.0,open,0
+readings only,1,node 33,not a value,0.0,open,0
+readings only,1,node 34,not a value,0.0,open,0
+readings only,1,node 35,not a value,0.0,open,0
+readings only,1,node 36,not a value,-1.792,open,1
+readings only,1,node 37,not a value,0.0,open,0
+readings only,1,node 38,not a value,0.0,open,0
+readings only,1,node 39,not a value,0.0,open,0
+readings only,1,node 40,not a value,0.0,open,0
+readings only,1,node 41,not a value,-1.792,open,1
+readings only,1,node 42,not a value,-1.792,open,1
+readings only,1,node 43,not a value,-1.792,open,1
+readings only,1,node 44,not a value,-1.792,open,1
+readings only,1,node 45,not a value,0.0,open,0
+readings only,1,node 46,not a value,0.0,open,0
+readings only,1,node 47,not a value,0.0,open,0
+readings only,1,node 48,not a value,0.0,open,0
+readings only,1,node 49,not a value,0.0,open,0
+readings only,1,node 50,not a value,0.0,open,0
+readings only,1,node 51,not a value,2.485,open,1
+readings only,1,node 52,not a value,-1.792,open,1
+readings only,1,node 53,not a value,0.0,open,0
+readings only,1,node 54,not a value,0.0,open,0
+readings only,1,node 55,not a value,0.0,open,0
+readings only,1,node 56,not a value,0.0,open,0
+readings only,2,node 01,true value,4.97,open,2
+readings only,2,node 02,true value,0.693,open,2
+readings only,2,node 03,not a value,0.0,open,0
+readings only,2,node 04,not a value,-1.792,open,1
+readings only,2,node 05,not a value,-1.792,open,1
+readings only,2,node 06,not a value,-1.792,open,1
+readings only,2,node 07,not a value,-1.792,open,1
+readings only,2,node 08,not a value,0.0,open,0
+readings only,2,node 09,not a value,-1.792,open,1
+readings only,2,node 10,not a value,-1.792,open,1
+readings only,2,node 11,not a value,-3.584,open,2
+readings only,2,node 12,not a value,-3.584,open,2
+readings only,2,node 13,not a value,-1.792,open,1
+readings only,2,node 14,not a value,-1.792,open,1
+readings only,2,node 15,not a value,0.0,open,0
+readings only,2,node 16,not a value,2.485,open,1
+readings only,2,node 17,not a value,-1.792,open,1
+readings only,2,node 18,not a value,0.0,open,0
+readings only,2,node 19,not a value,-1.792,open,1
+readings only,2,node 20,not a value,0.0,open,0
+readings only,2,node 21,not a value,-3.584,open,2
+readings only,2,node 22,not a value,2.485,open,1
+readings only,2,node 23,not a value,-1.792,open,1
+readings only,2,node 24,not a value,-3.584,open,2
+readings only,2,node 25,not a value,-1.792,open,1
+readings only,2,node 26,not a value,-1.792,open,1
+readings only,2,node 27,not a value,0.693,open,2
+readings only,2,node 28,not a value,0.0,open,0
+readings only,2,node 29,not a value,-1.792,open,1
+readings only,2,node 30,not a value,0.0,open,0
+readings only,2,node 31,not a value,0.0,open,0
+readings only,2,node 32,not a value,0.0,open,0
+readings only,2,node 33,not a value,-1.792,open,1
+readings only,2,node 34,not a value,0.0,open,0
+readings only,2,node 35,not a value,-1.792,open,1
+readings only,2,node 36,not a value,-3.584,open,2
+readings only,2,node 37,not a value,0.0,open,0
+readings only,2,node 38,not a value,-1.792,open,1
+readings only,2,node 39,not a value,-1.792,open,1
+readings only,2,node 40,not a value,-1.792,open,1
+readings only,2,node 41,not a value,-3.584,open,2
+readings only,2,node 42,not a value,-1.792,open,1
+readings only,2,node 43,not a value,-3.584,open,2
+readings only,2,node 44,not a value,-1.792,open,1
+readings only,2,node 45,not a value,0.0,open,0
+readings only,2,node 46,not a value,0.0,open,0
+readings only,2,node 47,not a value,0.0,open,0
+readings only,2,node 48,not a value,0.0,open,0
+readings only,2,node 49,not a value,0.0,open,0
+readings only,2,node 50,not a value,0.0,open,0
+readings only,2,node 51,not a value,0.693,open,2
+readings only,2,node 52,not a value,-3.584,open,2
+readings only,2,node 53,not a value,0.0,open,0
+readings only,2,node 54,not a value,0.0,open,0
+readings only,2,node 55,not a value,-1.792,open,1
+readings only,2,node 56,not a value,-1.792,open,1
+readings only,3,node 01,true value,4.97,open,2
+readings only,3,node 02,true value,0.693,open,2
+readings only,3,node 03,not a value,-1.792,open,1
+readings only,3,node 04,not a value,-1.792,open,1
+readings only,3,node 05,not a value,-1.792,open,1
+readings only,3,node 06,not a value,-1.792,open,1
+readings only,3,node 07,not a value,-1.792,open,1
+readings only,3,node 08,not a value,-1.792,open,1
+readings only,3,node 09,not a value,0.693,open,2
+readings only,3,node 10,not a value,-1.792,open,1
+readings only,3,node 11,not a value,-5.375,open,3
+readings only,3,node 12,not a value,-3.584,open,2
+readings only,3,node 13,not a value,-3.584,open,2
+readings only,3,node 14,not a value,-1.792,open,1
+readings only,3,node 15,not a value,0.0,"closed, nothing read",0
+readings only,3,node 16,not a value,0.693,open,2
+readings only,3,node 17,not a value,-3.584,open,2
+readings only,3,node 18,not a value,0.0,"closed, nothing read",0
+readings only,3,node 19,not a value,-3.584,open,2
+readings only,3,node 20,not a value,-1.792,open,1
+readings only,3,node 21,not a value,-3.584,open,2
+readings only,3,node 22,not a value,2.485,open,1
+readings only,3,node 23,not a value,-1.792,open,1
+readings only,3,node 24,not a value,-5.375,open,3
+readings only,3,node 25,not a value,-1.792,open,1
+readings only,3,node 26,not a value,-3.584,open,2
+readings only,3,node 27,not a value,3.178,open,3
+readings only,3,node 28,not a value,-1.792,open,1
+readings only,3,node 29,not a value,-1.792,open,1
+readings only,3,node 30,not a value,-1.792,open,1
+readings only,3,node 31,not a value,-1.792,open,1
+readings only,3,node 32,not a value,0.0,"closed, nothing read",0
+readings only,3,node 33,not a value,-1.792,open,1
+readings only,3,node 34,not a value,-1.792,open,1
+readings only,3,node 35,not a value,-1.792,open,1
+readings only,3,node 36,not a value,-3.584,open,2
+readings only,3,node 37,not a value,0.0,"closed, nothing read",0
+readings only,3,node 38,not a value,-1.792,open,1
+readings only,3,node 39,not a value,-1.792,open,1
+readings only,3,node 40,not a value,-1.792,open,1
+readings only,3,node 41,not a value,-5.375,open,3
+readings only,3,node 42,not a value,0.693,open,2
+readings only,3,node 43,not a value,-1.099,open,3
+readings only,3,node 44,not a value,-1.792,open,1
+readings only,3,node 45,not a value,0.0,"closed, nothing read",0
+readings only,3,node 46,not a value,0.0,"closed, nothing read",0
+readings only,3,node 47,not a value,2.485,open,1
+readings only,3,node 48,not a value,0.0,"closed, nothing read",0
+readings only,3,node 49,not a value,0.0,"closed, nothing read",0
+readings only,3,node 50,not a value,0.0,"closed, nothing read",0
+readings only,3,node 51,not a value,-1.099,open,3
+readings only,3,node 52,not a value,-3.584,open,2
+readings only,3,node 53,not a value,-1.792,open,1
+readings only,3,node 54,not a value,0.0,"closed, nothing read",0
+readings only,3,node 55,not a value,-1.792,open,1
+readings only,3,node 56,not a value,-1.792,open,1
+readings only,4,node 01,true value,4.97,open,2
+readings only,4,node 02,true value,0.693,open,2
+readings only,4,node 03,not a value,-1.792,open,1
+readings only,4,node 04,not a value,-1.792,open,1
+readings only,4,node 05,not a value,-1.792,open,1
+readings only,4,node 06,not a value,-1.792,open,1
+readings only,4,node 07,not a value,-1.792,closed undecided,1
+readings only,4,node 08,not a value,-1.792,open,1
+readings only,4,node 09,not a value,0.693,open,2
+readings only,4,node 10,not a value,-1.792,open,1
+readings only,4,node 11,not a value,-5.375,open,3
+readings only,4,node 12,not a value,-3.584,open,2
+readings only,4,node 13,not a value,-3.584,open,2
+readings only,4,node 14,not a value,-1.792,open,1
+readings only,4,node 15,not a value,0.0,"closed, nothing read",0
+readings only,4,node 16,not a value,0.693,open,2
+readings only,4,node 17,not a value,-3.584,open,2
+readings only,4,node 18,not a value,0.0,"closed, nothing read",0
+readings only,4,node 19,not a value,-5.375,open,3
+readings only,4,node 20,not a value,-1.792,open,1
+readings only,4,node 21,not a value,-3.584,open,2
+readings only,4,node 22,not a value,2.485,closed undecided,1
+readings only,4,node 23,not a value,-1.792,open,1
+readings only,4,node 24,not a value,-5.375,open,3
+readings only,4,node 25,not a value,-1.792,closed undecided,1
+readings only,4,node 26,not a value,-3.584,open,2
+readings only,4,node 27,not a value,3.178,open,3
+readings only,4,node 28,not a value,-1.792,open,1
+readings only,4,node 29,not a value,-3.584,open,2
+readings only,4,node 30,not a value,-1.792,open,1
+readings only,4,node 31,not a value,0.693,open,2
+readings only,4,node 32,not a value,0.0,"closed, nothing read",0
+readings only,4,node 33,not a value,-1.792,open,1
+readings only,4,node 34,not a value,-1.792,open,1
+readings only,4,node 35,not a value,-3.584,open,2
+readings only,4,node 36,not a value,-3.584,open,2
+readings only,4,node 37,not a value,0.0,"closed, nothing read",0
+readings only,4,node 38,not a value,-1.792,open,1
+readings only,4,node 39,not a value,-1.792,open,1
+readings only,4,node 40,not a value,-1.792,open,1
+readings only,4,node 41,not a value,-7.167,declined,4
+readings only,4,node 42,not a value,3.178,open,3
+readings only,4,node 43,not a value,-2.89,open,4
+readings only,4,node 44,not a value,-1.792,closed undecided,1
+readings only,4,node 45,not a value,0.0,"closed, nothing read",0
+readings only,4,node 46,not a value,0.0,"closed, nothing read",0
+readings only,4,node 47,not a value,0.693,open,2
+readings only,4,node 48,not a value,0.0,"closed, nothing read",0
+readings only,4,node 49,not a value,0.0,"closed, nothing read",0
+readings only,4,node 50,not a value,0.0,"closed, nothing read",0
+readings only,4,node 51,not a value,-2.89,open,4
+readings only,4,node 52,not a value,-3.584,open,2
+readings only,4,node 53,not a value,-1.792,open,1
+readings only,4,node 54,not a value,0.0,"closed, nothing read",0
+readings only,4,node 55,not a value,-1.792,open,1
+readings only,4,node 56,not a value,-1.792,open,1
+readings only,5,node 01,true value,7.455,solved,3
+readings only,5,node 02,true value,0.693,closed undecided,2
+readings only,5,node 03,not a value,-3.584,open,2
+readings only,5,node 04,not a value,-1.792,closed undecided,1
+readings only,5,node 05,not a value,-1.792,closed undecided,1
+readings only,5,node 06,not a value,-1.792,closed undecided,1
+readings only,5,node 07,not a value,-1.792,closed undecided,1
+readings only,5,node 08,not a value,-1.792,open,1
+readings only,5,node 09,not a value,0.693,open,2
+readings only,5,node 10,not a value,-1.792,closed undecided,1
+readings only,5,node 11,not a value,-7.167,declined,4
+readings only,5,node 12,not a value,-5.375,open,3
+readings only,5,node 13,not a value,-3.584,open,2
+readings only,5,node 14,not a value,-1.792,closed undecided,1
+readings only,5,node 15,not a value,0.0,"closed, nothing read",0
+readings only,5,node 16,not a value,0.693,open,2
+readings only,5,node 17,not a value,-3.584,open,2
+readings only,5,node 18,not a value,0.0,"closed, nothing read",0
+readings only,5,node 19,not a value,-5.375,open,3
+readings only,5,node 20,not a value,-3.584,open,2
+readings only,5,node 21,not a value,-5.375,open,3
+readings only,5,node 22,not a value,2.485,closed undecided,1
+readings only,5,node 23,not a value,-1.792,closed undecided,1
+readings only,5,node 24,not a value,-7.167,declined,4
+readings only,5,node 25,not a value,-1.792,closed undecided,1
+readings only,5,node 26,not a value,-5.375,open,3
+readings only,5,node 27,not a value,3.178,open,3
+readings only,5,node 28,not a value,-1.792,open,1
+readings only,5,node 29,not a value,-3.584,open,2
+readings only,5,node 30,not a value,-3.584,open,2
+readings only,5,node 31,not a value,0.693,open,2
+readings only,5,node 32,not a value,0.0,"closed, nothing read",0
+readings only,5,node 33,not a value,-1.792,closed undecided,1
+readings only,5,node 34,not a value,-1.792,open,1
+readings only,5,node 35,not a value,-5.375,open,3
+readings only,5,node 36,not a value,-1.099,open,3
+readings only,5,node 37,not a value,0.0,"closed, nothing read",0
+readings only,5,node 38,not a value,-1.792,closed undecided,1
+readings only,5,node 39,not a value,0.693,open,2
+readings only,5,node 40,not a value,-1.792,closed undecided,1
+readings only,5,node 41,not a value,-7.167,declined,4
+readings only,5,node 42,not a value,3.178,open,3
+readings only,5,node 43,not a value,-4.682,open,5
+readings only,5,node 44,not a value,-1.792,closed undecided,1
+readings only,5,node 45,not a value,0.0,"closed, nothing read",0
+readings only,5,node 46,not a value,0.0,"closed, nothing read",0
+readings only,5,node 47,not a value,0.693,open,2
+readings only,5,node 48,not a value,0.0,"closed, nothing read",0
+readings only,5,node 49,not a value,0.0,"closed, nothing read",0
+readings only,5,node 50,not a value,0.0,"closed, nothing read",0
+readings only,5,node 51,not a value,-0.405,open,5
+readings only,5,node 52,not a value,-5.375,open,3
+readings only,5,node 53,not a value,-1.792,open,1
+readings only,5,node 54,not a value,0.0,"closed, nothing read",0
+readings only,5,node 55,not a value,0.693,open,2
+readings only,5,node 56,not a value,-1.792,closed undecided,1
+readings only,6,node 01,true value,7.455,solved,3
+readings only,6,node 02,true value,0.693,closed undecided,2
+readings only,6,node 03,not a value,-5.375,open,3
+readings only,6,node 04,not a value,-1.792,closed undecided,1
+readings only,6,node 05,not a value,-1.792,closed undecided,1
+readings only,6,node 06,not a value,-1.792,closed undecided,1
+readings only,6,node 07,not a value,-1.792,closed undecided,1
+readings only,6,node 08,not a value,-3.584,open,2
+readings only,6,node 09,not a value,3.178,open,3
+readings only,6,node 10,not a value,-1.792,closed undecided,1
+readings only,6,node 11,not a value,-7.167,declined,4
+readings only,6,node 12,not a value,-5.375,open,3
+readings only,6,node 13,not a value,-3.584,closed undecided,2
+readings only,6,node 14,not a value,-1.792,closed undecided,1
+readings only,6,node 15,not a value,0.0,"closed, nothing read",0
+readings only,6,node 16,not a value,0.693,closed undecided,2
+readings only,6,node 17,not a value,-3.584,closed undecided,2
+readings only,6,node 18,not a value,0.0,"closed, nothing read",0
+readings only,6,node 19,not a value,-5.375,open,3
+readings only,6,node 20,not a value,-3.584,open,2
+readings only,6,node 21,not a value,-5.375,open,3
+readings only,6,node 22,not a value,2.485,closed undecided,1
+readings only,6,node 23,not a value,-1.792,closed undecided,1
+readings only,6,node 24,not a value,-7.167,declined,4
+readings only,6,node 25,not a value,-1.792,closed undecided,1
+readings only,6,node 26,not a value,-7.167,declined,4
+readings only,6,node 27,not a value,3.178,closed undecided,3
+readings only,6,node 28,not a value,-3.584,open,2
+readings only,6,node 29,not a value,-1.099,open,3
+readings only,6,node 30,not a value,-3.584,open,2
+readings only,6,node 31,not a value,0.693,open,2
+readings only,6,node 32,not a value,0.0,"closed, nothing read",0
+readings only,6,node 33,not a value,-1.792,closed undecided,1
+readings only,6,node 34,not a value,-3.584,open,2
+readings only,6,node 35,not a value,-7.167,declined,4
+readings only,6,node 36,not a value,-2.89,open,4
+readings only,6,node 37,not a value,0.0,"closed, nothing read",0
+readings only,6,node 38,not a value,-1.792,closed undecided,1
+readings only,6,node 39,not a value,0.693,open,2
+readings only,6,node 40,not a value,-1.792,closed undecided,1
+readings only,6,node 41,not a value,-7.167,declined,4
+readings only,6,node 42,not a value,3.178,open,3
+readings only,6,node 43,not a value,-4.682,open,5
+readings only,6,node 44,not a value,-1.792,closed undecided,1
+readings only,6,node 45,not a value,0.0,"closed, nothing read",0
+readings only,6,node 46,not a value,0.0,"closed, nothing read",0
+readings only,6,node 47,not a value,0.693,open,2
+readings only,6,node 48,not a value,0.0,"closed, nothing read",0
+readings only,6,node 49,not a value,0.0,"closed, nothing read",0
+readings only,6,node 50,not a value,0.0,"closed, nothing read",0
+readings only,6,node 51,not a value,-0.405,open,5
+readings only,6,node 52,not a value,-5.375,open,3
+readings only,6,node 53,not a value,-1.792,closed undecided,1
+readings only,6,node 54,not a value,0.0,"closed, nothing read",0
+readings only,6,node 55,not a value,-1.099,open,3
+readings only,6,node 56,not a value,-1.792,closed undecided,1
+readings only,7,node 01,true value,7.455,solved,3
+readings only,7,node 02,true value,0.693,closed undecided,2
+readings only,7,node 03,not a value,-5.375,open,3
+readings only,7,node 04,not a value,-1.792,closed undecided,1
+readings only,7,node 05,not a value,-1.792,closed undecided,1
+readings only,7,node 06,not a value,-1.792,closed undecided,1
+readings only,7,node 07,not a value,-1.792,closed undecided,1
+readings only,7,node 08,not a value,-3.584,open,2
+readings only,7,node 09,not a value,1.386,open,4
+readings only,7,node 10,not a value,-1.792,closed undecided,1
+readings only,7,node 11,not a value,-7.167,declined,4
+readings only,7,node 12,not a value,-5.375,open,3
+readings only,7,node 13,not a value,-3.584,closed undecided,2
+readings only,7,node 14,not a value,-1.792,closed undecided,1
+readings only,7,node 15,not a value,0.0,"closed, nothing read",0
+readings only,7,node 16,not a value,0.693,closed undecided,2
+readings only,7,node 17,not a value,-3.584,closed undecided,2
+readings only,7,node 18,not a value,0.0,"closed, nothing read",0
+readings only,7,node 19,not a value,-5.375,closed undecided,3
+readings only,7,node 20,not a value,-3.584,open,2
+readings only,7,node 21,not a value,-5.375,open,3
+readings only,7,node 22,not a value,2.485,closed undecided,1
+readings only,7,node 23,not a value,-1.792,closed undecided,1
+readings only,7,node 24,not a value,-7.167,declined,4
+readings only,7,node 25,not a value,-1.792,closed undecided,1
+readings only,7,node 26,not a value,-7.167,declined,4
+readings only,7,node 27,not a value,3.178,closed undecided,3
+readings only,7,node 28,not a value,-3.584,open,2
+readings only,7,node 29,not a value,-1.099,open,3
+readings only,7,node 30,not a value,-3.584,open,2
+readings only,7,node 31,not a value,0.693,closed undecided,2
+readings only,7,node 32,not a value,0.0,"closed, nothing read",0
+readings only,7,node 33,not a value,-1.792,closed undecided,1
+readings only,7,node 34,not a value,-3.584,open,2
+readings only,7,node 35,not a value,-7.167,declined,4
+readings only,7,node 36,not a value,-2.89,open,4
+readings only,7,node 37,not a value,0.0,"closed, nothing read",0
+readings only,7,node 38,not a value,-1.792,closed undecided,1
+readings only,7,node 39,not a value,-1.099,open,3
+readings only,7,node 40,not a value,-1.792,closed undecided,1
+readings only,7,node 41,not a value,-7.167,declined,4
+readings only,7,node 42,not a value,3.178,closed undecided,3
+readings only,7,node 43,not a value,-4.682,open,5
+readings only,7,node 44,not a value,-1.792,closed undecided,1
+readings only,7,node 45,not a value,0.0,"closed, nothing read",0
+readings only,7,node 46,not a value,0.0,"closed, nothing read",0
+readings only,7,node 47,not a value,0.693,closed undecided,2
+readings only,7,node 48,not a value,0.0,"closed, nothing read",0
+readings only,7,node 49,not a value,0.0,"closed, nothing read",0
+readings only,7,node 50,not a value,0.0,"closed, nothing read",0
+readings only,7,node 51,not a value,-0.405,open,5
+readings only,7,node 52,not a value,-7.167,declined,4
+readings only,7,node 53,not a value,-1.792,closed undecided,1
+readings only,7,node 54,not a value,0.0,"closed, nothing read",0
+readings only,7,node 55,not a value,-1.099,open,3
+readings only,7,node 56,not a value,-1.792,closed undecided,1
+readings only,8,node 01,true value,7.455,solved,3
+readings only,8,node 02,true value,0.693,closed undecided,2
+readings only,8,node 03,not a value,-5.375,open,3
+readings only,8,node 04,not a value,-1.792,closed undecided,1
+readings only,8,node 05,not a value,-1.792,closed undecided,1
+readings only,8,node 06,not a value,-1.792,closed undecided,1
+readings only,8,node 07,not a value,-1.792,closed undecided,1
+readings only,8,node 08,not a value,-3.584,open,2
+readings only,8,node 09,not a value,1.386,open,4
+readings only,8,node 10,not a value,-1.792,closed undecided,1
+readings only,8,node 11,not a value,-7.167,declined,4
+readings only,8,node 12,not a value,-5.375,closed undecided,3
+readings only,8,node 13,not a value,-3.584,closed undecided,2
+readings only,8,node 14,not a value,-1.792,closed undecided,1
+readings only,8,node 15,not a value,0.0,"closed, nothing read",0
+readings only,8,node 16,not a value,0.693,closed undecided,2
+readings only,8,node 17,not a value,-3.584,closed undecided,2
+readings only,8,node 18,not a value,0.0,"closed, nothing read",0
+readings only,8,node 19,not a value,-5.375,closed undecided,3
+readings only,8,node 20,not a value,-5.375,open,3
+readings only,8,node 21,not a value,-5.375,closed undecided,3
+readings only,8,node 22,not a value,2.485,closed undecided,1
+readings only,8,node 23,not a value,-1.792,closed undecided,1
+readings only,8,node 24,not a value,-7.167,declined,4
+readings only,8,node 25,not a value,-1.792,closed undecided,1
+readings only,8,node 26,not a value,-7.167,declined,4
+readings only,8,node 27,not a value,3.178,closed undecided,3
+readings only,8,node 28,not a value,-3.584,open,2
+readings only,8,node 29,not a value,-2.89,open,4
+readings only,8,node 30,not a value,-5.375,open,3
+readings only,8,node 31,not a value,0.693,closed undecided,2
+readings only,8,node 32,not a value,0.0,"closed, nothing read",0
+readings only,8,node 33,not a value,-1.792,closed undecided,1
+readings only,8,node 34,not a value,-3.584,open,2
+readings only,8,node 35,not a value,-7.167,declined,4
+readings only,8,node 36,not a value,-2.89,open,4
+readings only,8,node 37,not a value,0.0,"closed, nothing read",0
+readings only,8,node 38,not a value,-1.792,closed undecided,1
+readings only,8,node 39,not a value,-1.099,open,3
+readings only,8,node 40,not a value,-1.792,closed undecided,1
+readings only,8,node 41,not a value,-7.167,declined,4
+readings only,8,node 42,not a value,3.178,closed undecided,3
+readings only,8,node 43,not a value,-4.682,closed undecided,5
+readings only,8,node 44,not a value,-1.792,closed undecided,1
+readings only,8,node 45,not a value,0.0,"closed, nothing read",0
+readings only,8,node 46,not a value,0.0,"closed, nothing read",0
+readings only,8,node 47,not a value,0.693,closed undecided,2
+readings only,8,node 48,not a value,0.0,"closed, nothing read",0
+readings only,8,node 49,not a value,0.0,"closed, nothing read",0
+readings only,8,node 50,not a value,0.0,"closed, nothing read",0
+readings only,8,node 51,not a value,2.079,open,6
+readings only,8,node 52,not a value,-7.167,declined,4
+readings only,8,node 53,not a value,-1.792,closed undecided,1
+readings only,8,node 54,not a value,0.0,"closed, nothing read",0
+readings only,8,node 55,not a value,-1.099,open,3
+readings only,8,node 56,not a value,-1.792,closed undecided,1
+readings only,9,node 01,true value,7.455,solved,3
+readings only,9,node 02,true value,0.693,closed undecided,2
+readings only,9,node 03,not a value,-7.167,declined,4
+readings only,9,node 04,not a value,-1.792,closed undecided,1
+readings only,9,node 05,not a value,-1.792,closed undecided,1
+readings only,9,node 06,not a value,-1.792,closed undecided,1
+readings only,9,node 07,not a value,-1.792,closed undecided,1
+readings only,9,node 08,not a value,-3.584,closed undecided,2
+readings only,9,node 09,not a value,-0.405,open,5
+readings only,9,node 10,not a value,-1.792,closed undecided,1
+readings only,9,node 11,not a value,-7.167,declined,4
+readings only,9,node 12,not a value,-5.375,closed undecided,3
+readings only,9,node 13,not a value,-3.584,closed undecided,2
+readings only,9,node 14,not a value,-1.792,closed undecided,1
+readings only,9,node 15,not a value,0.0,"closed, nothing read",0
+readings only,9,node 16,not a value,0.693,closed undecided,2
+readings only,9,node 17,not a value,-3.584,closed undecided,2
+readings only,9,node 18,not a value,0.0,"closed, nothing read",0
+readings only,9,node 19,not a value,-5.375,closed undecided,3
+readings only,9,node 20,not a value,-7.167,declined,4
+readings only,9,node 21,not a value,-5.375,closed undecided,3
+readings only,9,node 22,not a value,2.485,closed undecided,1
+readings only,9,node 23,not a value,-1.792,closed undecided,1
+readings only,9,node 24,not a value,-7.167,declined,4
+readings only,9,node 25,not a value,-1.792,closed undecided,1
+readings only,9,node 26,not a value,-7.167,declined,4
+readings only,9,node 27,not a value,3.178,closed undecided,3
+readings only,9,node 28,not a value,-3.584,closed undecided,2
+readings only,9,node 29,not a value,-4.682,open,5
+readings only,9,node 30,not a value,-7.167,declined,4
+readings only,9,node 31,not a value,0.693,closed undecided,2
+readings only,9,node 32,not a value,0.0,"closed, nothing read",0
+readings only,9,node 33,not a value,-1.792,closed undecided,1
+readings only,9,node 34,not a value,-3.584,closed undecided,2
+readings only,9,node 35,not a value,-7.167,declined,4
+readings only,9,node 36,not a value,-2.89,closed undecided,4
+readings only,9,node 37,not a value,0.0,"closed, nothing read",0
+readings only,9,node 38,not a value,-1.792,closed undecided,1
+readings only,9,node 39,not a value,-1.099,open,3
+readings only,9,node 40,not a value,-1.792,closed undecided,1
+readings only,9,node 41,not a value,-7.167,declined,4
+readings only,9,node 42,not a value,3.178,closed undecided,3
+readings only,9,node 43,not a value,-4.682,closed undecided,5
+readings only,9,node 44,not a value,-1.792,closed undecided,1
+readings only,9,node 45,not a value,0.0,"closed, nothing read",0
+readings only,9,node 46,not a value,0.0,"closed, nothing read",0
+readings only,9,node 47,not a value,0.693,closed undecided,2
+readings only,9,node 48,not a value,0.0,"closed, nothing read",0
+readings only,9,node 49,not a value,0.0,"closed, nothing read",0
+readings only,9,node 50,not a value,0.0,"closed, nothing read",0
+readings only,9,node 51,not a value,2.079,open,6
+readings only,9,node 52,not a value,-7.167,declined,4
+readings only,9,node 53,not a value,-1.792,closed undecided,1
+readings only,9,node 54,not a value,0.0,"closed, nothing read",0
+readings only,9,node 55,not a value,-1.099,closed undecided,3
+readings only,9,node 56,not a value,-1.792,closed undecided,1
+readings only,10,node 01,true value,7.455,solved,3
+readings only,10,node 02,true value,0.693,closed undecided,2
+readings only,10,node 03,not a value,-7.167,declined,4
+readings only,10,node 04,not a value,-1.792,closed undecided,1
+readings only,10,node 05,not a value,-1.792,closed undecided,1
+readings only,10,node 06,not a value,-1.792,closed undecided,1
+readings only,10,node 07,not a value,-1.792,closed undecided,1
+readings only,10,node 08,not a value,-3.584,closed undecided,2
+readings only,10,node 09,not a value,-0.405,open,5
+readings only,10,node 10,not a value,-1.792,closed undecided,1
+readings only,10,node 11,not a value,-7.167,declined,4
+readings only,10,node 12,not a value,-5.375,closed undecided,3
+readings only,10,node 13,not a value,-3.584,closed undecided,2
+readings only,10,node 14,not a value,-1.792,closed undecided,1
+readings only,10,node 15,not a value,0.0,"closed, nothing read",0
+readings only,10,node 16,not a value,0.693,closed undecided,2
+readings only,10,node 17,not a value,-3.584,closed undecided,2
+readings only,10,node 18,not a value,0.0,"closed, nothing read",0
+readings only,10,node 19,not a value,-5.375,closed undecided,3
+readings only,10,node 20,not a value,-7.167,declined,4
+readings only,10,node 21,not a value,-5.375,closed undecided,3
+readings only,10,node 22,not a value,2.485,closed undecided,1
+readings only,10,node 23,not a value,-1.792,closed undecided,1
+readings only,10,node 24,not a value,-7.167,declined,4
+readings only,10,node 25,not a value,-1.792,closed undecided,1
+readings only,10,node 26,not a value,-7.167,declined,4
+readings only,10,node 27,not a value,3.178,closed undecided,3
+readings only,10,node 28,not a value,-3.584,closed undecided,2
+readings only,10,node 29,not a value,-4.682,open,5
+readings only,10,node 30,not a value,-7.167,declined,4
+readings only,10,node 31,not a value,0.693,closed undecided,2
+readings only,10,node 32,not a value,0.0,"closed, nothing read",0
+readings only,10,node 33,not a value,-1.792,closed undecided,1
+readings only,10,node 34,not a value,-3.584,closed undecided,2
+readings only,10,node 35,not a value,-7.167,declined,4
+readings only,10,node 36,not a value,-2.89,closed undecided,4
+readings only,10,node 37,not a value,0.0,"closed, nothing read",0
+readings only,10,node 38,not a value,-1.792,closed undecided,1
+readings only,10,node 39,not a value,-2.89,open,4
+readings only,10,node 40,not a value,-1.792,closed undecided,1
+readings only,10,node 41,not a value,-7.167,declined,4
+readings only,10,node 42,not a value,3.178,closed undecided,3
+readings only,10,node 43,not a value,-4.682,closed undecided,5
+readings only,10,node 44,not a value,-1.792,closed undecided,1
+readings only,10,node 45,not a value,0.0,"closed, nothing read",0
+readings only,10,node 46,not a value,0.0,"closed, nothing read",0
+readings only,10,node 47,not a value,0.693,closed undecided,2
+readings only,10,node 48,not a value,0.0,"closed, nothing read",0
+readings only,10,node 49,not a value,0.0,"closed, nothing read",0
+readings only,10,node 50,not a value,0.0,"closed, nothing read",0
+readings only,10,node 51,not a value,0.288,open,7
+readings only,10,node 52,not a value,-7.167,declined,4
+readings only,10,node 53,not a value,-1.792,closed undecided,1
+readings only,10,node 54,not a value,0.0,"closed, nothing read",0
+readings only,10,node 55,not a value,-1.099,closed undecided,3
+readings only,10,node 56,not a value,-1.792,closed undecided,1
+readings only,11,node 01,true value,7.455,solved,3
+readings only,11,node 02,true value,0.693,closed undecided,2
+readings only,11,node 03,not a value,-7.167,declined,4
+readings only,11,node 04,not a value,-1.792,closed undecided,1
+readings only,11,node 05,not a value,-1.792,closed undecided,1
+readings only,11,node 06,not a value,-1.792,closed undecided,1
+readings only,11,node 07,not a value,-1.792,closed undecided,1
+readings only,11,node 08,not a value,-3.584,closed undecided,2
+readings only,11,node 09,not a value,-0.405,open,5
+readings only,11,node 10,not a value,-1.792,closed undecided,1
+readings only,11,node 11,not a value,-7.167,declined,4
+readings only,11,node 12,not a value,-5.375,closed undecided,3
+readings only,11,node 13,not a value,-3.584,closed undecided,2
+readings only,11,node 14,not a value,-1.792,closed undecided,1
+readings only,11,node 15,not a value,0.0,"closed, nothing read",0
+readings only,11,node 16,not a value,0.693,closed undecided,2
+readings only,11,node 17,not a value,-3.584,closed undecided,2
+readings only,11,node 18,not a value,0.0,"closed, nothing read",0
+readings only,11,node 19,not a value,-5.375,closed undecided,3
+readings only,11,node 20,not a value,-7.167,declined,4
+readings only,11,node 21,not a value,-5.375,closed undecided,3
+readings only,11,node 22,not a value,2.485,closed undecided,1
+readings only,11,node 23,not a value,-1.792,closed undecided,1
+readings only,11,node 24,not a value,-7.167,declined,4
+readings only,11,node 25,not a value,-1.792,closed undecided,1
+readings only,11,node 26,not a value,-7.167,declined,4
+readings only,11,node 27,not a value,3.178,closed undecided,3
+readings only,11,node 28,not a value,-3.584,closed undecided,2
+readings only,11,node 29,not a value,-6.474,open,6
+readings only,11,node 30,not a value,-7.167,declined,4
+readings only,11,node 31,not a value,0.693,closed undecided,2
+readings only,11,node 32,not a value,0.0,"closed, nothing read",0
+readings only,11,node 33,not a value,-1.792,closed undecided,1
+readings only,11,node 34,not a value,-3.584,closed undecided,2
+readings only,11,node 35,not a value,-7.167,declined,4
+readings only,11,node 36,not a value,-2.89,closed undecided,4
+readings only,11,node 37,not a value,0.0,"closed, nothing read",0
+readings only,11,node 38,not a value,-1.792,closed undecided,1
+readings only,11,node 39,not a value,-2.89,open,4
+readings only,11,node 40,not a value,-1.792,closed undecided,1
+readings only,11,node 41,not a value,-7.167,declined,4
+readings only,11,node 42,not a value,3.178,closed undecided,3
+readings only,11,node 43,not a value,-4.682,closed undecided,5
+readings only,11,node 44,not a value,-1.792,closed undecided,1
+readings only,11,node 45,not a value,0.0,"closed, nothing read",0
+readings only,11,node 46,not a value,0.0,"closed, nothing read",0
+readings only,11,node 47,not a value,0.693,closed undecided,2
+readings only,11,node 48,not a value,0.0,"closed, nothing read",0
+readings only,11,node 49,not a value,0.0,"closed, nothing read",0
+readings only,11,node 50,not a value,0.0,"closed, nothing read",0
+readings only,11,node 51,not a value,0.288,open,7
+readings only,11,node 52,not a value,-7.167,declined,4
+readings only,11,node 53,not a value,-1.792,closed undecided,1
+readings only,11,node 54,not a value,0.0,"closed, nothing read",0
+readings only,11,node 55,not a value,-1.099,closed undecided,3
+readings only,11,node 56,not a value,-1.792,closed undecided,1
+readings only,12,node 01,true value,7.455,solved,3
+readings only,12,node 02,true value,0.693,closed undecided,2
+readings only,12,node 03,not a value,-7.167,declined,4
+readings only,12,node 04,not a value,-1.792,closed undecided,1
+readings only,12,node 05,not a value,-1.792,closed undecided,1
+readings only,12,node 06,not a value,-1.792,closed undecided,1
+readings only,12,node 07,not a value,-1.792,closed undecided,1
+readings only,12,node 08,not a value,-3.584,closed undecided,2
+readings only,12,node 09,not a value,-0.405,closed undecided,5
+readings only,12,node 10,not a value,-1.792,closed undecided,1
+readings only,12,node 11,not a value,-7.167,declined,4
+readings only,12,node 12,not a value,-5.375,closed undecided,3
+readings only,12,node 13,not a value,-3.584,closed undecided,2
+readings only,12,node 14,not a value,-1.792,closed undecided,1
+readings only,12,node 15,not a value,0.0,"closed, nothing read",0
+readings only,12,node 16,not a value,0.693,closed undecided,2
+readings only,12,node 17,not a value,-3.584,closed undecided,2
+readings only,12,node 18,not a value,0.0,"closed, nothing read",0
+readings only,12,node 19,not a value,-5.375,closed undecided,3
+readings only,12,node 20,not a value,-7.167,declined,4
+readings only,12,node 21,not a value,-5.375,closed undecided,3
+readings only,12,node 22,not a value,2.485,closed undecided,1
+readings only,12,node 23,not a value,-1.792,closed undecided,1
+readings only,12,node 24,not a value,-7.167,declined,4
+readings only,12,node 25,not a value,-1.792,closed undecided,1
+readings only,12,node 26,not a value,-7.167,declined,4
+readings only,12,node 27,not a value,3.178,closed undecided,3
+readings only,12,node 28,not a value,-3.584,closed undecided,2
+readings only,12,node 29,not a value,-6.474,undecided at budget,6
+readings only,12,node 30,not a value,-7.167,declined,4
+readings only,12,node 31,not a value,0.693,closed undecided,2
+readings only,12,node 32,not a value,0.0,"closed, nothing read",0
+readings only,12,node 33,not a value,-1.792,closed undecided,1
+readings only,12,node 34,not a value,-3.584,closed undecided,2
+readings only,12,node 35,not a value,-7.167,declined,4
+readings only,12,node 36,not a value,-2.89,closed undecided,4
+readings only,12,node 37,not a value,0.0,"closed, nothing read",0
+readings only,12,node 38,not a value,-1.792,closed undecided,1
+readings only,12,node 39,not a value,-2.89,undecided at budget,4
+readings only,12,node 40,not a value,-1.792,closed undecided,1
+readings only,12,node 41,not a value,-7.167,declined,4
+readings only,12,node 42,not a value,3.178,closed undecided,3
+readings only,12,node 43,not a value,-4.682,closed undecided,5
+readings only,12,node 44,not a value,-1.792,closed undecided,1
+readings only,12,node 45,not a value,0.0,"closed, nothing read",0
+readings only,12,node 46,not a value,0.0,"closed, nothing read",0
+readings only,12,node 47,not a value,0.693,closed undecided,2
+readings only,12,node 48,not a value,0.0,"closed, nothing read",0
+readings only,12,node 49,not a value,0.0,"closed, nothing read",0
+readings only,12,node 50,not a value,0.0,"closed, nothing read",0
+readings only,12,node 51,not a value,-1.504,undecided at budget,8
+readings only,12,node 52,not a value,-7.167,declined,4
+readings only,12,node 53,not a value,-1.792,closed undecided,1
+readings only,12,node 54,not a value,0.0,"closed, nothing read",0
+readings only,12,node 55,not a value,-1.099,closed undecided,3
+readings only,12,node 56,not a value,-1.792,closed undecided,1
+silence counted,1,node 01,true value,2.485,open,1
+silence counted,1,node 02,true value,2.485,open,1
+silence counted,1,node 03,not a value,-0.619,open,0
+silence counted,1,node 04,not a value,-0.619,open,0
+silence counted,1,node 05,not a value,-0.619,open,0
+silence counted,1,node 06,not a value,-0.619,open,0
+silence counted,1,node 07,not a value,-1.792,open,1
+silence counted,1,node 08,not a value,-0.619,open,0
+silence counted,1,node 09,not a value,-0.619,open,0
+silence counted,1,node 10,not a value,-0.619,open,0
+silence counted,1,node 11,not a value,-1.792,open,1
+silence counted,1,node 12,not a value,-1.792,open,1
+silence counted,1,node 13,not a value,-1.792,open,1
+silence counted,1,node 14,not a value,-0.619,open,0
+silence counted,1,node 15,not a value,-0.619,open,0
+silence counted,1,node 16,not a value,2.485,open,1
+silence counted,1,node 17,not a value,-0.619,open,0
+silence counted,1,node 18,not a value,-0.619,open,0
+silence counted,1,node 19,not a value,-0.619,open,0
+silence counted,1,node 20,not a value,-0.619,open,0
+silence counted,1,node 21,not a value,-1.792,open,1
+silence counted,1,node 22,not a value,2.485,open,1
+silence counted,1,node 23,not a value,-0.619,open,0
+silence counted,1,node 24,not a value,-1.792,open,1
+silence counted,1,node 25,not a value,-1.792,open,1
+silence counted,1,node 26,not a value,-1.792,open,1
+silence counted,1,node 27,not a value,2.485,open,1
+silence counted,1,node 28,not a value,-0.619,open,0
+silence counted,1,node 29,not a value,-0.619,open,0
+silence counted,1,node 30,not a value,-0.619,open,0
+silence counted,1,node 31,not a value,-0.619,open,0
+silence counted,1,node 32,not a value,-0.619,open,0
+silence counted,1,node 33,not a value,-0.619,open,0
+silence counted,1,node 34,not a value,-0.619,open,0
+silence counted,1,node 35,not a value,-0.619,open,0
+silence counted,1,node 36,not a value,-1.792,open,1
+silence counted,1,node 37,not a value,-0.619,open,0
+silence counted,1,node 38,not a value,-0.619,open,0
+silence counted,1,node 39,not a value,-0.619,open,0
+silence counted,1,node 40,not a value,-0.619,open,0
+silence counted,1,node 41,not a value,-1.792,open,1
+silence counted,1,node 42,not a value,-1.792,open,1
+silence counted,1,node 43,not a value,-1.792,open,1
+silence counted,1,node 44,not a value,-1.792,open,1
+silence counted,1,node 45,not a value,-0.619,open,0
+silence counted,1,node 46,not a value,-0.619,open,0
+silence counted,1,node 47,not a value,-0.619,open,0
+silence counted,1,node 48,not a value,-0.619,open,0
+silence counted,1,node 49,not a value,-0.619,open,0
+silence counted,1,node 50,not a value,-0.619,open,0
+silence counted,1,node 51,not a value,2.485,open,1
+silence counted,1,node 52,not a value,-1.792,open,1
+silence counted,1,node 53,not a value,-0.619,open,0
+silence counted,1,node 54,not a value,-0.619,open,0
+silence counted,1,node 55,not a value,-0.619,open,0
+silence counted,1,node 56,not a value,-0.619,open,0
+silence counted,2,node 01,true value,4.97,open,2
+silence counted,2,node 02,true value,0.693,open,2
+silence counted,2,node 03,not a value,-1.238,open,0
+silence counted,2,node 04,not a value,-2.411,open,1
+silence counted,2,node 05,not a value,-2.411,open,1
+silence counted,2,node 06,not a value,-2.411,open,1
+silence counted,2,node 07,not a value,-2.411,open,1
+silence counted,2,node 08,not a value,-1.238,open,0
+silence counted,2,node 09,not a value,-2.411,open,1
+silence counted,2,node 10,not a value,-2.411,open,1
+silence counted,2,node 11,not a value,-3.584,open,2
+silence counted,2,node 12,not a value,-3.584,open,2
+silence counted,2,node 13,not a value,-2.411,open,1
+silence counted,2,node 14,not a value,-2.411,open,1
+silence counted,2,node 15,not a value,-1.238,open,0
+silence counted,2,node 16,not a value,1.866,open,1
+silence counted,2,node 17,not a value,-2.411,open,1
+silence counted,2,node 18,not a value,-1.238,open,0
+silence counted,2,node 19,not a value,-2.411,open,1
+silence counted,2,node 20,not a value,-1.238,open,0
+silence counted,2,node 21,not a value,-3.584,open,2
+silence counted,2,node 22,not a value,1.866,open,1
+silence counted,2,node 23,not a value,-2.411,open,1
+silence counted,2,node 24,not a value,-3.584,open,2
+silence counted,2,node 25,not a value,-2.411,open,1
+silence counted,2,node 26,not a value,-2.411,open,1
+silence counted,2,node 27,not a value,0.693,open,2
+silence counted,2,node 28,not a value,-1.238,open,0
+silence counted,2,node 29,not a value,-2.411,open,1
+silence counted,2,node 30,not a value,-1.238,open,0
+silence counted,2,node 31,not a value,-1.238,open,0
+silence counted,2,node 32,not a value,-1.238,open,0
+silence counted,2,node 33,not a value,-2.411,open,1
+silence counted,2,node 34,not a value,-1.238,open,0
+silence counted,2,node 35,not a value,-2.411,open,1
+silence counted,2,node 36,not a value,-3.584,open,2
+silence counted,2,node 37,not a value,-1.238,open,0
+silence counted,2,node 38,not a value,-2.411,open,1
+silence counted,2,node 39,not a value,-2.411,open,1
+silence counted,2,node 40,not a value,-2.411,open,1
+silence counted,2,node 41,not a value,-3.584,open,2
+silence counted,2,node 42,not a value,-2.411,open,1
+silence counted,2,node 43,not a value,-3.584,open,2
+silence counted,2,node 44,not a value,-2.411,open,1
+silence counted,2,node 45,not a value,-1.238,open,0
+silence counted,2,node 46,not a value,-1.238,open,0
+silence counted,2,node 47,not a value,-1.238,open,0
+silence counted,2,node 48,not a value,-1.238,open,0
+silence counted,2,node 49,not a value,-1.238,open,0
+silence counted,2,node 50,not a value,-1.238,open,0
+silence counted,2,node 51,not a value,0.693,open,2
+silence counted,2,node 52,not a value,-3.584,open,2
+silence counted,2,node 53,not a value,-1.238,open,0
+silence counted,2,node 54,not a value,-1.238,open,0
+silence counted,2,node 55,not a value,-2.411,open,1
+silence counted,2,node 56,not a value,-2.411,open,1
+silence counted,3,node 01,true value,4.351,open,2
+silence counted,3,node 02,true value,0.074,open,2
+silence counted,3,node 03,not a value,-3.03,open,1
+silence counted,3,node 04,not a value,-3.03,open,1
+silence counted,3,node 05,not a value,-3.03,open,1
+silence counted,3,node 06,not a value,-3.03,open,1
+silence counted,3,node 07,not a value,-3.03,open,1
+silence counted,3,node 08,not a value,-3.03,open,1
+silence counted,3,node 09,not a value,0.074,open,2
+silence counted,3,node 10,not a value,-3.03,open,1
+silence counted,3,node 11,not a value,-5.375,open,3
+silence counted,3,node 12,not a value,-4.203,open,2
+silence counted,3,node 13,not a value,-4.203,open,2
+silence counted,3,node 14,not a value,-3.03,open,1
+silence counted,3,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 16,not a value,0.074,open,2
+silence counted,3,node 17,not a value,-4.203,open,2
+silence counted,3,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 19,not a value,-4.203,open,2
+silence counted,3,node 20,not a value,-3.03,open,1
+silence counted,3,node 21,not a value,-4.203,open,2
+silence counted,3,node 22,not a value,1.247,open,1
+silence counted,3,node 23,not a value,-3.03,open,1
+silence counted,3,node 24,not a value,-5.375,open,3
+silence counted,3,node 25,not a value,-3.03,open,1
+silence counted,3,node 26,not a value,-4.203,open,2
+silence counted,3,node 27,not a value,3.178,open,3
+silence counted,3,node 28,not a value,-3.03,open,1
+silence counted,3,node 29,not a value,-3.03,open,1
+silence counted,3,node 30,not a value,-3.03,open,1
+silence counted,3,node 31,not a value,-3.03,open,1
+silence counted,3,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 33,not a value,-3.03,open,1
+silence counted,3,node 34,not a value,-3.03,open,1
+silence counted,3,node 35,not a value,-3.03,open,1
+silence counted,3,node 36,not a value,-4.203,open,2
+silence counted,3,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 38,not a value,-3.03,open,1
+silence counted,3,node 39,not a value,-3.03,open,1
+silence counted,3,node 40,not a value,-3.03,open,1
+silence counted,3,node 41,not a value,-5.375,open,3
+silence counted,3,node 42,not a value,0.074,open,2
+silence counted,3,node 43,not a value,-1.099,open,3
+silence counted,3,node 44,not a value,-3.03,open,1
+silence counted,3,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 47,not a value,1.247,open,1
+silence counted,3,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 51,not a value,-1.099,open,3
+silence counted,3,node 52,not a value,-4.203,open,2
+silence counted,3,node 53,not a value,-3.03,open,1
+silence counted,3,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,3,node 55,not a value,-3.03,open,1
+silence counted,3,node 56,not a value,-3.03,open,1
+silence counted,4,node 01,true value,3.732,open,2
+silence counted,4,node 02,true value,-0.545,open,2
+silence counted,4,node 03,not a value,-3.649,open,1
+silence counted,4,node 04,not a value,-3.649,open,1
+silence counted,4,node 05,not a value,-3.649,open,1
+silence counted,4,node 06,not a value,-3.649,open,1
+silence counted,4,node 07,not a value,-3.649,closed undecided,1
+silence counted,4,node 08,not a value,-3.649,open,1
+silence counted,4,node 09,not a value,-0.545,open,2
+silence counted,4,node 10,not a value,-3.649,open,1
+silence counted,4,node 11,not a value,-5.994,open,3
+silence counted,4,node 12,not a value,-4.822,open,2
+silence counted,4,node 13,not a value,-4.822,open,2
+silence counted,4,node 14,not a value,-3.649,open,1
+silence counted,4,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 16,not a value,-0.545,open,2
+silence counted,4,node 17,not a value,-4.822,open,2
+silence counted,4,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 19,not a value,-5.994,open,3
+silence counted,4,node 20,not a value,-3.649,open,1
+silence counted,4,node 21,not a value,-4.822,open,2
+silence counted,4,node 22,not a value,0.628,closed undecided,1
+silence counted,4,node 23,not a value,-3.649,open,1
+silence counted,4,node 24,not a value,-5.994,open,3
+silence counted,4,node 25,not a value,-3.649,closed undecided,1
+silence counted,4,node 26,not a value,-4.822,open,2
+silence counted,4,node 27,not a value,2.559,open,3
+silence counted,4,node 28,not a value,-3.649,open,1
+silence counted,4,node 29,not a value,-4.822,open,2
+silence counted,4,node 30,not a value,-3.649,open,1
+silence counted,4,node 31,not a value,-0.545,open,2
+silence counted,4,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 33,not a value,-3.649,open,1
+silence counted,4,node 34,not a value,-3.649,open,1
+silence counted,4,node 35,not a value,-4.822,open,2
+silence counted,4,node 36,not a value,-4.822,open,2
+silence counted,4,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 38,not a value,-3.649,open,1
+silence counted,4,node 39,not a value,-3.649,open,1
+silence counted,4,node 40,not a value,-3.649,open,1
+silence counted,4,node 41,not a value,-7.167,declined,4
+silence counted,4,node 42,not a value,2.559,open,3
+silence counted,4,node 43,not a value,-2.89,open,4
+silence counted,4,node 44,not a value,-3.649,closed undecided,1
+silence counted,4,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 47,not a value,-0.545,open,2
+silence counted,4,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 51,not a value,-2.89,open,4
+silence counted,4,node 52,not a value,-4.822,open,2
+silence counted,4,node 53,not a value,-3.649,open,1
+silence counted,4,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,4,node 55,not a value,-3.649,open,1
+silence counted,4,node 56,not a value,-3.649,open,1
+silence counted,5,node 01,true value,6.217,open,3
+silence counted,5,node 02,true value,-1.164,closed undecided,2
+silence counted,5,node 03,not a value,-5.441,open,2
+silence counted,5,node 04,not a value,-4.268,closed undecided,1
+silence counted,5,node 05,not a value,-4.268,closed undecided,1
+silence counted,5,node 06,not a value,-4.268,closed undecided,1
+silence counted,5,node 07,not a value,-3.649,closed undecided,1
+silence counted,5,node 08,not a value,-4.268,open,1
+silence counted,5,node 09,not a value,-1.164,open,2
+silence counted,5,node 10,not a value,-4.268,closed undecided,1
+silence counted,5,node 11,not a value,-7.786,declined,4
+silence counted,5,node 12,not a value,-6.613,open,3
+silence counted,5,node 13,not a value,-5.441,open,2
+silence counted,5,node 14,not a value,-4.268,closed undecided,1
+silence counted,5,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 16,not a value,-1.164,open,2
+silence counted,5,node 17,not a value,-5.441,open,2
+silence counted,5,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 19,not a value,-6.613,open,3
+silence counted,5,node 20,not a value,-5.441,open,2
+silence counted,5,node 21,not a value,-6.613,open,3
+silence counted,5,node 22,not a value,0.628,closed undecided,1
+silence counted,5,node 23,not a value,-4.268,closed undecided,1
+silence counted,5,node 24,not a value,-7.786,declined,4
+silence counted,5,node 25,not a value,-3.649,closed undecided,1
+silence counted,5,node 26,not a value,-6.613,open,3
+silence counted,5,node 27,not a value,1.94,open,3
+silence counted,5,node 28,not a value,-4.268,open,1
+silence counted,5,node 29,not a value,-5.441,open,2
+silence counted,5,node 30,not a value,-5.441,open,2
+silence counted,5,node 31,not a value,-1.164,open,2
+silence counted,5,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 33,not a value,-4.268,closed undecided,1
+silence counted,5,node 34,not a value,-4.268,open,1
+silence counted,5,node 35,not a value,-6.613,open,3
+silence counted,5,node 36,not a value,-2.337,open,3
+silence counted,5,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 38,not a value,-4.268,closed undecided,1
+silence counted,5,node 39,not a value,-1.164,open,2
+silence counted,5,node 40,not a value,-4.268,closed undecided,1
+silence counted,5,node 41,not a value,-7.167,declined,4
+silence counted,5,node 42,not a value,1.94,open,3
+silence counted,5,node 43,not a value,-4.682,open,5
+silence counted,5,node 44,not a value,-3.649,closed undecided,1
+silence counted,5,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 47,not a value,-1.164,open,2
+silence counted,5,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 51,not a value,-0.405,open,5
+silence counted,5,node 52,not a value,-6.613,open,3
+silence counted,5,node 53,not a value,-4.268,open,1
+silence counted,5,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,5,node 55,not a value,-1.164,open,2
+silence counted,5,node 56,not a value,-4.268,closed undecided,1
+silence counted,6,node 01,true value,8.702,solved,4
+silence counted,6,node 02,true value,-1.164,closed undecided,2
+silence counted,6,node 03,not a value,-7.232,declined,3
+silence counted,6,node 04,not a value,-4.268,closed undecided,1
+silence counted,6,node 05,not a value,-4.268,closed undecided,1
+silence counted,6,node 06,not a value,-4.268,closed undecided,1
+silence counted,6,node 07,not a value,-3.649,closed undecided,1
+silence counted,6,node 08,not a value,-1.783,open,2
+silence counted,6,node 09,not a value,-1.783,closed undecided,2
+silence counted,6,node 10,not a value,-4.268,closed undecided,1
+silence counted,6,node 11,not a value,-7.786,declined,4
+silence counted,6,node 12,not a value,-7.232,declined,3
+silence counted,6,node 13,not a value,-6.06,closed undecided,2
+silence counted,6,node 14,not a value,-4.268,closed undecided,1
+silence counted,6,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 16,not a value,-1.783,closed undecided,2
+silence counted,6,node 17,not a value,-6.06,closed undecided,2
+silence counted,6,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 19,not a value,-7.232,declined,3
+silence counted,6,node 20,not a value,-6.06,open,2
+silence counted,6,node 21,not a value,-8.405,declined,4
+silence counted,6,node 22,not a value,0.628,closed undecided,1
+silence counted,6,node 23,not a value,-4.268,closed undecided,1
+silence counted,6,node 24,not a value,-7.786,declined,4
+silence counted,6,node 25,not a value,-3.649,closed undecided,1
+silence counted,6,node 26,not a value,-7.232,declined,3
+silence counted,6,node 27,not a value,0.148,open,4
+silence counted,6,node 28,not a value,-1.783,open,2
+silence counted,6,node 29,not a value,-6.06,open,2
+silence counted,6,node 30,not a value,-6.06,open,2
+silence counted,6,node 31,not a value,-2.956,open,3
+silence counted,6,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 33,not a value,-4.268,closed undecided,1
+silence counted,6,node 34,not a value,-6.06,open,2
+silence counted,6,node 35,not a value,-8.405,declined,4
+silence counted,6,node 36,not a value,-2.956,open,3
+silence counted,6,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 38,not a value,-4.268,closed undecided,1
+silence counted,6,node 39,not a value,-1.783,open,2
+silence counted,6,node 40,not a value,-4.268,closed undecided,1
+silence counted,6,node 41,not a value,-7.167,declined,4
+silence counted,6,node 42,not a value,1.321,open,3
+silence counted,6,node 43,not a value,-5.301,open,5
+silence counted,6,node 44,not a value,-3.649,closed undecided,1
+silence counted,6,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 47,not a value,-1.783,open,2
+silence counted,6,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 51,not a value,-1.025,open,5
+silence counted,6,node 52,not a value,-7.232,declined,3
+silence counted,6,node 53,not a value,-6.06,open,2
+silence counted,6,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,6,node 55,not a value,-1.783,open,2
+silence counted,6,node 56,not a value,-4.268,closed undecided,1
+silence counted,7,node 01,true value,8.702,solved,4
+silence counted,7,node 02,true value,-1.164,closed undecided,2
+silence counted,7,node 03,not a value,-7.232,declined,3
+silence counted,7,node 04,not a value,-4.268,closed undecided,1
+silence counted,7,node 05,not a value,-4.268,closed undecided,1
+silence counted,7,node 06,not a value,-4.268,closed undecided,1
+silence counted,7,node 07,not a value,-3.649,closed undecided,1
+silence counted,7,node 08,not a value,-2.402,open,2
+silence counted,7,node 09,not a value,-1.783,closed undecided,2
+silence counted,7,node 10,not a value,-4.268,closed undecided,1
+silence counted,7,node 11,not a value,-7.786,declined,4
+silence counted,7,node 12,not a value,-7.232,declined,3
+silence counted,7,node 13,not a value,-6.06,closed undecided,2
+silence counted,7,node 14,not a value,-4.268,closed undecided,1
+silence counted,7,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 16,not a value,-1.783,closed undecided,2
+silence counted,7,node 17,not a value,-6.06,closed undecided,2
+silence counted,7,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 19,not a value,-7.232,declined,3
+silence counted,7,node 20,not a value,-7.851,declined,3
+silence counted,7,node 21,not a value,-8.405,declined,4
+silence counted,7,node 22,not a value,0.628,closed undecided,1
+silence counted,7,node 23,not a value,-4.268,closed undecided,1
+silence counted,7,node 24,not a value,-7.786,declined,4
+silence counted,7,node 25,not a value,-3.649,closed undecided,1
+silence counted,7,node 26,not a value,-7.232,declined,3
+silence counted,7,node 27,not a value,-0.471,open,4
+silence counted,7,node 28,not a value,-2.402,open,2
+silence counted,7,node 29,not a value,-6.679,closed undecided,2
+silence counted,7,node 30,not a value,-6.679,open,2
+silence counted,7,node 31,not a value,-3.575,open,3
+silence counted,7,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 33,not a value,-4.268,closed undecided,1
+silence counted,7,node 34,not a value,-6.679,open,2
+silence counted,7,node 35,not a value,-8.405,declined,4
+silence counted,7,node 36,not a value,-3.575,open,3
+silence counted,7,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 38,not a value,-4.268,closed undecided,1
+silence counted,7,node 39,not a value,-2.402,open,2
+silence counted,7,node 40,not a value,-4.268,closed undecided,1
+silence counted,7,node 41,not a value,-7.167,declined,4
+silence counted,7,node 42,not a value,0.702,closed undecided,3
+silence counted,7,node 43,not a value,-5.92,open,5
+silence counted,7,node 44,not a value,-3.649,closed undecided,1
+silence counted,7,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 47,not a value,-3.575,open,3
+silence counted,7,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 51,not a value,-1.644,open,5
+silence counted,7,node 52,not a value,-7.232,declined,3
+silence counted,7,node 53,not a value,-6.679,open,2
+silence counted,7,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,7,node 55,not a value,-2.402,open,2
+silence counted,7,node 56,not a value,-4.268,closed undecided,1
+silence counted,8,node 01,true value,8.702,solved,4
+silence counted,8,node 02,true value,-1.164,closed undecided,2
+silence counted,8,node 03,not a value,-7.232,declined,3
+silence counted,8,node 04,not a value,-4.268,closed undecided,1
+silence counted,8,node 05,not a value,-4.268,closed undecided,1
+silence counted,8,node 06,not a value,-4.268,closed undecided,1
+silence counted,8,node 07,not a value,-3.649,closed undecided,1
+silence counted,8,node 08,not a value,-3.021,open,2
+silence counted,8,node 09,not a value,-1.783,closed undecided,2
+silence counted,8,node 10,not a value,-4.268,closed undecided,1
+silence counted,8,node 11,not a value,-7.786,declined,4
+silence counted,8,node 12,not a value,-7.232,declined,3
+silence counted,8,node 13,not a value,-6.06,closed undecided,2
+silence counted,8,node 14,not a value,-4.268,closed undecided,1
+silence counted,8,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 16,not a value,-1.783,closed undecided,2
+silence counted,8,node 17,not a value,-6.06,closed undecided,2
+silence counted,8,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 19,not a value,-7.232,declined,3
+silence counted,8,node 20,not a value,-7.851,declined,3
+silence counted,8,node 21,not a value,-8.405,declined,4
+silence counted,8,node 22,not a value,0.628,closed undecided,1
+silence counted,8,node 23,not a value,-4.268,closed undecided,1
+silence counted,8,node 24,not a value,-7.786,declined,4
+silence counted,8,node 25,not a value,-3.649,closed undecided,1
+silence counted,8,node 26,not a value,-7.232,declined,3
+silence counted,8,node 27,not a value,-2.263,open,5
+silence counted,8,node 28,not a value,-3.021,open,2
+silence counted,8,node 29,not a value,-6.679,closed undecided,2
+silence counted,8,node 30,not a value,-7.298,declined,2
+silence counted,8,node 31,not a value,-4.194,open,3
+silence counted,8,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 33,not a value,-4.268,closed undecided,1
+silence counted,8,node 34,not a value,-7.298,declined,2
+silence counted,8,node 35,not a value,-8.405,declined,4
+silence counted,8,node 36,not a value,-4.194,closed undecided,3
+silence counted,8,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 38,not a value,-4.268,closed undecided,1
+silence counted,8,node 39,not a value,-4.194,open,3
+silence counted,8,node 40,not a value,-4.268,closed undecided,1
+silence counted,8,node 41,not a value,-7.167,declined,4
+silence counted,8,node 42,not a value,0.702,closed undecided,3
+silence counted,8,node 43,not a value,-6.539,closed undecided,5
+silence counted,8,node 44,not a value,-3.649,closed undecided,1
+silence counted,8,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 47,not a value,-4.194,open,3
+silence counted,8,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 51,not a value,-3.435,open,6
+silence counted,8,node 52,not a value,-7.232,declined,3
+silence counted,8,node 53,not a value,-8.47,declined,3
+silence counted,8,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,8,node 55,not a value,-3.021,closed undecided,2
+silence counted,8,node 56,not a value,-4.268,closed undecided,1
+silence counted,9,node 01,true value,8.702,solved,4
+silence counted,9,node 02,true value,-1.164,closed undecided,2
+silence counted,9,node 03,not a value,-7.232,declined,3
+silence counted,9,node 04,not a value,-4.268,closed undecided,1
+silence counted,9,node 05,not a value,-4.268,closed undecided,1
+silence counted,9,node 06,not a value,-4.268,closed undecided,1
+silence counted,9,node 07,not a value,-3.649,closed undecided,1
+silence counted,9,node 08,not a value,-3.64,closed undecided,2
+silence counted,9,node 09,not a value,-1.783,closed undecided,2
+silence counted,9,node 10,not a value,-4.268,closed undecided,1
+silence counted,9,node 11,not a value,-7.786,declined,4
+silence counted,9,node 12,not a value,-7.232,declined,3
+silence counted,9,node 13,not a value,-6.06,closed undecided,2
+silence counted,9,node 14,not a value,-4.268,closed undecided,1
+silence counted,9,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 16,not a value,-1.783,closed undecided,2
+silence counted,9,node 17,not a value,-6.06,closed undecided,2
+silence counted,9,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 19,not a value,-7.232,declined,3
+silence counted,9,node 20,not a value,-7.851,declined,3
+silence counted,9,node 21,not a value,-8.405,declined,4
+silence counted,9,node 22,not a value,0.628,closed undecided,1
+silence counted,9,node 23,not a value,-4.268,closed undecided,1
+silence counted,9,node 24,not a value,-7.786,declined,4
+silence counted,9,node 25,not a value,-3.649,closed undecided,1
+silence counted,9,node 26,not a value,-7.232,declined,3
+silence counted,9,node 27,not a value,-2.882,open,5
+silence counted,9,node 28,not a value,-3.64,closed undecided,2
+silence counted,9,node 29,not a value,-6.679,closed undecided,2
+silence counted,9,node 30,not a value,-7.298,declined,2
+silence counted,9,node 31,not a value,-1.709,open,4
+silence counted,9,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 33,not a value,-4.268,closed undecided,1
+silence counted,9,node 34,not a value,-7.298,declined,2
+silence counted,9,node 35,not a value,-8.405,declined,4
+silence counted,9,node 36,not a value,-4.194,closed undecided,3
+silence counted,9,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 38,not a value,-4.268,closed undecided,1
+silence counted,9,node 39,not a value,-4.813,open,3
+silence counted,9,node 40,not a value,-4.268,closed undecided,1
+silence counted,9,node 41,not a value,-7.167,declined,4
+silence counted,9,node 42,not a value,0.702,closed undecided,3
+silence counted,9,node 43,not a value,-6.539,closed undecided,5
+silence counted,9,node 44,not a value,-3.649,closed undecided,1
+silence counted,9,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 47,not a value,-5.986,open,4
+silence counted,9,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 51,not a value,-4.054,open,6
+silence counted,9,node 52,not a value,-7.232,declined,3
+silence counted,9,node 53,not a value,-8.47,declined,3
+silence counted,9,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,9,node 55,not a value,-3.021,closed undecided,2
+silence counted,9,node 56,not a value,-4.268,closed undecided,1
+silence counted,10,node 01,true value,8.702,solved,4
+silence counted,10,node 02,true value,-1.164,closed undecided,2
+silence counted,10,node 03,not a value,-7.232,declined,3
+silence counted,10,node 04,not a value,-4.268,closed undecided,1
+silence counted,10,node 05,not a value,-4.268,closed undecided,1
+silence counted,10,node 06,not a value,-4.268,closed undecided,1
+silence counted,10,node 07,not a value,-3.649,closed undecided,1
+silence counted,10,node 08,not a value,-3.64,closed undecided,2
+silence counted,10,node 09,not a value,-1.783,closed undecided,2
+silence counted,10,node 10,not a value,-4.268,closed undecided,1
+silence counted,10,node 11,not a value,-7.786,declined,4
+silence counted,10,node 12,not a value,-7.232,declined,3
+silence counted,10,node 13,not a value,-6.06,closed undecided,2
+silence counted,10,node 14,not a value,-4.268,closed undecided,1
+silence counted,10,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 16,not a value,-1.783,closed undecided,2
+silence counted,10,node 17,not a value,-6.06,closed undecided,2
+silence counted,10,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 19,not a value,-7.232,declined,3
+silence counted,10,node 20,not a value,-7.851,declined,3
+silence counted,10,node 21,not a value,-8.405,declined,4
+silence counted,10,node 22,not a value,0.628,closed undecided,1
+silence counted,10,node 23,not a value,-4.268,closed undecided,1
+silence counted,10,node 24,not a value,-7.786,declined,4
+silence counted,10,node 25,not a value,-3.649,closed undecided,1
+silence counted,10,node 26,not a value,-7.232,declined,3
+silence counted,10,node 27,not a value,-4.673,open,6
+silence counted,10,node 28,not a value,-3.64,closed undecided,2
+silence counted,10,node 29,not a value,-6.679,closed undecided,2
+silence counted,10,node 30,not a value,-7.298,declined,2
+silence counted,10,node 31,not a value,-3.501,open,5
+silence counted,10,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 33,not a value,-4.268,closed undecided,1
+silence counted,10,node 34,not a value,-7.298,declined,2
+silence counted,10,node 35,not a value,-8.405,declined,4
+silence counted,10,node 36,not a value,-4.194,closed undecided,3
+silence counted,10,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 38,not a value,-4.268,closed undecided,1
+silence counted,10,node 39,not a value,-5.432,open,3
+silence counted,10,node 40,not a value,-4.268,closed undecided,1
+silence counted,10,node 41,not a value,-7.167,declined,4
+silence counted,10,node 42,not a value,0.702,closed undecided,3
+silence counted,10,node 43,not a value,-6.539,closed undecided,5
+silence counted,10,node 44,not a value,-3.649,closed undecided,1
+silence counted,10,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 47,not a value,-7.777,declined,5
+silence counted,10,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 51,not a value,-5.846,open,7
+silence counted,10,node 52,not a value,-7.232,declined,3
+silence counted,10,node 53,not a value,-8.47,declined,3
+silence counted,10,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,10,node 55,not a value,-3.021,closed undecided,2
+silence counted,10,node 56,not a value,-4.268,closed undecided,1
+silence counted,11,node 01,true value,8.702,solved,4
+silence counted,11,node 02,true value,-1.164,closed undecided,2
+silence counted,11,node 03,not a value,-7.232,declined,3
+silence counted,11,node 04,not a value,-4.268,closed undecided,1
+silence counted,11,node 05,not a value,-4.268,closed undecided,1
+silence counted,11,node 06,not a value,-4.268,closed undecided,1
+silence counted,11,node 07,not a value,-3.649,closed undecided,1
+silence counted,11,node 08,not a value,-3.64,closed undecided,2
+silence counted,11,node 09,not a value,-1.783,closed undecided,2
+silence counted,11,node 10,not a value,-4.268,closed undecided,1
+silence counted,11,node 11,not a value,-7.786,declined,4
+silence counted,11,node 12,not a value,-7.232,declined,3
+silence counted,11,node 13,not a value,-6.06,closed undecided,2
+silence counted,11,node 14,not a value,-4.268,closed undecided,1
+silence counted,11,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 16,not a value,-1.783,closed undecided,2
+silence counted,11,node 17,not a value,-6.06,closed undecided,2
+silence counted,11,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 19,not a value,-7.232,declined,3
+silence counted,11,node 20,not a value,-7.851,declined,3
+silence counted,11,node 21,not a value,-8.405,declined,4
+silence counted,11,node 22,not a value,0.628,closed undecided,1
+silence counted,11,node 23,not a value,-4.268,closed undecided,1
+silence counted,11,node 24,not a value,-7.786,declined,4
+silence counted,11,node 25,not a value,-3.649,closed undecided,1
+silence counted,11,node 26,not a value,-7.232,declined,3
+silence counted,11,node 27,not a value,-5.292,open,6
+silence counted,11,node 28,not a value,-3.64,closed undecided,2
+silence counted,11,node 29,not a value,-6.679,closed undecided,2
+silence counted,11,node 30,not a value,-7.298,declined,2
+silence counted,11,node 31,not a value,-4.12,open,5
+silence counted,11,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 33,not a value,-4.268,closed undecided,1
+silence counted,11,node 34,not a value,-7.298,declined,2
+silence counted,11,node 35,not a value,-8.405,declined,4
+silence counted,11,node 36,not a value,-4.194,closed undecided,3
+silence counted,11,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 38,not a value,-4.268,closed undecided,1
+silence counted,11,node 39,not a value,-6.051,closed undecided,3
+silence counted,11,node 40,not a value,-4.268,closed undecided,1
+silence counted,11,node 41,not a value,-7.167,declined,4
+silence counted,11,node 42,not a value,0.702,closed undecided,3
+silence counted,11,node 43,not a value,-6.539,closed undecided,5
+silence counted,11,node 44,not a value,-3.649,closed undecided,1
+silence counted,11,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 47,not a value,-7.777,declined,5
+silence counted,11,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 51,not a value,-6.465,open,7
+silence counted,11,node 52,not a value,-7.232,declined,3
+silence counted,11,node 53,not a value,-8.47,declined,3
+silence counted,11,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,11,node 55,not a value,-3.021,closed undecided,2
+silence counted,11,node 56,not a value,-4.268,closed undecided,1
+silence counted,12,node 01,true value,8.702,solved,4
+silence counted,12,node 02,true value,-1.164,closed undecided,2
+silence counted,12,node 03,not a value,-7.232,declined,3
+silence counted,12,node 04,not a value,-4.268,closed undecided,1
+silence counted,12,node 05,not a value,-4.268,closed undecided,1
+silence counted,12,node 06,not a value,-4.268,closed undecided,1
+silence counted,12,node 07,not a value,-3.649,closed undecided,1
+silence counted,12,node 08,not a value,-3.64,closed undecided,2
+silence counted,12,node 09,not a value,-1.783,closed undecided,2
+silence counted,12,node 10,not a value,-4.268,closed undecided,1
+silence counted,12,node 11,not a value,-7.786,declined,4
+silence counted,12,node 12,not a value,-7.232,declined,3
+silence counted,12,node 13,not a value,-6.06,closed undecided,2
+silence counted,12,node 14,not a value,-4.268,closed undecided,1
+silence counted,12,node 15,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 16,not a value,-1.783,closed undecided,2
+silence counted,12,node 17,not a value,-6.06,closed undecided,2
+silence counted,12,node 18,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 19,not a value,-7.232,declined,3
+silence counted,12,node 20,not a value,-7.851,declined,3
+silence counted,12,node 21,not a value,-8.405,declined,4
+silence counted,12,node 22,not a value,0.628,closed undecided,1
+silence counted,12,node 23,not a value,-4.268,closed undecided,1
+silence counted,12,node 24,not a value,-7.786,declined,4
+silence counted,12,node 25,not a value,-3.649,closed undecided,1
+silence counted,12,node 26,not a value,-7.232,declined,3
+silence counted,12,node 27,not a value,-5.911,undecided at budget,6
+silence counted,12,node 28,not a value,-3.64,closed undecided,2
+silence counted,12,node 29,not a value,-6.679,closed undecided,2
+silence counted,12,node 30,not a value,-7.298,declined,2
+silence counted,12,node 31,not a value,-4.739,undecided at budget,5
+silence counted,12,node 32,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 33,not a value,-4.268,closed undecided,1
+silence counted,12,node 34,not a value,-7.298,declined,2
+silence counted,12,node 35,not a value,-8.405,declined,4
+silence counted,12,node 36,not a value,-4.194,closed undecided,3
+silence counted,12,node 37,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 38,not a value,-4.268,closed undecided,1
+silence counted,12,node 39,not a value,-6.051,closed undecided,3
+silence counted,12,node 40,not a value,-4.268,closed undecided,1
+silence counted,12,node 41,not a value,-7.167,declined,4
+silence counted,12,node 42,not a value,0.702,closed undecided,3
+silence counted,12,node 43,not a value,-6.539,closed undecided,5
+silence counted,12,node 44,not a value,-3.649,closed undecided,1
+silence counted,12,node 45,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 46,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 47,not a value,-7.777,declined,5
+silence counted,12,node 48,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 49,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 50,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 51,not a value,-7.084,declined,7
+silence counted,12,node 52,not a value,-7.232,declined,3
+silence counted,12,node 53,not a value,-8.47,declined,3
+silence counted,12,node 54,not a value,-1.857,"closed, nothing read",0
+silence counted,12,node 55,not a value,-3.021,closed undecided,2
+silence counted,12,node 56,not a value,-4.268,closed undecided,1

@@ -1,0 +1,42 @@
+# The products book on groupbench.com: /story/products/. One page per system, chapters/NN-slug.md,
+# in the same dialect as the sprint book (see stories/README.md). The home page's Products cards are
+# made from each page's front matter: title, field, card (one sentence) and family.
+# Check while writing: python story.py check products
+
+id = "products"
+kind = "products"
+title = "Products"
+subtitle = "Systems given, for now, to selected people, and how each one works"
+lede = """
+Each page below takes one system apart: the problem it was built for, the theory it rests on, the
+machinery that implements it, what it has been tested against and what it cannot yet do. The
+figures are interactive and computed from the systems' own models. The systems are not on sale;
+they are given to people who will use them and say where they break."""
+end_href = "index.html"
+end_label = "All systems"
+toc_label = "On this page"
+
+[[family]]
+id = "knowledge"
+title = "Knowledge without a centre"
+text = "Systems in which no one holds the whole answer: a value is published only when what the participants know, taken together, leaves one possibility."
+
+[[family]]
+id = "recordings"
+title = "Recordings and sensors"
+text = "Readers that ask whether one physical world explains everything a recording or a vehicle reports, and publish a time, a place or a reading only when sensors that share nothing agree."
+
+[[family]]
+id = "chemistry"
+title = "Chemistry, computed"
+text = "Chemical data whose values are decided, not looked up: computed from mechanism, checked for conservation and published with their provenance."
+
+[[family]]
+id = "language"
+title = "Language"
+text = "A dictionary built by the same rule: a model proposes, and evidence and people decide."
+
+[[family]]
+id = "sound"
+title = "Sound"
+text = "Music production, with an installer to download."

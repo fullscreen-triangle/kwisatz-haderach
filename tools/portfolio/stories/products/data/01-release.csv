@@ -1,0 +1,49 @@
+policy,reading,reading_cells,released_cells,bits_this_act,bits_disclosed,cells_left,outcome,budget_bits
+"no budget, exact cells",1,160,160,1.322,1.322,160,within act released,inf
+"no budget, exact cells",2,120,120,0.528,1.849,111,within act released,inf
+"no budget, exact cells",3,90,90,0.864,2.713,61,within act released,inf
+"no budget, exact cells",4,64,64,0.176,2.889,54,within act released,inf
+"no budget, exact cells",5,48,48,0.2,3.089,47,within act released,inf
+"no budget, exact cells",6,32,32,0.911,4.0,25,within act released,inf
+"no budget, exact cells",7,24,24,0.12,4.12,23,within act released,inf
+"no budget, exact cells",8,16,16,1.064,5.184,11,within act released,inf
+"no budget, exact cells",9,10,10,0.874,6.059,6,within act released,inf
+"no budget, exact cells",10,6,6,0.263,6.322,5,within act released,inf
+"no budget, exact cells",11,3,3,0.737,7.059,3,within act released,inf
+"no budget, exact cells",12,1,1,1.585,8.644,1,within act released,inf
+"7 bits, exact cells",1,160,160,1.322,1.322,160,within act released,7.0
+"7 bits, exact cells",2,120,120,0.528,1.849,111,within act released,7.0
+"7 bits, exact cells",3,90,90,0.864,2.713,61,within act released,7.0
+"7 bits, exact cells",4,64,64,0.176,2.889,54,within act released,7.0
+"7 bits, exact cells",5,48,48,0.2,3.089,47,within act released,7.0
+"7 bits, exact cells",6,32,32,0.911,4.0,25,within act released,7.0
+"7 bits, exact cells",7,24,24,0.12,4.12,23,within act released,7.0
+"7 bits, exact cells",8,16,16,1.064,5.184,11,within act released,7.0
+"7 bits, exact cells",9,10,10,0.874,6.059,6,within act released,7.0
+"7 bits, exact cells",10,6,6,0.263,6.322,5,within act released,7.0
+"7 bits, exact cells",11,3,3,0.737,6.322,5,decline: over budget,7.0
+"7 bits, exact cells",12,1,1,2.322,6.322,5,decline: over budget,7.0
+"6 bits, exact cells",1,160,160,1.322,1.322,160,within act released,6.0
+"6 bits, exact cells",2,120,120,0.528,1.849,111,within act released,6.0
+"6 bits, exact cells",3,90,90,0.864,2.713,61,within act released,6.0
+"6 bits, exact cells",4,64,64,0.176,2.889,54,within act released,6.0
+"6 bits, exact cells",5,48,48,0.2,3.089,47,within act released,6.0
+"6 bits, exact cells",6,32,32,0.911,4.0,25,within act released,6.0
+"6 bits, exact cells",7,24,24,0.12,4.12,23,within act released,6.0
+"6 bits, exact cells",8,16,16,1.064,5.184,11,within act released,6.0
+"6 bits, exact cells",9,10,10,0.874,5.184,11,decline: over budget,6.0
+"6 bits, exact cells",10,6,6,0.874,5.184,11,decline: over budget,6.0
+"6 bits, exact cells",11,3,3,1.874,5.184,11,decline: over budget,6.0
+"6 bits, exact cells",12,1,1,3.459,5.184,11,decline: over budget,6.0
+"8 bits, blocks of 20 cells",1,160,180,1.152,1.152,180,within act released,8.0
+"8 bits, blocks of 20 cells",2,120,140,0.585,1.737,120,within act released,8.0
+"8 bits, blocks of 20 cells",3,90,120,0.585,2.322,80,within act released,8.0
+"8 bits, blocks of 20 cells",4,64,80,0.0,2.322,80,decline: excludes nothing new,8.0
+"8 bits, blocks of 20 cells",5,48,80,0.0,2.322,80,decline: excludes nothing new,8.0
+"8 bits, blocks of 20 cells",6,32,60,0.415,2.737,60,within act released,8.0
+"8 bits, blocks of 20 cells",7,24,40,0.585,3.322,40,within act released,8.0
+"8 bits, blocks of 20 cells",8,16,40,1.0,4.322,20,within act released,8.0
+"8 bits, blocks of 20 cells",9,10,20,0.0,4.322,20,decline: excludes nothing new,8.0
+"8 bits, blocks of 20 cells",10,6,20,0.0,4.322,20,decline: excludes nothing new,8.0
+"8 bits, blocks of 20 cells",11,3,20,0.0,4.322,20,decline: excludes nothing new,8.0
+"8 bits, blocks of 20 cells",12,1,20,0.0,4.322,20,decline: excludes nothing new,8.0

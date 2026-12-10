@@ -1,0 +1,79 @@
+source,basis,predicate,missing_n,missing,check
+RHEA,declared,descendants_of,0,-,admitted
+RHEA,declared,ancestors_of,0,-,admitted
+RHEA,declared,record,1,lookup,refused before contact
+RHEA,declared,link,2,link lookup,refused before contact
+RHEA,declared,reactions_consuming,0,-,admitted
+RHEA,declared,reactions_producing,0,-,admitted
+RHEA,declared,enzyme_of,0,-,admitted
+RHEA,declared,participants_of,0,-,admitted
+RHEA,declared,count_of,1,agg,refused before contact
+RHEA,declared,matching,1,regex,refused before contact
+RHEA,declared,excluding,1,neg,refused before contact
+RHEA,declared,ranked_by,1,order,refused before contact
+RHEA,declared,restricted,0,-,admitted
+RHEA,verified,descendants_of,1,path,refused before contact
+RHEA,verified,ancestors_of,1,path,refused before contact
+RHEA,verified,record,1,lookup,refused before contact
+RHEA,verified,link,2,link lookup,refused before contact
+RHEA,verified,reactions_consuming,0,-,admitted
+RHEA,verified,reactions_producing,0,-,admitted
+RHEA,verified,enzyme_of,0,-,admitted
+RHEA,verified,participants_of,0,-,admitted
+RHEA,verified,count_of,1,agg,refused before contact
+RHEA,verified,matching,1,regex,refused before contact
+RHEA,verified,excluding,1,neg,refused before contact
+RHEA,verified,ranked_by,1,order,refused before contact
+RHEA,verified,restricted,0,-,admitted
+UNIPROT,declared,descendants_of,1,path,refused before contact
+UNIPROT,declared,ancestors_of,1,path,refused before contact
+UNIPROT,declared,record,0,-,admitted
+UNIPROT,declared,link,0,-,admitted
+UNIPROT,declared,reactions_consuming,2,bind pattern,refused before contact
+UNIPROT,declared,reactions_producing,2,bind pattern,refused before contact
+UNIPROT,declared,enzyme_of,2,bind pattern,refused before contact
+UNIPROT,declared,participants_of,2,bind pattern,refused before contact
+UNIPROT,declared,count_of,2,agg pattern,refused before contact
+UNIPROT,declared,matching,2,pattern regex,refused before contact
+UNIPROT,declared,excluding,2,neg pattern,refused before contact
+UNIPROT,declared,ranked_by,2,order pattern,refused before contact
+UNIPROT,declared,restricted,2,filter pattern,refused before contact
+UNIPROT,verified,descendants_of,1,path,refused before contact
+UNIPROT,verified,ancestors_of,1,path,refused before contact
+UNIPROT,verified,record,1,lookup,refused before contact
+UNIPROT,verified,link,2,link lookup,refused before contact
+UNIPROT,verified,reactions_consuming,2,bind pattern,refused before contact
+UNIPROT,verified,reactions_producing,2,bind pattern,refused before contact
+UNIPROT,verified,enzyme_of,2,bind pattern,refused before contact
+UNIPROT,verified,participants_of,2,bind pattern,refused before contact
+UNIPROT,verified,count_of,2,agg pattern,refused before contact
+UNIPROT,verified,matching,2,pattern regex,refused before contact
+UNIPROT,verified,excluding,2,neg pattern,refused before contact
+UNIPROT,verified,ranked_by,2,order pattern,refused before contact
+UNIPROT,verified,restricted,2,filter pattern,refused before contact
+EPMC,declared,descendants_of,1,path,refused before contact
+EPMC,declared,ancestors_of,1,path,refused before contact
+EPMC,declared,record,0,-,admitted
+EPMC,declared,link,1,link,refused before contact
+EPMC,declared,reactions_consuming,2,bind pattern,refused before contact
+EPMC,declared,reactions_producing,2,bind pattern,refused before contact
+EPMC,declared,enzyme_of,2,bind pattern,refused before contact
+EPMC,declared,participants_of,2,bind pattern,refused before contact
+EPMC,declared,count_of,2,agg pattern,refused before contact
+EPMC,declared,matching,2,pattern regex,refused before contact
+EPMC,declared,excluding,2,neg pattern,refused before contact
+EPMC,declared,ranked_by,2,order pattern,refused before contact
+EPMC,declared,restricted,2,filter pattern,refused before contact
+EPMC,verified,descendants_of,1,path,refused before contact
+EPMC,verified,ancestors_of,1,path,refused before contact
+EPMC,verified,record,1,lookup,refused before contact
+EPMC,verified,link,2,link lookup,refused before contact
+EPMC,verified,reactions_consuming,2,bind pattern,refused before contact
+EPMC,verified,reactions_producing,2,bind pattern,refused before contact
+EPMC,verified,enzyme_of,2,bind pattern,refused before contact
+EPMC,verified,participants_of,2,bind pattern,refused before contact
+EPMC,verified,count_of,2,agg pattern,refused before contact
+EPMC,verified,matching,2,pattern regex,refused before contact
+EPMC,verified,excluding,2,neg pattern,refused before contact
+EPMC,verified,ranked_by,2,order pattern,refused before contact
+EPMC,verified,restricted,2,filter pattern,refused before contact

@@ -29,6 +29,7 @@ repository at build time; they are served from story/<id>/data/.
 from __future__ import annotations
 
 import csv
+import fnmatch
 import html
 import io
 import json
@@ -361,6 +362,26 @@ def minutes(doc: Doc, ctx: Ctx) -> int:
     return max(1, round(doc.words / WORDS_PER_MINUTE + MINUTES_PER_FIGURE * (ctx.charts + ctx.videos)))
 
 
+def resolve_download(fm: dict, downloads: dict | None) -> dict | None:
+    """The newest file matching a page's `download.glob`, with its size and checksum, or None."""
+    want = fm.get("download")
+    if not isinstance(want, dict) or not downloads:
+        return None
+    hits = sorted((n for n in downloads if fnmatch.fnmatchcase(n, want.get("glob", ""))),
+                  key=lambda n: downloads[n]["mtime"])
+    if not hits:
+        return None
+    d = downloads[hits[-1]]
+    return {"name": hits[-1], "size": d["size"], "sha256": d["sha256"], "platform": want.get("platform", "")}
+
+
+def download_box(dl: dict, up: str) -> str:
+    mb = dl["size"] / 1e6
+    return (f'<div class="dlbox"><a class="dlbtn" href="{up}download/{e(dl["name"])}" download>Download the installer</a>'
+            f'<p class="dlmeta">{e(dl["platform"])} · {e(dl["name"])} · {mb:.1f} MB</p>'
+            f'<p class="dlsum">SHA-256 <code>{e(dl["sha256"])}</code></p></div>')
+
+
 def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Chapter | None, nxt: Chapter | None,
                  parts: dict[str, tuple[int, dict]], shell) -> str:
     part = parts.get(ch.fm.get("part", ""))
@@ -376,13 +397,14 @@ def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Cha
     if doc.notes:
         toc += '<a class="l2" href="#notes">Notes</a>'
     pn = '<nav class="pn wrap">' + (f'<a href="{e(prev.slug)}.html">← {e(prev.title)}</a>' if prev else '<a href="index.html">← Contents</a>') + \
-         (f'<a href="{e(nxt.slug)}.html">{e(nxt.title)} →</a>' if nxt else '<a href="index.html#appendix">Appendix →</a>') + "</nav>"
+         (f'<a href="{e(nxt.slug)}.html">{e(nxt.title)} →</a>' if nxt else f'<a href="{e(st.get("end_href", "index.html#appendix"))}">{e(st.get("end_label", "Appendix"))} →</a>') + "</nav>"
     data = json.dumps({"book": st["id"], "slug": ch.slug, "n": ch.n}).replace("<", "\\u003c")
     body = (f'<div class="rprog" aria-hidden="true"><span id="rbar"></span></div>'
             f'<header class="chead lane-{e(lane)}"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a>{crumb}</p>'
             f'<p class="ckick">{e(ch.label)}</p><h1>{inline(ch.title)}</h1><p class="dek">{inline(ch.fm.get("dek", ""))}</p>'
-            f'<p class="cmeta">{" · ".join(meta)}</p>' + (f'<p class="cchips">{chips}</p>' if chips else "") + "</div></header>"
-            f'<main class="chapter"><div class="cwrap"><nav class="ctoc" aria-label="In this chapter"><p>In this chapter</p>{toc}</nav>'
+            f'<p class="cmeta">{" · ".join(meta)}</p>' + (f'<p class="cchips">{chips}</p>' if chips else "")
+            + (download_box(dl, "../../") if (dl := resolve_download(ch.fm, st.get("_downloads"))) else "") + "</div></header>"
+            f'<main class="chapter"><div class="cwrap"><nav class="ctoc" aria-label="{e(st.get("toc_label", "In this chapter"))}"><p>{e(st.get("toc_label", "In this chapter"))}</p>{toc}</nav>'
             f'<article class="prose">{doc.html}{doc.notes}<div id="chend"></div></article></div></main>{pn}'
             f'<script type="application/json" id="book-data">{data}</script>')
     scripts = ['<script src="../../lib/temml.min.js" defer></script>']

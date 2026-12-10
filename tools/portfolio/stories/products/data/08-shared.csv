@@ -1,0 +1,13 @@
+source,target,kind,state
+compound: structure keys,metabolomics,package pinned,specified
+compound: structure keys,microbiology,package pinned,specified
+compound: structure keys,reaction network,package pinned,specified
+chromatography: elution positions,compound: structure keys,dataset read,built
+enzyme: contact graphs,P450,dataset read,built
+reaction circuit package,reaction network,package pinned,proposed
+reaction circuit package,microbiology,package pinned,proposed
+reaction circuit package,enzyme: contact graphs,package pinned,proposed
+metabolomics,reaction network,dataset read,proposed
+snapshot registry,reaction circuit package,package pinned,proposed
+snapshot registry,compound: structure keys,package pinned,proposed
+snapshot registry,proteomics,package pinned,proposed

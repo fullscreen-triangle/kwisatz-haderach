@@ -1,0 +1,427 @@
+molecule,atom,element,incident,sigma,depth_maximal,depth_minimal,scene_sigma,scene_depth,maximal_rule,minimal_rule,rules,locality,check
+1 internal aldimine,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C4A,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,NZ (Lys258),N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,N (Asp),N,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CA (Asp),C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,O (water),O,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+1 internal aldimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C4A,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,NZ (Lys258),N,5.0,5.0,2,1,5.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,N (Asp),N,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CA (Asp),C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,O (water),O,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+2 gem-diamine,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C4A,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,N (Asp),N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CA (Asp),C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,NZ (Lys258),N,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,O (water),O,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+3 external aldimine,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+3 external aldimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,N1,N,5.0,5.0,2,1,5.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C4A,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,N (Asp),N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CA (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,NZ (Lys258),N,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,O (water),O,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+4 quinonoid,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+4 quinonoid,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C4A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,N (Asp),N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CA (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,NZ (Lys258),N,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,O (water),O,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+5 ketimine,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+5 ketimine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C4A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,N (Asp),N,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CA (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O (water),O,5.0,5.0,2,1,5.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,NZ (Lys258),N,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+6 carbinolamine,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,N1,N,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C2,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C2A,C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C3,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O3,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C4,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C4A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H40 (Asp Cα H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,N (Asp),N,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H51 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H52 (water),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C5,C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C5A,C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O4P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,P,P,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O1P,O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O2P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O3P,O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C6,C,6.0,6.0,2,1,6.0,2,d = 2,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O (water),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CA (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CB (Asp),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CG (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,OD1 (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,OD2 (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,C (Asp),C,6.0,6.0,1,1,6.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,O (Asp),O,5.0,5.0,1,1,5.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,OXT (Asp),O,4.0,4.0,1,1,4.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,NZ (Lys258),N,5.0,5.0,3,1,5.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H42 (Asp amine H),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CE (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CD (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CG (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CB (Lys258),C,6.0,6.0,3,1,6.0,3,d = 3,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,CA (Lys258),C,6.0,6.0,4,1,6.0,4,d = 4,d = 1,depths differ,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on N1,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C2A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C4A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on N (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C5A,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on C6,H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CB (Asp),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on NZ (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CE (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CD (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CG (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CB (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+7 PMP + oxaloacetate,H on CA (Lys258),H,2.0,2.0,1,1,2.0,1,d = 1,d = 1,same depth,local (σ = incident weight),agrees with the scene
+methane,C,C,6.0,6.0,5,1,,,d = 5,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+methane,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+methane,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+methane,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+methane,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,CH3 carbon,C,6.0,6.0,4,1,,,d = 4,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+ethanol,CH2 carbon,C,6.0,6.0,3,1,,,d = 3,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+ethanol,O,O,5.0,5.0,2,1,,,d = 2,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+ethanol,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+acetonitrile,CH3 carbon,C,6.0,6.0,4,1,,,d = 4,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+acetonitrile,nitrile C,C,6.0,5.0,2,2,,,d = 2,d = 2,same depth,non-local (σ < incident weight),small molecule (no scene)
+acetonitrile,N,N,5.0,5.0,2,1,,,d = 2,d = 1,depths differ,local (σ = incident weight),small molecule (no scene)
+acetonitrile,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+acetonitrile,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)
+acetonitrile,H,H,2.0,2.0,1,1,,,d = 1,d = 1,same depth,local (σ = incident weight),small molecule (no scene)

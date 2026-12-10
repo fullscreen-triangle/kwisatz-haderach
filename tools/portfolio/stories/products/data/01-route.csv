@@ -1,0 +1,42 @@
+holder,source,target,chunk,outcome,leaves_the_node
+holder A,question in words (stays private),"contract: item, respect, requirement",reader over a held source,within act,no
+holder A,"contract: item, respect, requirement",batch published without sender,reader over a held source,within act,no
+holder A,batch published without sender,CKG node on this holder: tau = position,reader over a held source,within act,no
+holder A,CKG node on this holder: tau = position,reader over a held source,reader over a held source,within act,no
+holder A,reader over a held source,release boundary,reader over a held source,within act,no
+holder A,release boundary,within act,reader over a held source,within act,yes
+holder A,within act,standing computed on read,reader over a held source,within act,no
+holder B,question in words (stays private),"contract: item, respect, requirement",DSL script,within act,no
+holder B,"contract: item, respect, requirement",batch published without sender,DSL script,within act,no
+holder B,batch published without sender,CKG node on this holder: tau = position,DSL script,within act,no
+holder B,CKG node on this holder: tau = position,DSL script,DSL script,within act,no
+holder B,DSL script,release boundary,DSL script,within act,no
+holder B,release boundary,within act,DSL script,within act,yes
+holder B,within act,standing computed on read,DSL script,within act,no
+holder C,question in words (stays private),"contract: item, respect, requirement",portable module,within act,no
+holder C,"contract: item, respect, requirement",batch published without sender,portable module,within act,no
+holder C,batch published without sender,CKG node on this holder: tau = position,portable module,within act,no
+holder C,CKG node on this holder: tau = position,portable module,portable module,within act,no
+holder C,portable module,release boundary,portable module,within act,no
+holder C,release boundary,within act,portable module,within act,yes
+holder C,within act,standing computed on read,portable module,within act,no
+holder D,question in words (stays private),"contract: item, respect, requirement",reader over a held source,decline: over budget,no
+holder D,"contract: item, respect, requirement",batch published without sender,reader over a held source,decline: over budget,no
+holder D,batch published without sender,CKG node on this holder: tau = position,reader over a held source,decline: over budget,no
+holder D,CKG node on this holder: tau = position,reader over a held source,reader over a held source,decline: over budget,no
+holder D,reader over a held source,release boundary,reader over a held source,decline: over budget,no
+holder D,release boundary,decline: over budget,reader over a held source,decline: over budget,yes
+holder D,decline: over budget,standing computed on read,reader over a held source,decline: over budget,no
+holder E,question in words (stays private),"contract: item, respect, requirement",no chunk emits the respect,rest,no
+holder E,"contract: item, respect, requirement",batch published without sender,no chunk emits the respect,rest,no
+holder E,batch published without sender,CKG node on this holder: tau = position,no chunk emits the respect,rest,no
+holder E,CKG node on this holder: tau = position,no chunk emits the respect,no chunk emits the respect,rest,no
+holder E,no chunk emits the respect,rest,no chunk emits the respect,rest,no
+holder E,rest,standing computed on read,no chunk emits the respect,rest,no
+holder F,question in words (stays private),"contract: item, respect, requirement",DSL script,decline: respect not released,no
+holder F,"contract: item, respect, requirement",batch published without sender,DSL script,decline: respect not released,no
+holder F,batch published without sender,CKG node on this holder: tau = position,DSL script,decline: respect not released,no
+holder F,CKG node on this holder: tau = position,DSL script,DSL script,decline: respect not released,no
+holder F,DSL script,release boundary,DSL script,decline: respect not released,no
+holder F,release boundary,decline: respect not released,DSL script,decline: respect not released,yes
+holder F,decline: respect not released,standing computed on read,DSL script,decline: respect not released,no

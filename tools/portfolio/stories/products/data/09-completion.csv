@@ -1,0 +1,241 @@
+run,step,outcome,reason,value
+0187,column volume,checked against the stated value,,
+0187,dwell time,declined,dwell volume not stated,
+0187,mean linear velocity,declined,column length not stated,
+0187,compressibility factor,declined,inlet pressure not stated,
+0187,retention factor,computed,,7.2268
+0187,plate number,declined,peak width not stated,
+0187,elution composition,declined,"dwell time not stated, no convention",
+0187,elution composition,computed under dwell:zero (separate stage),,0.2595
+0187,retention factor,computed,,7.6349
+0187,plate number,declined,peak width not stated,
+0187,elution composition,declined,"dwell time not stated, no convention",
+0187,elution composition,computed under dwell:zero (separate stage),,0.2785
+0187,retention factor,computed,,9.1633
+0187,plate number,declined,peak width not stated,
+0187,elution composition,declined,"dwell time not stated, no convention",
+0187,elution composition,computed under dwell:zero (separate stage),,0.3496
+0187,retention factor,computed,,11.3084
+0187,plate number,declined,peak width not stated,
+0187,elution composition,declined,"dwell time not stated, no convention",
+0187,elution composition,computed under dwell:zero (separate stage),,0.4493
+0187,retention factor,computed,,17.2222
+0187,plate number,declined,peak width not stated,
+0187,elution composition,declined,"dwell time not stated, no convention",
+0187,elution composition,computed under dwell:zero (separate stage),,0.7243
+0188,column volume,computed,,
+0188,dwell time,declined,dwell volume not stated,
+0188,mean linear velocity,declined,column length not stated,
+0188,compressibility factor,declined,inlet pressure not stated,
+0188,retention factor,computed,,7.2177
+0188,plate number,declined,peak width not stated,
+0188,elution composition,declined,"dwell time not stated, no convention",
+0188,elution composition,computed under dwell:zero (separate stage),,0.2591
+0188,retention factor,computed,,7.6168
+0188,plate number,declined,peak width not stated,
+0188,elution composition,declined,"dwell time not stated, no convention",
+0188,elution composition,computed under dwell:zero (separate stage),,0.2777
+0188,retention factor,computed,,9.1361
+0188,plate number,declined,peak width not stated,
+0188,elution composition,declined,"dwell time not stated, no convention",
+0188,elution composition,computed under dwell:zero (separate stage),,0.3483
+0188,retention factor,computed,,11.3855
+0188,plate number,declined,peak width not stated,
+0188,elution composition,declined,"dwell time not stated, no convention",
+0188,elution composition,computed under dwell:zero (separate stage),,0.4529
+0188,retention factor,computed,,17.2041
+0188,plate number,declined,peak width not stated,
+0188,elution composition,declined,"dwell time not stated, no convention",
+0188,elution composition,computed under dwell:zero (separate stage),,0.7235
+0189,column volume,computed,,
+0189,dwell time,declined,dwell volume not stated,
+0189,mean linear velocity,declined,column length not stated,
+0189,compressibility factor,declined,inlet pressure not stated,
+0189,retention factor,computed,,5.2676
+0189,plate number,declined,peak width not stated,
+0189,elution composition,declined,"dwell time not stated, no convention",
+0189,elution composition,computed under dwell:zero (separate stage),,0.2909
+0189,retention factor,computed,,5.4792
+0189,plate number,declined,peak width not stated,
+0189,elution composition,declined,"dwell time not stated, no convention",
+0189,elution composition,computed under dwell:zero (separate stage),,0.3056
+0189,retention factor,computed,,6.4316
+0189,plate number,declined,peak width not stated,
+0189,elution composition,declined,"dwell time not stated, no convention",
+0189,elution composition,computed under dwell:zero (separate stage),,0.3721
+0189,retention factor,computed,,8.0189
+0189,plate number,declined,peak width not stated,
+0189,elution composition,declined,"dwell time not stated, no convention",
+0189,elution composition,computed under dwell:zero (separate stage),,0.4828
+0189,retention factor,computed,,12.2941
+0189,plate number,declined,peak width not stated,
+0189,elution composition,declined,"dwell time not stated, no convention",
+0189,elution composition,computed under dwell:zero (separate stage),,0.781
+0190,column volume,computed,,
+0190,dwell time,declined,dwell volume not stated,
+0190,mean linear velocity,declined,column length not stated,
+0190,compressibility factor,declined,inlet pressure not stated,
+0190,retention factor,computed,,5.2827
+0190,plate number,declined,peak width not stated,
+0190,elution composition,declined,"dwell time not stated, no convention",
+0190,elution composition,computed under dwell:zero (separate stage),,0.2919
+0190,retention factor,computed,,5.4701
+0190,plate number,declined,peak width not stated,
+0190,elution composition,declined,"dwell time not stated, no convention",
+0190,elution composition,computed under dwell:zero (separate stage),,0.305
+0190,retention factor,computed,,6.4376
+0190,plate number,declined,peak width not stated,
+0190,elution composition,declined,"dwell time not stated, no convention",
+0190,elution composition,computed under dwell:zero (separate stage),,0.3725
+0190,retention factor,computed,,8.1399
+0190,plate number,declined,peak width not stated,
+0190,elution composition,declined,"dwell time not stated, no convention",
+0190,elution composition,computed under dwell:zero (separate stage),,0.4912
+0190,retention factor,computed,,12.2941
+0190,plate number,declined,peak width not stated,
+0190,elution composition,declined,"dwell time not stated, no convention",
+0190,elution composition,computed under dwell:zero (separate stage),,0.781
+0191,column volume,computed,,
+0191,dwell time,declined,dwell volume not stated,
+0191,mean linear velocity,declined,column length not stated,
+0191,compressibility factor,declined,inlet pressure not stated,
+0191,retention factor,computed,,6.2525
+0191,plate number,declined,peak width not stated,
+0191,elution composition,declined,"dwell time not stated, no convention",
+0191,elution composition,computed under dwell:zero (separate stage),,0.2724
+0191,retention factor,computed,,6.551
+0191,plate number,declined,peak width not stated,
+0191,elution composition,declined,"dwell time not stated, no convention",
+0191,elution composition,computed under dwell:zero (separate stage),,0.289
+0191,retention factor,computed,,7.7831
+0191,plate number,declined,peak width not stated,
+0191,elution composition,declined,"dwell time not stated, no convention",
+0191,elution composition,computed under dwell:zero (separate stage),,0.3578
+0191,retention factor,computed,,9.7294
+0191,plate number,declined,peak width not stated,
+0191,elution composition,declined,"dwell time not stated, no convention",
+0191,elution composition,computed under dwell:zero (separate stage),,0.4664
+0191,retention factor,computed,,14.7861
+0191,plate number,declined,peak width not stated,
+0191,elution composition,declined,"dwell time not stated, no convention",
+0191,elution composition,computed under dwell:zero (separate stage),,0.7485
+0192,column volume,computed,,
+0192,dwell time,declined,dwell volume not stated,
+0192,mean linear velocity,declined,column length not stated,
+0192,compressibility factor,declined,inlet pressure not stated,
+0192,retention factor,computed,,6.2713
+0192,plate number,declined,peak width not stated,
+0192,elution composition,declined,"dwell time not stated, no convention",
+0192,elution composition,computed under dwell:zero (separate stage),,0.2734
+0192,retention factor,computed,,6.5548
+0192,plate number,declined,peak width not stated,
+0192,elution composition,declined,"dwell time not stated, no convention",
+0192,elution composition,computed under dwell:zero (separate stage),,0.2892
+0192,retention factor,computed,,7.7944
+0192,plate number,declined,peak width not stated,
+0192,elution composition,declined,"dwell time not stated, no convention",
+0192,elution composition,computed under dwell:zero (separate stage),,0.3584
+0192,retention factor,computed,,9.7823
+0192,plate number,declined,peak width not stated,
+0192,elution composition,declined,"dwell time not stated, no convention",
+0192,elution composition,computed under dwell:zero (separate stage),,0.4693
+0192,retention factor,computed,,14.752
+0192,plate number,declined,peak width not stated,
+0192,elution composition,declined,"dwell time not stated, no convention",
+0192,elution composition,computed under dwell:zero (separate stage),,0.7466
+0193,column volume,computed,,
+0193,dwell time,declined,dwell volume not stated,
+0193,mean linear velocity,declined,column length not stated,
+0193,compressibility factor,declined,inlet pressure not stated,
+0193,retention factor,computed,,8.1376
+0193,plate number,declined,peak width not stated,
+0193,elution composition,declined,"dwell time not stated, no convention",
+0193,elution composition,computed under dwell:zero (separate stage),,0.2478
+0193,retention factor,computed,,8.6296
+0193,plate number,declined,peak width not stated,
+0193,elution composition,declined,"dwell time not stated, no convention",
+0193,elution composition,computed under dwell:zero (separate stage),,0.2674
+0193,retention factor,computed,,10.4497
+0193,plate number,declined,peak width not stated,
+0193,elution composition,declined,"dwell time not stated, no convention",
+0193,elution composition,computed under dwell:zero (separate stage),,0.34
+0193,retention factor,computed,,12.9259
+0193,plate number,declined,peak width not stated,
+0193,elution composition,declined,"dwell time not stated, no convention",
+0193,elution composition,computed under dwell:zero (separate stage),,0.4387
+0193,retention factor,computed,,19.5556
+0193,plate number,declined,peak width not stated,
+0193,elution composition,declined,"dwell time not stated, no convention",
+0193,elution composition,computed under dwell:zero (separate stage),,0.7029
+0194,column volume,computed,,
+0194,dwell time,declined,dwell volume not stated,
+0194,mean linear velocity,declined,column length not stated,
+0194,compressibility factor,declined,inlet pressure not stated,
+0194,retention factor,computed,,8.1058
+0194,plate number,declined,peak width not stated,
+0194,elution composition,declined,"dwell time not stated, no convention",
+0194,elution composition,computed under dwell:zero (separate stage),,0.2465
+0194,retention factor,computed,,8.6243
+0194,plate number,declined,peak width not stated,
+0194,elution composition,declined,"dwell time not stated, no convention",
+0194,elution composition,computed under dwell:zero (separate stage),,0.2672
+0194,retention factor,computed,,10.4233
+0194,plate number,declined,peak width not stated,
+0194,elution composition,declined,"dwell time not stated, no convention",
+0194,elution composition,computed under dwell:zero (separate stage),,0.3389
+0194,retention factor,computed,,12.9471
+0194,plate number,declined,peak width not stated,
+0194,elution composition,declined,"dwell time not stated, no convention",
+0194,elution composition,computed under dwell:zero (separate stage),,0.4395
+0194,retention factor,computed,,19.4921
+0194,plate number,declined,peak width not stated,
+0194,elution composition,declined,"dwell time not stated, no convention",
+0194,elution composition,computed under dwell:zero (separate stage),,0.7004
+0195,column volume,computed,,
+0195,dwell time,declined,dwell volume not stated,
+0195,mean linear velocity,declined,column length not stated,
+0195,compressibility factor,declined,inlet pressure not stated,
+0195,retention factor,computed,,9.0499
+0195,plate number,declined,peak width not stated,
+0195,elution composition,declined,"dwell time not stated, no convention",
+0195,elution composition,computed under dwell:zero (separate stage),,0.2391
+0195,retention factor,computed,,9.6425
+0195,plate number,declined,peak width not stated,
+0195,elution composition,declined,"dwell time not stated, no convention",
+0195,elution composition,computed under dwell:zero (separate stage),,0.2598
+0195,retention factor,computed,,11.7589
+0195,plate number,declined,peak width not stated,
+0195,elution composition,declined,"dwell time not stated, no convention",
+0195,elution composition,computed under dwell:zero (separate stage),,0.3336
+0195,retention factor,computed,,14.5042
+0195,plate number,declined,peak width not stated,
+0195,elution composition,declined,"dwell time not stated, no convention",
+0195,elution composition,computed under dwell:zero (separate stage),,0.4293
+0195,retention factor,computed,,21.845
+0195,plate number,declined,peak width not stated,
+0195,elution composition,declined,"dwell time not stated, no convention",
+0195,elution composition,computed under dwell:zero (separate stage),,0.6853
+0196,column volume,computed,,
+0196,dwell time,declined,dwell volume not stated,
+0196,mean linear velocity,declined,column length not stated,
+0196,compressibility factor,declined,inlet pressure not stated,
+0196,retention factor,computed,,8.9773
+0196,plate number,declined,peak width not stated,
+0196,elution composition,declined,"dwell time not stated, no convention",
+0196,elution composition,computed under dwell:zero (separate stage),,0.2366
+0196,retention factor,computed,,9.6062
+0196,plate number,declined,peak width not stated,
+0196,elution composition,declined,"dwell time not stated, no convention",
+0196,elution composition,computed under dwell:zero (separate stage),,0.2585
+0196,retention factor,computed,,11.6924
+0196,plate number,declined,peak width not stated,
+0196,elution composition,declined,"dwell time not stated, no convention",
+0196,elution composition,computed under dwell:zero (separate stage),,0.3312
+0196,retention factor,computed,,14.5102
+0196,plate number,declined,peak width not stated,
+0196,elution composition,declined,"dwell time not stated, no convention",
+0196,elution composition,computed under dwell:zero (separate stage),,0.4295
+0196,retention factor,computed,,21.7361
+0196,plate number,declined,peak width not stated,
+0196,elution composition,declined,"dwell time not stated, no convention",
+0196,elution composition,computed under dwell:zero (separate stage),,0.6815

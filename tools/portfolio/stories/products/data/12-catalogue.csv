@@ -1,0 +1,34 @@
+operator,parameter,unit,min,max,default,resolution,scale,renders,pad,signal,log10_steps
+filter,filter.cutoff,Hz,20.0,20000.0,1000.0,1.0,log,renders,on the pad,audio to audio,4.301
+filter,filter.q,(no unit),0.5,16.0,0.707,0.01,log,renders,on the pad,audio to audio,3.191
+filter,filter.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+delay,delay.beats,beats,0.0625,4.0,0.75,0.001,step,renders,on the pad,audio to audio,3.595
+delay,delay.feedback,(no unit),0.0,0.95,0.35,0.01,linear,renders,on the pad,audio to audio,1.982
+delay,delay.mix,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+delay,delay.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+reverb,reverb.size,(no unit),0.7,0.98,0.84,0.001,linear,renders,on the pad,audio to audio,2.449
+reverb,reverb.mix,(no unit),0.0,1.0,0.3,0.01,linear,renders,on the pad,audio to audio,2.004
+reverb,reverb.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+flanger,flanger.rate,Hz,0.05,6.0,0.5,0.01,log,renders,on the pad,audio to audio,2.775
+flanger,flanger.depth,(no unit),0.0,1.0,0.5,0.01,linear,renders,on the pad,audio to audio,2.004
+flanger,flanger.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+repeat,repeat.beats,beats,0.0625,2.0,0.25,0.001,step,renders,on the pad,audio to audio,3.287
+repeat,repeat.gate,(no unit),0.15,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,1.934
+repeat,repeat.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+slice,slice.beats,beats,0.0625,1.0,0.25,0.001,step,renders,on the pad,audio to audio,2.972
+slice,slice.depth,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+slice,slice.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+crush,crush.hold,frames,1.0,64.0,1.0,0.01,log,renders,on the pad,audio to audio,3.799
+crush,crush.bits,bits,2.0,16.0,16.0,0.01,linear,renders,on the pad,audio to audio,3.146
+crush,crush.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+ring,ring.frequency,Hz,30.0,3000.0,300.0,0.1,log,renders,on the pad,audio to audio,4.473
+ring,ring.mix,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+ring,ring.on,(no unit),0.0,1.0,1.0,0.01,linear,renders,on the pad,audio to audio,2.004
+drive,drive.amount,(no unit),0.0,1.0,0.3,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004
+drive,drive.on,(no unit),0.0,1.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004
+width,width.amount,(no unit),0.0,2.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.303
+width,width.on,(no unit),0.0,1.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004
+pitch,pitch.semitones,st,-24.0,24.0,0.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,3.681
+pitch,pitch.on,(no unit),0.0,1.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004
+formant,formant.mix,(no unit),0.0,1.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004
+formant,formant.on,(no unit),0.0,1.0,1.0,0.01,linear,"checked, not yet rendered",not on the pad,audio to audio,2.004

@@ -1,0 +1,484 @@
+members,spacing_days,log10_spacing_days,lod_band_width_ms,log10_width_ms,resolves_1ms
+two cameras (night 0.24 s),1.0,0.0,480.0,2.6812,1 ms or wider
+two cameras (night 0.24 s),1.049,0.0206,457.73723,2.6606,1 ms or wider
+two cameras (night 0.24 s),1.1,0.0413,436.50702,2.64,1 ms or wider
+two cameras (night 0.24 s),1.153,0.0619,416.26149,2.6194,1 ms or wider
+two cameras (night 0.24 s),1.209,0.0825,396.95496,2.5987,1 ms or wider
+two cameras (night 0.24 s),1.268,0.1031,378.54389,2.5781,1 ms or wider
+two cameras (night 0.24 s),1.33,0.1237,360.98673,2.5575,1 ms or wider
+two cameras (night 0.24 s),1.394,0.1444,344.24389,2.5369,1 ms or wider
+two cameras (night 0.24 s),1.462,0.165,328.27759,2.5162,1 ms or wider
+two cameras (night 0.24 s),1.533,0.1856,313.05182,2.4956,1 ms or wider
+two cameras (night 0.24 s),1.608,0.2063,298.53224,2.475,1 ms or wider
+two cameras (night 0.24 s),1.686,0.2269,284.68608,2.4544,1 ms or wider
+two cameras (night 0.24 s),1.768,0.2475,271.48212,2.4337,1 ms or wider
+two cameras (night 0.24 s),1.854,0.2681,258.89057,2.4131,1 ms or wider
+two cameras (night 0.24 s),1.944,0.2887,246.88303,2.3925,1 ms or wider
+two cameras (night 0.24 s),2.039,0.3094,235.4324,2.3719,1 ms or wider
+two cameras (night 0.24 s),2.138,0.33,224.51287,2.3512,1 ms or wider
+two cameras (night 0.24 s),2.242,0.3506,214.09979,2.3306,1 ms or wider
+two cameras (night 0.24 s),2.351,0.3712,204.16967,2.31,1 ms or wider
+two cameras (night 0.24 s),2.465,0.3919,194.70013,2.2894,1 ms or wider
+two cameras (night 0.24 s),2.585,0.4125,185.66979,2.2687,1 ms or wider
+two cameras (night 0.24 s),2.711,0.4331,177.05828,2.2481,1 ms or wider
+two cameras (night 0.24 s),2.843,0.4537,168.84618,2.2275,1 ms or wider
+two cameras (night 0.24 s),2.981,0.4744,161.01496,2.2069,1 ms or wider
+two cameras (night 0.24 s),3.126,0.495,153.54697,2.1862,1 ms or wider
+two cameras (night 0.24 s),3.278,0.5156,146.42534,2.1656,1 ms or wider
+two cameras (night 0.24 s),3.438,0.5363,139.63402,2.145,1 ms or wider
+two cameras (night 0.24 s),3.605,0.5569,133.15769,2.1244,1 ms or wider
+two cameras (night 0.24 s),3.78,0.5775,126.98173,2.1037,1 ms or wider
+two cameras (night 0.24 s),3.964,0.5981,121.09222,2.0831,1 ms or wider
+two cameras (night 0.24 s),4.157,0.6187,115.47587,2.0625,1 ms or wider
+two cameras (night 0.24 s),4.359,0.6394,110.12001,2.0419,1 ms or wider
+two cameras (night 0.24 s),4.571,0.66,105.01256,2.0212,1 ms or wider
+two cameras (night 0.24 s),4.793,0.6806,100.14199,2.0006,1 ms or wider
+two cameras (night 0.24 s),5.026,0.7012,95.49733,1.98,1 ms or wider
+two cameras (night 0.24 s),5.271,0.7219,91.06809,1.9594,1 ms or wider
+two cameras (night 0.24 s),5.527,0.7425,86.84428,1.9387,1 ms or wider
+two cameras (night 0.24 s),5.796,0.7631,82.81638,1.9181,1 ms or wider
+two cameras (night 0.24 s),6.078,0.7837,78.97529,1.8975,1 ms or wider
+two cameras (night 0.24 s),6.373,0.8044,75.31236,1.8769,1 ms or wider
+two cameras (night 0.24 s),6.683,0.825,71.81931,1.8562,1 ms or wider
+two cameras (night 0.24 s),7.008,0.8456,68.48828,1.8356,1 ms or wider
+two cameras (night 0.24 s),7.349,0.8662,65.31174,1.815,1 ms or wider
+two cameras (night 0.24 s),7.707,0.8869,62.28253,1.7944,1 ms or wider
+two cameras (night 0.24 s),8.082,0.9075,59.39382,1.7737,1 ms or wider
+two cameras (night 0.24 s),8.475,0.9281,56.63909,1.7531,1 ms or wider
+two cameras (night 0.24 s),8.887,0.9487,54.01212,1.7325,1 ms or wider
+two cameras (night 0.24 s),9.319,0.9694,51.507,1.7119,1 ms or wider
+two cameras (night 0.24 s),9.772,0.99,49.11806,1.6912,1 ms or wider
+two cameras (night 0.24 s),10.248,1.0106,46.83993,1.6706,1 ms or wider
+two cameras (night 0.24 s),10.746,1.0312,44.66746,1.65,1 ms or wider
+two cameras (night 0.24 s),11.269,1.0519,42.59575,1.6294,1 ms or wider
+two cameras (night 0.24 s),11.817,1.0725,40.62012,1.6087,1 ms or wider
+two cameras (night 0.24 s),12.392,1.0931,38.73613,1.5881,1 ms or wider
+two cameras (night 0.24 s),12.994,1.1138,36.93952,1.5675,1 ms or wider
+two cameras (night 0.24 s),13.626,1.1344,35.22624,1.5469,1 ms or wider
+two cameras (night 0.24 s),14.289,1.155,33.59242,1.5262,1 ms or wider
+two cameras (night 0.24 s),14.984,1.1756,32.03437,1.5056,1 ms or wider
+two cameras (night 0.24 s),15.713,1.1962,30.54859,1.485,1 ms or wider
+two cameras (night 0.24 s),16.477,1.2169,29.13173,1.4644,1 ms or wider
+two cameras (night 0.24 s),17.278,1.2375,27.78058,1.4437,1 ms or wider
+two cameras (night 0.24 s),18.119,1.2581,26.49209,1.4231,1 ms or wider
+two cameras (night 0.24 s),19.0,1.2788,25.26337,1.4025,1 ms or wider
+two cameras (night 0.24 s),19.924,1.2994,24.09163,1.3819,1 ms or wider
+two cameras (night 0.24 s),20.893,1.32,22.97424,1.3612,1 ms or wider
+two cameras (night 0.24 s),21.909,1.3406,21.90868,1.3406,1 ms or wider
+two cameras (night 0.24 s),22.975,1.3612,20.89254,1.32,1 ms or wider
+two cameras (night 0.24 s),24.092,1.3819,19.92353,1.2994,1 ms or wider
+two cameras (night 0.24 s),25.264,1.4025,18.99946,1.2787,1 ms or wider
+two cameras (night 0.24 s),26.493,1.4231,18.11825,1.2581,1 ms or wider
+two cameras (night 0.24 s),27.781,1.4437,17.27791,1.2375,1 ms or wider
+two cameras (night 0.24 s),29.132,1.4644,16.47655,1.2169,1 ms or wider
+two cameras (night 0.24 s),30.549,1.485,15.71235,1.1962,1 ms or wider
+two cameras (night 0.24 s),32.035,1.5056,14.9836,1.1756,1 ms or wider
+two cameras (night 0.24 s),33.593,1.5262,14.28865,1.155,1 ms or wider
+two cameras (night 0.24 s),35.227,1.5469,13.62593,1.1344,1 ms or wider
+two cameras (night 0.24 s),36.94,1.5675,12.99395,1.1137,1 ms or wider
+two cameras (night 0.24 s),38.737,1.5881,12.39128,1.0931,1 ms or wider
+two cameras (night 0.24 s),40.621,1.6087,11.81656,1.0725,1 ms or wider
+two cameras (night 0.24 s),42.597,1.6294,11.2685,1.0519,1 ms or wider
+two cameras (night 0.24 s),44.668,1.65,10.74586,1.0312,1 ms or wider
+two cameras (night 0.24 s),46.841,1.6706,10.24746,1.0106,1 ms or wider
+two cameras (night 0.24 s),49.119,1.6912,9.77218,0.99,1 ms or wider
+two cameras (night 0.24 s),51.508,1.7119,9.31893,0.9694,1 ms or wider
+two cameras (night 0.24 s),54.013,1.7325,8.88671,0.9487,1 ms or wider
+two cameras (night 0.24 s),56.64,1.7531,8.47454,0.9281,1 ms or wider
+two cameras (night 0.24 s),59.395,1.7737,8.08149,0.9075,1 ms or wider
+two cameras (night 0.24 s),62.284,1.7944,7.70666,0.8869,1 ms or wider
+two cameras (night 0.24 s),65.313,1.815,7.34922,0.8662,1 ms or wider
+two cameras (night 0.24 s),68.49,1.8356,7.00836,0.8456,1 ms or wider
+two cameras (night 0.24 s),71.821,1.8562,6.6833,0.825,1 ms or wider
+two cameras (night 0.24 s),75.314,1.8769,6.37333,0.8044,1 ms or wider
+two cameras (night 0.24 s),78.977,1.8975,6.07773,0.7837,1 ms or wider
+two cameras (night 0.24 s),82.818,1.9181,5.79584,0.7631,1 ms or wider
+two cameras (night 0.24 s),86.846,1.9387,5.52702,0.7425,1 ms or wider
+two cameras (night 0.24 s),91.07,1.9594,5.27067,0.7219,1 ms or wider
+two cameras (night 0.24 s),95.499,1.98,5.02622,0.7012,1 ms or wider
+two cameras (night 0.24 s),100.144,2.0006,4.7931,0.6806,1 ms or wider
+two cameras (night 0.24 s),105.015,2.0213,4.57079,0.66,1 ms or wider
+two cameras (night 0.24 s),110.122,2.0419,4.35879,0.6394,1 ms or wider
+two cameras (night 0.24 s),115.478,2.0625,4.15663,0.6187,1 ms or wider
+two cameras (night 0.24 s),121.095,2.0831,3.96384,0.5981,1 ms or wider
+two cameras (night 0.24 s),126.984,2.1037,3.78,0.5775,1 ms or wider
+two cameras (night 0.24 s),133.16,2.1244,3.60468,0.5569,1 ms or wider
+two cameras (night 0.24 s),139.637,2.145,3.43749,0.5362,1 ms or wider
+two cameras (night 0.24 s),146.428,2.1656,3.27806,0.5156,1 ms or wider
+two cameras (night 0.24 s),153.55,2.1862,3.12602,0.495,1 ms or wider
+two cameras (night 0.24 s),161.018,2.2069,2.98103,0.4744,1 ms or wider
+two cameras (night 0.24 s),168.85,2.2275,2.84277,0.4537,1 ms or wider
+two cameras (night 0.24 s),177.062,2.2481,2.71092,0.4331,1 ms or wider
+two cameras (night 0.24 s),185.674,2.2687,2.58518,0.4125,1 ms or wider
+two cameras (night 0.24 s),194.704,2.2894,2.46528,0.3919,1 ms or wider
+two cameras (night 0.24 s),204.174,2.31,2.35094,0.3712,1 ms or wider
+two cameras (night 0.24 s),214.104,2.3306,2.2419,0.3506,1 ms or wider
+two cameras (night 0.24 s),224.517,2.3512,2.13792,0.33,1 ms or wider
+two cameras (night 0.24 s),235.437,2.3719,2.03876,0.3094,1 ms or wider
+two cameras (night 0.24 s),246.888,2.3925,1.9442,0.2887,1 ms or wider
+two cameras (night 0.24 s),258.896,2.4131,1.85403,0.2681,1 ms or wider
+two cameras (night 0.24 s),271.488,2.4337,1.76804,0.2475,1 ms or wider
+two cameras (night 0.24 s),284.692,2.4544,1.68603,0.2269,1 ms or wider
+two cameras (night 0.24 s),298.538,2.475,1.60783,0.2062,1 ms or wider
+two cameras (night 0.24 s),313.058,2.4956,1.53326,0.1856,1 ms or wider
+two cameras (night 0.24 s),328.284,2.5162,1.46215,0.165,1 ms or wider
+two cameras (night 0.24 s),344.251,2.5369,1.39433,0.1444,1 ms or wider
+two cameras (night 0.24 s),360.994,2.5575,1.32966,0.1237,1 ms or wider
+two cameras (night 0.24 s),378.552,2.5781,1.26799,0.1031,1 ms or wider
+two cameras (night 0.24 s),396.963,2.5987,1.20918,0.0825,1 ms or wider
+two cameras (night 0.24 s),416.27,2.6194,1.1531,0.0619,1 ms or wider
+two cameras (night 0.24 s),436.516,2.64,1.09962,0.0412,1 ms or wider
+two cameras (night 0.24 s),457.746,2.6606,1.04862,0.0206,1 ms or wider
+two cameras (night 0.24 s),480.01,2.6812,0.99998,-0.0,narrower than 1 ms
+two cameras (night 0.24 s),503.356,2.7019,0.9536,-0.0206,narrower than 1 ms
+two cameras (night 0.24 s),527.837,2.7225,0.90937,-0.0413,narrower than 1 ms
+two cameras (night 0.24 s),553.509,2.7431,0.86719,-0.0619,narrower than 1 ms
+two cameras (night 0.24 s),580.43,2.7637,0.82697,-0.0825,narrower than 1 ms
+two cameras (night 0.24 s),608.66,2.7844,0.78862,-0.1031,narrower than 1 ms
+two cameras (night 0.24 s),638.263,2.805,0.75204,-0.1238,narrower than 1 ms
+two cameras (night 0.24 s),669.306,2.8256,0.71716,-0.1444,narrower than 1 ms
+two cameras (night 0.24 s),701.859,2.8462,0.6839,-0.165,narrower than 1 ms
+two cameras (night 0.24 s),735.995,2.8669,0.65218,-0.1856,narrower than 1 ms
+two cameras (night 0.24 s),771.792,2.8875,0.62193,-0.2063,narrower than 1 ms
+two cameras (night 0.24 s),809.329,2.9081,0.59308,-0.2269,narrower than 1 ms
+two cameras (night 0.24 s),848.692,2.9287,0.56558,-0.2475,narrower than 1 ms
+two cameras (night 0.24 s),889.969,2.9494,0.53934,-0.2681,narrower than 1 ms
+two cameras (night 0.24 s),933.254,2.97,0.51433,-0.2888,narrower than 1 ms
+two cameras (night 0.24 s),978.645,2.9906,0.49047,-0.3094,narrower than 1 ms
+two cameras (night 0.24 s),1026.243,3.0112,0.46773,-0.33,narrower than 1 ms
+two cameras (night 0.24 s),1076.155,3.0319,0.44603,-0.3506,narrower than 1 ms
+two cameras (night 0.24 s),1128.496,3.0525,0.42534,-0.3713,narrower than 1 ms
+two cameras (night 0.24 s),1183.382,3.0731,0.40562,-0.3919,narrower than 1 ms
+two cameras (night 0.24 s),1240.938,3.0938,0.3868,-0.4125,narrower than 1 ms
+two cameras (night 0.24 s),1301.293,3.1144,0.36886,-0.4331,narrower than 1 ms
+two cameras (night 0.24 s),1364.583,3.135,0.35176,-0.4538,narrower than 1 ms
+two cameras (night 0.24 s),1430.952,3.1556,0.33544,-0.4744,narrower than 1 ms
+two cameras (night 0.24 s),1500.548,3.1763,0.31988,-0.495,narrower than 1 ms
+two cameras (night 0.24 s),1573.53,3.1969,0.30505,-0.5156,narrower than 1 ms
+two cameras (night 0.24 s),1650.061,3.2175,0.2909,-0.5363,narrower than 1 ms
+two cameras (night 0.24 s),1730.314,3.2381,0.27741,-0.5569,narrower than 1 ms
+two cameras (night 0.24 s),1814.471,3.2588,0.26454,-0.5775,narrower than 1 ms
+two cameras (night 0.24 s),1902.721,3.2794,0.25227,-0.5981,narrower than 1 ms
+two cameras (night 0.24 s),1995.262,3.3,0.24057,-0.6188,narrower than 1 ms
+four cameras (night 0.22 s),1.0,0.0,440.0,2.6435,1 ms or wider
+four cameras (night 0.22 s),1.049,0.0206,419.59246,2.6228,1 ms or wider
+four cameras (night 0.22 s),1.1,0.0413,400.13144,2.6022,1 ms or wider
+four cameras (night 0.22 s),1.153,0.0619,381.57304,2.5816,1 ms or wider
+four cameras (night 0.22 s),1.209,0.0825,363.87538,2.561,1 ms or wider
+four cameras (night 0.22 s),1.268,0.1031,346.99856,2.5403,1 ms or wider
+four cameras (night 0.22 s),1.33,0.1237,330.9045,2.5197,1 ms or wider
+four cameras (night 0.22 s),1.394,0.1444,315.5569,2.4991,1 ms or wider
+four cameras (night 0.22 s),1.462,0.165,300.92112,2.4785,1 ms or wider
+four cameras (night 0.22 s),1.533,0.1856,286.96417,2.4578,1 ms or wider
+four cameras (night 0.22 s),1.608,0.2063,273.65455,2.4372,1 ms or wider
+four cameras (night 0.22 s),1.686,0.2269,260.96224,2.4166,1 ms or wider
+four cameras (night 0.22 s),1.768,0.2475,248.85861,2.396,1 ms or wider
+four cameras (night 0.22 s),1.854,0.2681,237.31636,2.3753,1 ms or wider
+four cameras (night 0.22 s),1.944,0.2887,226.30944,2.3547,1 ms or wider
+four cameras (night 0.22 s),2.039,0.3094,215.81304,2.3341,1 ms or wider
+four cameras (night 0.22 s),2.138,0.33,205.80346,2.3135,1 ms or wider
+four cameras (night 0.22 s),2.242,0.3506,196.25814,2.2928,1 ms or wider
+four cameras (night 0.22 s),2.351,0.3712,187.15554,2.2722,1 ms or wider
+four cameras (night 0.22 s),2.465,0.3919,178.47512,2.2516,1 ms or wider
+four cameras (night 0.22 s),2.585,0.4125,170.1973,2.231,1 ms or wider
+four cameras (night 0.22 s),2.711,0.4331,162.30342,2.2103,1 ms or wider
+four cameras (night 0.22 s),2.843,0.4537,154.77566,2.1897,1 ms or wider
+four cameras (night 0.22 s),2.981,0.4744,147.59705,2.1691,1 ms or wider
+four cameras (night 0.22 s),3.126,0.495,140.75138,2.1485,1 ms or wider
+four cameras (night 0.22 s),3.278,0.5156,134.22323,2.1278,1 ms or wider
+four cameras (night 0.22 s),3.438,0.5363,127.99785,2.1072,1 ms or wider
+four cameras (night 0.22 s),3.605,0.5569,122.06121,2.0866,1 ms or wider
+four cameras (night 0.22 s),3.78,0.5775,116.39992,2.066,1 ms or wider
+four cameras (night 0.22 s),3.964,0.5981,111.0012,2.0453,1 ms or wider
+four cameras (night 0.22 s),4.157,0.6187,105.85288,2.0247,1 ms or wider
+four cameras (night 0.22 s),4.359,0.6394,100.94334,2.0041,1 ms or wider
+four cameras (night 0.22 s),4.571,0.66,96.26151,1.9835,1 ms or wider
+four cameras (night 0.22 s),4.793,0.6806,91.79683,1.9628,1 ms or wider
+four cameras (night 0.22 s),5.026,0.7012,87.53922,1.9422,1 ms or wider
+four cameras (night 0.22 s),5.271,0.7219,83.47908,1.9216,1 ms or wider
+four cameras (night 0.22 s),5.527,0.7425,79.60726,1.901,1 ms or wider
+four cameras (night 0.22 s),5.796,0.7631,75.91501,1.8803,1 ms or wider
+four cameras (night 0.22 s),6.078,0.7837,72.39402,1.8597,1 ms or wider
+four cameras (night 0.22 s),6.373,0.8044,69.03633,1.8391,1 ms or wider
+four cameras (night 0.22 s),6.683,0.825,65.83437,1.8185,1 ms or wider
+four cameras (night 0.22 s),7.008,0.8456,62.78092,1.7978,1 ms or wider
+four cameras (night 0.22 s),7.349,0.8662,59.86909,1.7772,1 ms or wider
+four cameras (night 0.22 s),7.707,0.8869,57.09232,1.7566,1 ms or wider
+four cameras (night 0.22 s),8.082,0.9075,54.44433,1.736,1 ms or wider
+four cameras (night 0.22 s),8.475,0.9281,51.91916,1.7153,1 ms or wider
+four cameras (night 0.22 s),8.887,0.9487,49.51111,1.6947,1 ms or wider
+four cameras (night 0.22 s),9.319,0.9694,47.21475,1.6741,1 ms or wider
+four cameras (night 0.22 s),9.772,0.99,45.02489,1.6535,1 ms or wider
+four cameras (night 0.22 s),10.248,1.0106,42.9366,1.6328,1 ms or wider
+four cameras (night 0.22 s),10.746,1.0312,40.94517,1.6122,1 ms or wider
+four cameras (night 0.22 s),11.269,1.0519,39.0461,1.5916,1 ms or wider
+four cameras (night 0.22 s),11.817,1.0725,37.23511,1.571,1 ms or wider
+four cameras (night 0.22 s),12.392,1.0931,35.50812,1.5503,1 ms or wider
+four cameras (night 0.22 s),12.994,1.1138,33.86123,1.5297,1 ms or wider
+four cameras (night 0.22 s),13.626,1.1344,32.29072,1.5091,1 ms or wider
+four cameras (night 0.22 s),14.289,1.155,30.79305,1.4885,1 ms or wider
+four cameras (night 0.22 s),14.984,1.1756,29.36484,1.4678,1 ms or wider
+four cameras (night 0.22 s),15.713,1.1962,28.00288,1.4472,1 ms or wider
+four cameras (night 0.22 s),16.477,1.2169,26.70408,1.4266,1 ms or wider
+four cameras (night 0.22 s),17.278,1.2375,25.46553,1.406,1 ms or wider
+four cameras (night 0.22 s),18.119,1.2581,24.28442,1.3853,1 ms or wider
+four cameras (night 0.22 s),19.0,1.2788,23.15809,1.3647,1 ms or wider
+four cameras (night 0.22 s),19.924,1.2994,22.084,1.3441,1 ms or wider
+four cameras (night 0.22 s),20.893,1.32,21.05972,1.3235,1 ms or wider
+four cameras (night 0.22 s),21.909,1.3406,20.08296,1.3028,1 ms or wider
+four cameras (night 0.22 s),22.975,1.3612,19.15149,1.2822,1 ms or wider
+four cameras (night 0.22 s),24.092,1.3819,18.26323,1.2616,1 ms or wider
+four cameras (night 0.22 s),25.264,1.4025,17.41617,1.241,1 ms or wider
+four cameras (night 0.22 s),26.493,1.4231,16.6084,1.2203,1 ms or wider
+four cameras (night 0.22 s),27.781,1.4437,15.83809,1.1997,1 ms or wider
+four cameras (night 0.22 s),29.132,1.4644,15.1035,1.1791,1 ms or wider
+four cameras (night 0.22 s),30.549,1.485,14.40299,1.1585,1 ms or wider
+four cameras (night 0.22 s),32.035,1.5056,13.73497,1.1378,1 ms or wider
+four cameras (night 0.22 s),33.593,1.5262,13.09793,1.1172,1 ms or wider
+four cameras (night 0.22 s),35.227,1.5469,12.49044,1.0966,1 ms or wider
+four cameras (night 0.22 s),36.94,1.5675,11.91112,1.076,1 ms or wider
+four cameras (night 0.22 s),38.737,1.5881,11.35868,1.0553,1 ms or wider
+four cameras (night 0.22 s),40.621,1.6087,10.83185,1.0347,1 ms or wider
+four cameras (night 0.22 s),42.597,1.6294,10.32946,1.0141,1 ms or wider
+four cameras (night 0.22 s),44.668,1.65,9.85037,0.9935,1 ms or wider
+four cameras (night 0.22 s),46.841,1.6706,9.39351,0.9728,1 ms or wider
+four cameras (night 0.22 s),49.119,1.6912,8.95783,0.9522,1 ms or wider
+four cameras (night 0.22 s),51.508,1.7119,8.54236,0.9316,1 ms or wider
+four cameras (night 0.22 s),54.013,1.7325,8.14616,0.911,1 ms or wider
+four cameras (night 0.22 s),56.64,1.7531,7.76833,0.8903,1 ms or wider
+four cameras (night 0.22 s),59.395,1.7737,7.40803,0.8697,1 ms or wider
+four cameras (night 0.22 s),62.284,1.7944,7.06444,0.8491,1 ms or wider
+four cameras (night 0.22 s),65.313,1.815,6.73678,0.8285,1 ms or wider
+four cameras (night 0.22 s),68.49,1.8356,6.42433,0.8078,1 ms or wider
+four cameras (night 0.22 s),71.821,1.8562,6.12636,0.7872,1 ms or wider
+four cameras (night 0.22 s),75.314,1.8769,5.84222,0.7666,1 ms or wider
+four cameras (night 0.22 s),78.977,1.8975,5.57125,0.746,1 ms or wider
+four cameras (night 0.22 s),82.818,1.9181,5.31285,0.7253,1 ms or wider
+four cameras (night 0.22 s),86.846,1.9387,5.06644,0.7047,1 ms or wider
+four cameras (night 0.22 s),91.07,1.9594,4.83145,0.6841,1 ms or wider
+four cameras (night 0.22 s),95.499,1.98,4.60737,0.6635,1 ms or wider
+four cameras (night 0.22 s),100.144,2.0006,4.39367,0.6428,1 ms or wider
+four cameras (night 0.22 s),105.015,2.0213,4.18989,0.6222,1 ms or wider
+four cameras (night 0.22 s),110.122,2.0419,3.99556,0.6016,1 ms or wider
+four cameras (night 0.22 s),115.478,2.0625,3.81024,0.581,1 ms or wider
+four cameras (night 0.22 s),121.095,2.0831,3.63352,0.5603,1 ms or wider
+four cameras (night 0.22 s),126.984,2.1037,3.465,0.5397,1 ms or wider
+four cameras (night 0.22 s),133.16,2.1244,3.30429,0.5191,1 ms or wider
+four cameras (night 0.22 s),139.637,2.145,3.15103,0.4985,1 ms or wider
+four cameras (night 0.22 s),146.428,2.1656,3.00488,0.4778,1 ms or wider
+four cameras (night 0.22 s),153.55,2.1862,2.86551,0.4572,1 ms or wider
+four cameras (night 0.22 s),161.018,2.2069,2.73261,0.4366,1 ms or wider
+four cameras (night 0.22 s),168.85,2.2275,2.60587,0.416,1 ms or wider
+four cameras (night 0.22 s),177.062,2.2481,2.48501,0.3953,1 ms or wider
+four cameras (night 0.22 s),185.674,2.2687,2.36975,0.3747,1 ms or wider
+four cameras (night 0.22 s),194.704,2.2894,2.25984,0.3541,1 ms or wider
+four cameras (night 0.22 s),204.174,2.31,2.15503,0.3335,1 ms or wider
+four cameras (night 0.22 s),214.104,2.3306,2.05508,0.3128,1 ms or wider
+four cameras (night 0.22 s),224.517,2.3512,1.95976,0.2922,1 ms or wider
+four cameras (night 0.22 s),235.437,2.3719,1.86886,0.2716,1 ms or wider
+four cameras (night 0.22 s),246.888,2.3925,1.78218,0.251,1 ms or wider
+four cameras (night 0.22 s),258.896,2.4131,1.69953,0.2303,1 ms or wider
+four cameras (night 0.22 s),271.488,2.4337,1.6207,0.2097,1 ms or wider
+four cameras (night 0.22 s),284.692,2.4544,1.54553,0.1891,1 ms or wider
+four cameras (night 0.22 s),298.538,2.475,1.47385,0.1685,1 ms or wider
+four cameras (night 0.22 s),313.058,2.4956,1.40549,0.1478,1 ms or wider
+four cameras (night 0.22 s),328.284,2.5162,1.3403,0.1272,1 ms or wider
+four cameras (night 0.22 s),344.251,2.5369,1.27814,0.1066,1 ms or wider
+four cameras (night 0.22 s),360.994,2.5575,1.21886,0.086,1 ms or wider
+four cameras (night 0.22 s),378.552,2.5781,1.16233,0.0653,1 ms or wider
+four cameras (night 0.22 s),396.963,2.5987,1.10842,0.0447,1 ms or wider
+four cameras (night 0.22 s),416.27,2.6194,1.05701,0.0241,1 ms or wider
+four cameras (night 0.22 s),436.516,2.64,1.00798,0.0035,1 ms or wider
+four cameras (night 0.22 s),457.746,2.6606,0.96123,-0.0172,narrower than 1 ms
+four cameras (night 0.22 s),480.01,2.6812,0.91665,-0.0378,narrower than 1 ms
+four cameras (night 0.22 s),503.356,2.7019,0.87413,-0.0584,narrower than 1 ms
+four cameras (night 0.22 s),527.837,2.7225,0.83359,-0.079,narrower than 1 ms
+four cameras (night 0.22 s),553.509,2.7431,0.79493,-0.0997,narrower than 1 ms
+four cameras (night 0.22 s),580.43,2.7637,0.75806,-0.1203,narrower than 1 ms
+four cameras (night 0.22 s),608.66,2.7844,0.7229,-0.1409,narrower than 1 ms
+four cameras (night 0.22 s),638.263,2.805,0.68937,-0.1615,narrower than 1 ms
+four cameras (night 0.22 s),669.306,2.8256,0.6574,-0.1822,narrower than 1 ms
+four cameras (night 0.22 s),701.859,2.8462,0.62691,-0.2028,narrower than 1 ms
+four cameras (night 0.22 s),735.995,2.8669,0.59783,-0.2234,narrower than 1 ms
+four cameras (night 0.22 s),771.792,2.8875,0.5701,-0.244,narrower than 1 ms
+four cameras (night 0.22 s),809.329,2.9081,0.54366,-0.2647,narrower than 1 ms
+four cameras (night 0.22 s),848.692,2.9287,0.51844,-0.2853,narrower than 1 ms
+four cameras (night 0.22 s),889.969,2.9494,0.4944,-0.3059,narrower than 1 ms
+four cameras (night 0.22 s),933.254,2.97,0.47147,-0.3265,narrower than 1 ms
+four cameras (night 0.22 s),978.645,2.9906,0.4496,-0.3472,narrower than 1 ms
+four cameras (night 0.22 s),1026.243,3.0112,0.42875,-0.3678,narrower than 1 ms
+four cameras (night 0.22 s),1076.155,3.0319,0.40886,-0.3884,narrower than 1 ms
+four cameras (night 0.22 s),1128.496,3.0525,0.3899,-0.409,narrower than 1 ms
+four cameras (night 0.22 s),1183.382,3.0731,0.37182,-0.4297,narrower than 1 ms
+four cameras (night 0.22 s),1240.938,3.0938,0.35457,-0.4503,narrower than 1 ms
+four cameras (night 0.22 s),1301.293,3.1144,0.33813,-0.4709,narrower than 1 ms
+four cameras (night 0.22 s),1364.583,3.135,0.32244,-0.4915,narrower than 1 ms
+four cameras (night 0.22 s),1430.952,3.1556,0.30749,-0.5122,narrower than 1 ms
+four cameras (night 0.22 s),1500.548,3.1763,0.29323,-0.5328,narrower than 1 ms
+four cameras (night 0.22 s),1573.53,3.1969,0.27963,-0.5534,narrower than 1 ms
+four cameras (night 0.22 s),1650.061,3.2175,0.26666,-0.574,narrower than 1 ms
+four cameras (night 0.22 s),1730.314,3.2381,0.25429,-0.5947,narrower than 1 ms
+four cameras (night 0.22 s),1814.471,3.2588,0.24249,-0.6153,narrower than 1 ms
+four cameras (night 0.22 s),1902.721,3.2794,0.23125,-0.6359,narrower than 1 ms
+four cameras (night 0.22 s),1995.262,3.3,0.22052,-0.6565,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.0,0.0,0.4,-0.3979,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.049,0.0206,0.38145,-0.4186,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.1,0.0413,0.36376,-0.4392,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.153,0.0619,0.34688,-0.4598,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.209,0.0825,0.3308,-0.4804,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.268,0.1031,0.31545,-0.5011,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.33,0.1237,0.30082,-0.5217,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.394,0.1444,0.28687,-0.5423,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.462,0.165,0.27356,-0.5629,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.533,0.1856,0.26088,-0.5836,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.608,0.2063,0.24878,-0.6042,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.686,0.2269,0.23724,-0.6248,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.768,0.2475,0.22624,-0.6454,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.854,0.2681,0.21574,-0.6661,narrower than 1 ms
+a camera and the record (night 0.2 ms),1.944,0.2887,0.20574,-0.6867,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.039,0.3094,0.19619,-0.7073,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.138,0.33,0.18709,-0.7279,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.242,0.3506,0.17842,-0.7486,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.351,0.3712,0.17014,-0.7692,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.465,0.3919,0.16225,-0.7898,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.585,0.4125,0.15472,-0.8104,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.711,0.4331,0.14755,-0.8311,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.843,0.4537,0.14071,-0.8517,narrower than 1 ms
+a camera and the record (night 0.2 ms),2.981,0.4744,0.13418,-0.8723,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.126,0.495,0.12796,-0.8929,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.278,0.5156,0.12202,-0.9136,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.438,0.5363,0.11636,-0.9342,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.605,0.5569,0.11096,-0.9548,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.78,0.5775,0.10582,-0.9754,narrower than 1 ms
+a camera and the record (night 0.2 ms),3.964,0.5981,0.10091,-0.9961,narrower than 1 ms
+a camera and the record (night 0.2 ms),4.157,0.6187,0.09623,-1.0167,narrower than 1 ms
+a camera and the record (night 0.2 ms),4.359,0.6394,0.09177,-1.0373,narrower than 1 ms
+a camera and the record (night 0.2 ms),4.571,0.66,0.08751,-1.0579,narrower than 1 ms
+a camera and the record (night 0.2 ms),4.793,0.6806,0.08345,-1.0786,narrower than 1 ms
+a camera and the record (night 0.2 ms),5.026,0.7012,0.07958,-1.0992,narrower than 1 ms
+a camera and the record (night 0.2 ms),5.271,0.7219,0.07589,-1.1198,narrower than 1 ms
+a camera and the record (night 0.2 ms),5.527,0.7425,0.07237,-1.1404,narrower than 1 ms
+a camera and the record (night 0.2 ms),5.796,0.7631,0.06901,-1.1611,narrower than 1 ms
+a camera and the record (night 0.2 ms),6.078,0.7837,0.06581,-1.1817,narrower than 1 ms
+a camera and the record (night 0.2 ms),6.373,0.8044,0.06276,-1.2023,narrower than 1 ms
+a camera and the record (night 0.2 ms),6.683,0.825,0.05985,-1.2229,narrower than 1 ms
+a camera and the record (night 0.2 ms),7.008,0.8456,0.05707,-1.2436,narrower than 1 ms
+a camera and the record (night 0.2 ms),7.349,0.8662,0.05443,-1.2642,narrower than 1 ms
+a camera and the record (night 0.2 ms),7.707,0.8869,0.0519,-1.2848,narrower than 1 ms
+a camera and the record (night 0.2 ms),8.082,0.9075,0.04949,-1.3054,narrower than 1 ms
+a camera and the record (night 0.2 ms),8.475,0.9281,0.0472,-1.3261,narrower than 1 ms
+a camera and the record (night 0.2 ms),8.887,0.9487,0.04501,-1.3467,narrower than 1 ms
+a camera and the record (night 0.2 ms),9.319,0.9694,0.04292,-1.3673,narrower than 1 ms
+a camera and the record (night 0.2 ms),9.772,0.99,0.04093,-1.3879,narrower than 1 ms
+a camera and the record (night 0.2 ms),10.248,1.0106,0.03903,-1.4086,narrower than 1 ms
+a camera and the record (night 0.2 ms),10.746,1.0312,0.03722,-1.4292,narrower than 1 ms
+a camera and the record (night 0.2 ms),11.269,1.0519,0.0355,-1.4498,narrower than 1 ms
+a camera and the record (night 0.2 ms),11.817,1.0725,0.03385,-1.4704,narrower than 1 ms
+a camera and the record (night 0.2 ms),12.392,1.0931,0.03228,-1.4911,narrower than 1 ms
+a camera and the record (night 0.2 ms),12.994,1.1138,0.03078,-1.5117,narrower than 1 ms
+a camera and the record (night 0.2 ms),13.626,1.1344,0.02936,-1.5323,narrower than 1 ms
+a camera and the record (night 0.2 ms),14.289,1.155,0.02799,-1.5529,narrower than 1 ms
+a camera and the record (night 0.2 ms),14.984,1.1756,0.0267,-1.5736,narrower than 1 ms
+a camera and the record (night 0.2 ms),15.713,1.1962,0.02546,-1.5942,narrower than 1 ms
+a camera and the record (night 0.2 ms),16.477,1.2169,0.02428,-1.6148,narrower than 1 ms
+a camera and the record (night 0.2 ms),17.278,1.2375,0.02315,-1.6354,narrower than 1 ms
+a camera and the record (night 0.2 ms),18.119,1.2581,0.02208,-1.6561,narrower than 1 ms
+a camera and the record (night 0.2 ms),19.0,1.2788,0.02105,-1.6767,narrower than 1 ms
+a camera and the record (night 0.2 ms),19.924,1.2994,0.02008,-1.6973,narrower than 1 ms
+a camera and the record (night 0.2 ms),20.893,1.32,0.01915,-1.7179,narrower than 1 ms
+a camera and the record (night 0.2 ms),21.909,1.3406,0.01826,-1.7386,narrower than 1 ms
+a camera and the record (night 0.2 ms),22.975,1.3612,0.01741,-1.7592,narrower than 1 ms
+a camera and the record (night 0.2 ms),24.092,1.3819,0.0166,-1.7798,narrower than 1 ms
+a camera and the record (night 0.2 ms),25.264,1.4025,0.01583,-1.8004,narrower than 1 ms
+a camera and the record (night 0.2 ms),26.493,1.4231,0.0151,-1.8211,narrower than 1 ms
+a camera and the record (night 0.2 ms),27.781,1.4437,0.0144,-1.8417,narrower than 1 ms
+a camera and the record (night 0.2 ms),29.132,1.4644,0.01373,-1.8623,narrower than 1 ms
+a camera and the record (night 0.2 ms),30.549,1.485,0.01309,-1.8829,narrower than 1 ms
+a camera and the record (night 0.2 ms),32.035,1.5056,0.01249,-1.9036,narrower than 1 ms
+a camera and the record (night 0.2 ms),33.593,1.5262,0.01191,-1.9242,narrower than 1 ms
+a camera and the record (night 0.2 ms),35.227,1.5469,0.01135,-1.9448,narrower than 1 ms
+a camera and the record (night 0.2 ms),36.94,1.5675,0.01083,-1.9654,narrower than 1 ms
+a camera and the record (night 0.2 ms),38.737,1.5881,0.01033,-1.9861,narrower than 1 ms
+a camera and the record (night 0.2 ms),40.621,1.6087,0.00985,-2.0067,narrower than 1 ms
+a camera and the record (night 0.2 ms),42.597,1.6294,0.00939,-2.0273,narrower than 1 ms
+a camera and the record (night 0.2 ms),44.668,1.65,0.00895,-2.0479,narrower than 1 ms
+a camera and the record (night 0.2 ms),46.841,1.6706,0.00854,-2.0686,narrower than 1 ms
+a camera and the record (night 0.2 ms),49.119,1.6912,0.00814,-2.0892,narrower than 1 ms
+a camera and the record (night 0.2 ms),51.508,1.7119,0.00777,-2.1098,narrower than 1 ms
+a camera and the record (night 0.2 ms),54.013,1.7325,0.00741,-2.1304,narrower than 1 ms
+a camera and the record (night 0.2 ms),56.64,1.7531,0.00706,-2.1511,narrower than 1 ms
+a camera and the record (night 0.2 ms),59.395,1.7737,0.00673,-2.1717,narrower than 1 ms
+a camera and the record (night 0.2 ms),62.284,1.7944,0.00642,-2.1923,narrower than 1 ms
+a camera and the record (night 0.2 ms),65.313,1.815,0.00612,-2.2129,narrower than 1 ms
+a camera and the record (night 0.2 ms),68.49,1.8356,0.00584,-2.2336,narrower than 1 ms
+a camera and the record (night 0.2 ms),71.821,1.8562,0.00557,-2.2542,narrower than 1 ms
+a camera and the record (night 0.2 ms),75.314,1.8769,0.00531,-2.2748,narrower than 1 ms
+a camera and the record (night 0.2 ms),78.977,1.8975,0.00506,-2.2954,narrower than 1 ms
+a camera and the record (night 0.2 ms),82.818,1.9181,0.00483,-2.3161,narrower than 1 ms
+a camera and the record (night 0.2 ms),86.846,1.9387,0.00461,-2.3367,narrower than 1 ms
+a camera and the record (night 0.2 ms),91.07,1.9594,0.00439,-2.3573,narrower than 1 ms
+a camera and the record (night 0.2 ms),95.499,1.98,0.00419,-2.3779,narrower than 1 ms
+a camera and the record (night 0.2 ms),100.144,2.0006,0.00399,-2.3986,narrower than 1 ms
+a camera and the record (night 0.2 ms),105.015,2.0213,0.00381,-2.4192,narrower than 1 ms
+a camera and the record (night 0.2 ms),110.122,2.0419,0.00363,-2.4398,narrower than 1 ms
+a camera and the record (night 0.2 ms),115.478,2.0625,0.00346,-2.4604,narrower than 1 ms
+a camera and the record (night 0.2 ms),121.095,2.0831,0.0033,-2.4811,narrower than 1 ms
+a camera and the record (night 0.2 ms),126.984,2.1037,0.00315,-2.5017,narrower than 1 ms
+a camera and the record (night 0.2 ms),133.16,2.1244,0.003,-2.5223,narrower than 1 ms
+a camera and the record (night 0.2 ms),139.637,2.145,0.00286,-2.5429,narrower than 1 ms
+a camera and the record (night 0.2 ms),146.428,2.1656,0.00273,-2.5636,narrower than 1 ms
+a camera and the record (night 0.2 ms),153.55,2.1862,0.00261,-2.5842,narrower than 1 ms
+a camera and the record (night 0.2 ms),161.018,2.2069,0.00248,-2.6048,narrower than 1 ms
+a camera and the record (night 0.2 ms),168.85,2.2275,0.00237,-2.6254,narrower than 1 ms
+a camera and the record (night 0.2 ms),177.062,2.2481,0.00226,-2.6461,narrower than 1 ms
+a camera and the record (night 0.2 ms),185.674,2.2687,0.00215,-2.6667,narrower than 1 ms
+a camera and the record (night 0.2 ms),194.704,2.2894,0.00205,-2.6873,narrower than 1 ms
+a camera and the record (night 0.2 ms),204.174,2.31,0.00196,-2.7079,narrower than 1 ms
+a camera and the record (night 0.2 ms),214.104,2.3306,0.00187,-2.7286,narrower than 1 ms
+a camera and the record (night 0.2 ms),224.517,2.3512,0.00178,-2.7492,narrower than 1 ms
+a camera and the record (night 0.2 ms),235.437,2.3719,0.0017,-2.7698,narrower than 1 ms
+a camera and the record (night 0.2 ms),246.888,2.3925,0.00162,-2.7904,narrower than 1 ms
+a camera and the record (night 0.2 ms),258.896,2.4131,0.00155,-2.8111,narrower than 1 ms
+a camera and the record (night 0.2 ms),271.488,2.4337,0.00147,-2.8317,narrower than 1 ms
+a camera and the record (night 0.2 ms),284.692,2.4544,0.00141,-2.8523,narrower than 1 ms
+a camera and the record (night 0.2 ms),298.538,2.475,0.00134,-2.8729,narrower than 1 ms
+a camera and the record (night 0.2 ms),313.058,2.4956,0.00128,-2.8936,narrower than 1 ms
+a camera and the record (night 0.2 ms),328.284,2.5162,0.00122,-2.9142,narrower than 1 ms
+a camera and the record (night 0.2 ms),344.251,2.5369,0.00116,-2.9348,narrower than 1 ms
+a camera and the record (night 0.2 ms),360.994,2.5575,0.00111,-2.9554,narrower than 1 ms
+a camera and the record (night 0.2 ms),378.552,2.5781,0.00106,-2.9761,narrower than 1 ms
+a camera and the record (night 0.2 ms),396.963,2.5987,0.00101,-2.9967,narrower than 1 ms
+a camera and the record (night 0.2 ms),416.27,2.6194,0.00096,-3.0173,narrower than 1 ms
+a camera and the record (night 0.2 ms),436.516,2.64,0.00092,-3.0379,narrower than 1 ms
+a camera and the record (night 0.2 ms),457.746,2.6606,0.00087,-3.0586,narrower than 1 ms
+a camera and the record (night 0.2 ms),480.01,2.6812,0.00083,-3.0792,narrower than 1 ms
+a camera and the record (night 0.2 ms),503.356,2.7019,0.00079,-3.0998,narrower than 1 ms
+a camera and the record (night 0.2 ms),527.837,2.7225,0.00076,-3.1204,narrower than 1 ms
+a camera and the record (night 0.2 ms),553.509,2.7431,0.00072,-3.1411,narrower than 1 ms
+a camera and the record (night 0.2 ms),580.43,2.7637,0.00069,-3.1617,narrower than 1 ms
+a camera and the record (night 0.2 ms),608.66,2.7844,0.00066,-3.1823,narrower than 1 ms
+a camera and the record (night 0.2 ms),638.263,2.805,0.00063,-3.2029,narrower than 1 ms
+a camera and the record (night 0.2 ms),669.306,2.8256,0.0006,-3.2236,narrower than 1 ms
+a camera and the record (night 0.2 ms),701.859,2.8462,0.00057,-3.2442,narrower than 1 ms
+a camera and the record (night 0.2 ms),735.995,2.8669,0.00054,-3.2648,narrower than 1 ms
+a camera and the record (night 0.2 ms),771.792,2.8875,0.00052,-3.2854,narrower than 1 ms
+a camera and the record (night 0.2 ms),809.329,2.9081,0.00049,-3.3061,narrower than 1 ms
+a camera and the record (night 0.2 ms),848.692,2.9287,0.00047,-3.3267,narrower than 1 ms
+a camera and the record (night 0.2 ms),889.969,2.9494,0.00045,-3.3473,narrower than 1 ms
+a camera and the record (night 0.2 ms),933.254,2.97,0.00043,-3.3679,narrower than 1 ms
+a camera and the record (night 0.2 ms),978.645,2.9906,0.00041,-3.3886,narrower than 1 ms
+a camera and the record (night 0.2 ms),1026.243,3.0112,0.00039,-3.4092,narrower than 1 ms
+a camera and the record (night 0.2 ms),1076.155,3.0319,0.00037,-3.4298,narrower than 1 ms
+a camera and the record (night 0.2 ms),1128.496,3.0525,0.00035,-3.4504,narrower than 1 ms
+a camera and the record (night 0.2 ms),1183.382,3.0731,0.00034,-3.4711,narrower than 1 ms
+a camera and the record (night 0.2 ms),1240.938,3.0938,0.00032,-3.4917,narrower than 1 ms
+a camera and the record (night 0.2 ms),1301.293,3.1144,0.00031,-3.5123,narrower than 1 ms
+a camera and the record (night 0.2 ms),1364.583,3.135,0.00029,-3.5329,narrower than 1 ms
+a camera and the record (night 0.2 ms),1430.952,3.1556,0.00028,-3.5536,narrower than 1 ms
+a camera and the record (night 0.2 ms),1500.548,3.1763,0.00027,-3.5742,narrower than 1 ms
+a camera and the record (night 0.2 ms),1573.53,3.1969,0.00025,-3.5948,narrower than 1 ms
+a camera and the record (night 0.2 ms),1650.061,3.2175,0.00024,-3.6154,narrower than 1 ms
+a camera and the record (night 0.2 ms),1730.314,3.2381,0.00023,-3.6361,narrower than 1 ms
+a camera and the record (night 0.2 ms),1814.471,3.2588,0.00022,-3.6567,narrower than 1 ms
+a camera and the record (night 0.2 ms),1902.721,3.2794,0.00021,-3.6773,narrower than 1 ms
+a camera and the record (night 0.2 ms),1995.262,3.3,0.0002,-3.6979,narrower than 1 ms

@@ -1,0 +1,11 @@
+run,claim,margin,theta,low,high,lead_over_threshold,verdict,note
+"live ask, 15 Nov 2026",midazolam metabolised by CYP3A4,11.7722,3.6889,0.0,11.7722,8.0833,supported,4 contact-ground sources and 1 symbol-ground source (book's decomposition of 11.77)
+"live ask, 15 Nov 2026",midazolam metabolised by CYP2C9,2.4849,3.6889,0.0,2.4849,-1.204,undecided,"one sentence, an IC50 table row (table rows are skipped since)"
+zorbamide fixture,zorbamide metabolised by ZYP1,13.6048,4.0943,0.0,13.6048,9.5104,supported,6 independent sources; p03 joins p01
+zorbamide fixture,zorbamide metabolised by ZYP2,-5.3753,4.0943,-5.3753,0.0,1.2809,contradicted,3 dissenting sources
+zorbamide fixture,zorbamide metabolised by ZYP9,0.0,4.0943,0.0,0.0,-4.0943,unread,"one mention, no relation word"
+claim piped in (CLI test),zorbamide metabolised by ZYP2 (alone),-5.3753,2.9957,-5.3753,0.0,2.3795,contradicted,one claim: θ* = ln 20
+worked example (schema search),CYP3A4 catalyses midazolam 1'-OH,8.1479,7.0211,0.0,8.1479,1.1268,supported,"4 for, 1 against"
+worked example (schema search),CYP3A5 catalyses midazolam 1'-OH,4.9698,7.0211,0.0,4.9698,-2.0513,undecided,two-sourced
+worked example (schema search),CYP3A7 catalyses midazolam 1'-OH,2.4849,7.0211,0.0,2.4849,-4.5362,undecided,single-sourced
+worked example (schema search),CYP2C8 catalyses midazolam 1'-OH,1.3863,7.0211,0.0,1.3863,-5.6348,undecided,a docking prediction: icon ground only

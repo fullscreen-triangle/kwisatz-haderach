@@ -1,0 +1,21 @@
+scenario,item,low,gigabytes
+"plan default: 20,000 concepts, 100M tokens",raw corpus (C8),0.0,0.6
+"plan default: 20,000 concepts, 100M tokens",morphological analyses (C5–C6),0.0,6.0
+"plan default: 20,000 concepts, 100M tokens",lemma index (C7a),0.0,1.2
+"plan default: 20,000 concepts, 100M tokens",dense index (C7b),0.0,3.9936
+"plan default: 20,000 concepts, 100M tokens",observations,0.0,0.6912
+"plan default: 20,000 concepts, 100M tokens","stage dataset, TriG",0.0,1.078
+"plan default: 20,000 concepts, 100M tokens","stage dataset, JSON-LD",0.0,2.156
+"plan default: 20,000 concepts, 100M tokens","10 retained stages, gzip",0.0,4.0425
+"plan default: 20,000 concepts, 100M tokens",tone recordings (H5),0.0,16.896
+"plan default: 20,000 concepts, 100M tokens","entries, ledger, event log",0.0,1.084
+"100,000 concepts, 1B tokens",raw corpus (C8),0.0,6.0
+"100,000 concepts, 1B tokens",morphological analyses (C5–C6),0.0,60.0
+"100,000 concepts, 1B tokens",lemma index (C7a),0.0,12.0
+"100,000 concepts, 1B tokens",dense index (C7b),0.0,39.936
+"100,000 concepts, 1B tokens",observations,0.0,3.456
+"100,000 concepts, 1B tokens","stage dataset, TriG",0.0,5.39
+"100,000 concepts, 1B tokens","stage dataset, JSON-LD",0.0,10.78
+"100,000 concepts, 1B tokens","10 retained stages, gzip",0.0,20.2125
+"100,000 concepts, 1B tokens",tone recordings (H5),0.0,84.48
+"100,000 concepts, 1B tokens","entries, ledger, event log",0.0,1.42

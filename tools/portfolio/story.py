@@ -421,6 +421,40 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
     return shell(f'{st["title"]} · {person["name"]}', "\n".join(body), depth=2)
 
 
+def render_products_index(st: dict, chs: list[dict], shell, person: dict) -> str:
+    """The products book's contents: each system as a card, grouped by family."""
+    fams = [(f["id"], f) for f in st.get("family", [])]
+    known = {fid for fid, _ in fams}
+    groups = [(f, [c for c in chs if c["family"] == fid]) for fid, f in fams]
+    rest = [c for c in chs if c["family"] not in known]
+    if rest:
+        groups.append(({"title": "Other systems", "text": ""}, rest))
+    secs = []
+    for f, items in groups:
+        if not items:
+            continue
+        cards = "".join(
+            f'<a class="pcard" href="{e(c["slug"])}.html"><p class="field">{e(c["field"])}</p><h3>{e(c["title"])}</h3>'
+            f'<p>{e(c["card"] or c["dek"])}</p><p class="cm">{c["mins"]} min'
+            + (f' · {c["figures"]} interactive figure{"s" if c["figures"] != 1 else ""}' if c["figures"] else "")
+            + '<i class="tick"></i></p></a>'
+            for c in items)
+        secs.append(f'<section class="pfam"><div class="wrap"><h2>{e(f["title"])}</h2>'
+                    + (f'<p class="lead">{e(f["text"])}</p>' if f.get("text") else "")
+                    + f'<div class="pcards">{cards}</div></div></section>')
+    mins = sum(c["mins"] for c in chs)
+    figs = sum(c["figures"] for c in chs)
+    book_data = json.dumps({"book": st["id"], "chapters": [{"slug": c["slug"], "n": c["n"], "label": c["label"], "title": c["title"],
+                                                            "mins": c["mins"]} for c in chs]}).replace("<", "\\u003c")
+    body = (f'<header class="shero"><div class="wrap"><p class="crumb"><a href="../../index.html">{e(person["name"])}</a></p>'
+            f'<h1>{e(st["title"])}</h1><p class="sub">{e(st.get("subtitle", ""))}</p>{paras(st.get("lede", ""))}'
+            f'<p class="sfigs"><span><b>{len(chs)}</b> systems</span><span><b>{figs}</b> interactive figures</span>'
+            f'<span><b>{mins / 60:.0f} h</b> of reading</span></p><p class="starts" id="resume"></p></div></header>'
+            + "".join(secs)
+            + f'<script type="application/json" id="book-data">{book_data}</script><script src="../../book.js" defer></script>')
+    return shell(f'{st["title"]} · {person["name"]}', body, depth=2)
+
+
 def render_repo(st: dict, r: dict, chs: list[dict], prev: dict | None, nxt: dict | None, shell, person: dict) -> str:
     where = " · ".join(f'<a href="{e(c["slug"])}.html">{e(c["label"])}: {e(c["title"])}</a>' for c in chs)
     head = (f'<header class="rhero"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a> › '
@@ -600,7 +634,11 @@ def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dic
         used |= ctx.used_data
         summaries.append({"slug": ch.slug, "n": ch.n, "label": ch.label, "mark": ch.mark, "title": ch.title, "dek": ch.fm.get("dek", ""),
                           "part": ch.fm.get("part", ""), "mins": book.minutes(doc, ctx),
-                          "figures": ctx.charts + ctx.videos, "repos": ch.fm.get("repos", []), "words": doc.words})
+                          "figures": ctx.charts + ctx.videos, "repos": ch.fm.get("repos", []), "words": doc.words,
+                          "field": ch.fm.get("field", ""), "card": ch.fm.get("card", ""), "family": ch.fm.get("family", ""),
+                          "download": book.resolve_download(ch.fm, st.get("_downloads"))})
+        if ch.fm.get("download") and st.get("_downloads") is not None and not summaries[-1]["download"]:
+            problems.append(f"{ch.slug}: download: no file matches {ch.fm['download'].get('glob')!r} in the state's downloads/")
     for k, (ch, doc, ctx) in enumerate(rendered):
         prev = chapters[k - 1] if k else None
         nxt = chapters[k + 1] if k + 1 < len(chapters) else None
@@ -609,13 +647,14 @@ def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dic
 
 
 def build_stories(stories: list[dict], owner: str, public: dict, state: Path, out: Path, shell, person: dict,
-                  offline: bool = False) -> list[dict]:
+                  offline: bool = False, downloads: dict | None = None) -> list[dict]:
     """Writes out/story/<id>/ for each story; returns one summary per story for the home page."""
     clones = state / "clones"
     clones.mkdir(parents=True, exist_ok=True)
     blobs = Blobs(state / f"story-blobs-v{READ_VERSION}.json")
     summaries = []
     for st in stories:
+        st["_downloads"] = downloads
         chapters = book.load_chapters(st["_dir"]) if st.get("_dir") else []
         recs = read_story_repos(st, chapters, owner, public, state, clones, blobs, offline)
         data, media = gather_files(st, chapters, owner, public, state, clones, offline)
@@ -633,6 +672,12 @@ def build_stories(stories: list[dict], owner: str, public: dict, state: Path, ou
             write_file(d / "media" / name, src)
         for slug, page_html in pages.items():
             (d / f"{slug}.html").write_text(page_html, encoding="utf-8", newline="\n")
+        if st.get("kind") == "products":
+            (d / "index.html").write_text(render_products_index(st, chs, shell, person), encoding="utf-8", newline="\n")
+            summaries.append({"id": st["id"], "kind": "products", "title": st["title"], "pages": chs,
+                              "figures": sum(c["figures"] for c in chs), "hours": sum(c["mins"] for c in chs) / 60})
+            log(f'{st["id"]}: {len(chs)} pages, {len(problems)} problems')
+            continue
         (d / "index.html").write_text(render_story(st, recs, chs, shell, person), encoding="utf-8", newline="\n")
         order = [recs[r["name"]] for x in st.get("experiment", []) for r in x.get("repo", []) if r["name"] in recs]
         order += [r for r in recs.values() if r not in order]

@@ -1,0 +1,21 @@
+step,passage,kind,delta,value,series,status
+0,before reading,start,0.0,0.0,margin of CYP3A4 over ⊥,assumed
+1,Midazolam 1'-hydroxylation measured in pooled HLM,echo: names no isoform,0.0,0.0,margin of CYP3A4 over ⊥,assumed
+2,Ketoconazole inhibited CYP3A4 (low-nanomolar Ki),another class: an inhibition,0.0,0.0,margin of CYP3A4 over ⊥,assumed
+3,Recombinant CYP3A4 formed 1'-hydroxymidazolam (lab 1),support,2.4849,2.4849,margin of CYP3A4 over ⊥,undecided
+4,A review restating lab 1 word for word,copy of an earlier source,0.0,2.4849,margin of CYP3A4 over ⊥,undecided
+5,"Catalysed by 'nifedipine oxidase', an alternative UniProt name (lab 2)",support,2.4849,4.9698,margin of CYP3A4 over ⊥,undecided
+6,No 1'-hydroxymidazolam without cytochrome b5 (lab 3),dissent,-1.7918,3.1781,margin of CYP3A4 over ⊥,undecided
+7,The model's own answer: CYP3A4 is the main hydroxylase,model: never evidence,0.0,3.1781,margin of CYP3A4 over ⊥,undecided
+8,A CYP3A4-selective antibody abolished formation in HLM (lab 4),support,2.4849,5.663,margin of CYP3A4 over ⊥,undecided
+9,CYP3A4 content across donors predicted the rate (lab 5),support,2.4849,8.1479,margin of CYP3A4 over ⊥,solved
+0,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+1,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+2,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+3,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+4,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+5,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+6,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+7,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+8,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold
+9,θ* = ln(56/0.05),threshold,0.0,7.0211,θ* = 7.02,threshold

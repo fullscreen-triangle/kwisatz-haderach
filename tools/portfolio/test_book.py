@@ -89,3 +89,15 @@ def test_labelled_chapters_take_no_number(tmp_path):
     cs = book.load_chapters(tmp_path)
     assert [(c.n, c.label) for c in cs] == [(0, "Prologue"), (1, "Chapter 1"), (2, "Chapter 2"), (0, "Epilogue")]
     assert cs[1].mark == "1" and cs[0].mark != "0"
+
+
+def test_a_page_download_resolves_to_the_newest_matching_file():
+    fm = {"download": {"glob": "App-*-setup.exe", "platform": "Windows"}}
+    files = {"App-0.1.0-setup.exe": {"size": 2_000_000, "sha256": "a" * 64, "mtime": 1},
+             "App-0.2.0-setup.exe": {"size": 3_000_000, "sha256": "b" * 64, "mtime": 2},
+             "Other.exe": {"size": 1, "sha256": "c" * 64, "mtime": 3}}
+    dl = book.resolve_download(fm, files)
+    assert dl["name"] == "App-0.2.0-setup.exe" and dl["sha256"] == "b" * 64
+    assert book.resolve_download(fm, {}) is None and book.resolve_download({}, files) is None
+    box = book.download_box(dl, "../../")
+    assert 'href="../../download/App-0.2.0-setup.exe" download' in box and "3.0 MB" in box and "b" * 64 in box

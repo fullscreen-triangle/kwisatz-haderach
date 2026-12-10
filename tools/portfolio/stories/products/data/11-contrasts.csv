@@ -1,0 +1,129 @@
+adjective,contrast,weight,in_minimal_set,held_by_siblings,contrasts_of_adjective,minimal_set_size,state
+-diki,ta,2.079,other contrast,2,2,none,not separated
+-diki,vanhu,2.052,other contrast,5,2,none,not separated
+-kuru,-na,3.64,other contrast,2,4,none,not separated
+-kuru,vanhu,3.483,other contrast,5,4,none,not separated
+-kuru,konza,2.867,other contrast,2,4,none,not separated
+-kuru,nza,2.564,other contrast,2,4,none,not separated
+-mwe,mazwi,41.521,in the minimal set,0,62,1,separated
+-mwe,ta,19.896,other contrast,2,62,1,separated
+-mwe,siya,16.839,other contrast,0,62,1,separated
+-mwe,nza,12.806,other contrast,2,62,1,separated
+-mwe,nyora,11.246,other contrast,0,62,1,separated
+-mwe,mitauro,11.09,other contrast,0,62,1,separated
+-mwe,nyika,10.336,other contrast,0,62,1,separated
+-mwe,shanda,9.493,other contrast,3,62,1,separated
+-mwe,nguva,8.9,other contrast,3,62,1,separated
+-mwe,tarisiro,7.123,other contrast,0,62,1,separated
+-mwe,-na,7.057,other contrast,2,62,1,separated
+-mwe,todza,6.654,other contrast,0,62,1,separated
+-mwe,zuva,6.403,other contrast,0,62,1,separated
+-mwe,zivikana,6.28,other contrast,1,62,1,separated
+-mwe,tora,5.81,other contrast,0,62,1,separated
+-mwe,bata,5.716,other contrast,2,62,1,separated
+-mwe,mashoko,5.403,other contrast,0,62,1,separated
+-mwe,zita,5.351,other contrast,0,62,1,separated
+-mwe,da,5.246,other contrast,1,62,1,separated
+-mwe,tanga,5.09,other contrast,2,62,1,separated
+-mwe,vanhu,4.976,other contrast,5,62,1,separated
+-mwe,nyaya,4.905,other contrast,1,62,1,separated
+-mwe,taura,4.872,other contrast,0,62,1,separated
+-mwe,konza,4.81,other contrast,2,62,1,separated
+-mwe,reva,4.801,other contrast,0,62,1,separated
+-mwe,ona,4.498,other contrast,1,62,1,separated
+-mwe,muzana,4.218,other contrast,0,62,1,separated
+-mwe,bhuku,4.062,other contrast,1,62,1,separated
+-mwe,pfuura,4.062,other contrast,0,62,1,separated
+-mwe,zvindeya,4.028,other contrast,0,62,1,separated
+-mwe,sangana,4.028,other contrast,0,62,1,separated
+-mwe,-zhinji,3.81,other contrast,0,62,1,separated
+-mwe,ruvara,3.654,other contrast,1,62,1,separated
+-mwe,bvisa,3.592,other contrast,0,62,1,separated
+-mwe,mira,3.498,other contrast,2,62,1,separated
+-mwe,wanda,3.341,other contrast,1,62,1,separated
+-mwe,hupenyu,3.28,other contrast,1,62,1,separated
+-mwe,funga,3.28,other contrast,1,62,1,separated
+-mwe,ziva,3.28,other contrast,0,62,1,separated
+-mwe,famba,3.123,other contrast,1,62,1,separated
+-mwe,tenda,3.062,other contrast,0,62,1,separated
+-mwe,verenga,3.062,other contrast,0,62,1,separated
+-mwe,dzika,2.905,other contrast,0,62,1,separated
+-mwe,chiitiko,2.749,other contrast,0,62,1,separated
+-mwe,kuva,2.749,other contrast,0,62,1,separated
+-mwe,pota,2.749,other contrast,0,62,1,separated
+-mwe,rudzi,2.654,other contrast,0,62,1,separated
+-mwe,mambo,2.592,other contrast,1,62,1,separated
+-mwe,dara,2.592,other contrast,0,62,1,separated
+-mwe,kura,2.592,other contrast,0,62,1,separated
+-mwe,pa,2.403,other contrast,1,62,1,separated
+-mwe,-shanu,2.374,other contrast,0,62,1,separated
+-mwe,muchero,2.374,other contrast,0,62,1,separated
+-mwe,rweranjisi,2.374,other contrast,0,62,1,separated
+-mwe,visa,2.374,other contrast,0,62,1,separated
+-mwe,-naka,2.28,other contrast,0,62,1,separated
+-mwe,nyanya,2.28,other contrast,0,62,1,separated
+-mwe,sika,2.218,other contrast,0,62,1,separated
+-mwe,teva,2.218,other contrast,0,62,1,separated
+-mwe,nzvimbo,2.123,other contrast,1,62,1,separated
+-mwe,kanga,2.123,other contrast,0,62,1,separated
+-mwe,namata,2.062,other contrast,0,62,1,separated
+-na,nza,8.929,other contrast,2,31,1,separated
+-na,-mwe,7.057,other contrast,3,31,1,separated
+-na,bata,5.055,other contrast,2,31,1,separated
+-na,fa,4.424,in the minimal set,0,31,1,separated
+-na,nguva,4.244,other contrast,3,31,1,separated
+-na,pa,3.964,other contrast,1,31,1,separated
+-na,nyaya,3.685,other contrast,1,31,1,separated
+-na,-kuru,3.64,other contrast,0,31,1,separated
+-na,mambo,3.595,other contrast,1,31,1,separated
+-na,svika,3.595,other contrast,0,31,1,separated
+-na,nzvimbo,3.46,other contrast,1,31,1,separated
+-na,mira,3.28,other contrast,2,31,1,separated
+-na,da,2.919,other contrast,1,31,1,separated
+-na,-viri,2.874,other contrast,0,31,1,separated
+-na,shanda,2.839,other contrast,3,31,1,separated
+-na,vanhu,2.796,other contrast,5,31,1,separated
+-na,piha,2.775,other contrast,0,31,1,separated
+-na,bhuku,2.73,other contrast,1,31,1,separated
+-na,hurumende,2.73,other contrast,0,31,1,separated
+-na,mombe,2.685,other contrast,0,31,1,separated
+-na,hupenyu,2.505,other contrast,1,31,1,separated
+-na,funga,2.505,other contrast,1,31,1,separated
+-na,nenga,2.505,other contrast,0,31,1,separated
+-na,famba,2.46,other contrast,1,31,1,separated
+-na,imba,2.415,other contrast,0,31,1,separated
+-na,buda,2.415,other contrast,0,31,1,separated
+-na,dera,2.415,other contrast,0,31,1,separated
+-na,konza,2.37,other contrast,2,31,1,separated
+-na,ruvara,2.325,other contrast,1,31,1,separated
+-na,chengeta,2.325,other contrast,0,31,1,separated
+-na,wanda,2.235,other contrast,1,31,1,separated
+-naka,vanhu,5.915,other contrast,5,9,1,separated
+-naka,nguva,3.492,other contrast,3,9,1,separated
+-naka,kodzero,3.387,in the minimal set,0,9,1,separated
+-naka,noda,2.948,other contrast,0,9,1,separated
+-naka,basa,2.765,other contrast,0,9,1,separated
+-naka,tanga,2.674,other contrast,2,9,1,separated
+-naka,ta,2.575,other contrast,2,9,1,separated
+-naka,shanda,2.374,other contrast,3,9,1,separated
+-naka,-mwe,2.28,other contrast,3,9,1,separated
+-refu,(none),0.0,no contrast,0,0,0,no contrast above the floor
+-shanu,-mwe,2.374,other contrast,3,1,none,not separated
+-shoma,(none),0.0,no contrast,0,0,0,no contrast above the floor
+-tatu,(none),0.0,no contrast,0,0,0,no contrast above the floor
+-tsva,(none),0.0,no contrast,0,0,0,no contrast above the floor
+-viri,chisungo,9.615,in the minimal set,0,7,1,separated
+-viri,mwedzi,4.674,other contrast,0,7,1,separated
+-viri,tanga,4.259,other contrast,2,7,1,separated
+-viri,kudenga,3.793,other contrast,0,7,1,separated
+-viri,dzosa,2.882,other contrast,0,7,1,separated
+-viri,-na,2.874,other contrast,2,7,1,separated
+-viri,makore,2.822,other contrast,0,7,1,separated
+-zhinji,zivikana,3.818,in the minimal set,1,8,2,separated
+-zhinji,-mwe,3.81,in the minimal set,3,8,2,separated
+-zhinji,nguva,3.353,other contrast,3,8,2,separated
+-zhinji,shanda,3.204,other contrast,3,8,2,separated
+-zhinji,mira,2.735,other contrast,2,8,2,separated
+-zhinji,ona,2.735,other contrast,1,8,2,separated
+-zhinji,bata,2.652,other contrast,2,8,2,separated
+-zhinji,vanhu,2.346,other contrast,5,8,2,separated

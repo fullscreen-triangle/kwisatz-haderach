@@ -371,81 +371,12 @@ sites = [{ name = "Moriarty Sese Seko", url = "https://moriarty-sese-seko.vercel
 [repo.pugachev-cobra]
 summary = "A video production tool."
 
-# ── Products: given, for now, to selected people; each links to a page on how it works. ──
-[[product]]
-title = "Buhera"
-field = "Research operating system"
-url = "https://claude.ai/artifact/QvN8y1RDm4Ey3CELZhZxm5#security"
-text = "One node per person runs its work as language modules on a causal knowledge graph, with an append-only record as memory; nodes answer a group's questions without sharing raw data."
-
-[[product]]
-title = "Enthalpy"
-field = "Distributed knowledge"
-url = "https://claude.ai/artifact/DZ2YqZsEvDSRfCFfu33t8p"
-text = "No coordinator: each node answers anonymous question contracts only with the values its own data rule out, and what is known is what all the answers leave possible."
-
-[[product]]
-title = "Folly"
-field = "Claim verification"
-url = "https://claude.ai/artifact/Tb38VBYwjHiCwnCNAVBA3E"
-text = "Answers first: any model or search answers, its claims are extracted and checked against papers, cited sources and Wikidata, and a claim stands only when independent sources win by a fixed margin."
-
-[[product]]
-title = "Geocoding recordings"
-field = "Recording forensics"
-url = "https://claude.ai/artifact/2S8z2FqfNoc7oDuhtaYPqS"
-text = "Where and when was a recording made? Grid hum, shadows and star bearings each give a band, and a value is published only when bands from sensors that share nothing agree."
-
-[[product]]
-title = "kage"
-field = "Video verification"
-url = "https://claude.ai/artifact/275PVTATPSaiE3PKHjsTVj"
-text = "Reads the physical traces in a recording (sensor grain, mains flicker, star motion, cuts, sound delay) as intervals, and asks whether one camera, one light, one grid and one timeline explain them all."
-
-[[product]]
-title = "Road placement"
-field = "Vehicle data"
-url = "https://claude.ai/artifact/AWrP89TUgLQgqt54AVWCzn"
-text = "Decides whether a vehicle's pass was on the road segment it names by combining GNSS and wheel-odometer likelihoods; friction readings are withheld unless both sensors agree."
-
-[[product]]
-title = "hinde"
-field = "Chemistry data"
-url = "https://claude.ai/artifact/QkfxBFB1omowxnT3Uysepv"
-text = "The blueprint for chemistry extensions (chromatography, compounds, metabolomics, proteomics, enzymes, reaction networks) whose shared engines decide values and publish them as DCAT-AP, Chem-DCAT-AP and PROV-O."
-
-[[product]]
-title = "Borgia ladders"
-field = "Computed chemistry"
-url = "https://claude.ai/artifact/7TfhVJZU77XwvfPcw88wyw"
-text = "Computes values no source states, such as HPLC retention times, from ladders: processes modelled as chains of contacts, each carrying one power, linked to cheminformatics databases."
-
-[[product]]
-title = "graphicalProcessViewer"
-field = "Enzyme mechanisms"
-url = "https://claude.ai/artifact/Q9kaS8M5eQxeZUo35j2Bq4"
-text = "Aspartate aminotransferase's first half-reaction as seven checked states, from the internal aldimine to PMP and oxaloacetate, built from PDB 1ARS with every transition checked for atom conservation."
-
-[[product]]
-title = "Staged HFQ"
-field = "Federated querying"
-url = "https://claude.ai/artifact/MGHM1GPj2Kbn9z4FxyH34G"
-text = "A design proposal: a question becomes a plan of steps run inside declared stages, anything that depends on absence is computed against a stage, and each step returns a verdict."
-
-[[product]]
-title = "Shona dictionary pipeline"
-field = "Lexicography"
-url = "https://claude.ai/artifact/CYRfiRdWBzeVmfEVhKdxQz"
-text = "How the dictionary is built: each entry is defined by the smallest set of witnessed features that separates it from its siblings; a model only proposes, speakers and reviewers decide."
-
 # ── Books. ──────────────────────────────────────────────────────────────────────────────
 [[book]]
 title = "So happens that in Berlin, a man gave birth to himself"
 publisher = "Buhera Printing Press"
 year = 2025
-url = "https://fullscreen-triangle.github.io/buhera-printing-press/"
-buy = "https://www.amazon.com/dp/999934268X"
-buy_label = "Amazon"
+url = "https://www.amazon.com/dp/999934268X"
 
 # ── Papers, newest first. doi is optional. ────────────────────────────────────────────────
 [[paper]]

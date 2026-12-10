@@ -1,0 +1,21 @@
+experiment,condition,setting,low,high,reading,read_over_added
+noise added,σ added = 1,1.0,0.807,0.844,level read,0.826
+noise added,σ added = 2,2.0,1.558,1.633,level read,0.798
+noise added,σ added = 3,3.0,2.307,2.437,level read,0.791
+noise added,σ added = 4,4.0,3.069,3.243,level read,0.789
+noise added,σ added = 6,6.0,4.575,4.87,level read,0.787
+noise added,σ added = 8,8.0,6.072,6.531,level read,0.788
+noise added,σ added = 12,12.0,9.177,9.829,level read,0.792
+noise added,σ added = 16,16.0,12.165,13.058,level read,0.788
+"x264 at CRF, σ = 6",CRF 0,0,4.604,4.853,level read,
+"x264 at CRF, σ = 6",CRF 6,6,4.585,4.815,level read,
+"x264 at CRF, σ = 6",CRF 12,12,4.59,4.858,level read,
+"x264 at CRF, σ = 6",CRF 16,16,4.548,4.799,level read,
+"x264 at CRF, σ = 6",CRF 18,18,4.496,4.744,level read,
+"x264 at CRF, σ = 6",CRF 20,20,4.24,4.535,level read,
+"x264 at CRF, σ = 6",CRF 23,23,1.952,2.329,level read,
+"x264 at CRF, σ = 6",CRF 26,26,0.197,0.234,absent,
+"x264 at CRF, σ = 6",CRF 28,28,0.0,0.066,absent,
+"x264 at CRF, σ = 6",CRF 33,33,0.0,0.0,absent,
+"x264 at CRF, σ = 6",CRF 38,38,0.0,0.0,absent,
+"x264 at CRF, σ = 6",CRF 45,45,0.0,0.059,absent,

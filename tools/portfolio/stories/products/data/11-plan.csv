@@ -1,0 +1,52 @@
+source,target,stage,decided_by,status
+hand-written tables,F1 upper categories,0 Foundations,fixed by hand,partial
+hand-written tables,F2 facet value vocabularies,0 Foundations,fixed by hand,plan only
+hand-written tables,F3 defining vocabulary,0 Foundations,fixed by hand,built differently
+hand-written tables,F4 grammar tables,0 Foundations,fixed by hand,built
+F4 grammar tables,"F5 program P, h(P)",0 Foundations,storage,built differently
+sources,C1 acquire sources + licences,1 Corpus,human work,built
+C1 acquire sources + licences,"C2 normalise, language ID",1 Corpus,deterministic,partial
+"C2 normalise, language ID",C3 dedup + independence clusters,1 Corpus,deterministic,built
+C3 dedup + independence clusters,C4 passages,1 Corpus,deterministic,built
+C4 passages,C5 morphological analysis,1 Corpus,deterministic,built differently
+C5 morphological analysis,C6 disambiguation,1 Corpus,deterministic,built differently
+C6 disambiguation,C7 lemma + dense indexes,1 Corpus,storage,plan only
+C1 acquire sources + licences,C8 document store,1 Corpus,storage,partial
+C6 disambiguation,L1 root inventory,2 Lexicon induction,deterministic,built
+L1 root inventory,L2 derivation graph,2 Lexicon induction,deterministic,built
+L1 root inventory,L3 loan detection,2 Lexicon induction,deterministic,partial
+L1 root inventory,L4 sense candidates,2 Lexicon induction,deterministic,plan only
+L4 sense candidates,G1 steer,3 Generation loop,deterministic,built differently
+G1 steer,G3 retrieve passages,3 Generation loop,deterministic,partial
+G1 steer,G4 model proposes,3 Generation loop,language model,built
+G4 model proposes,G5 cue compiler + lexical gate,3 Generation loop,deterministic,partial
+G3 retrieve passages,G6 witness,3 Generation loop,deterministic,built differently
+G6 witness,G7 admission,3 Generation loop,deterministic,built differently
+G7 admission,G8 virtual stratum,3 Generation loop,storage,built
+G8 virtual stratum,G9 blind translation audit,3 Generation loop,deterministic,plan only
+G6 witness,P1 observation models,4 Evidence and status,deterministic,plan only
+P1 observation models,P2 model of none-of-these,4 Evidence and status,deterministic,plan only
+L2 derivation graph,"P3 rules: inheritance, derivation",4 Evidence and status,deterministic,partial
+"P3 rules: inheritance, derivation",P4 depth to evidence,4 Evidence and status,deterministic,plan only
+P1 observation models,P5 margin + status,4 Evidence and status,deterministic,built differently
+P5 margin + status,P6 threshold budget,4 Evidence and status,deterministic,plan only
+P5 margin + status,P7 propagation,4 Evidence and status,deterministic,plan only
+P5 margin + status,R1 canonical nest,5 Definition assembly,deterministic,built differently
+R1 canonical nest,R2 select solved steps,5 Definition assembly,deterministic,plan only
+R2 select solved steps,R3 Shona realiser,5 Definition assembly,deterministic,plan only
+R3 Shona realiser,R4 validators,5 Definition assembly,deterministic,partial
+R4 validators,R5 entry assembly,5 Definition assembly,deterministic,built
+R5 entry assembly,R6 model verifier,5 Definition assembly,language model,plan only
+R4 validators,H1 review priority queue,6 Human review,human work,plan only
+H1 review priority queue,H2 reviewer console,6 Human review,human work,partial
+H2 reviewer console,H3 judgments as observations,6 Human review,human work,built differently
+H2 reviewer console,H4 program edits,6 Human review,human work,partial
+H2 reviewer console,H5 tone elicitation,6 Human review,human work,plan only
+H2 reviewer console,H6 sign-off ledger,6 Human review,storage,plan only
+H3 judgments as observations,H7 reviewer reliability,6 Human review,human work,plan only
+P5 margin + status,S1 stage dataset,7 Storage and publishing,storage,built differently
+H2 reviewer console,S2 event log,7 Storage and publishing,storage,built
+S1 stage dataset,S3 stage diff,7 Storage and publishing,deterministic,built
+S1 stage dataset,S4 print edition,7 Storage and publishing,deterministic,plan only
+S1 stage dataset,S5 web edition,7 Storage and publishing,deterministic,built
+S1 stage dataset,S6 metrics + audit,7 Storage and publishing,deterministic,partial

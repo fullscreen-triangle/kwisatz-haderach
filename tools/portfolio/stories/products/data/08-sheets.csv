@@ -1,0 +1,65 @@
+extension,field,content,detail,state
+chromatography,Records,in the sheet,"run, column, pump program, peak; 47 classes, 48 slots","package built, program proposed"
+chromatography,Converts,in the sheet,38 HPLC runs,"package built, program proposed"
+chromatography,Computes,in the sheet,"column volume, dwell time, retention factor, plate number; elution composition by tool","package built, program proposed"
+chromatography,Decides,in the sheet,peak identity; no peak published at 8.81 nats,"package built, program proposed"
+chromatography,Concludes,in the sheet,"stated against computed, within two combined uncertainties","package built, program proposed"
+chromatography,Asks,in the sheet,RepoRT supplies records,"package built, program proposed"
+chromatography,Offers,in the sheet,"universal elution position, to compound","package built, program proposed"
+chromatography,Measured,in the sheet,"held-out flows 3.2-5.1 s; 59 computed, 130 declined","package built, program proposed"
+compound,Records,in the sheet,"entity with stated SMILES, InChI or molfile",specified
+compound,Converts,nothing of its own,works on what others state,specified
+compound,Computes,in the sheet,"parse, standardise, InChI and InChIKey, formula, mass",specified
+compound,Decides,nothing by margin,"identity per level: same, different, underdetermined",specified
+compound,Concludes,in the sheet,dominant microspecies by a threshold,specified
+compound,Asks,in the sheet,"PubChem, ChEBI, Wikidata, UniChem, ChEMBL, MassBank by InChIKey",specified
+compound,Offers,in the sheet,structure keys to every chemistry extension,specified
+compound,Measured,nothing yet,four glucose keys computed with RDKit,specified
+metabolomics,Records,in the sheet,"library spectrum, compound, feature","engine built, program proposed"
+metabolomics,Converts,in the sheet,"MSP, NIST binary, mzTab-M","engine built, program proposed"
+metabolomics,Computes,in the sheet,"isotope fit, spectral match, calibration, concentration interval","engine built, program proposed"
+metabolomics,Decides,in the sheet,composition and identity over a frozen snapshot plus none,"engine built, program proposed"
+metabolomics,Concludes,in the sheet,identification level,"engine built, program proposed"
+metabolomics,Asks,in the sheet,"ChEBI, KEGG, MetaboLights","engine built, program proposed"
+metabolomics,Offers,in the sheet,"concentration intervals, to the reaction network","engine built, program proposed"
+metabolomics,Measured,in the sheet,"5,328 spectra, 727 compounds; threshold 17.07 nats","engine built, program proposed"
+proteomics,Records,in the sheet,"glycoform distribution, peptide, glycosite, library","earlier code, program proposed"
+proteomics,Converts,in the sheet,"34 NIST glycopeptide libraries, 9,948 distributions","earlier code, program proposed"
+proteomics,Computes,in the sheet,peptide location by sequence; composition score,"earlier code, program proposed"
+proteomics,Decides,in the sheet,match between distributions; isoform of an accession,"earlier code, program proposed"
+proteomics,Concludes,nothing yet,,"earlier code, program proposed"
+proteomics,Asks,in the sheet,"UniProtKB, NCBI Protein, PRIDE","earlier code, program proposed"
+proteomics,Offers,nothing yet,,"earlier code, program proposed"
+proteomics,Measured,in the sheet,"1,262 of 1,271 peptides located; precision 79.2 %","earlier code, program proposed"
+enzyme,Records,in the sheet,"structure and chain, contact graph, ligand, catalytic step","module built, program proposed"
+enzyme,Converts,in the sheet,"structure files, by digest","module built, program proposed"
+enzyme,Computes,in the sheet,contact graphs; separation by minimum cut; reaction energy,"module built, program proposed"
+enzyme,Decides,nothing by margin,so far,"module built, program proposed"
+enzyme,Concludes,in the sheet,"3,371 step verdicts","module built, program proposed"
+enzyme,Asks,in the sheet,PDB; a PDB to UniProt map,"module built, program proposed"
+enzyme,Offers,in the sheet,"contact graph answer files, to P450","module built, program proposed"
+enzyme,Measured,in the sheet,"stated values on 1PHC, 1TQN, 1BU7, 2CPP","module built, program proposed"
+P450,Records,in the sheet,"enzyme state, catalytic step with power interval, process",specified
+P450,Converts,nothing of its own,,specified
+P450,Computes,in the sheet,step power by three routes; composite; target; sensitivity,specified
+P450,Decides,nothing by margin,a shortfall is a value,specified
+P450,Concludes,in the sheet,the closed catalytic cycle,specified
+P450,Asks,nothing of its own,no request at run time,specified
+P450,Offers,in the sheet,"the composition algebra, one deciding copy",specified
+P450,Measured,nothing yet,example powers are illustrations,specified
+reaction network,Records,in the sheet,"reaction, molecule, network","package built, program written"
+reaction network,Converts,in the sheet,"thermodynamics table; 796 molecules, 197 reactions","package built, program written"
+reaction network,Computes,in the sheet,pooled energy intervals; cycle basis; three-valued cycle test,"package built, program written"
+reaction network,Decides,in the sheet,a direction several databases report,"package built, program written"
+reaction network,Concludes,in the sheet,direction from the sign of an energy interval,"package built, program written"
+reaction network,Asks,in the sheet,Rhea; MetaNetX; eQuilibrator and Reactome supply records,"package built, program written"
+reaction network,Offers,in the sheet,the reaction circuit package,"package built, program written"
+reaction network,Measured,in the sheet,"24 answered, 36 refused; reporter 45 of 62","package built, program written"
+microbiology,Records,in the sheet,"organism model, reaction, medium, network question","package built, program proposed"
+microbiology,Converts,in the sheet,a genome-scale E. coli model,"package built, program proposed"
+microbiology,Computes,in the sheet,"producibility; compartment split; 2,241 energy intervals","package built, program proposed"
+microbiology,Decides,nothing by margin,so far,"package built, program proposed"
+microbiology,Concludes,in the sheet,directions from energy intervals,"package built, program proposed"
+microbiology,Asks,in the sheet,BiGG to KEGG through MetaNetX,"package built, program proposed"
+microbiology,Offers,nothing yet,,"package built, program proposed"
+microbiology,Measured,in the sheet,ten circuit predictions with stated outcomes,"package built, program proposed"

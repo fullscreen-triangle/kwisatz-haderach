@@ -1,0 +1,94 @@
+panel,channel,index,error_ms,half_width_ms,cycle_sum_s,set,true_m,low_m,high_m,result
+offset error,picture,1,2.98,50,,,,,,inside its interval
+offset error,sound,1,0.14,10,,,,,,inside its interval
+offset error,picture,2,16.04,50,,,,,,inside its interval
+offset error,sound,2,0.35,10,,,,,,inside its interval
+offset error,picture,3,14.72,50,,,,,,inside its interval
+offset error,sound,3,-0.12,10,,,,,,inside its interval
+offset error,picture,4,-12.44,50,,,,,,inside its interval
+offset error,sound,4,2.08,10,,,,,,inside its interval
+offset error,picture,5,-1.12,50,,,,,,inside its interval
+offset error,sound,5,1.79,10,,,,,,inside its interval
+offset error,picture,6,11.32,50,,,,,,inside its interval
+offset error,sound,6,-0.63,10,,,,,,inside its interval
+offset error,picture,7,-16.98,50,,,,,,inside its interval
+offset error,sound,7,0.71,10,,,,,,inside its interval
+offset error,picture,8,1.54,50,,,,,,inside its interval
+offset error,sound,8,0.34,10,,,,,,inside its interval
+offset error,picture,9,18.06,50,,,,,,inside its interval
+offset error,sound,9,-0.38,10,,,,,,inside its interval
+offset error,picture,10,15.65,50,,,,,,inside its interval
+offset error,sound,10,-1.5,10,,,,,,inside its interval
+offset error,picture,11,12.23,50,,,,,,inside its interval
+offset error,sound,11,-1.87,10,,,,,,inside its interval
+offset error,picture,12,-3.59,50,,,,,,inside its interval
+offset error,sound,12,0.2,10,,,,,,inside its interval
+offset error,picture,13,-0.59,50,,,,,,inside its interval
+offset error,sound,13,-1.45,10,,,,,,inside its interval
+offset error,picture,14,14.24,50,,,,,,inside its interval
+offset error,sound,14,1.28,10,,,,,,inside its interval
+offset error,picture,15,14.97,50,,,,,,inside its interval
+offset error,sound,15,1.92,10,,,,,,inside its interval
+offset error,picture,16,-13.87,50,,,,,,inside its interval
+offset error,sound,16,-0.26,10,,,,,,inside its interval
+offset error,picture,17,10.05,50,,,,,,inside its interval
+offset error,sound,17,0.28,10,,,,,,inside its interval
+offset error,picture,18,-12.24,50,,,,,,inside its interval
+offset error,sound,18,-1.25,10,,,,,,inside its interval
+offset error,picture,19,13.13,50,,,,,,inside its interval
+offset error,sound,19,1.53,10,,,,,,inside its interval
+offset error,picture,20,-18.89,50,,,,,,inside its interval
+offset error,sound,20,1.7,10,,,,,,inside its interval
+offset error,picture,21,3.79,50,,,,,,inside its interval
+offset error,sound,21,0.82,10,,,,,,inside its interval
+offset error,picture,22,-9.06,50,,,,,,inside its interval
+offset error,sound,22,1.75,10,,,,,,inside its interval
+offset error,picture,23,10.81,50,,,,,,inside its interval
+offset error,sound,23,-0.49,10,,,,,,inside its interval
+offset error,picture,24,-16.74,50,,,,,,inside its interval
+offset error,sound,24,0.51,10,,,,,,inside its interval
+cycle sum,picture,1,,,0.002,intact set,,,,closes
+cycle sum,sound,2,,,-0.0,intact set,,,,closes
+cycle sum,picture,3,,,0.0,intact set,,,,closes
+cycle sum,sound,4,,,-0.0,intact set,,,,closes
+cycle sum,picture,5,,,-0.0,intact set,,,,closes
+cycle sum,sound,6,,,-0.0,intact set,,,,closes
+cycle sum,picture,7,,,-0.0,intact set,,,,closes
+cycle sum,sound,8,,,0.001,intact set,,,,closes
+cycle sum,picture,9,,,0.0,intact set,,,,closes
+cycle sum,sound,10,,,-0.001,intact set,,,,closes
+cycle sum,picture,11,,,-0.036,intact set,,,,closes
+cycle sum,sound,12,,,-0.002,intact set,,,,closes
+cycle sum,picture,13,,,0.036,intact set,,,,closes
+cycle sum,sound,14,,,0.001,intact set,,,,closes
+cycle sum,picture,15,,,-0.037,intact set,,,,closes
+cycle sum,sound,16,,,0.003,intact set,,,,closes
+cycle sum,picture,17,,,0.002,2 s cut from one recording,,,,closes
+cycle sum,sound,18,,,-0.0,2 s cut from one recording,,,,closes
+cycle sum,sound,19,,,-0.001,2 s cut from one recording,,,,closes
+cycle sum,picture,20,,,-2.037,2 s cut from one recording,,,,does not close
+cycle sum,sound,21,,,0.0,2 s cut from one recording,,,,closes
+distance difference,picture − sound,1,,,,,74.46,51.97,99.65,contains the truth
+distance difference,picture − sound,2,,,,,44.28,27.56,72.9,contains the truth
+distance difference,picture − sound,3,,,,,-30.17,-47.4,-4.27,contains the truth
+distance difference,picture − sound,4,,,,,-23.76,-51.18,-7.73,contains the truth
+distance difference,picture − sound,5,,,,,26.52,4.68,47.85,contains the truth
+distance difference,picture − sound,6,,,,,50.27,32.02,77.79,contains the truth
+distance difference,picture − sound,7,,,,,31.01,4.13,47.25,contains the truth
+distance difference,picture − sound,8,,,,,13.33,-7.1,35.62,contains the truth
+distance difference,picture − sound,9,,,,,-17.68,-33.14,9.58,contains the truth
+distance difference,picture − sound,10,,,,,-0.21,-15.47,27.25,contains the truth
+distance difference,picture − sound,11,,,,,-60.53,-79.16,-33.27,contains the truth
+distance difference,picture − sound,12,,,,,-60.32,-85.32,-38.89,contains the truth
+distance difference,picture − sound,13,,,,,19.97,-0.33,42.39,contains the truth
+distance difference,picture − sound,14,,,,,50.28,32.35,78.16,contains the truth
+distance difference,picture − sound,15,,,,,30.31,13.46,57.46,contains the truth
+distance difference,picture − sound,16,,,,,-8.82,-35.36,7.36,contains the truth
+distance difference,picture − sound,17,,,,,-24.06,-42.85,-0.12,contains the truth
+distance difference,picture − sound,18,,,,,-15.23,-41.08,1.64,contains the truth
+distance difference,picture − sound,19,,,,,40.01,22.19,67.02,contains the truth
+distance difference,picture − sound,20,,,,,-26.04,-55.72,-11.86,contains the truth
+distance difference,picture − sound,21,,,,,-66.05,-88.86,-42.12,contains the truth
+distance difference,picture − sound,22,,,,,-19.49,-45.44,-2.48,contains the truth
+distance difference,picture − sound,23,,,,,-52.66,-71.99,-26.73,contains the truth
+distance difference,picture − sound,24,,,,,-33.17,-61.93,-17.54,contains the truth

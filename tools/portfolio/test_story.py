@@ -103,6 +103,11 @@ def test_shipped_stories_parse_and_name_known_lanes():
     assert stories, "no stories"
     for st in stories:
         lanes = {l["id"] for l in st.get("lane", [])}
+        if st.get("kind") == "products":
+            fams = {f["id"] for f in st.get("family", [])}
+            chs = __import__("book").load_chapters(st["_dir"])
+            assert all(c.fm.get("family") in fams and c.fm.get("card") and c.fm.get("field") for c in chs), st["id"]
+            continue
         for x in st["experiment"]:
             assert x["lane"] in lanes, x["id"]
             assert all(story.NAME_RE.match(r["name"]) for r in x.get("repo", []))
