@@ -4,6 +4,7 @@ label = "Research operating system"
 field = "Research operating system"
 family = "knowledge"
 card = "A research operating system whose nodes keep only a record of what they did, and publish a value only when its evidence beats every alternative by a stated margin."
+download = { glob = "BuheraOS-*-windows-setup.exe", platform = "Windows 10 and 11, 64-bit" }
 dek = "Each person holds one node. It records where data are and how every result was reached, runs work as modules written in the languages of their domains on a runtime that judges nothing, and lets a group answer a question without anyone handing over raw data."
 +++
 
@@ -417,7 +418,7 @@ An account is a holder, with one node. Devices are screens onto it and never rel
 A node runs either on the person's own machine, inside the Mozambique desktop, or on the public service at buhera.groupbench.com, for people with only a browser. While the desktop sleeps, the web shows the node's last state read-only and its contracts wait. Hosting means trusting the operator, and the sign-up page must say so. For a hosted holder the service is the one home, encrypted at rest; for a desktop holder it keeps nothing durable, so it never becomes a second, competing home.
 
 ```aside The trust model in outline
-- **Identity.** Sign-up by invitation, with passkeys (WebAuthn) first; sessions can be listed and revoked one by one, and optional passwords are hashed with argon2id.
+- **Identity.** Sign-up by invitation: the invited person chooses a password, hashed with argon2id, and may add passkeys (WebAuthn); sessions can be listed and revoked one by one.
 - **Signatures.** An account key certifies a key for each device, and every act is signed by a device key with its certificate. Revoking a device is itself an act, and the transport refuses anything that device signs afterwards.
 - **What is append-only.** The record on each node and the acts in each project place. Deleting an account removes its hosted home, but acts already released stay in the project places, and the sign-up page says so.
 - **What never leaves a node.** Raw data, the words of the holder's own questions, its readings, its causal-graph emissions, its schedule runs and its sign-ins. Only acts that passed the release boundary leave, as signed copies carrying cells instead of values.
@@ -488,6 +489,19 @@ Phases 1 and 2 are done. The single node is the working system today: sources by
 
 Buhera is given, for now, to selected people who will use it and say where it breaks. The author can be contacted through this portfolio.
 
+## The installer
+
+The download at the top of this page is the Windows installer, an Inno Setup 6 package built by a script in the repository. It is not code-signed, so Windows SmartScreen may stop it with "Windows protected your PC"; choosing **More info** and then **Run anyway** continues. Its script sets out what it does:[^iss]
+
+- It installs for the current user, without administrator rights, into `%LOCALAPPDATA%\Programs\Buhera OS`.
+- It carries the desktop already built, the packages the desktop runs on and the Node.js runtime it was built with. The computer needs nothing else: no Node.js, no Rust and no copy of the repository.
+- It installs Buhera OS's commands and adds them to the user's `PATH`. `mozambique` follows the lineages of ideas across a person's work, `sweep` shows what takes disk space, and `buhera-pair` pairs the computer with an account. `buhera-repl` runs vaHera interactively on the Rust kernel, and `buhera-demo` is the kernel's end-to-end demonstration.
+- It then installs **Mozambique**, the desktop application, with shortcuts in the Start menu and on the desktop. Mozambique starts the desktop's server on the computer itself, on 127.0.0.1 only, and opens it in its own window; closing the last window stops the server.
+
+Before anything is packaged, the build looks for every secret value of the machine that built it, such as model keys and tokens, in every file of the package. It refuses to package if one is found.[^build]
+
+Mozambique signs in to the public service with the account an invitation made. Model keys are added on the blank screen and stay on the computer. Running a newer installer replaces the programs and keeps the settings. To uninstall, remove **Buhera OS** under Settings → Apps; the uninstaller stops Mozambique first and leaves its settings, logs and the window's sign-in in `%LOCALAPPDATA%\Mozambique`. No installer for macOS or Linux is offered yet.
+
 [^thesis]: buhera `docs/overview.md`, §1.2 "The Thesis".
 [^lead]: The reference design "Buhera complete" (8–9 December 2026), opening paragraph; written against the repository's `gateway` branch at `2fec90d`.
 [^names]: buhera `docs/overview.md`, §1.3 "Buhera, vaHera, Guruuswa"; `long-grass/README.md`.
@@ -537,3 +551,5 @@ Buhera is given, for now, to selected people who will use it and say where it br
 [^group]: Reference design, section "The first group" and its build table (steps G1–G6).
 [^gaps]: Reference design, section "Gaps in the theory to close before real data go in".
 [^phases]: Reference design, sections "Build order" and "What is built and what is new".
+[^iss]: buhera `mozambique/launcher/package/buhera-os.iss`; `mozambique/launcher/src/main.rs` (`install`, `uninstall`).
+[^build]: buhera `mozambique/launcher/package/build-installer.ps1` and `check-secrets.mjs`.
