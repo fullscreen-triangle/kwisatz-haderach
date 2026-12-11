@@ -1,0 +1,128 @@
+file,source,target,link
+note.txt,the file system,file slots,rests on
+note.txt,the file system,file slots,rests on
+note.txt,the file's bytes,file slots,rests on
+note.txt,the file system,file slots,rests on
+note.txt,the file's bytes,file.format,rests on
+note.txt,file.format,file.media_type,rests on
+note.txt,the file's bytes,text slots,rests on
+note.txt,the file's bytes,text slots,rests on
+note.txt,the file's bytes,text slots,rests on
+note.txt,the file's bytes,text slots,rests on
+note.txt,the file's bytes,text slots,rests on
+note.txt,the file's bytes,text slots,rests on
+run.fit,the file system,file slots,rests on
+run.fit,the file system,file slots,rests on
+run.fit,the file's bytes,file slots,rests on
+run.fit,the file system,file slots,rests on
+run.fit,the file's bytes,file.format,rests on
+run.fit,file.format,file.media_type,rests on
+run.fit,the file's bytes,activity slots,rests on
+run.fit,the file's bytes,activity slots,rests on
+run.fit,the file's bytes,activity.fixes,rests on
+run.fit,the file's bytes,activity slots,rests on
+run.fit,the file's bytes,activity slots,rests on
+run.fit,activity.fixes,activity.bbox,rests on
+run.fit,the file's bytes,activity.start,rests on
+run.fit,the file's bytes,activity.end,rests on
+run.fit,activity.end,activity.duration_s,rests on
+run.fit,activity.start,activity.duration_s,rests on
+run.fit,no location given,activity slots,rests on
+run.fit,no location given,activity slots,rests on
+run.tcx,the file system,file slots,rests on
+run.tcx,the file system,file slots,rests on
+run.tcx,the file's bytes,file slots,rests on
+run.tcx,the file system,file slots,rests on
+run.tcx,the file's bytes,file.format,rests on
+run.tcx,file.format,file.media_type,rests on
+run.tcx,the file's bytes,activity slots,rests on
+run.tcx,no location given,activity slots,rests on
+run.tcx,the file's bytes,activity.fixes,rests on
+run.tcx,the file's bytes,activity slots,rests on
+run.tcx,the file's bytes,activity slots,rests on
+run.tcx,activity.fixes,activity.bbox,rests on
+run.tcx,the file's bytes,activity.start,rests on
+run.tcx,the file's bytes,activity.end,rests on
+run.tcx,activity.end,activity.duration_s,rests on
+run.tcx,activity.start,activity.duration_s,rests on
+run.tcx,no location given,activity slots,rests on
+run.gpx,the file system,file slots,rests on
+run.gpx,the file system,file slots,rests on
+run.gpx,the file's bytes,file slots,rests on
+run.gpx,the file system,file slots,rests on
+run.gpx,the file's bytes,file.format,rests on
+run.gpx,file.format,file.media_type,rests on
+run.gpx,the file's bytes,activity slots,rests on
+run.gpx,the file's bytes,activity slots,rests on
+run.gpx,the file's bytes,activity.fixes,rests on
+run.gpx,the file's bytes,activity slots,rests on
+run.gpx,the file's bytes,activity slots,rests on
+run.gpx,activity.fixes,activity.bbox,rests on
+run.gpx,the file's bytes,activity.start,rests on
+run.gpx,the file's bytes,activity.end,rests on
+run.gpx,activity.end,activity.duration_s,rests on
+run.gpx,activity.start,activity.duration_s,rests on
+run.gpx,no location given,activity slots,rests on
+frame.png,the file system,file slots,rests on
+frame.png,the file system,file slots,rests on
+frame.png,the file's bytes,file slots,rests on
+frame.png,the file system,file slots,rests on
+frame.png,the file's bytes,file.format,rests on
+frame.png,file.format,file.media_type,rests on
+frame.png,the file's bytes,image slots,rests on
+frame.png,the file's bytes,image slots,rests on
+frame.png,the file's bytes,image slots,rests on
+clip.wav,the file system,file slots,rests on
+clip.wav,the file system,file slots,rests on
+clip.wav,the file's bytes,file slots,rests on
+clip.wav,the file system,file slots,rests on
+clip.wav,the file's bytes,file.format,rests on
+clip.wav,file.format,file.media_type,rests on
+clip.wav,the file's bytes,media slots,rests on
+clip.wav,the file's bytes,media slots,rests on
+clip.wav,the file's bytes,media slots,rests on
+clip.wav,decoded samples,imprints slots,rests on
+clip.wav,the file's bytes,imprints slots,rests on
+clip.wav,decoded samples,imprints slots,rests on
+clip.wav,the file's bytes,imprints slots,rests on
+clip.wav,decoded samples,imprints slots,rests on
+clip.wav,the file's bytes,imprints slots,rests on
+clip.wav,no location given,imprints slots,rests on
+clip.wav,decoded samples,imprints slots,rests on
+clip.wav,the file's bytes,imprints slots,rests on
+clip.wav,decoded samples,imprints slots,rests on
+clip.wav,the file's bytes,imprints slots,rests on
+clip.wav,claim.place,geocode (waiting),awaited
+clip.wav,a person,claim.place,awaited
+clip.wav,claim.radius_m,geocode (waiting),awaited
+clip.wav,a person,claim.radius_m,awaited
+clip.wav,claim.from,geocode (waiting),awaited
+clip.wav,a person,claim.from,awaited
+clip.wav,claim.to,geocode (waiting),awaited
+clip.wav,a person,claim.to,awaited
+clip.mp4,the file system,file slots,rests on
+clip.mp4,the file system,file slots,rests on
+clip.mp4,the file's bytes,file slots,rests on
+clip.mp4,the file system,file slots,rests on
+clip.mp4,the file's bytes,file.format,rests on
+clip.mp4,file.format,file.media_type,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,the file's bytes,media slots,rests on
+clip.mp4,decoded samples,imprints slots,rests on
+clip.mp4,decoded samples,imprints slots,rests on
+clip.mp4,decoded samples,imprints slots,rests on
+clip.mp4,no location given,imprints slots,rests on
+clip.mp4,decoded samples,imprints slots,rests on
+clip.mp4,decoded samples,imprints slots,rests on
+clip.mp4,a person,claim.place,rests on
+clip.mp4,a person,claim.from,rests on
+clip.mp4,a person,claim.to,rests on
+clip.mp4,claim.place,geocode (waiting),supplied
+clip.mp4,claim.radius_m,geocode (waiting),awaited
+clip.mp4,a person,claim.radius_m,awaited
+clip.mp4,claim.from,geocode (waiting),supplied
+clip.mp4,claim.to,geocode (waiting),supplied

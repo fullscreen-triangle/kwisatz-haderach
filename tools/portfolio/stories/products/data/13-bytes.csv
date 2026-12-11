@@ -1,0 +1,11 @@
+reader,slot,first_byte,end_byte,bytes
+file,file.sha256,0,45767,45767
+file,file.format,4,12,8
+media,media.duration_s,41888,41892,4
+media,media.duration_s,41892,41896,4
+media,media.created,41880,41884,4
+media,media.codecs,42289,42293,4
+media,media.codecs,44078,44082,4
+media,media.frame_size,42068,42076,8
+media,media.position,45748,45756,8
+media,media.software,45719,45732,13

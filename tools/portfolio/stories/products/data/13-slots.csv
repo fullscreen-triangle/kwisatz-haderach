@@ -1,0 +1,159 @@
+file,kind,reader,slot,state,basis,depth,cites,why_empty
+note.txt,text,file,file.name,filled,supplied,0,the file system,filled
+note.txt,text,file,file.size,filled,supplied,0,the file system,filled
+note.txt,text,file,file.sha256,filled,derived,1,bytes of the file,filled
+note.txt,text,file,file.modified,filled,supplied,0,the file system,filled
+note.txt,text,file,file.format,filled,derived,1,bytes of the file,filled
+note.txt,text,file,file.media_type,filled,derived,2,other slots,filled
+note.txt,text,text,text.encoding,filled,derived,1,bytes of the file,filled
+note.txt,text,text,text.lines,filled,derived,1,bytes of the file,filled
+note.txt,text,text,text.words,filled,derived,1,bytes of the file,filled
+note.txt,text,text,text.date,filled,derived,1,bytes of the file,filled
+note.txt,text,text,text.coordinate,filled,derived,1,bytes of the file,filled
+note.txt,text,text,text.url,filled,derived,1,bytes of the file,filled
+run.fit,activity,file,file.name,filled,supplied,0,the file system,filled
+run.fit,activity,file,file.size,filled,supplied,0,the file system,filled
+run.fit,activity,file,file.sha256,filled,derived,1,bytes of the file,filled
+run.fit,activity,file,file.modified,filled,supplied,0,the file system,filled
+run.fit,activity,file,file.format,filled,derived,1,bytes of the file,filled
+run.fit,activity,file,file.media_type,filled,derived,2,other slots,filled
+run.fit,activity,activity,activity.vendor,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.product,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.fixes,filled,derived,1,bytes of the file,filled
+run.fit,activity,activity,activity.first_fix,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.last_fix,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.bbox,filled,derived,2,other slots,filled
+run.fit,activity,activity,activity.start,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.end,filled,supplied,1,bytes of the file,filled
+run.fit,activity,activity,activity.duration_s,filled,derived,2,other slots,filled
+run.fit,activity,activity,activity.channels,filled,supplied,1,no location given,filled
+run.fit,activity,activity,activity.devices,filled,supplied,1,no location given,filled
+run.fit,activity,activity,activity.stated_distance_m,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.fit,activity,activity,activity.stated_elapsed_s,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.fit,activity,activity,activity.name,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.tcx,activity,file,file.name,filled,supplied,0,the file system,filled
+run.tcx,activity,file,file.size,filled,supplied,0,the file system,filled
+run.tcx,activity,file,file.sha256,filled,derived,1,bytes of the file,filled
+run.tcx,activity,file,file.modified,filled,supplied,0,the file system,filled
+run.tcx,activity,file,file.format,filled,derived,1,bytes of the file,filled
+run.tcx,activity,file,file.media_type,filled,derived,2,other slots,filled
+run.tcx,activity,activity,activity.vendor,filled,supplied,1,bytes of the file,filled
+run.tcx,activity,activity,activity.product,filled,supplied,1,no location given,filled
+run.tcx,activity,activity,activity.fixes,filled,derived,1,bytes of the file,filled
+run.tcx,activity,activity,activity.first_fix,filled,supplied,1,bytes of the file,filled
+run.tcx,activity,activity,activity.last_fix,filled,supplied,1,bytes of the file,filled
+run.tcx,activity,activity,activity.bbox,filled,derived,2,other slots,filled
+run.tcx,activity,activity,activity.start,filled,supplied,1,bytes of the file,filled
+run.tcx,activity,activity,activity.end,filled,supplied,1,bytes of the file,filled
+run.tcx,activity,activity,activity.duration_s,filled,derived,2,other slots,filled
+run.tcx,activity,activity,activity.channels,filled,supplied,1,no location given,filled
+run.tcx,activity,activity,activity.devices,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.tcx,activity,activity,activity.stated_distance_m,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.tcx,activity,activity,activity.stated_elapsed_s,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.tcx,activity,activity,activity.name,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.gpx,activity,file,file.name,filled,supplied,0,the file system,filled
+run.gpx,activity,file,file.size,filled,supplied,0,the file system,filled
+run.gpx,activity,file,file.sha256,filled,derived,1,bytes of the file,filled
+run.gpx,activity,file,file.modified,filled,supplied,0,the file system,filled
+run.gpx,activity,file,file.format,filled,derived,1,bytes of the file,filled
+run.gpx,activity,file,file.media_type,filled,derived,2,other slots,filled
+run.gpx,activity,activity,activity.vendor,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.name,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.fixes,filled,derived,1,bytes of the file,filled
+run.gpx,activity,activity,activity.first_fix,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.last_fix,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.bbox,filled,derived,2,other slots,filled
+run.gpx,activity,activity,activity.start,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.end,filled,supplied,1,bytes of the file,filled
+run.gpx,activity,activity,activity.duration_s,filled,derived,2,other slots,filled
+run.gpx,activity,activity,activity.channels,filled,supplied,1,no location given,filled
+run.gpx,activity,activity,activity.devices,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.gpx,activity,activity,activity.stated_distance_m,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.gpx,activity,activity,activity.stated_elapsed_s,empty,empty slot,empty slot,empty slot,the file does not hold it
+run.gpx,activity,activity,activity.product,empty,empty slot,empty slot,empty slot,the file does not hold it
+frame.png,image,file,file.name,filled,supplied,0,the file system,filled
+frame.png,image,file,file.size,filled,supplied,0,the file system,filled
+frame.png,image,file,file.sha256,filled,derived,1,bytes of the file,filled
+frame.png,image,file,file.modified,filled,supplied,0,the file system,filled
+frame.png,image,file,file.format,filled,derived,1,bytes of the file,filled
+frame.png,image,file,file.media_type,filled,derived,2,other slots,filled
+frame.png,image,image,image.width,filled,supplied,1,bytes of the file,filled
+frame.png,image,image,image.height,filled,supplied,1,bytes of the file,filled
+frame.png,image,image,image.bit_depth,filled,supplied,1,bytes of the file,filled
+frame.png,image,image,image.camera,empty,empty slot,empty slot,empty slot,the file does not hold it
+frame.png,image,image,image.software,empty,empty slot,empty slot,empty slot,the file does not hold it
+frame.png,image,image,image.taken,empty,empty slot,empty slot,empty slot,the file does not hold it
+frame.png,image,image,image.position,empty,empty slot,empty slot,empty slot,the file does not hold it
+frame.png,image,image,image.text,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,file,file.name,filled,supplied,0,the file system,filled
+clip.wav,audio,file,file.size,filled,supplied,0,the file system,filled
+clip.wav,audio,file,file.sha256,filled,derived,1,bytes of the file,filled
+clip.wav,audio,file,file.modified,filled,supplied,0,the file system,filled
+clip.wav,audio,file,file.format,filled,derived,1,bytes of the file,filled
+clip.wav,audio,file,file.media_type,filled,derived,2,other slots,filled
+clip.wav,audio,media,media.duration_s,filled,derived,2,bytes of the file,filled
+clip.wav,audio,media,media.sample_rate,filled,supplied,1,bytes of the file,filled
+clip.wav,audio,media,media.channels,filled,supplied,1,bytes of the file,filled
+clip.wav,audio,media,media.created,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,media,media.codecs,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,media,media.frame_size,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,media,media.position,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,media,media.device,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,media,media.software,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.wav,audio,imprints,audio.rate_hz,filled,derived,1,bytes of the file,filled
+clip.wav,audio,imprints,audio.channels,filled,derived,1,bytes of the file,filled
+clip.wav,audio,imprints,audio.duration_s,filled,derived,1,bytes of the file,filled
+clip.wav,audio,imprints,audio.codec,filled,derived,1,no location given,filled
+clip.wav,audio,imprints,imprint.noise_floor,filled,derived,1,bytes of the file,filled
+clip.wav,audio,imprints,imprint.bandwidth,filled,derived,2,bytes of the file,filled
+clip.wav,audio,imprints,imprint.mains_hum,empty,empty slot,empty slot,empty slot,below resolution
+clip.wav,audio,imprints,imprint.spatial_field,empty,empty slot,empty slot,empty slot,a precondition is unmet
+clip.wav,audio,imprints,audio.grid_areas,empty,empty slot,empty slot,empty slot,an earlier slot is empty
+clip.wav,audio,geocode,geocode.verdict,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.wav,audio,geocode,geocode.first_frame,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.wav,audio,geocode,geocode.coverage,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.wav,audio,geocode,geocode.systems,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.mp4,video,file,file.name,filled,supplied,0,the file system,filled
+clip.mp4,video,file,file.size,filled,supplied,0,the file system,filled
+clip.mp4,video,file,file.sha256,filled,derived,1,bytes of the file,filled
+clip.mp4,video,file,file.modified,filled,supplied,0,the file system,filled
+clip.mp4,video,file,file.format,filled,derived,1,bytes of the file,filled
+clip.mp4,video,file,file.media_type,filled,derived,2,other slots,filled
+clip.mp4,video,media,media.duration_s,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.created,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.codecs,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.frame_size,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.position,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.software,filled,supplied,1,bytes of the file,filled
+clip.mp4,video,media,media.sample_rate,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.mp4,video,media,media.channels,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.mp4,video,media,media.device,empty,empty slot,empty slot,empty slot,the file does not hold it
+clip.mp4,video,imprints,audio.rate_hz,filled,derived,1,decoded samples,filled
+clip.mp4,video,imprints,audio.channels,filled,derived,1,decoded samples,filled
+clip.mp4,video,imprints,audio.duration_s,filled,derived,1,decoded samples,filled
+clip.mp4,video,imprints,audio.codec,filled,derived,1,no location given,filled
+clip.mp4,video,imprints,imprint.noise_floor,filled,derived,1,decoded samples,filled
+clip.mp4,video,imprints,imprint.bandwidth,filled,derived,2,decoded samples,filled
+clip.mp4,video,imprints,imprint.mains_hum,empty,empty slot,empty slot,empty slot,below resolution
+clip.mp4,video,imprints,imprint.spatial_field,empty,empty slot,empty slot,empty slot,a precondition is unmet
+clip.mp4,video,imprints,audio.grid_areas,empty,empty slot,empty slot,empty slot,an earlier slot is empty
+clip.mp4,video,kage,video.width,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.height,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.frame_rate_hz,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.duration_s,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.codec,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.shots,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,video.shot,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.sensor_noise,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.enf_flicker,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.grid_coupling,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.star_rotation,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.disc_drift,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,kage,imprint.disc_setting,empty,empty slot,empty slot,empty slot,a tool is missing
+clip.mp4,video,geocode,geocode.verdict,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.mp4,video,geocode,geocode.first_frame,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.mp4,video,geocode,geocode.coverage,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.mp4,video,geocode,geocode.systems,empty,empty slot,empty slot,empty slot,waits for a supplied value
+clip.mp4,video,user,claim.place,filled,supplied,0,a person,filled
+clip.mp4,video,user,claim.from,filled,supplied,0,a person,filled
+clip.mp4,video,user,claim.to,filled,supplied,0,a person,filled
