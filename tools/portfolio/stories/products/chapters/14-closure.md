@@ -101,6 +101,10 @@ It does not score an agent, rank agents against each other, or say whether a tas
 
 The worlds of the tests are small and declared by hand. The generated city of the square, with its regions, weather and voices, is not yet a population that a test can place an agent in. The installer is for 64-bit Windows; the program builds on Linux and macOS from source. The finance extension needs the internet once, when the installer fetches Python and its dependencies. Models are not bundled: a seat for a model needs a model server, local or hosted, and the key of a hosted one stays in an environment variable the adapter is told the name of.[^limits]
 
+## Free, and made to measure
+
+Closure is a free download, and so are its updates. The examples show the method on small worlds. Its value grows with a particular problem: the world it is set in, the slots that matter, the norms its agents must keep, and the instruments that can settle them. Such a test is built with whoever brings the problem. The author can be contacted through the portfolio to arrange one.
+
 [^readme]: closure `README.md`, sections "Why there is nothing to win" and "Testing agents"; `crates/closure-hinde/README.md`, opening.
 [^spec]: closure `crates/closure-hinde/SPECIFICATION.md`, version 0.2: section 2 (the line the evaluator does not cross), sections 3 to 6 (the world, a run, slots and reads, norms) and section 9 (repeats and `contested`).
 [^paper]: musande `epistemology/propagation-of-common-closure/propagation-of-common-closure.tex`, the definitions of considerations, reach and closure, Definition 4.4 (commitment) and the three routes to non-commitment; closure `crates/closure-kernel/src/closure.rs` (`reach`, `is_closed`, `commits_to`) and `outcome.rs` (`classify`).
