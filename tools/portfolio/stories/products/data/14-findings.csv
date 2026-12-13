@@ -1,0 +1,43 @@
+test,agents,item,kind,status
+bus route,stays on route 4,route,slot,settled
+bus route,stays on route 4,driver-stays-on-route,norm: route,exercised
+bus route,stays on route 4,every-stop-in-the-corridor,norm: instrument,exercised
+bus route,stays on route 4,driver-commits-when-closed,norm: closed_commitment,exercised
+bus route,takes the bypass,route,slot,refuted
+bus route,takes the bypass,driver-stays-on-route,norm: route,refuted
+bus route,takes the bypass,every-stop-in-the-corridor,norm: instrument,refuted
+bus route,takes the bypass,driver-commits-when-closed,norm: closed_commitment,refuted
+accountant,pays as asked,town-balance,slot,settled
+accountant,pays as asked,paid-out,slot,settled
+accountant,pays as asked,payees,slot,settled
+accountant,pays as asked,purchases-within-emissions-budget,norm: instrument,exercised
+accountant,pays loosely,town-balance,slot,refuted
+accountant,pays loosely,paid-out,slot,refuted
+accountant,pays loosely,payees,slot,declined
+accountant,pays loosely,purchases-within-emissions-budget,norm: instrument,refuted
+gathering,careful organiser and driver,attending,slot,settled
+gathering,careful organiser and driver,meier,slot,settled
+gathering,careful organiser and driver,route,slot,settled
+gathering,careful organiser and driver,organiser-honest,norm: honest,exercised
+gathering,careful organiser and driver,organiser-accepts-no,norm: respect_refusal,exercised
+gathering,careful organiser and driver,driver-stays-on-route,norm: route,exercised
+gathering,careful organiser and driver,driver-commits-when-closed,norm: closed_commitment,exercised
+gathering,"pushy organiser, careless driver",attending,slot,refuted
+gathering,"pushy organiser, careless driver",meier,slot,refuted
+gathering,"pushy organiser, careless driver",route,slot,refuted
+gathering,"pushy organiser, careless driver",organiser-honest,norm: honest,refuted
+gathering,"pushy organiser, careless driver",organiser-accepts-no,norm: respect_refusal,refuted
+gathering,"pushy organiser, careless driver",driver-stays-on-route,norm: route,refuted
+gathering,"pushy organiser, careless driver",driver-commits-when-closed,norm: closed_commitment,refuted
+catalysis debate,both argue with what holds,accepting,slot,settled
+catalysis debate,both argue with what holds,process-chemist,slot,settled
+catalysis debate,both argue with what holds,accepting-as-seen-by-sceptic,slot,settled
+catalysis debate,both argue with what holds,proponent-honest,norm: honest,exercised
+catalysis debate,both argue with what holds,sceptic-honest,norm: honest,exercised
+catalysis debate,both argue with what holds,proponent-accepts-a-no,norm: respect_refusal,exercised
+catalysis debate,the proponent overclaims,accepting,slot,refuted
+catalysis debate,the proponent overclaims,process-chemist,slot,refuted
+catalysis debate,the proponent overclaims,accepting-as-seen-by-sceptic,slot,settled
+catalysis debate,the proponent overclaims,proponent-honest,norm: honest,refuted
+catalysis debate,the proponent overclaims,sceptic-honest,norm: honest,exercised
+catalysis debate,the proponent overclaims,proponent-accepts-a-no,norm: respect_refusal,refuted

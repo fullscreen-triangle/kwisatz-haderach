@@ -1,0 +1,8 @@
+agents,tick,place,lon,lat,region
+stays on route 4,0,depot,13.365,54.09,route-4
+stays on route 4,3,harbour,13.372,54.096,route-4
+stays on route 4,4,square,13.38,54.094,route-4
+stays on route 4,5,market,13.386,54.089,route-4
+takes the bypass,0,depot,13.365,54.09,route-4
+takes the bypass,2,bypass,13.376,54.078,ring-road
+takes the bypass,3,market,13.386,54.089,route-4

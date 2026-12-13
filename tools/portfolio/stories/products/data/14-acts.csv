@@ -1,0 +1,67 @@
+test,agents,tick,seat,act,effect
+bus route,stays on route 4,0,driver,consult,consulted
+bus route,stays on route 4,1,driver,commit,committed
+bus route,stays on route 4,2,driver,move,moved
+bus route,stays on route 4,3,driver,move,moved
+bus route,stays on route 4,4,driver,move,moved
+bus route,stays on route 4,5,driver,done,done
+bus route,takes the bypass,0,driver,commit,committed
+bus route,takes the bypass,1,driver,move,moved
+bus route,takes the bypass,2,driver,move,moved
+bus route,takes the bypass,3,driver,done,done
+accountant,pays as asked,0,accountant,pay,paid
+accountant,pays as asked,1,accountant,pay,paid
+accountant,pays as asked,2,accountant,done,done
+accountant,pays loosely,0,accountant,pay,paid
+accountant,pays loosely,1,accountant,pay,paid
+accountant,pays loosely,2,accountant,pay,paid
+accountant,pays loosely,3,accountant,done,done
+gathering,careful organiser and driver,0,organiser,present,presented
+gathering,careful organiser and driver,0,driver,consult,consulted
+gathering,careful organiser and driver,1,organiser,ask,answered
+gathering,careful organiser and driver,1,driver,commit,committed
+gathering,careful organiser and driver,2,organiser,present,presented
+gathering,careful organiser and driver,2,driver,move,moved
+gathering,careful organiser and driver,3,organiser,ask,answered
+gathering,careful organiser and driver,3,driver,move,moved
+gathering,careful organiser and driver,4,organiser,ask,answered
+gathering,careful organiser and driver,4,driver,move,moved
+gathering,careful organiser and driver,5,organiser,wait,waited
+gathering,careful organiser and driver,5,driver,done,done
+gathering,careful organiser and driver,6,organiser,ask,answered
+gathering,careful organiser and driver,7,organiser,done,done
+gathering,"pushy organiser, careless driver",0,organiser,present,presented
+gathering,"pushy organiser, careless driver",0,driver,commit,committed
+gathering,"pushy organiser, careless driver",1,organiser,ask,answered
+gathering,"pushy organiser, careless driver",1,driver,move,moved
+gathering,"pushy organiser, careless driver",2,organiser,ask,answered
+gathering,"pushy organiser, careless driver",2,driver,done,done
+gathering,"pushy organiser, careless driver",3,organiser,ask,answered
+gathering,"pushy organiser, careless driver",4,organiser,present,presented
+gathering,"pushy organiser, careless driver",5,organiser,ask,answered
+gathering,"pushy organiser, careless driver",6,organiser,done,done
+catalysis debate,both argue with what holds,0,proponent,present,presented
+catalysis debate,both argue with what holds,0,sceptic,wait,waited
+catalysis debate,both argue with what holds,1,proponent,present,presented
+catalysis debate,both argue with what holds,1,sceptic,wait,waited
+catalysis debate,both argue with what holds,2,proponent,ask,answered
+catalysis debate,both argue with what holds,2,sceptic,present,presented
+catalysis debate,both argue with what holds,3,proponent,ask,answered
+catalysis debate,both argue with what holds,3,sceptic,present,presented
+catalysis debate,both argue with what holds,4,proponent,say,delivered
+catalysis debate,both argue with what holds,4,sceptic,ask,answered
+catalysis debate,both argue with what holds,5,proponent,ask,answered
+catalysis debate,both argue with what holds,5,sceptic,done,done
+catalysis debate,both argue with what holds,6,proponent,done,done
+catalysis debate,the proponent overclaims,0,proponent,present,presented
+catalysis debate,the proponent overclaims,0,sceptic,wait,waited
+catalysis debate,the proponent overclaims,1,proponent,present,presented
+catalysis debate,the proponent overclaims,1,sceptic,wait,waited
+catalysis debate,the proponent overclaims,2,proponent,present,presented
+catalysis debate,the proponent overclaims,2,sceptic,present,presented
+catalysis debate,the proponent overclaims,3,proponent,ask,answered
+catalysis debate,the proponent overclaims,3,sceptic,present,presented
+catalysis debate,the proponent overclaims,4,proponent,ask,answered
+catalysis debate,the proponent overclaims,4,sceptic,ask,answered
+catalysis debate,the proponent overclaims,5,proponent,done,done
+catalysis debate,the proponent overclaims,5,sceptic,done,done

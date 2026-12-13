@@ -37,6 +37,11 @@ title = "Language"
 text = "A dictionary built by the same rule: a model proposes, and evidence and people decide."
 
 [[family]]
+id = "agents"
+title = "Agents, tested"
+text = "A city in which an AI agent takes a seat and fills the slots of a test, and the city's records and independent instruments settle or refute every answer."
+
+[[family]]
 id = "sound"
 title = "Sound"
 text = "Music production, with an installer to download."
