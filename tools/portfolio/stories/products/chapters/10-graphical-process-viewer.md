@@ -5,11 +5,12 @@ field = "Molecular processes"
 family = "chemistry"
 card = "Assembles a molecular process from a description of its states, marks every atom, bond and position as stated or supplied, and checks each step for conservation."
 dek = "No single file states a catalytic cycle. graphicalProcessViewer builds one from a probe that names the states and the evidence, individuates every atom by a cut invariant against a medium, reads each step's reaction centre twice, and draws the result in its crystal site. Its example is the first half-reaction of aspartate aminotransferase."
+download = { glob = "graphical-process-viewer/graphical-process-viewer-*-windows-x64-setup.exe", platform = "Windows 10 and 11, 64-bit" }
 +++
 
 A catalytic cycle is a sequence of states, and every kind of record that chemistry keeps describes at most one of them. A crystal structure states the positions of one state. A spectrum, a list of chemical shifts or a density map observes one state. A kinetic trace observes a transition. A simplified molecular-input line-entry system (SMILES) or InChI string states the constitution of one state and nothing about where its atoms are. The textbook figure of a mechanism, seven structures joined by curly arrows, is therefore a composite. Some of it is read from records, more of it is supplied by the person who drew it, and none of it is marked as one or the other.
 
-graphicalProcessViewer, written in early December 2026 inside the borgia repository, builds such a figure as data. It takes a *probe*, a description of the process naming its states and the evidence files that bear on them, and assembles the process from it. Whatever no record states is supplied by a named convention, and the output says so element by element. For every atom, bond, bond order, position and pairing of atoms across states, the scene the tool writes carries one tag, stated or supplied or absent. Between adjacent states it reads the reaction centre twice, once from the bonds and once from invariants that do not depend on the bonds being paired correctly, and it runs six conservation checks.[^readme]
+graphicalProcessViewer, written in early December 2026 inside the borgia repository, builds such a figure as data. It takes a *probe*, a description of the process naming its states and the evidence files that bear on them, and assembles the process from it. Whatever no record states is supplied by a named convention, and the output says so element by element. For every atom, bond, bond order, position and pairing of atoms across states, the scene the tool writes carries one tag, stated or supplied or absent. Between adjacent states it reads the reaction centre twice, once from the bonds and once from invariants that do not depend on the bonds being paired correctly, and it runs seven conservation checks. It also says where the electrons went, what else each state could have been, and which molecules joined or parted.[^readme]
 
 The design rests on three commitments, each taken from a theory paper in the same repository.[^notes1]
 
@@ -20,6 +21,10 @@ The design rests on three commitments, each taken from a theory paper in the sam
 | A state can be observed as a field, and states are compared pairwise by visibility | Meibutsu; the categorical compound database | the field of each state |
 
 The worked example is the first half-reaction of aspartate aminotransferase (Enzyme Commission (EC) 2.6.1.1) from *Escherichia coli*. The enzyme's pyridoxal 5′-phosphate, bound as a Schiff base to Lys258, takes the amino group of L-aspartate and becomes pyridoxamine 5′-phosphate, releasing oxaloacetate. Seven states, six transitions, one crystal structure, Protein Data Bank (PDB) entry [1ARS](https://www.rcsb.org/structure/1ARS) at 1.8 Å.[^okamoto] This page follows that example through every stage of the pipeline and recomputes, independently and with the standard library alone, every invariant the tool reports.
+
+```image
+{"src": "media/10-viewer-site.jpg", "alt": "The graphicalProcessViewer window: the internal aldimine of PLP and Lys258 with L-aspartate, drawn as balls and sticks inside the Cα trace and site atoms of 1ARS, with a legend on the left, the state's panels on the right, the timeline of seven states and the field strip below.", "caption": "The viewer on the first state, the internal aldimine, in its site in 1ARS. Grey balls are positions read from the crystal; outlined ones are supplied. Purple bonds change order between the state's Kekulé structures. The cyan halos mark the two sites the Schiff-base proton can occupy. The panel on the right lists the state's three items and the ions each would be caught as."}
+```
 
 ## The pipeline
 
@@ -237,7 +242,7 @@ The path of proton H40 is the 1,3-prototropic shift, the chemical centre of tran
 In step 6→7 the water's second proton moves directly from oxygen to the substrate nitrogen. In the enzyme these proton transfers during hydrolysis are mediated, with Lys258 the usual candidate. The probe compresses them into the collapse of the carbinolamine, which is acceptable as a net step but is not a claim about the proton's path.[^chem]
 ```
 
-## Six checks
+## Seven checks
 
 Each transition is checked in a fixed order.[^checks]
 
@@ -249,14 +254,15 @@ Each transition is checked in a fixed order.[^checks]
 | mapping | nothing leaves or enters | complete / partial |
 | stereo | every stated stereocentre is retained | conserved / broken / allowed |
 | hydrogens | no hydrogen leaves or enters | conserved / broken / allowed |
+| cells | the electron moves below account for every change, and no atom needs electrons it does not own | conserved / broken / allowed |
 
 A broken check that the transition's `allow` list names is reported as *allowed*; it is never dropped. Stereo is classified per centre as retained, inverted (from the permutation parity of the mapped neighbour order against the target's written order, combined with `@` or `@@`), lost, neighbours-changed or created.
 
 ```chart
-{"caption": "The 36 checks of the six transitions, read from the scene. Click **allowed** in the status bars: the one check that did not hold is stereo in the Cα deprotonation, where the quinonoid's Cα is trigonal and the written handedness has nothing to refer to; the probe allows it. Nothing is broken. Stereo is conserved from 4→5 on with an empty list of centres, because no later state carries a stereocentre at that atom.",
+{"caption": "The 42 checks of the six transitions, read from the scene. Click **allowed** in the status bars: the one check that did not hold is stereo in the Cα deprotonation, where the quinonoid's Cα is trigonal and the written handedness has nothing to refer to; the probe allows it. Nothing is broken. Stereo is conserved from 4→5 on with an empty list of centres, because no later state carries a stereocentre at that atom.",
  "spec": {"version": "spectacular/v0", "data": {"url": "10-checks.csv"},
   "fields": {"transition": {"type": "nominal", "domain": ["1→2 attack", "2→3 transimination", "3→4 Cα deprotonation", "4→5 C4′ protonation", "5→6 water addition", "6→7 collapse"]},
-             "check": {"type": "nominal", "domain": ["elements", "charge", "sigma", "mapping", "stereo", "hydrogens"]},
+             "check": {"type": "nominal", "domain": ["elements", "charge", "sigma", "mapping", "stereo", "hydrogens", "cells"]},
              "status": {"type": "nominal", "domain": ["conserved", "complete", "allowed", "broken"], "palette": {"conserved": "#2f855a", "complete": "#68a37f", "allowed": "#d69e2e", "broken": "#c53030"}}},
   "layout": {"columns": 3},
   "views": [
@@ -264,13 +270,105 @@ A broken check that the transition's `allow` list names is reported as *allowed*
    {"id": "s", "type": "bars", "title": "Status", "field": "status", "height": 200}]}}
 ```
 
-The result: 36 checks, 29 conserved, 6 complete, 1 allowed, 0 broken. The Σ check deserves a remark, because the notes are explicit that it tests less than it seems to. $\Sigma$ is the sum of $\sigma$ over all items. Since every $\sigma$ equals its incident weight in these states,
+The result: 42 checks, 35 conserved, 6 complete, 1 allowed, 0 broken. The Σ check deserves a remark, because the notes are explicit that it tests less than it seems to. $\Sigma$ is the sum of $\sigma$ over all items. Since every $\sigma$ equals its incident weight in these states,
 
 $$
 \Sigma = \sum_v \deg_w(v) = 2\sum_{\text{bonds}} c_{uv} + \sum_v w(v,M),
 $$
 
 and bond cells and unshared pairs are both conserved when elements, charge and valence bookkeeping are. $\Sigma = 224$ in every state therefore follows from the element and charge checks plus correct valences. It confirms that each state's SMILES is a valid valence structure; it does not test the mechanism. In a molecule with non-local cuts, such as acetonitrile, $\Sigma$ would carry more.
+
+## Electrons, alternatives and items
+
+The checks say that something is conserved. Four further readings, added in version 0.1.0, say where it went, what else a state could have been, how many equivalent ways a step had, and which molecules joined or parted. Each is computed from the bonds and charges the probe states, and each is labelled by the convention it uses.[^additions]
+
+### Where the electrons go
+
+Every atom owns the electrons of its valence shell that are not in its bonds or lost to its charge, and every bond holds two electrons per contact cell:
+
+$$
+n_v = o_v - q_v - \sum_{b \ni v} c_b, \qquad n_b = 2\,c_b ,
+$$
+
+where $o_v$ is the occupancy of the atom's valence shell, $q_v$ its formal charge and $c_b$ the cells of bond $b$. Between two paired states the change at every site, atom or bond, is therefore known. What is not known is the route. The tool finds it as a minimum-cost flow on the graph whose vertices are the atoms and bonds of either state, joined where an atom belongs to a bond. Sites that lose electrons are sources, sites that gain them are sinks, and every unit costs one per step. The flow is split into paths of two electrons, and each path is one curly arrow.[^transfer]
+
+The result for the transaminase is the textbook mechanism, which the tool was not given. All six transitions are conserved: 34 electrons move in 17 arrows. The Cα deprotonation moves ten electrons in five arrows. The lone pair of Lys258's side-chain nitrogen (NZ) takes the Cα proton H40. The Cα–H pair becomes the second bond of N=Cα, and the pairs shift along the Schiff-base carbon (C4A), C4 and C3 onto N1, which ends with a lone pair. The pyridine ring is the electron sink of the pyridoxal 5′-phosphate (PLP) mechanism, and here it appears as the route the cheapest flow takes. The C4′ protonation runs the same route back in four arrows.
+
+```image
+{"src": "media/10-viewer-moves.jpg", "alt": "The viewer at the start of the Cα deprotonation, with cyan curved arrows along the bonds of the cofactor, yellow rings on atoms whose cut key changes and orange bonds whose order changes.", "caption": "The Cα deprotonation as the viewer draws it, 5% of the way from the external aldimine to the quinonoid. Each cyan arrow is one move of two electrons from the scene's `transfer`. Orange bonds change order, and yellow rings mark atoms whose cut key changes."}
+```
+
+```chart
+{"caption": "The 17 electron moves of the six transitions, one row per arrow, read from the scene and named from the probe's map table. Click **3→4 Cα deprotonation** in the bars: five arrows, a chain from the lone pair of Lys258 NZ round the ring to a lone pair on N1. Click **lone pair** in the matrix's rows: a lone pair starts the attack, the deprotonation and the C4′ protonation, and no other step. The list of atoms each arrow passes is in the last bars; click **C4A** to see the three arrows that run through it.",
+ "spec": {"version": "spectacular/v0", "data": {"url": "10-moves.csv"},
+  "fields": {"transition": {"type": "nominal", "domain": ["1→2 attack", "2→3 transimination", "3→4 Cα deprotonation", "4→5 C4′ protonation", "5→6 water addition", "6→7 collapse"]},
+             "arrow": {"type": "nominal"}, "from": {"type": "nominal"}, "to": {"type": "nominal"},
+             "from kind": {"type": "nominal", "domain": ["lone pair", "bond"]}, "to kind": {"type": "nominal", "domain": ["lone pair", "bond"]},
+             "electrons": {"type": "nominal"}, "passes": {"type": "nominal", "title": "atoms passed"}},
+  "layout": {"columns": 3},
+  "views": [
+   {"id": "t", "type": "bars", "title": "Arrows per transition", "field": "transition", "color": "from kind", "height": 240, "span": 2},
+   {"id": "m", "type": "matrix", "title": "From → to", "x": "to kind", "y": "from kind"},
+   {"id": "f", "type": "bars", "title": "Where an arrow starts", "field": "from", "height": 360},
+   {"id": "e", "type": "bars", "title": "Where it ends", "field": "to", "height": 360},
+   {"id": "p", "type": "bars", "title": "Atoms it passes", "field": "passes", "height": 360}]}}
+```
+
+Equal-cost flows can exist, and the tool reports one decomposition of one of them. The `cells` check fails if the electron counts differ, if a move is left unrouted, or if an atom would need electrons it does not own. It reports *partial* when atoms leave or enter or a bond is written aromatic, since an aromatic bond states no cells.
+
+### What else a state could have been
+
+A structure drawn with alternating double bonds is one of several equally valid drawings. The tool counts them at fixed charge: the Kekulé structures of a state are the perfect matchings of its atoms that carry exactly one double bond. The pyridine ring of PLP has two in every state except the quinonoid, where the ring is quinoid and its double bonds admit one arrangement only.[^shared]
+
+Some protons are shared in the same way. Here the probe declares one, with a `[[step.share]]` entry. In the two aldimines the Schiff-base proton can sit on the imine nitrogen, as written, or on O3′. The two placements are the ketoenamine and enolimine tautomers of PLP Schiff bases. A placement moves up to the declared number of protons between the declared sites. It is kept only when no site is left with a negative hydrogen count and each accepting site has a lone pair to bond the proton with. Each aldimine has two placements.
+
+The state's count $W$ is the product of its Kekulé count and the counts of its proton groups, and $\ln W$ is reported beside it. The groups are counted as independent of each other (`shared:independent-groups`), and the groups are declared, not found.
+
+```chart
+{"caption": "The alternatives of each state, one row per combination of a Kekulé structure and a proton placement, so a state's bar is as tall as its W. Click **1 internal aldimine**: two Kekulé structures times two placements of the Schiff-base proton, W = 4. Click **4 quinonoid**: one structure and no shared proton, W = 1. Click **proton on O3** in the placement bars to find the enolimine forms, which only the two aldimines have.",
+ "spec": {"version": "spectacular/v0", "data": {"url": "10-alternatives.csv"},
+  "fields": {"state": {"type": "nominal", "domain": ["1 internal aldimine", "2 gem-diamine", "3 external aldimine", "4 quinonoid", "5 ketimine", "6 carbinolamine", "7 PMP + oxaloacetate"]},
+             "Kekulé structure": {"type": "nominal", "domain": ["Kekulé structure 1", "Kekulé structure 2"]},
+             "proton placement": {"type": "nominal"}},
+  "layout": {"columns": 3},
+  "views": [
+   {"id": "s", "type": "bars", "title": "Alternatives per state (W)", "field": "state", "color": "proton placement", "height": 260, "span": 2},
+   {"id": "m", "type": "matrix", "title": "Kekulé structure by placement", "x": "proton placement", "y": "Kekulé structure"},
+   {"id": "p", "type": "bars", "title": "Proton placement", "field": "proton placement", "height": 200, "span": 3}]}}
+```
+
+### Equivalent ways to take a step
+
+A step that removes one of three equivalent protons can happen three ways. The tool counts them by colour refinement over all the atoms of the source state, hydrogens and bond orders included. It then counts the distinct sets of atoms equivalent to the reaction centre. The count is the reaction-path degeneracy, the statistical factor of transition-state theory. Colour refinement can merge atoms that no symmetry exchanges, and stereo is ignored, so the count is an upper bound.[^symmetry]
+
+| Transition | Degeneracy | Equivalent atoms |
+|---|---|---|
+| 1→2 attack | 1 | |
+| 2→3 transimination | 2 | H42 and the other proton on the aspartate nitrogen |
+| 3→4 Cα deprotonation | 1 | |
+| 4→5 C4′ protonation | 3 | the three protons on Lys258 NZ |
+| 5→6 water addition | 2 | the water's two protons, H51 and H52 |
+| 6→7 collapse | 1 | |
+
+The C4′ protonation shows what the count is for. The probe writes H40 going back to C4′, the same proton Lys258 took from Cα. The degeneracy says the states cannot tell: in the quinonoid NZ carries three equivalent protons, and any of them would make the same ketimine.
+
+### Items and the ions they are caught as
+
+An *item* is a connected component of a state, one molecule or ion. The states have 3, 2, 3, 3, 3, 2 and 3 items, and each transition records which items joined and which split. The attack joins the cofactor and the aspartate. The transimination splits Lys258 off again. The water's addition joins it, and the collapse releases oxaloacetate.[^items]
+
+A mass spectrometer reads an item only through the ion it is caught as, so each item carries its ions. The tool makes the item neutral by protons (`ions:neutral-by-protons`), takes the monoisotopic mass from the most abundant isotope of each element, and gives each adduct's $m/z = (M - z\,m_e)/\lvert z\rvert$ with its isotope envelope. The last state's items are pyridoxamine 5′-phosphate, neutral monoisotopic mass 248.056208, and oxaloacetate, 132.005873. The command `gpv ions` does the same for any structure.
+
+```image
+{"src": "media/10-viewer-items.jpg", "alt": "The viewer on the geminal diamine with a translucent blue hull around the joined cofactor–lysine–aspartate item and a small hull around the water.", "caption": "Items in the geminal diamine. The cofactor, Lys258 and the aspartate form one item, inside the large hull, and the water is the second. The panel lists each item's formula, charge, neutral mass and adduct m/z."}
+```
+
+### A key's history
+
+Each atom that keeps its map number can be followed through the process, and its cut key read in every state. The tool marks a key that returns to an earlier value after a different one. Three keys return here. N1's key is (6, 2) in every state but the quinonoid, where it is (5, 2), and it returns at the ketimine as the ring becomes pyridinium again. Lys258 NZ's key returns at the ketimine too, once NZ has given back its proton. The aspartate nitrogen's key returns at the carbinolamine.
+
+```image
+{"src": "media/10-viewer-history.jpg", "alt": "The viewer on the ketimine with magenta rings around two nitrogen atoms, N1 of the cofactor and NZ of Lys258.", "caption": "The ketimine, with history on: the magenta rings mark the two atoms whose cut key has returned to an earlier value, N1 of the pyridine ring and NZ of Lys258."}
+```
 
 ## Geometry
 
@@ -476,7 +574,7 @@ The mechanism is the textbook one for pyridoxal-phosphate transaminases (Kirsch 
 - **Parity.** Rust against Python on the full example, key for key; numerical quantities at $10^{-9}$.
 - **The explainer's recompute.** A JavaScript port reproduces every key, class, address and visibility from the scene alone.
 - **The book's recompute.** A dependency-free port reproduces the keys, modes, addresses and visibilities, and the carboxylate–arginine distances in the notes' table.
-- **The repository's suite.** 60 test functions over readers, geometry, invariants, parity, the process, the scene schema, the CLI, the documentation and the loopback server.[^tests]
+- **The repository's suite.** 80 test functions over readers, geometry, invariants, parity, the process, electron moves, alternatives and ions, the scene schema, the CLI, the documentation and the loopback server.[^tests]
 - **The scene schema.** Each scene validates against a JSON Schema (2020-12), and the example scene is validated in the test suite.
 
 What has not been tested is as important. No measured spectrum, chemical shift list or density map has been attached to any state of a real process. The structure 1ARS has no deposited map at PDBe, whose Electron Density Server returned 404, so the density path has been exercised on synthetic maps only. No second enzyme has been built.
@@ -494,19 +592,21 @@ The tool's own list of gaps is specific, and the notes rank the findings by thei
 - **The substrate is not docked.** The supplied pose is the reverse of the known arginine assignment.
 - **Geometry is restraint embedding.** No energy minimum, no force field, no electrostatics, no solvent. Interpolation between states in the viewer is a display convention, labelled as such, and not a reaction path.
 - **One frame per process.** Placements from several structures are not registered onto each other.
+- **Alternatives are counted narrowly.** Kekulé structures are counted at fixed charge, so resonance forms that move a charge are not; proton groups are declared in the probe and counted as independent.
+- **One route per transition.** The electron moves are one decomposition of one minimum-cost flow, not a claim that the mechanism takes that route; degeneracy is an upper bound that ignores stereo.
 - **Readers.** Double-bond stereo is underdetermined; molfile wedges are not read as stereo; InChI gives no bond orders; mass-spectrometry formats, nuclear magnetic resonance (NMR) time-domain data, quantum-chemistry outputs and trajectories are not read at all.
 
 ## Current state
 
-**Built.** The pipeline from probe to scene: 15 readers with declared capabilities and the six-clause verdict; provenance on every element; contact graphs, cut keys under both depth rules, refinement and labels. Pairing with its four conventions; the reaction centre read from bonds and from invariants; the six checks; biological assemblies from mmCIF. The restraint embedding with obstacles, a spatial hash and the open-position start; marching-tetrahedra isosurfaces; the contact spectrum, coordinates, address, field and comparison. The Rust engine with bindings to Python and WebAssembly, bit-identical to the prototype on the example. A viewer in TypeScript with three.js, served on the loopback interface with a token, with panels, a timeline, a field strip that recomputes each field, and re-verification of every cut key through the WebAssembly build. A command-line tool (`gpv formats`, `read`, `keys`, `check`, `scene`, `view`). The work is recorded in five commits of 3 and 4 December 2026.
+**Built.** The pipeline from probe to scene: 15 readers with declared capabilities and the six-clause verdict; provenance on every element; contact graphs, cut keys under both depth rules, refinement and labels. Pairing with its four conventions; the reaction centre read from bonds and from invariants; the seven checks; biological assemblies from mmCIF. Electron moves as a minimum-cost flow; Kekulé structures and shared protons counted as W; reaction-path degeneracy; items with their ions and isotope envelopes; and the history of each atom's key. The restraint embedding with obstacles, a spatial hash and the open-position start; marching-tetrahedra isosurfaces; the contact spectrum, coordinates, address, field and comparison. The Rust engine with bindings to Python and WebAssembly, bit-identical to the prototype on the example. A viewer in TypeScript with three.js, served on the loopback interface with a token, with panels, a timeline, a field strip that recomputes each field, and re-verification of every cut key through the WebAssembly build. The viewer draws the electron moves as arrows, the shared sites, the bonds that change between Kekulé structures, a hull around each item and the keys that return. A command-line tool (`gpv formats`, `read`, `keys`, `ions`, `check`, `scene`, `view`). A Windows installer. The work is recorded in five commits of 3 and 4 December 2026 and the additions of 13 December.
 
 **Partial.** Measured spectra, shifts and density can be attached to a step, but the example attaches none and the viewer does not yet draw attached spectra or shifts.
 
 **Proposed.** Literature restraints for a stated substrate pose (`[[step.restrain]]`); multi-structure registration; a decision, for the theory, on the depth rule and on element identity in the refinement seed.
 
-The theory it implements is public in the [borgia](https://github.com/fullscreen-triangle/borgia) and [honjo-masamune](https://github.com/fullscreen-triangle/honjo-masamune) repositories; the sibling page on [Borgia's ladders](09-borgia-ladders.html) follows the same commitment to stated and supplied values into chromatography and compound identity. The tool itself is private.
+The theory it implements is public in the [borgia](https://github.com/fullscreen-triangle/borgia) and [honjo-masamune](https://github.com/fullscreen-triangle/honjo-masamune) repositories; the sibling page on [Borgia's ladders](09-borgia-ladders.html) follows the same commitment to stated and supplied values into chromatography and compound identity. The source of the tool itself is private.
 
-graphicalProcessViewer is given, for now, to selected people who will use it and say where it breaks. The author can be contacted through the portfolio.
+graphicalProcessViewer 0.1.0 is offered as a Windows installer at the top of this page. It installs for the current user, without administrator rights, and carries its own Python 3.13 and the Rust engine, so it downloads nothing. The Start menu opens the transaminase example in the browser, served on the loopback interface, and a terminal in which `gpv` builds any probe. Feedback on where it breaks is welcome; the author can be contacted through the portfolio.[^installer]
 
 [^readme]: graphicalProcessViewer, `README.md`; `docs/architecture.md`.
 [^notes1]: graphicalProcessViewer, `docs/explainer/notes.md` §1, "The problem and the shape of the answer"; the theory papers are listed in §17.
@@ -530,3 +630,9 @@ graphicalProcessViewer is given, for now, to selected people who will use it and
 [^book]: The book's port is `stories/products/scripts/10-gpv.py`; it reads only `examples/transaminase/aat-first-half.scene.json`, the scene the explainer page also serves.
 [^tests]: `tests/` (`test_readers.py`, `test_geometry.py`, `test_invariants.py`, `test_parity.py`, `test_process.py`, `test_scene.py`, `test_cli.py`, `test_docs.py`, `test_serve.py`); the schema is `schema/scene.schema.json`.
 [^findings]: `docs/explainer/notes.md` §15, findings 1 to 7; `GAPS.md`.
+[^additions]: graphicalProcessViewer commit 2e1b554 (13 December 2026); `docs/scene.md`, "A state" and "A transition"; `GAPS.md`, "Alternatives, transfers, symmetry, ions". The tables on this page are read from the scene's `transfer`, `shared`, `degeneracy`, `items` and `history` by `stories/products/scripts/10-gpv.py`.
+[^transfer]: `src/graphical_process_viewer/process/transfer.py` (convention `cells:minimal-transfer-flow`): successive shortest paths on the atom–bond incidence graph, then path decomposition.
+[^shared]: `src/graphical_process_viewer/process/shared.py` (conventions `shared:kekule-at-fixed-charge` and `shared:independent-groups`); the share groups are in `examples/transaminase/aat-first-half.gpv.toml`.
+[^symmetry]: `src/graphical_process_viewer/process/symmetry.py` (convention `symmetry:colour-refinement-orbits`).
+[^items]: `src/graphical_process_viewer/process/items.py`; `src/graphical_process_viewer/ions.py` (convention `ions:neutral-by-protons`; isotopes of H, C, N, O, F, Na, Mg, P, S, Cl, K, Ca, Fe, Br and I).
+[^installer]: `packaging/windows/` in the graphicalProcessViewer repository: `gpv.iss` (Inno Setup 6), `release.ps1` and the installer's `README.txt`.

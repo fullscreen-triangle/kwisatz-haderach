@@ -1,0 +1,18 @@
+transition,arrow,from,to,from kind,to kind,electrons,passes
+1→2 attack,1,C4A–NZ,NZ lone pair,bond,lone pair,2,
+1→2 attack,2,N Asp lone pair,C4A–N Asp,lone pair,bond,2,
+2→3 transimination,1,C4A–NZ,C4A–N Asp,bond,bond,2,C4A
+2→3 transimination,2,N Asp–H42 (Asp amine H),NZ–H42 (Asp amine H),bond,bond,2,H42 (Asp amine H)
+3→4 Cα deprotonation,1,N1–C2,N1 lone pair,bond,lone pair,2,
+3→4 Cα deprotonation,2,C3–C4,C2–C3,bond,bond,2,C3
+3→4 Cα deprotonation,3,C4A–N Asp,C4–C4A,bond,bond,2,C4A
+3→4 Cα deprotonation,4,CA Asp–H40 (Asp Cα H),N Asp–CA Asp,bond,bond,2,CA Asp
+3→4 Cα deprotonation,5,NZ lone pair,H40 (Asp Cα H)–NZ,lone pair,bond,2,
+4→5 C4′ protonation,1,N1 lone pair,N1–C2,lone pair,bond,2,
+4→5 C4′ protonation,2,C2–C3,C3–C4,bond,bond,2,C3
+4→5 C4′ protonation,3,C4–C4A,C4A–H40 (Asp Cα H),bond,bond,2,C4A
+4→5 C4′ protonation,4,NZ–H40 (Asp Cα H),NZ lone pair,bond,lone pair,2,
+5→6 water addition,1,N Asp–CA Asp,N Asp–H51 (water),bond,bond,2,N Asp
+5→6 water addition,2,O (water)–H51 (water),CA Asp–O (water),bond,bond,2,O (water)
+6→7 collapse,1,N Asp–CA Asp,N Asp–H52 (water),bond,bond,2,N Asp
+6→7 collapse,2,O (water)–H52 (water),CA Asp–O (water),bond,bond,2,O (water)

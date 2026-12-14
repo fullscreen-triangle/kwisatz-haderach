@@ -13,7 +13,11 @@ field.py``, and writes the scene's own value beside its result.
                      all 406 atoms of the seven states and for methane, ethanol and acetonitrile.
   10-provenance.csv  one row per atom position and per bond order in each state: stated or supplied.
   10-centre.csv      the reaction centre of each transition, bond by bond, named from the probe's map.
-  10-checks.csv      the six checks of each of the six transitions.
+  10-checks.csv      the seven checks of each of the six transitions.
+  10-moves.csv       the electron moves of each transition (the scene's `transfer`), one row per arrow,
+                     its ends and the atoms it passes named from the probe's map.
+  10-alternatives.csv  one row per alternative placement of each state's shared electrons and protons
+                     (the scene's `shared`): Kekule structure by proton placement, so a state has W rows.
   10-distances.csv   substrate carboxylate to arginine distances per state (notes section 9).
   10-spectrum.csv    the 58 contact-spectrum modes of each state, scene and book recomputation.
   10-field.csv       the observation field of each state and the cross term of each transition.
@@ -288,6 +292,70 @@ for ti, t in enumerate(transitions):
     for c in t["checks"]:
         rows.append([TSHORT[ti], c["id"], c["status"]])
 write("10-checks.csv", ["transition", "check", "status"], rows)
+
+# ------------------------------------------------------------------- electron moves and alternatives
+
+
+def aname(st, i):
+    """An atom of a state by the probe's map name; an unmapped hydrogen by its parent."""
+    a = st["atoms"][i]
+    if a["map"] in MAPNAME:
+        return MAPNAME[a["map"]]
+    if a["parent"] is not None:
+        return "H on " + aname(st, a["parent"])
+    return f"{a['el']}{i}"
+
+
+def short(st, i):
+    return aname(st, i).replace(" (Lys258)", "").replace(" (Asp)", " Asp")
+
+
+def sname(st, s):
+    if "atom" in s:
+        return f"{short(st, s['atom'])} lone pair"
+    a, b = s["bond"]
+    return f"{short(st, a)}–{short(st, b)}"
+
+
+rows = []
+for ti, t in enumerate(transitions):
+    src = steps[t["from"]]
+    tr = t["transfer"]
+    for k, m in enumerate(tr["moves"]):
+        rows.append([TSHORT[ti], k + 1, sname(src, m["from"]), sname(src, m["to"]),
+                     "lone pair" if "atom" in m["from"] else "bond", "lone pair" if "atom" in m["to"] else "bond",
+                     m["electrons"], " · ".join(short(src, v["atom"]) for v in m["via"])])
+    print(TSHORT[ti], tr["status"], tr["electrons"], "electrons", len(tr["moves"]), "arrows",
+          "degeneracy", t["degeneracy"]["value"], "items joined", len(t["items"]["joined"]), "split", len(t["items"]["split"]))
+write("10-moves.csv", ["transition", "arrow", "from", "to", "from kind", "to kind", "electrons", "passes"], rows)
+
+rows = []
+for si, st in enumerate(steps):
+    sh = st["shared"]
+    kek = sh["kekule"]["count"]
+    groups = sh["protons"]
+    placements = [["as written"]]
+    for g in groups:
+        names = {str(st["atoms"][i]["map"]): short(st, i) for i in g["atoms"]}
+        labels = []
+        for pl in g["placements"]:
+            labels.append("as written" if pl["stated"] else "proton on " + ", ".join(
+                names[m] for m in sorted(pl["hydrogens"]) if pl["hydrogens"][m] > 0 and m in names))
+        placements = [p + [lab] for p in placements for lab in labels]
+    for k in range(kek):
+        for p in placements:
+            label = p[-1] if groups else "no shared proton declared"
+            rows.append([SHORT[si], f"Kekulé structure {k + 1}", label])
+    print(SHORT[si], "Kekule", kek, "proton groups", [g["count"] for g in groups], "W", sh["W"],
+          "items", len(st["items"]), [it["formula"] for it in st["items"]])
+    assert len(rows) == sum(s["shared"]["W"] for s in steps[: si + 1])
+write("10-alternatives.csv", ["state", "Kekulé structure", "proton placement"], rows)
+
+for tr in scene["history"]["tracks"]:
+    if tr["returned"]:
+        st = steps[tr["returned"][0]]
+        print("returned", short(st, tr["atoms"][tr["returned"][0]]), [SHORT[r] for r in tr["returned"]],
+              [tuple(k) if k else None for k in tr["keys"]])
 
 # ------------------------------------------------------------------------------------- distances
 arg = {}
