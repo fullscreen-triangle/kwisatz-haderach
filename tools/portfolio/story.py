@@ -636,7 +636,7 @@ def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dic
                           "part": ch.fm.get("part", ""), "mins": book.minutes(doc, ctx),
                           "figures": ctx.charts + ctx.videos, "repos": ch.fm.get("repos", []), "words": doc.words,
                           "field": ch.fm.get("field", ""), "card": ch.fm.get("card", ""), "family": ch.fm.get("family", ""),
-                          "download": book.resolve_download(ch.fm, st.get("_downloads"))})
+                          "download": book.resolve_download(ch.fm, st.get("_downloads")), "site": ch.fm.get("site", "")})
         if ch.fm.get("download") and st.get("_downloads") is not None and not summaries[-1]["download"]:
             problems.append(f"{ch.slug}: download: no file matches {ch.fm['download'].get('glob')!r} in the state's downloads/")
     for k, (ch, doc, ctx) in enumerate(rendered):

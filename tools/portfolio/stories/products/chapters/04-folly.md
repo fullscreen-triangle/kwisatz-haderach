@@ -1,10 +1,11 @@
 +++
 title = "Folly"
-label = "Claim verification"
-field = "Claim verification"
+label = "Multi-stage search"
+field = "Multi-stage search"
 family = "knowledge"
-card = "Models answer fixed contracts; independent sources settle them by a fixed margin."
-dek = "Folly puts AI models to work without letting them decide. Models propose candidates and answer contracts frozen in advance, and papers and databases settle each cell. A shared decision core publishes a value only when the sources lead by ln(A/α) nats."
+card = "Search in stages. Each stage reads what it found, learns the words those pages use for your subject and searches again with them, across the web and 13 scientific sources. It ends by saying which words of your question were covered and which are still missing."
+dek = "A search engine finds a page only through the words it uses. Folly searches in stages: it reads the pages and papers each stage returns, learns the phrases that independent sources share, and searches with them, so that it reaches pages that never use your words. No language model decides anything. On top of the search, folly checks claims: models may propose answers, and papers and databases settle them by a margin fixed in advance."
+site = "https://folly.groupbench.com"
 download = { glob = "folly/folly-setup-*.exe", platform = "Windows 10 and 11, 64-bit" }
 +++
 

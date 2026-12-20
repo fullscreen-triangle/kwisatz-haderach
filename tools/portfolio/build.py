@@ -298,9 +298,12 @@ def render_products(book: dict | None) -> str:
         figs = f' · {c["figures"]} interactive figures' if c["figures"] else ""
         dl = c.get("download")
         dlink = (f'<a class="code" href="download/{e(dl["name"])}" download>Download ({dl["size"] / 1e6:.0f} MB)</a>' if dl else "")
+        site = c.get("site") or ""  # where the system runs, for those with an account
+        slink = (f'<a class="code" href="{e(site)}">{e(site.split("://", 1)[-1].rstrip("/"))}</a>'
+                 if site.startswith("https://") else "")
         cards.append(f'<article class="try"><p class="field">{e(c["field"])}</p>'
                      f'<h3><a href="{href}">{e(c["title"])}</a></h3><p>{prose(c["card"] or c["dek"])}</p>'
-                     f'<p class="go"><a class="open" href="{href}">How it works</a>{dlink}<span class="pmeta">{c["mins"]} min{figs}</span></p></article>')
+                     f'<p class="go"><a class="open" href="{href}">How it works</a>{slink}{dlink}<span class="pmeta">{c["mins"]} min{figs}</span></p></article>')
     return ('<section id="products" class="tinted"><div class="wrap"><h2>Products</h2>'
             '<p class="lead">Systems given, for now, to selected people. Each page explains how one works: '
             f'the theory, the machinery and its current state. <a href="{base}">All {len(book["pages"])} systems →</a></p>'
