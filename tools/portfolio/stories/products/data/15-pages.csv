@@ -10,6 +10,7 @@ Ontology,laboratory,modelling,built
 Physics,laboratory,modelling,built
 Cuts,laboratory,modelling,built
 Semantics,laboratory,modelling,built
+Time,laboratory,modelling,built
 Tasks,laboratory,tasks,partly built
 Task,laboratory,tasks,partly built
 Search,laboratory,readings,partly built
@@ -19,7 +20,6 @@ Record,laboratory,record,partly built
 Lineages,networks,desk,partly built
 Timeline,networks,desk,partly built
 People,networks,desk,partly built
-Time,laboratory,modelling,partly built
 Machines,networks,scheduling,planned
 Machine,networks,scheduling,planned
 Samples,networks,tracking,planned
