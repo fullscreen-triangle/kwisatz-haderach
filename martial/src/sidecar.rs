@@ -12,7 +12,7 @@ use crate::codes;
 use crate::profile::Profile;
 
 pub const VERSION: &str = "martial/v0";
-const KEYS: &[&str] = &["$schema", "version", "profile", "sources", "repo", "terms", "evidence", "waivers"];
+const KEYS: &[&str] = &["$schema", "version", "profile", "sources", "repo", "terms", "terminology", "evidence", "waivers"];
 const MIN_QUOTE: usize = 20;
 
 #[derive(Clone, Debug)]
@@ -52,6 +52,8 @@ pub struct Sidecar {
     pub sources: Option<PathBuf>,
     pub repo: Option<PathBuf>,
     pub terms: BTreeMap<String, String>,
+    /// Term graphs the document is judged against, with the scope each is read in.
+    pub terminology: Vec<(PathBuf, crate::terms::Scope)>,
     pub evidence: Vec<Evidence>,
     pub waivers: Vec<Waiver>,
     pub problems: Vec<SidecarProblem>,
@@ -146,6 +148,29 @@ pub fn parse(text: &str, base: &Path) -> Sidecar {
                 }
             }
             None => bad(&mut s, "/terms".into(), "must be an object of term to explanation".into()),
+        }
+    }
+    if let Some(v) = obj.get("terminology") {
+        match v.as_object() {
+            Some(t) => {
+                for (k, v) in t {
+                    let Some(scope) = crate::terms::Scope::parse(k) else {
+                        bad(&mut s, format!("/terminology/{}", escape(k)), "unknown key; accepted or own".into());
+                        continue;
+                    };
+                    match v.as_array().map(|a| a.iter().map(Value::as_str).collect::<Option<Vec<_>>>()) {
+                        Some(Some(paths)) if paths.iter().all(|p| !p.trim().is_empty()) => {
+                            s.terminology.extend(paths.into_iter().map(|p| (base.join(p), scope)));
+                        }
+                        _ => bad(
+                            &mut s,
+                            format!("/terminology/{k}"),
+                            "must be an array of paths to term graphs or glossaries, relative to the sidecar".into(),
+                        ),
+                    }
+                }
+            }
+            None => bad(&mut s, "/terminology".into(), "must be an object with the keys accepted and own".into()),
         }
     }
     if let Some(v) = obj.get("evidence") {
@@ -304,6 +329,22 @@ mod tests {
                 "sidecar_invalid /waivers/2",
             ]
         );
+    }
+
+    #[test]
+    fn terminology_names_graphs_by_scope() {
+        let s = parse(r#"{"terminology":{"accepted":["field.txt"],"own":["docs/glossary.md","b.json"]}}"#, Path::new("base"));
+        assert!(s.problems.is_empty(), "{:?}", s.problems);
+        let got: Vec<(String, &str)> = s.terminology.iter().map(|(p, sc)| (p.to_string_lossy().replace('\\', "/"), sc.name())).collect();
+        assert_eq!(
+            got,
+            [("base/field.txt".to_string(), "accepted"), ("base/docs/glossary.md".to_string(), "own"), ("base/b.json".to_string(), "own")]
+        );
+        assert_eq!(
+            pointers(r#"{"terminology":{"theirs":["x"],"own":"glossary.md"}}"#),
+            ["sidecar_invalid /terminology/own", "sidecar_invalid /terminology/theirs"]
+        );
+        assert_eq!(pointers(r#"{"terminology":["x"]}"#), ["sidecar_invalid /terminology"]);
     }
 
     #[test]

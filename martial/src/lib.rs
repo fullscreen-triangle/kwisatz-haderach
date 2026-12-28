@@ -20,6 +20,7 @@ pub mod repo;
 pub mod report;
 pub mod sha256;
 pub mod sidecar;
+pub mod terms;
 pub mod text;
 
 use std::collections::HashSet;
@@ -50,6 +51,10 @@ pub struct Request {
     pub sources: Option<PathBuf>,
     pub repo: Option<PathBuf>,
     pub against: Option<PathBuf>,
+    /// Term graphs or glossaries the audience accepts.
+    pub terms: Vec<PathBuf>,
+    /// Term graphs or glossaries of the project's own terms.
+    pub own_terms: Vec<PathBuf>,
 }
 
 /// A path as the user would type it: relative to the working directory when it is
@@ -125,6 +130,9 @@ fn run_checks(ctx: &Ctx, ix: &evidence::Index, out: &mut Out) {
     if ctx.profile.runs("evidence.support") || ctx.profile.runs("evidence.quotes") {
         checks::evidence::evidence(ctx, ix, out);
     }
+    if ctx.terms.is_some() {
+        checks::terminology::terminology(ctx, out);
+    }
     for check in ["code.identifiers", "code.commands"] {
         if !ctx.profile.runs(check) {
             continue;
@@ -192,7 +200,32 @@ pub fn check(req: &Request) -> Result<Report, String> {
         notes.push("the repository has more than 50000 files; only the first were read".into());
     }
 
-    let ctx = Ctx { doc: &doc, profile, sidecar: &sidecar, sources: sources.as_ref(), repo: repo.as_ref(), doc_dir: &doc_dir };
+    // The term graph: from the arguments, else from the sidecar.
+    let mut term_inputs: Vec<terms::Input> = req
+        .terms
+        .iter()
+        .map(|p| (p, terms::Scope::Accepted))
+        .chain(req.own_terms.iter().map(|p| (p, terms::Scope::Own)))
+        .map(|(p, scope)| terms::Input { path: p.clone(), scope })
+        .collect();
+    if term_inputs.is_empty() {
+        term_inputs = sidecar.terminology.iter().map(|(p, scope)| terms::Input { path: p.clone(), scope: *scope }).collect();
+    }
+    let graph = if term_inputs.is_empty() { None } else { Some(terms::Graph::load(&term_inputs)?) };
+    if let Some(g) = &graph {
+        notes.extend(g.notes.iter().cloned());
+    }
+
+    let ctx = Ctx {
+        doc: &doc,
+        profile,
+        sidecar: &sidecar,
+        sources: sources.as_ref(),
+        repo: repo.as_ref(),
+        terms: graph.as_ref(),
+        doc_dir: &doc_dir,
+    };
+
     let mut out = Out::default();
 
     if sidecar_path.is_some() {
@@ -209,7 +242,16 @@ pub fn check(req: &Request) -> Result<Report, String> {
         let (old, _) = read_document(Some(old_path), None, None, Some(doc.format))?;
         let old_sidecar = Sidecar { evidence: vec![], waivers: vec![], problems: vec![], ..sidecar.clone() };
         let old_dir = old.base_dir.clone();
-        let octx = Ctx { doc: &old, profile, sidecar: &old_sidecar, sources: sources.as_ref(), repo: repo.as_ref(), doc_dir: &old_dir };
+        let octx = Ctx {
+            doc: &old,
+            profile,
+            sidecar: &old_sidecar,
+            sources: sources.as_ref(),
+            repo: repo.as_ref(),
+            terms: graph.as_ref(),
+            doc_dir: &old_dir,
+        };
+
         let mut oout = Out::default();
         let oix = evidence::index(&octx, &mut oout);
         run_checks(&octx, &oix, &mut oout);
@@ -241,7 +283,12 @@ pub fn check(req: &Request) -> Result<Report, String> {
         let w = codes::info(p.code).waivable.then(|| {
             sidecar.waivers.iter().position(|w| {
                 let t = text::normalize(&w.text);
-                w.code == p.code && (text::normalize(&p.key).contains(&t) || text::normalize(&p.excerpt).contains(&t))
+                // A waiver of a terminology problem names the term itself, so that waiving
+                // one everyday word cannot hide another term in a sentence that contains it.
+                let exact = codes::info(p.code).check == "terminology";
+                w.code == p.code
+                    && (text::normalize(&p.key) == t
+                        || (!exact && (text::normalize(&p.key).contains(&t) || text::normalize(&p.excerpt).contains(&t))))
             })
         });
         match w.flatten() {
@@ -310,11 +357,13 @@ pub fn check(req: &Request) -> Result<Report, String> {
         checked: out.checked,
         not_checked: out.not_checked,
         drift,
+        terminology: out.terminology,
         inputs: Inputs {
             sidecar: sidecar_path.as_deref().map(display_path),
             sources: sources_dir.as_deref().map(display_path),
             repo: repo.as_ref().map(|r| display_path(&r.root)),
             repo_from: repo.as_ref().and(repo_from),
+            terms: graph.as_ref().map(|g| g.inputs.clone()).unwrap_or_default(),
         },
         notes,
     };

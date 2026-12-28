@@ -515,3 +515,29 @@ pub const SKIP_DIRS: &[&str] = &[
     ".gradle",
     ".terraform",
 ];
+
+/// A word right after a term that makes the sentence say what the term means: "A bridge is ...".
+pub const DEFINING_AFTER: &[&str] = &["is", "are", "means", "mean", "denotes", "denote", "names", "refers", "refer", "stands"];
+
+/// After "is" or "are", the word that makes a sentence opening with a term say what the term
+/// is ("An engine is a separate program") and not what happens to it ("The stage is passed on").
+pub const DEFINING_OBJECT: &[&str] =
+    &["a", "an", "the", "one", "two", "any", "every", "each", "what", "whatever", "whoever", "where", "when", "how"];
+
+/// A word shortly before a term that makes the sentence introduce it: "we call this a side".
+pub const DEFINING_BEFORE: &[&str] =
+    &["call", "called", "calls", "termed", "named", "define", "defined", "defines", "known", "referred", "denoted", "abbreviated", "write"];
+
+/// Headers of a glossary table's first column, when its terms are not in bold.
+pub const TERM_HEADERS: &[&str] = &["term", "word", "name", "concept", "abbreviation", "acronym", "symbol"];
+
+/// Headers of the column that gives a term's meaning. Under any other header the
+/// columns of a glossary table are read as senses of the term, one per context.
+pub const MEANING_HEADERS: &[&str] =
+    &["meaning", "definition", "description", "means", "sense", "explanation", "expansion", "stands for", "long form", "full name"];
+
+/// Headers of a column that gives other forms of a term.
+pub const SHORT_HEADERS: &[&str] = &["also", "synonym", "synonyms", "short", "short form", "abbreviation", "acronym", "alias", "aliases"];
+
+/// A glossary cell that says "nothing here".
+pub const DASHES: &[&str] = &["-", "–", "—", "n/a"];

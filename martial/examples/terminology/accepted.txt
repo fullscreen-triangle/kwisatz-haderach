@@ -1,0 +1,8 @@
+# Terms that readers who run automated laboratories hold. One per line: term, or term: meaning.
+scheduler: a program that assigns jobs to devices over time
+look-ahead scheduler: a scheduler that plans several steps before it commits to one
+job: one unit of work that a scheduler assigns
+device
+Laboratory Information Management System (LIMS): the system of record for samples and results
+RDF
+profile: the set of features a device exposes through its interface

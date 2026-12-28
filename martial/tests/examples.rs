@@ -170,3 +170,88 @@ fn text_input_needs_no_file() {
     assert_eq!(codes, ["obviousness_claim", "reference_ambiguous", "hedge_stack"]);
     assert_eq!(r.file, "<text>");
 }
+
+#[test]
+fn terminology_example() {
+    // The sidecar names the graphs: the readers' terms and the project's glossary.
+    let r = check(&Request { path: Some(ex("terminology/note.md")), ..Default::default() }).unwrap();
+    assert_eq!(r.profile, Profile::General);
+    assert_eq!(
+        listed(&r),
+        [
+            "term_not_introduced note.md:3",
+            "term_not_introduced note.md:5",
+            "term_not_introduced note.md:5",
+            "accepted_term_explained note.md:7",
+            "accepted_term_explained note.md:9",
+            "accepted_term_redefined note.md:11",
+        ]
+    );
+    assert!(r.problems[0].message.contains("introduces it only at"), "used before its introduction");
+    assert!(r.problems[1].message.contains("The run that owns a slot."), "the meaning comes from the glossary");
+    assert_eq!(r.problems[5].by, martial::codes::By::Author);
+    assert!(r.checked.contains(&"terminology"));
+    // The readers hold RDF, so its missing expansion is no problem; `release` is used as an everyday word.
+    assert!(r.problems.iter().all(|p| p.code != "undefined_acronym"));
+    let t = r.terminology.as_ref().unwrap();
+    let own = martial::terms::Scope::Own;
+    let state = |term: &str| t.used.iter().find(|u| u.term == term && (u.scope == own || term == "scheduler")).map(|u| u.state);
+    assert_eq!(state("release"), Some("not judged"));
+    assert_eq!(state("slot"), Some("introduced later"));
+    assert_eq!(state("profile"), Some("introduced"));
+    assert_eq!(state("scheduler"), Some("accepted"));
+    assert_eq!(r.verdict, Verdict::Violated);
+}
+
+#[test]
+fn without_a_graph_terminology_does_not_run() {
+    let r =
+        check(&Request { path: Some(ex("terminology/note.md")), no_sidecar: true, profile: Some(Profile::General), ..Default::default() })
+            .unwrap();
+    assert!(!r.checked.contains(&"terminology"));
+    assert!(r.terminology.is_none());
+    assert_eq!(listed(&r), ["undefined_acronym note.md:9"]);
+}
+
+#[test]
+fn a_link_to_the_glossary_introduces_its_terms_and_a_waiver_names_one_term() {
+    let dir = std::env::temp_dir().join(format!("martial-terms-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    std::fs::copy(ex("terminology/glossary.md"), dir.join("glossary.md")).unwrap();
+    let run = |text: &str, sidecar: Option<&str>| {
+        std::fs::write(dir.join("t.md"), text).unwrap();
+        match sidecar {
+            Some(s) => std::fs::write(dir.join("t.martial.json"), s).unwrap(),
+            None => drop(std::fs::remove_file(dir.join("t.martial.json"))),
+        }
+        let req = Request {
+            path: Some(dir.join("t.md")),
+            profile: Some(Profile::General),
+            own_terms: vec![dir.join("glossary.md")],
+            ..Default::default()
+        };
+        check(&req).unwrap()
+    };
+    let text = "Its holder gives the slot back, and the next run may start inside the same window.\n";
+    // `slot` shares no word with its meaning here, so its use is listed and not judged.
+    let r = run(text, None);
+    assert_eq!(listed(&r), ["term_not_introduced t.md:1", "term_not_introduced t.md:1"]);
+    assert_eq!(
+        r.terminology.unwrap().used.iter().filter(|u| u.state == "not judged").map(|u| u.term.as_str()).collect::<Vec<_>>(),
+        ["slot"]
+    );
+    // By reference: every term of the linked file is introduced from the link on.
+    let linked = format!("The terms are those of the [glossary](glossary.md).\n\n{text}");
+    let r = run(&linked, None);
+    assert!(r.problems.is_empty(), "{:?}", listed(&r));
+    assert!(r.terminology.unwrap().used.iter().all(|u| u.state == "by reference"));
+    // A waiver sets aside the term it names and no other term of the same sentence.
+    let r = run(
+        text,
+        Some(r#"{"version":"martial/v0","waivers":[{"code":"term_not_introduced","text":"window","reason":"the everyday word"}]}"#),
+    );
+    assert_eq!(listed(&r), ["term_not_introduced t.md:1"]);
+    assert!(r.problems[0].message.starts_with("\"holder\""));
+    assert_eq!(r.waived.len(), 1);
+    std::fs::remove_dir_all(&dir).ok();
+}

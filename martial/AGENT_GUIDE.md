@@ -21,7 +21,7 @@ It checks what can be checked, says plainly what it could not check, and leaves 
 
 ## How to call it
 
-If your client lists the tools `martial_check`, `martial_claims`, `martial_guide` and `martial_describe`, martial is registered as a Model Context Protocol (MCP) server.
+If your client lists the tools `martial_check`, `martial_claims`, `martial_terms`, `martial_guide` and `martial_describe`, martial is registered as a Model Context Protocol (MCP) server.
 Call those tools; their arguments match the command-line options below.
 Otherwise run the binary from a shell:
 
@@ -29,6 +29,8 @@ Otherwise run the binary from a shell:
 martial check paper.tex --profile manuscript
 martial check README.md --profile software-doc --repo .
 martial check paper.tex --against paper.orig.tex --json
+martial check README.md --terms field.txt --own-terms docs/glossary.md
+martial terms docs/glossary.md --scope own --uses-from docs
 martial claims paper.tex --skeleton
 martial guide
 martial describe --json
@@ -84,6 +86,7 @@ Exit code 2 means martial could not read its input. With `--json`, the report ca
 ## Rules you must not break
 
 - **Never invent support.** Do not make up a citation, a bibliography entry, a number, a quote or an acronym expansion to clear a problem.
+- **Never invent a meaning.** When you introduce a term, take what it means from the term graph or from the document.
 - **Never quote from memory.** An evidence quote has to be copied from the source file; martial searches the file for it, and a paraphrase fails.
 - **Never strengthen a claim** to make it read better; drift checks report a stronger verb or a dropped hedge.
 - **Never waive a problem to hide it.** Waive only a waivable code, and only for a reason the author would accept, such as a path the program creates at run time.
@@ -119,6 +122,9 @@ Exit code 2 means martial could not read its input. With `--json`, the report ca
 | `path_missing` | violated | agent | yes | Fix the path, or waive it with a reason if the path is created at run time. |
 | `identifier_not_in_code` | violated | agent | yes | Fix the name to one the code defines, or waive it with a reason if it is external (a dependency or another program). |
 | `command_target_missing` | violated | agent | yes | Fix the command to a script, package, example, binary, target or file that exists. |
+| `term_not_introduced` | violated | agent | yes | Introduce the term at its first use: set it off and say what it means in terms the audience holds. Or say the thing in those terms and drop the word, or link to the glossary before the first use. Take the meaning from the graph; never make one up. Waive it only if the word is used in its everyday sense. |
+| `accepted_term_explained` | violated | agent | yes | Remove the definition or expansion: the audience holds the term. Waive it with the reason if the text must also serve readers outside that audience. |
+| `accepted_term_redefined` | undecided | author | no | The text gives its own meaning to a word the audience holds in another. Only the author can rename the term or say how it relates to the accepted one; report both meanings. |
 | `number_introduced` | violated | agent | no | Revert the number, or support it with an evidence quote that contains it. An edit must not invent a quantity. |
 | `number_removed` | undecided | author | no | A quantity was removed. Restore it unless the author asked for its removal. |
 | `citation_introduced` | violated | agent | no | A new citation needs a verified evidence quote from that source; add one or remove the citation. |
@@ -142,6 +148,7 @@ It sits beside the document as `<stem>.martial.json`, so `paper.martial.json` be
   "sources": "sources",
   "repo": ".",
   "terms": { "WAL": "write-ahead log; the readers run databases" },
+  "terminology": { "accepted": ["field.txt"], "own": ["docs/glossary.md"] },
   "evidence": [
     { "claim": "Caching was shown to reduce read latency", "source": "smith2020",
       "quote": "caching reduced the median read latency by 30 percent" },
@@ -160,9 +167,55 @@ It sits beside the document as `<stem>.martial.json`, so `paper.martial.json` be
 - A `within` entry points to a label or heading anchor in the document that shows the claim.
 - A `not_a_claim` entry tells martial that a sentence asserts nothing that needs support. It is refused for a sentence that uses a closing verb such as `proves`, `demonstrates`, `establishes` or `guarantees`.
 - `terms` lists acronyms that the audience knows without an expansion.
+- `terminology` names the term graphs the text is judged against, by scope. The next section describes them.
 - A waiver stays visible in the report, and becomes a problem itself once nothing matches it.
 
 `martial claims FILE --skeleton` prints a starting sidecar with one evidence entry per cited claim and an empty quote. martial rejects the empty quotes until you fill them in.
+
+## Terminology: who the text is for
+
+A text is written for readers who hold some terms and not others.
+When the user names the readers, or the repository has a glossary, give martial the terms as a graph.
+`--terms` names what the readers hold, and `--own-terms` names the terms that belong to the project.
+Either option takes a glossary, a term list, a document, a directory of these, or a graph that `martial terms` built.
+
+A graph can be read from any of these sources:
+
+- a Markdown table with the terms in bold in its first column, or lines of the form `**term**: meaning`;
+- LaTeX glossary entries;
+- a plain `.txt` list with one term on each line, as `term`, `term: meaning` or `term (short): meaning`;
+- an N-Triples file, where a label is a term and a definition is its meaning;
+- a document, which gives the terms it sets off in a sentence that says what they mean.
+
+`martial terms` prints the graph as JSON and writes no file, so redirect its output to keep it.
+`--uses-from` names documents that are read only for sentences that use the terms.
+A term that a source gives several meanings keeps each of them as a sense.
+
+With a graph, the report gains three codes:
+
+- `term_not_introduced`: the text uses one of the project's own terms before it introduces it, or never introduces it.
+- `accepted_term_explained`: a sentence defines or expands a term that the readers hold.
+- `accepted_term_redefined`: a word is both the project's own term and a term the readers hold, or a sentence gives an accepted term another meaning.
+
+A text introduces a term in one of four ways:
+
+1. it sets the term off, in emphasis or bold, in a sentence that uses it;
+2. it names a section after the term;
+3. it says so in words, as in "we call these adapters bridges" or "An engine is a separate program";
+4. it links to the file that defines the term, before the first use.
+
+martial reads no meaning. It decides whether a word is used as the term by the words around it.
+A use counts when its sentence shares a content word with one of the term's meanings, or two with a recorded sentence of use.
+A use also counts when the word is written with capitals, when the term's words hold another term, or when the text itself introduces the term.
+The report lists every other use as `not judged`, because the word may be an everyday one there. Read those uses yourself.
+
+The message of `term_not_introduced` gives the meaning the use matched, with the sense it belongs to.
+It also names the further terms that meaning rests on, when the text has not introduced them either.
+Use that meaning to write the introduction, or to say the thing in words the readers hold.
+With `--json`, the field `terminology` lists every term the text uses, with its state and where the text introduces it.
+
+A waiver for one of these codes must give the term itself as its `text`.
+With an accepted graph, martial does not report `undefined_acronym` for a short form the readers hold.
 
 ## Words that are mentioned, not used
 

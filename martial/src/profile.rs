@@ -4,8 +4,18 @@
 
 use serde::Serialize;
 
-pub const ALL_CHECKS: &[&str] =
-    &["structure", "citations", "clarity", "evidence.support", "evidence.quotes", "code.identifiers", "code.commands", "drift", "sidecar"];
+pub const ALL_CHECKS: &[&str] = &[
+    "structure",
+    "citations",
+    "clarity",
+    "evidence.support",
+    "evidence.quotes",
+    "code.identifiers",
+    "code.commands",
+    "terminology",
+    "drift",
+    "sidecar",
+];
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
 #[serde(rename_all = "kebab-case")]
@@ -61,9 +71,9 @@ impl Profile {
 
     pub fn optional(self) -> &'static [&'static str] {
         match self {
-            Profile::Manuscript => &["code.identifiers", "code.commands"],
-            Profile::SoftwareDoc => &["citations", "evidence.quotes"],
-            Profile::General => &["citations"],
+            Profile::Manuscript => &["code.identifiers", "code.commands", "terminology"],
+            Profile::SoftwareDoc => &["citations", "evidence.quotes", "terminology"],
+            Profile::General => &["citations", "terminology"],
         }
     }
 

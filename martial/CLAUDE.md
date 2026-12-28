@@ -7,6 +7,8 @@ martial is a deterministic reviewer for prose that other agents edit. The README
 - `src/doc.rs`: the document model. Readers emit characters tagged with source positions; `Builder::finish` cuts sentences and attaches citations, references, links and math to them.
 - `src/markdown.rs`, `src/latex.rs`: the readers. The LaTeX reader follows `\input` and keeps each file's own line numbers.
 - `src/checks/`: one module per check family. `structure`, `clarity`, `evidence`, `code` and `drift` append problems and record whether they ran.
+- `src/terms.rs`: term graphs. It reads glossaries, term lists, N-Triples and documents into terms of two scopes, finds terms in a text, and decides by shared words whether a use is the term.
+- `src/checks/terminology.rs`: the check that reads a text against a term graph. It runs only when a graph is given.
 - `src/codes.rs`: the closed set of problem codes. A released code never changes meaning, because agents branch on it. Add a code; never repurpose one.
 - `src/lexicon.rs`: every word list. `describe --json` prints them, so a caller can see why a word triggered a code.
 - `src/sidecar.rs`: the agent's declarations, validated by JSON pointer and reported all at once.

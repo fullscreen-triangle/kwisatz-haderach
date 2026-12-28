@@ -84,7 +84,7 @@ pub fn clarity(ctx: &Ctx, out: &mut Out) {
 /// The acronym `t` names, if it is one: capitals and digits (an `s` plural allowed), at
 /// least two capitals, not a Roman numeral. Hyphenated compounds (`DCAT-AP`, `SHA-256`)
 /// are one name.
-fn acronym(t: &str) -> Option<String> {
+pub fn acronym(t: &str) -> Option<String> {
     if t.contains(['_', '.']) {
         return None;
     }
@@ -175,6 +175,7 @@ fn acronyms(ctx: &Ctx, out: &mut Out) {
         .copied()
         .chain(doc.acronyms.iter().map(String::as_str))
         .chain(ctx.sidecar.terms.keys().map(String::as_str))
+        .chain(ctx.terms.iter().flat_map(|g| g.accepted_short_forms()))
         .collect();
     // A compound is known when each of its named parts is known or already defined.
     let settled = |a: &str, i: usize| -> bool {

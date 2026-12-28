@@ -7,6 +7,7 @@ pub mod code;
 pub mod drift;
 pub mod evidence;
 pub mod structure;
+pub mod terminology;
 
 use std::path::Path;
 
@@ -26,6 +27,7 @@ pub struct Ctx<'a> {
     pub sidecar: &'a Sidecar,
     pub sources: Option<&'a Sources>,
     pub repo: Option<&'a Repo>,
+    pub terms: Option<&'a crate::terms::Graph>,
     pub doc_dir: &'a Path,
 }
 
@@ -77,6 +79,7 @@ pub struct Out {
     pub checked: Vec<&'static str>,
     pub not_checked: Vec<NotChecked>,
     pub declared: Vec<Declared>,
+    pub terminology: Option<terminology::Terminology>,
 }
 
 impl Out {

@@ -1,6 +1,6 @@
 [package]
 name = "martial"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "A deterministic reviewer for prose that AI agents edit: it reads a manuscript or software document and reports, by location and stable code, what is unclear, unsupported or no longer true."
 license = "MIT"

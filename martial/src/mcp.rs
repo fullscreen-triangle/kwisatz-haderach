@@ -30,6 +30,15 @@ fn tools() -> Value {
         "repo".into(),
         json!({"type": "string", "description": "Repository root for software-doc checks (default: the git root above path)."}),
     );
+    let paths = |what: &str| json!({"type": "array", "items": {"type": "string"}, "description": what});
+    m.insert(
+        "terms".into(),
+        paths("Term graphs or glossaries the audience accepts: the text may use these terms without explaining them."),
+    );
+    m.insert(
+        "own_terms".into(),
+        paths("Term graphs or glossaries of the project's own terms: the text must introduce each before using it."),
+    );
     m.insert("against".into(), json!({"type": "string", "description": "The version the edit started from: enables drift checks."}));
     let mut claims_props = doc_props;
     claims_props.as_object_mut().unwrap().insert(
@@ -52,6 +61,18 @@ fn tools() -> Value {
             "annotations": {"readOnlyHint": true, "openWorldHint": false},
         },
         {
+            "name": "martial_terms",
+            "title": "Build a term graph",
+            "description": "Build the graph of terms a text is judged against, from glossaries (Markdown tables, LaTeX glossary entries), term lists (.txt), N-Triples (.nt) and documents that define their terms. Returns the graph as JSON, with each term's definition, senses and sentences of use; save it and pass it to martial_check as terms (the audience's) or own_terms (the project's).",
+            "inputSchema": {"type": "object", "properties": {
+                "sources": {"type": "array", "items": {"type": "string"}, "description": "Files or directories that state terms."},
+                "uses_from": {"type": "array", "items": {"type": "string"}, "description": "Documents read only for sentences that use the terms."},
+                "scope": {"type": "string", "enum": ["accepted", "own"], "description": "accepted: the audience holds these terms (default). own: they are the project's."},
+                "name": {"type": "string"},
+            }, "required": ["sources"]},
+            "annotations": {"readOnlyHint": true, "openWorldHint": false},
+        },
+        {
             "name": "martial_guide",
             "title": "Guide for AI agents",
             "description": "Read this first. When to use martial, the review loop, what to do with every problem code, the rules an agent must not break, and how to report the result to the user.",
@@ -68,6 +89,10 @@ fn tools() -> Value {
     ])
 }
 
+fn paths(args: &Value, k: &str) -> Vec<PathBuf> {
+    args.get(k).and_then(Value::as_array).map(|a| a.iter().filter_map(Value::as_str).map(PathBuf::from).collect()).unwrap_or_default()
+}
+
 fn request(args: &Value) -> Result<Request, String> {
     let s = |k: &str| args.get(k).and_then(Value::as_str).map(String::from);
     let format = match s("format") {
@@ -78,6 +103,7 @@ fn request(args: &Value) -> Result<Request, String> {
         Some(p) => Some(Profile::parse(&p).ok_or(format!("unknown profile {p:?}; manuscript, software-doc or general"))?),
         None => None,
     };
+    let list = |k: &str| paths(args, k);
     if s("path").is_none() && s("text").is_none() {
         return Err("give path or text".into());
     }
@@ -92,6 +118,8 @@ fn request(args: &Value) -> Result<Request, String> {
         sources: s("sources").map(PathBuf::from),
         repo: s("repo").map(PathBuf::from),
         against: s("against").map(PathBuf::from),
+        terms: list("terms"),
+        own_terms: list("own_terms"),
     })
 }
 
@@ -101,6 +129,22 @@ fn call(name: &str, args: &Value) -> Result<Value, String> {
         "martial_claims" => {
             let skeleton = args.get("skeleton").and_then(Value::as_bool).unwrap_or(false);
             serde_json::to_value(crate::claims(&request(args)?, skeleton)?).map_err(|e| e.to_string())
+        }
+        "martial_terms" => {
+            let scope = match args.get("scope").and_then(Value::as_str) {
+                Some(v) => crate::terms::Scope::parse(v).ok_or(format!("unknown scope {v:?}; accepted or own"))?,
+                None => crate::terms::Scope::Accepted,
+            };
+            let req = crate::terms::BuildRequest {
+                sources: paths(args, "sources"),
+                uses_from: paths(args, "uses_from"),
+                scope,
+                name: args.get("name").and_then(Value::as_str).map(String::from),
+            };
+            let built = crate::terms::build(&req)?;
+            let mut v = serde_json::to_value(&built).map_err(|e| e.to_string())?;
+            v["summary"] = json!(built.summary);
+            Ok(v)
         }
         "martial_describe" => Ok(crate::describe::json()),
         "martial_guide" => Ok(Value::String(crate::describe::GUIDE.to_string())),
@@ -174,7 +218,7 @@ mod tests {
         assert!(handle(&json!({"jsonrpc":"2.0","method":"notifications/initialized"})).is_none());
         let list = handle(&json!({"jsonrpc":"2.0","id":2,"method":"tools/list"})).unwrap();
         let names: Vec<&str> = list["result"]["tools"].as_array().unwrap().iter().map(|t| t["name"].as_str().unwrap()).collect();
-        assert_eq!(names, ["martial_check", "martial_claims", "martial_guide", "martial_describe"]);
+        assert_eq!(names, ["martial_check", "martial_claims", "martial_terms", "martial_guide", "martial_describe"]);
         let guide =
             handle(&json!({"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"martial_guide","arguments":{}}})).unwrap();
         assert_eq!(guide["result"]["content"][0]["text"], crate::describe::GUIDE);
@@ -183,6 +227,18 @@ mod tests {
         assert_eq!(r["isError"], false);
         let codes: Vec<&str> = r["structuredContent"]["problems"].as_array().unwrap().iter().map(|p| p["code"].as_str().unwrap()).collect();
         assert_eq!(codes, ["obviousness_claim", "reference_ambiguous"]);
+        let glossary = concat!(env!("CARGO_MANIFEST_DIR"), "/examples/terminology/glossary.md");
+        let built = handle(&json!({"jsonrpc":"2.0","id":7,"method":"tools/call","params":{"name":"martial_terms","arguments":{"sources":[glossary],"scope":"own"}}})).unwrap();
+        let g = &built["result"]["structuredContent"];
+        assert_eq!(g["version"], crate::terms::VERSION);
+        assert_eq!(g["terms"].as_array().unwrap().len(), 5);
+        assert!(g["summary"][0].as_str().unwrap().starts_with("5 term(s)"));
+        let args = json!({"text":"Its holder gives the slot back inside the same window.","format":"md","profile":"general","own_terms":[glossary]});
+        let checked =
+            handle(&json!({"jsonrpc":"2.0","id":8,"method":"tools/call","params":{"name":"martial_check","arguments":args}})).unwrap();
+        let codes: Vec<&str> =
+            checked["result"]["structuredContent"]["problems"].as_array().unwrap().iter().map(|p| p["code"].as_str().unwrap()).collect();
+        assert_eq!(codes, ["term_not_introduced", "term_not_introduced"]);
         let bad = handle(&json!({"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"martial_check","arguments":{}}})).unwrap();
         assert_eq!(bad["result"]["isError"], true);
         let unknown = handle(&json!({"jsonrpc":"2.0","id":5,"method":"nope"})).unwrap();

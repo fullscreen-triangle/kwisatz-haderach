@@ -70,6 +70,9 @@ pub struct Inputs {
     pub repo: Option<String>,
     /// "argument", "sidecar" or "git root".
     pub repo_from: Option<&'static str>,
+    /// Term graphs read, each with the scope it was read in.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub terms: Vec<String>,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -91,6 +94,9 @@ pub struct Report {
     pub not_checked: Vec<NotChecked>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub drift: Option<DriftSummary>,
+    /// With a term graph: the terms the text uses and what it settles about each.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub terminology: Option<crate::checks::terminology::Terminology>,
     pub inputs: Inputs,
     pub notes: Vec<String>,
 }
@@ -135,6 +141,28 @@ impl Report {
         for n in &self.not_checked {
             o.push_str(&format!("not checked: {}: {}\n", n.check, n.reason));
         }
+        if let Some(t) = &self.terminology {
+            let count = |state: &str| t.used.iter().filter(|u| u.state == state).count();
+            let own = t.used.iter().filter(|u| u.scope == crate::terms::Scope::Own).count();
+            o.push_str(&format!(
+                "terminology: {} of {} term(s) used: {} accepted, {} own ({} not introduced, {} introduced later, {} not judged)\n",
+                t.used.len(),
+                t.terms,
+                t.used.len() - own,
+                own,
+                count("not introduced"),
+                count("introduced later"),
+                count("not judged")
+            ));
+            let open: Vec<&str> = t.used.iter().filter(|u| u.state == "not judged").map(|u| u.term.as_str()).collect();
+            if !open.is_empty() {
+                o.push_str(&format!(
+                    "not judged (used with no joined term beside them, so possibly everyday words): {}\n",
+                    open.join(", ")
+                ));
+            }
+        }
+
         for n in &self.notes {
             o.push_str(&format!("note: {n}\n"));
         }

@@ -5,7 +5,7 @@
 
 use std::path::{Path, PathBuf};
 
-use crate::doc::{env_class, Builder, Cite, CodeBlock, CodeSpan, EnvClass, Kind, Label, Link, Pos, RefUse, Span};
+use crate::doc::{env_class, Builder, Cite, CodeBlock, CodeSpan, Emph, EnvClass, Kind, Label, Link, Pos, RefUse, Span};
 
 const MAX_DEPTH: u32 = 16;
 
@@ -561,6 +561,12 @@ impl Parser<'_, '_> {
                     self.run_range(g);
                 }
             }
+            "emph" | "textit" | "textbf" | "textsl" | "term" | "defn" | "dfn" | "newterm" | "keyword" => {
+                if let Some(g) = self.group() {
+                    self.emphasis(g);
+                    self.run_range(g);
+                }
+            }
             "texttt" | "code" | "lstinline" | "verb" | "mintinline" => self.inline_code(name, start, p),
             "newcommand" | "renewcommand" | "providecommand" | "DeclareRobustCommand" | "newenvironment" | "renewenvironment" => {
                 if self.group().is_none() {
@@ -641,6 +647,14 @@ impl Parser<'_, '_> {
                     }
                 }
             }
+        }
+    }
+
+    /// Records the text of a range as set off (`\emph`, `\textbf`, a definition's title).
+    fn emphasis(&mut self, r: (usize, usize)) {
+        let text = crate::doc::collapse(&strip_tex(&self.raw(r)));
+        if !self.preamble && self.b.quiet == 0 && text.chars().any(char::is_alphanumeric) {
+            self.b.doc.emphasis.push(Emph { text, span: self.span(r.0, r.1), section: self.b.section() });
         }
     }
 
@@ -883,7 +897,12 @@ impl Parser<'_, '_> {
         let class = env_class(&env);
         let prev = self.b.env();
         if class != EnvClass::None {
-            self.opt();
+            // The optional title of a definition names what it defines.
+            if let Some(o) = self.opt() {
+                if class == EnvClass::Definition {
+                    self.emphasis(o);
+                }
+            }
             self.b.set_env(class);
         }
         self.b.brk();
@@ -1023,6 +1042,15 @@ mod tests {
         let d = doc("Call \\texttt{run\\_all} on \\ourtool{} now.\n");
         assert_eq!(d.code_spans[0].text, "run_all");
         assert_eq!(d.sentences[0].text, "Call `run_all` on ∗ now.");
+    }
+
+    #[test]
+    fn emphasis_and_definition_titles_are_recorded() {
+        let d =
+            doc("A \\emph{bridge} is an adapter.\n\\begin{definition}[Stage key]\nThe \\textbf{far end} of a key.\n\\end{definition}\n");
+        let e: Vec<&str> = d.emphasis.iter().map(|e| e.text.as_str()).collect();
+        assert_eq!(e, ["bridge", "Stage key", "far end"]);
+        assert_eq!(d.sentences[0].text, "A bridge is an adapter.");
     }
 
     #[test]

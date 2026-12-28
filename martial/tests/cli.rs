@@ -96,3 +96,37 @@ fn mcp_server_over_stdio() {
     assert_eq!(lines[0]["id"], 1);
     assert_eq!(lines[1]["result"]["structuredContent"]["verdict"], "clean");
 }
+
+#[test]
+fn terms_prints_a_graph_that_check_reads() {
+    let out = martial().args(["terms", "examples/terminology/glossary.md", "--scope", "own", "--name", "queue"]).output().unwrap();
+    assert_eq!(out.status.code(), Some(0));
+    let v: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
+    assert_eq!(v["version"], "martial-terms/v0");
+    assert_eq!(v["name"], "queue");
+    let terms: Vec<&str> = v["terms"].as_array().unwrap().iter().map(|t| t["term"].as_str().unwrap()).collect();
+    assert_eq!(terms, ["slot", "holder", "release", "window", "profile"]);
+    assert_eq!(v["terms"][1]["scope"], "own");
+    assert_eq!(v["terms"][1]["definition"], "The run that owns a slot.");
+    assert_eq!(v["terms"][1]["source"], "examples/terminology/glossary.md:8");
+    assert!(String::from_utf8(out.stderr).unwrap().contains("5 term(s): 0 accepted, 5 own"));
+
+    // The printed graph gives the same report as the glossary it was built from.
+    let dir = std::env::temp_dir().join(format!("martial-graph-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let graph = dir.join("queue.terms.json");
+    std::fs::write(&graph, &out.stdout).unwrap();
+    let report = |own: &str| -> serde_json::Value {
+        let args = ["check", "examples/terminology/note.md", "--no-sidecar", "--profile", "general", "--own-terms", own, "--json"];
+        serde_json::from_slice(&martial().args(args).output().unwrap().stdout).unwrap()
+    };
+    let (a, b) = (report(graph.to_str().unwrap()), report("examples/terminology/glossary.md"));
+    assert_eq!(a["problems"], b["problems"]);
+    assert_eq!(a["problems"].as_array().unwrap().len(), 4);
+    std::fs::remove_dir_all(&dir).ok();
+
+    assert_eq!(code(&["terms"]), 2);
+    assert_eq!(code(&["terms", "no/such/glossary.md"]), 2);
+    assert_eq!(code(&["terms", "examples/terminology/glossary.md", "--scope", "theirs"]), 2);
+    assert_eq!(code(&["check", "examples/clean/note.md", "--terms", "no/such/terms.txt"]), 2);
+}

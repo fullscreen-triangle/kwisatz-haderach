@@ -10,6 +10,7 @@ It has no model inside: you write, and martial judges.
 
 1. Read the guide once: call the MCP tool `martial_guide`, or run `martial guide`.
 2. Save a copy of the file, then run `martial check FILE --profile manuscript|software-doc|general`.
+   When the user names the readers or the repository has a glossary, add `--terms` for the terms the readers hold and `--own-terms` for the project's own terms.
 3. Fix the problems marked `[agent]` from the top down. Never invent a citation, number, quote or expansion to clear one.
 4. Run it again with `--against` the saved copy, and repeat until the verdict is `clean` or only `[author]` problems remain.
 5. Report the verdict, what you fixed, and every `[author]` problem to the user. An `incomplete` verdict is not clean.

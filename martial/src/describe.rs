@@ -15,7 +15,7 @@ pub const PURPOSE: &str = "martial reviews prose that you (an AI agent) are aske
 
 pub const WORKFLOW: &[&str] = &[
     "1. Pick the profile for the task: manuscript, software-doc or general (see profiles).",
-    "2. Run `martial check FILE --profile P` (add --repo, --sources as the profile needs). Keep a copy of FILE before editing.",
+    "2. Run `martial check FILE --profile P` (add --repo, --sources as the profile needs; add --terms for the terms the readers hold and --own-terms for the project's glossary). Keep a copy of FILE before editing.",
     "3. Fix the problems with by=agent, most load-bearing first (the list is ranked). Never invent a citation, a number or an expansion to make a problem go away.",
     "4. For each cited claim, add a sidecar evidence entry whose quote is copied verbatim from the source (`martial claims FILE --skeleton` starts the sidecar).",
     "5. Run `martial check FILE --against COPY`: drift problems catch numbers, citations and claim strength your edit changed.",
@@ -33,6 +33,7 @@ fn checks() -> Value {
         "evidence.quotes" => "every cited claim has a sidecar quote that occurs verbatim in the cited source (needs --sources)",
         "code.identifiers" => "every path, identifier and flag in inline code exists in the repository (needs a repository)",
         "code.commands" => "every npm script, Cargo package/binary/example, make target and script file in a shell command exists",
+        "terminology" => "with --terms or --own-terms: every own term is introduced before it is used; no sentence explains, expands or redefines a term the audience holds",
         "drift" => "with --against: no new number or citation without a verified quote, no claim made stronger, no number or claim silently removed",
         "sidecar" => "every sidecar entry is valid and matches the document",
         _ => "",
@@ -48,11 +49,12 @@ pub fn json() -> Value {
         "workflow": WORKFLOW,
         "guide": "`martial guide` (MCP: martial_guide) prints the full guide for AI agents",
         "commands": {
-            "check": "martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--json | --annotate github]",
+            "check": "martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--terms GRAPH]... [--own-terms GRAPH]... [--json | --annotate github]",
+            "terms": "martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]   (prints a term graph as JSON; a SOURCE is a glossary, a term list, an N-Triples file, a document or a directory)",
             "guide": "martial guide",
             "claims": "martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]",
             "describe": "martial describe [--json]",
-            "mcp": "martial mcp   (Model Context Protocol server on stdin/stdout: tools martial_check, martial_claims, martial_describe)",
+            "mcp": "martial mcp   (Model Context Protocol server on stdin/stdout: tools martial_check, martial_claims, martial_terms, martial_guide, martial_describe)",
         },
         "exit_codes": {"0": "clean", "1": "violated", "2": "usage or input error", "3": "undecided or incomplete — not a pass"},
         "statuses": {"violated": "a decidable check failed", "undecided": "the check fired but cannot decide; the message says what would decide it"},
@@ -71,9 +73,26 @@ pub fn json() -> Value {
                 "sources": "directory of source texts, one <citation-key>.txt (or .md/.tex) per cited source; relative to the sidecar",
                 "repo": "repository root for software-doc checks; relative to the sidecar",
                 "terms": "{\"ABC\": \"why the audience needs no expansion\"} — acronyms that need no expansion",
+                "terminology": "{\"accepted\": [\"graph or glossary\"], \"own\": [\"graph or glossary\"]} — the term graphs the document is judged against; paths relative to the sidecar",
                 "evidence": "[{\"claim\": \"text of the sentence\", \"source\": \"key\", \"quote\": \"verbatim passage, >= 20 characters\"} | {\"claim\": ..., \"within\": \"label or #anchor\"} | {\"claim\": ..., \"not_a_claim\": \"reason\"}]",
                 "waivers": "[{\"code\": \"<waivable code>\", \"text\": \"sentence fragment or token\", \"reason\": \"why\"}] — waived problems stay visible in the report",
             },
+        },
+        "term_graph": {
+            "version": crate::terms::VERSION,
+            "scopes": {"accepted": "the audience holds the term: a text may use it unexplained", "own": "the term is the project's: a text introduces it before using it"},
+            "keys": {
+                "term": "the term, as written",
+                "also": "other forms: synonyms and short forms; a form with capitals after its first letter is matched with its capitals",
+                "scope": "accepted | own; when absent, the scope the graph was passed in",
+                "definition": "what the term means",
+                "senses": "[{\"in\": \"context\", \"meaning\": \"...\"}] when a source gives the term several meanings",
+                "uses": "sentences that use the term",
+                "related": "terms a source states it is related to",
+                "source": "file:line the term was read from; a text that links to that file introduces the term by reference",
+            },
+            "sources": "Markdown glossary tables and `**term**: meaning` lines; LaTeX \\newacronym and \\newglossaryentry; .txt lists (`term`, `term: meaning`, `term (short): meaning`); .nt N-Triples (label, altLabel, definition, broader, related); terms a document sets off in a sentence that says what they mean; acronyms given with their long form",
+            "use_rule": "a word counts as the term when its sentence shares a content word with one of the term's meanings, or two with a recorded use; when the word is written with capitals; when the term's words hold another term; or when the text itself introduces the term. Other uses are reported as not judged.",
         },
         "lexicon": {
             "hedges": lexicon::HEDGES,
@@ -87,6 +106,12 @@ pub fn json() -> Value {
             "strength_plus1": lexicon::MODERATE,
             "strength_minus1": lexicon::WEAK,
             "common_acronyms": lexicon::COMMON_ACRONYMS,
+            "defining_after": lexicon::DEFINING_AFTER,
+            "defining_before": lexicon::DEFINING_BEFORE,
+            "defining_object": lexicon::DEFINING_OBJECT,
+            "glossary_term_headers": lexicon::TERM_HEADERS,
+            "glossary_meaning_headers": lexicon::MEANING_HEADERS,
+            "glossary_other_form_headers": lexicon::SHORT_HEADERS,
         },
     })
 }
@@ -97,10 +122,11 @@ pub fn text() -> String {
         o.push_str(&format!("  {w}\n"));
     }
     o.push_str("\nCommands\n");
-    o.push_str("  martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--json]\n");
+    o.push_str("  martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--terms GRAPH]... [--own-terms GRAPH]... [--json]\n");
+    o.push_str("  martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]   (prints a term graph)\n");
     o.push_str("  martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]\n");
     o.push_str("  martial describe [--json]      (--json adds the sidecar schema and every word list)\n");
-    o.push_str("  martial mcp                    (MCP server on stdio: martial_check, martial_claims, martial_describe)\n");
+    o.push_str("  martial mcp                    (MCP server on stdio: martial_check, martial_claims, martial_terms, martial_guide, martial_describe)\n");
     o.push_str("\nExit codes: 0 clean · 1 violated · 2 usage/input error · 3 undecided or incomplete (not a pass)\n");
     o.push_str("\nProfiles\n");
     for p in Profile::ALL {

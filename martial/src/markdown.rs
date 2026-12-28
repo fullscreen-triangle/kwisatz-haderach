@@ -2,7 +2,7 @@
 //! quotes, tables, fenced code) and the inline elements the checks read (code spans,
 //! links, images, footnotes, Pandoc citations).
 
-use crate::doc::{Builder, Cite, CodeBlock, CodeSpan, Kind, Link, Pos, Span};
+use crate::doc::{Builder, Cite, CodeBlock, CodeSpan, Emph, Kind, Link, Pos, Row, Span};
 
 /// An open code fence: its character, its length, the info-string language, the lines so far.
 type Fence = (char, usize, String, Vec<(String, Pos)>);
@@ -108,7 +108,13 @@ pub fn read(b: &mut Builder, file: u16, text: &str) {
         // Table row: inline elements count, prose does not.
         if trimmed.starts_with('|') {
             b.brk();
-            inline(b, file, i, indent, trimmed, Emit::Quiet);
+            let mut row = String::new();
+            inline(b, file, i, indent, trimmed, Emit::Into(&mut row));
+            emphasis(b, file, i, indent, trimmed);
+            if row.chars().any(char::is_alphanumeric) {
+                let span = Span { start: pos(i, indent), end: pos(i, line.chars().count().max(1) - 1) };
+                b.doc.rows.push(Row { text: crate::doc::collapse(&row), span, section: b.section() });
+            }
             b.brk();
             i += 1;
             continue;
@@ -169,6 +175,7 @@ pub fn read(b: &mut Builder, file: u16, text: &str) {
                 rest.strip_prefix("[ ] ").or_else(|| rest.strip_prefix("[x] ")).or_else(|| rest.strip_prefix("[X] ")).unwrap_or(rest);
             let col = indent + trimmed[..trimmed.len() - rest.len()].chars().count();
             inline(b, file, i, col, rest, Emit::Text);
+            emphasis(b, file, i, col, rest);
             b.ch(' ', pos(i, line.chars().count()));
             i += 1;
             continue;
@@ -182,11 +189,88 @@ pub fn read(b: &mut Builder, file: u16, text: &str) {
             body = r2;
         }
         inline(b, file, i, col, body, Emit::Text);
+        emphasis(b, file, i, col, body);
         b.ch(' ', pos(i, line.chars().count()));
         i += 1;
     }
     if let Some((_, _, lang, body)) = fence {
         b.doc.code_blocks.push(CodeBlock { lang, lines: body, section: b.section() });
+    }
+}
+
+/// Records the emphasised runs of `s` (`*x*`, `**x**`, `_x_`), which starts at character
+/// column `col0` of `line`. Emphasis that spans lines is not seen.
+fn emphasis(b: &mut Builder, file: u16, line: usize, col0: usize, s: &str) {
+    let cs: Vec<char> = s.chars().collect();
+    let pos = |k: usize| Pos { file, line: line as u32 + 1, col: (col0 + k) as u32 + 1 };
+    let run = |k: usize, c: char| cs[k..].iter().take_while(|&&x| x == c).count();
+    // The index after the code span that opens at `k`, or after its backticks when it never closes.
+    let skip_code = |k: usize| -> usize {
+        let n = run(k, '`');
+        let mut j = k + n;
+        while j < cs.len() {
+            if cs[j] == '`' {
+                let m = run(j, '`');
+                if m == n {
+                    return j + m;
+                }
+                j += m;
+            } else {
+                j += 1;
+            }
+        }
+        k + n
+    };
+    let mut k = 0;
+    while k < cs.len() {
+        let c = cs[k];
+        match c {
+            '\\' => k += 2,
+            '`' => k = skip_code(k),
+            '*' | '_' => {
+                let n = run(k, c);
+                let opens = cs.get(k + n).is_some_and(|x| !x.is_whitespace()) && (c == '*' || k == 0 || !cs[k - 1].is_alphanumeric());
+                if !opens || n > 3 {
+                    k += n;
+                    continue;
+                }
+                let mut j = k + n;
+                let mut close = None;
+                while j < cs.len() {
+                    match cs[j] {
+                        '\\' => j += 2,
+                        '`' => j = skip_code(j),
+                        x if x == c => {
+                            let m = run(j, c);
+                            let after = cs.get(j + m).copied();
+                            let closes = !cs[j - 1].is_whitespace() && (c == '*' || !after.is_some_and(char::is_alphanumeric));
+                            if m >= n && closes {
+                                close = Some(j);
+                                break;
+                            }
+                            j += m;
+                        }
+                        _ => j += 1,
+                    }
+                }
+                match close {
+                    Some(j) => {
+                        let text: String = cs[k + n..j].iter().filter(|x| !matches!(x, '*' | '_' | '`')).collect();
+                        let text = strip_links(&text);
+                        if text.chars().any(char::is_alphanumeric) {
+                            b.doc.emphasis.push(Emph {
+                                text: crate::doc::collapse(&text),
+                                span: Span { start: pos(k + n), end: pos(j - 1) },
+                                section: b.section(),
+                            });
+                        }
+                        k = j + n;
+                    }
+                    None => k += n,
+                }
+            }
+            _ => k += 1,
+        }
     }
 }
 
@@ -488,7 +572,7 @@ pub fn anchors_of(text: &str) -> Vec<String> {
     out.into_iter().map(|s| s.0).collect()
 }
 
-fn strip_links(s: &str) -> String {
+pub(crate) fn strip_links(s: &str) -> String {
     let cs: Vec<char> = s.chars().collect();
     let mut out = String::new();
     let mut k = 0;
@@ -550,6 +634,19 @@ mod tests {
         assert_eq!(d.code_blocks[0].lang, "bash");
         assert_eq!(d.code_blocks[0].lines[0].0, "npm run build");
         assert_eq!(d.code_spans[0].text, "--flag");
+    }
+
+    #[test]
+    fn emphasis_and_table_rows_are_recorded_for_terminology() {
+        let d = doc("A *bridge* is an **adapter of one engine**; `*not*` this, nor snake_case_name.\n\n- See [the *ledger*](l.md) and _a view_.\n\n| **act** | one statement |\n|---|---|\n| `x` | a *stage* |\n");
+        let e: Vec<&str> = d.emphasis.iter().map(|e| e.text.as_str()).collect();
+        assert_eq!(e, ["bridge", "adapter of one engine", "ledger", "a view", "act", "stage"]);
+        assert_eq!((d.emphasis[0].span.start.line, d.emphasis[0].span.start.col), (1, 4));
+        let rows: Vec<&str> = d.rows.iter().map(|r| r.text.as_str()).collect();
+        assert_eq!(rows, ["| act | one statement |", "| `x` | a stage |"]);
+        assert_eq!(d.rows[1].span.start.line, 7);
+        // Rows are not sentences: no other check reads them.
+        assert!(d.sentences.iter().all(|s| !s.text.contains("statement")));
     }
 
     #[test]

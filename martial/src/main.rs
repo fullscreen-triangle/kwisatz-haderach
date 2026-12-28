@@ -9,7 +9,8 @@ use martial::Request;
 const USAGE: &str = "usage:
   martial check FILE|- [--profile manuscript|software-doc|general] [--format md|tex]
                 [--sidecar FILE] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD]
-                [--json | --annotate github]
+                [--terms GRAPH]... [--own-terms GRAPH]... [--json | --annotate github]
+  martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]
   martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]
   martial guide
   martial describe [--json]
@@ -56,6 +57,8 @@ fn parse(args: &[String], command: &str) -> Result<Args, String> {
             "--sources" if command == "check" => a.req.sources = Some(PathBuf::from(value(&mut i, arg)?)),
             "--repo" if command == "check" => a.req.repo = Some(PathBuf::from(value(&mut i, arg)?)),
             "--against" if command == "check" => a.req.against = Some(PathBuf::from(value(&mut i, arg)?)),
+            "--terms" if command == "check" => a.req.terms.push(PathBuf::from(value(&mut i, arg)?)),
+            "--own-terms" if command == "check" => a.req.own_terms.push(PathBuf::from(value(&mut i, arg)?)),
             "--annotate" if command == "check" => match value(&mut i, arg)?.as_str() {
                 "github" => a.github = true,
                 v => return Err(format!("unknown annotation format {v:?}; github")),
@@ -129,6 +132,45 @@ fn main() -> ExitCode {
                         print!("{}", r.text());
                     }
                     ExitCode::from(r.verdict.exit_code() as u8)
+                }
+                Err(e) => fail(&e),
+            }
+        }
+        "terms" => {
+            let mut req =
+                martial::terms::BuildRequest { sources: vec![], uses_from: vec![], scope: martial::terms::Scope::Accepted, name: None };
+            let mut i = 0;
+            while i < rest.len() {
+                let arg = rest[i].as_str();
+                let mut value = || -> Result<String, String> {
+                    i += 1;
+                    rest.get(i).cloned().ok_or(format!("{arg} needs a value"))
+                };
+                let step = match arg {
+                    "--scope" => value().and_then(|v| {
+                        martial::terms::Scope::parse(&v).map(|s| req.scope = s).ok_or(format!("unknown scope {v:?}; accepted or own"))
+                    }),
+                    "--uses-from" => value().map(|v| req.uses_from.push(PathBuf::from(v))),
+                    "--name" => value().map(|v| req.name = Some(v)),
+                    "--json" => Ok(()),
+                    _ if arg.starts_with("--") => Err(format!("unknown option {arg} for terms")),
+                    _ => {
+                        req.sources.push(PathBuf::from(arg));
+                        Ok(())
+                    }
+                };
+                if let Err(e) = step {
+                    return fail(&e);
+                }
+                i += 1;
+            }
+            match martial::terms::build(&req) {
+                Ok(b) => {
+                    println!("{}", serde_json::to_string_pretty(&b).unwrap());
+                    for line in &b.summary {
+                        eprintln!("martial terms: {line}");
+                    }
+                    ExitCode::SUCCESS
                 }
                 Err(e) => fail(&e),
             }

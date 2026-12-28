@@ -1,0 +1,5 @@
+{
+  "version": "martial/v0",
+  "profile": "general",
+  "terminology": { "accepted": ["accepted.txt"], "own": ["glossary.md"] }
+}

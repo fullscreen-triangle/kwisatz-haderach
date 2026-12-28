@@ -12,6 +12,7 @@ An agent can therefore tell whether its edits helped, and two agents reviewing o
 martial check paper.tex --profile manuscript
 martial check README.md --profile software-doc --repo .
 martial check README.md --against README.orig.md --json
+martial check README.md --terms field.txt --own-terms docs/glossary.md
 martial claims paper.tex --skeleton
 martial describe
 ```
@@ -82,6 +83,33 @@ It sits beside the document as `<stem>.martial.json`; for example `paper.martial
   Words in inline code are mentioned, not used, so martial does not read them as claims.
 - A waiver applies only to codes marked waivable, stays visible in the report, and becomes a problem itself once nothing matches it.
 
+## Terminology
+
+A text is written for readers who hold some terms and not others.
+martial takes that as a graph of terms in two scopes and reads the text against it.
+
+```bash
+martial check README.md --terms field.txt --own-terms docs/glossary.md
+martial terms docs/glossary.md --scope own --uses-from docs
+```
+
+- `--terms` names the terms the readers accept. A sentence that defines or expands one is reported as `accepted_term_explained`.
+- `--own-terms` names the project's own terms. A term the text uses before introducing it is reported as `term_not_introduced`.
+- A word in both scopes is the author's to settle, and is reported as `accepted_term_redefined`.
+
+A text introduces a term by setting it off in a sentence that uses it, or by naming a section after it.
+It can also say so in words, as in "we call these adapters bridges", or link to the file that defines the term before the first use.
+
+A graph is read from a Markdown glossary table, LaTeX glossary entries, a plain list of terms, or an N-Triples file of labels and definitions.
+A document given as a source contributes the terms it defines.
+`martial terms` prints the graph as JSON, with each term's meanings and sentences that use it, and writes no file.
+The sidecar key `terminology` names the graphs, so that `martial check` finds them without options.
+
+martial reads no meaning. It decides whether a word is used as the term by the words around it.
+A use counts when its sentence shares a content word with one of the term's meanings.
+The meaning that shares most is the sense the report gives, and the report lists every other use as not judged.
+With an accepted graph, `undefined_acronym` is not reported for a short form the readers hold.
+
 ## Calling it from an agent
 
 [AGENT_GUIDE.md](AGENT_GUIDE.md) is written for an agent that has never seen martial.
@@ -89,7 +117,7 @@ It covers when to use it, the loop, what to do with every code, the rules an age
 The binary carries it: `martial guide` prints it, and the Model Context Protocol (MCP) tool `martial_guide` returns it.
 
 The binary has no network access and opens no port.
-`martial mcp` serves MCP on stdin and stdout with four tools: `martial_check`, `martial_claims`, `martial_guide` and `martial_describe`.
+`martial mcp` serves MCP on stdin and stdout with five tools: `martial_check`, `martial_claims`, `martial_terms`, `martial_guide` and `martial_describe`.
 Register it with an agent:
 
 ```bash
@@ -138,6 +166,7 @@ The examples are part of the contract. Each one in [examples](examples) must pro
 | [software-doc](examples/software-doc/repo/README.md) | missing flags, scripts, examples and make targets; terms and a waiver |
 | [manuscript](examples/manuscript/paper.tex) | `\input` files, bibliography keys, verified and failed quotes, abstract claims |
 | [drift](examples/drift/after.md) | an edit that strengthened claims, changed numbers and added a citation |
+| [terminology](examples/terminology/note.md) | own terms used before they are introduced, accepted terms explained, a word in both scopes |
 | [clean](examples/clean/note.md) | a clean verdict |
 
 CI runs the tests on Linux, macOS and Windows, and runs martial on this README, the agent guide and the skill.
@@ -149,8 +178,11 @@ It also runs the action on clean documents, which must pass, and on the drift ex
 Working:
 - Markdown and LaTeX readers, including `\input`, theorem-like environments, floats, footnotes and code.
 - The `manuscript`, `software-doc` and `general` profiles, with the sidecar, drift checks, the command line and the MCP server.
+- Term graphs and the terminology check, for Markdown and LaTeX texts.
 
 Not yet:
 - reStructuredText and plain-text readers.
 - Sources other than plain text, such as PDF.
 - Calibrated thresholds for the word lists.
+- Terminology in LaTeX tables, and term graphs from Turtle or other serialisations than N-Triples.
+- A reading of sense beyond shared words: a term used in an unlisted sense is not detected.

@@ -167,6 +167,23 @@ pub struct Link {
     pub section: usize,
 }
 
+/// Text the source sets off: `*x*`, `**x**`, `\emph{x}`, `\textbf{x}`, or the title of a
+/// definition. A text introduces a term by setting it off where it says what it means.
+#[derive(Clone, Debug)]
+pub struct Emph {
+    pub text: String,
+    pub span: Span,
+    pub section: usize,
+}
+
+/// One row of a table. Rows are not sentences: only the terminology check reads them.
+#[derive(Clone, Debug)]
+pub struct Row {
+    pub text: String,
+    pub span: Span,
+    pub section: usize,
+}
+
 #[derive(Clone, Debug)]
 pub struct Document {
     pub format: Format,
@@ -193,6 +210,8 @@ pub struct Document {
     /// Acronyms the document defines through a glossary package (`\newacronym`).
     pub acronyms: Vec<String>,
     pub math: Vec<(Pos, String)>,
+    pub emphasis: Vec<Emph>,
+    pub rows: Vec<Row>,
     pub notes: Vec<String>,
 }
 
@@ -285,6 +304,8 @@ impl Builder {
                 bib_items: vec![],
                 acronyms: vec![],
                 math: vec![],
+                emphasis: vec![],
+                rows: vec![],
                 notes: vec![],
             },
             toks: vec![],
