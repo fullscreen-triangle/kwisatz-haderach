@@ -108,7 +108,10 @@ The sidecar key `terminology` names the graphs, so that `martial check` finds th
 martial reads no meaning. It decides whether a word is used as the term by the words around it.
 A use counts when its sentence shares a content word with one of the term's meanings.
 The meaning that shares most is the sense the report gives, and the report lists every other use as not judged.
+With `--json` the report names, for each term the text uses, its state, the place of the use that state is about, and the sentence.
+A program that reads many texts can count from this in how many a term is used without an introduction.
 With an accepted graph, `undefined_acronym` is not reported for a short form the readers hold.
+A word that the project's graph and the readers' graph give the same meaning is the readers': it needs no introduction.
 
 ## Calling it from an agent
 

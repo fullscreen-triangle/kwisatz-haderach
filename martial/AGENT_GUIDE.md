@@ -213,9 +213,11 @@ The message of `term_not_introduced` gives the meaning the use matched, with the
 It also names the further terms that meaning rests on, when the text has not introduced them either.
 Use that meaning to write the introduction, or to say the thing in words the readers hold.
 With `--json`, the field `terminology` lists every term the text uses, with its state and where the text introduces it.
+It also gives the place of the use that state is about and its sentence, for a program that counts uses over many texts.
 
 A waiver for one of these codes must give the term itself as its `text`.
 With an accepted graph, martial does not report `undefined_acronym` for a short form the readers hold.
+A word that the project's graph and the readers' graph give the same meaning is the readers': it needs no introduction, and its state is `accepted`.
 
 ## Words that are mentioned, not used
 

@@ -92,6 +92,7 @@ pub fn json() -> Value {
                 "source": "file:line the term was read from; a text that links to that file introduces the term by reference",
             },
             "sources": "Markdown glossary tables and `**term**: meaning` lines; LaTeX \\newacronym and \\newglossaryentry; .txt lists (`term`, `term: meaning`, `term (short): meaning`); .nt N-Triples (label, altLabel, definition, broader, related); terms a document sets off in a sentence that says what they mean; acronyms given with their long form",
+            "report": "with --json, terminology.used lists each term the text uses: term, scope, uses, first (where the sentence of its first use starts), at (where the term stands in the use the state is about), sentence (that sentence or table row as read), state (accepted | defined here | introduced | by reference | introduced later | not introduced | not judged), introduced, read_as, rests_on",
             "use_rule": "a word counts as the term when its sentence shares a content word with one of the term's meanings, or two with a recorded use; when the word is written with capitals; when the term's words hold another term; or when the text itself introduces the term. Other uses are reported as not judged.",
         },
         "lexicon": {

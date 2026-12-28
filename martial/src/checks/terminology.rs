@@ -28,15 +28,20 @@ pub struct TermUse {
     pub term: String,
     pub scope: Scope,
     pub uses: usize,
-    /// Where the text first uses it.
+    /// Where the sentence of its first use starts.
     pub first: String,
+    /// Where the term stands in the use the state is about: the first judged use the text had
+    /// not settled, or else the first use.
+    pub at: String,
+    /// The sentence or table row of that use, as it was read.
+    pub sentence: String,
     /// `accepted`, `defined here`, `introduced`, `by reference`, `introduced later`,
     /// `not introduced` or `not judged`.
     pub state: &'static str,
     /// Where the text introduces it, or links to the file that defines it.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub introduced: Option<String>,
-    /// The sense the first judged use is read in, when the graph gives the term several.
+    /// The sense the use at `at` is read in, when the graph gives the term several.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub read_as: Option<String>,
     /// Own terms its meaning names that the text has not introduced by its first use.
@@ -102,18 +107,47 @@ fn locate(doc: &Document, span: Span, word: &str, nth: usize) -> Option<Pos> {
     None
 }
 
+/// Where the term of `hit` stands in the source of its unit.
+fn seat(doc: &Document, u: &Unit, hit: &Hit) -> Option<Pos> {
+    let word = &u.toks.parts[hit.start].low;
+    let nth = u.toks.parts[..hit.start].iter().filter(|q| q.low == *word).count();
+    locate(doc, u.span, word, nth)
+}
+
+/// The use a report names: where the term stands, and its unit as read.
+fn use_of(doc: &Document, u: &Unit, hit: &Hit) -> (String, String) {
+    let at = doc.at(seat(doc, u, hit).unwrap_or(u.span.start));
+    (at, u.text.split_whitespace().collect::<Vec<_>>().join(" "))
+}
+
 /// A problem about the term at `hit`: located at the term, quoting the unit.
 fn at_hit(doc: &Document, code: &'static str, u: &Unit, hit: &Hit, message: String, key: String) -> Problem {
     let mut p = problem(doc, code, u.span, u.section, message, key);
-    let word = &u.toks.parts[hit.start].low;
-    let nth = u.toks.parts[..hit.start].iter().filter(|q| q.low == *word).count();
-    if let Some(pos) = locate(doc, u.span, word, nth) {
+    if let Some(pos) = seat(doc, u, hit) {
         p.at = doc.at(pos);
         p.line = pos.line;
         p.col = pos.col;
         p.order = (pos.file as u32, pos.line, pos.col);
     }
     p
+}
+
+/// True when two meanings are made of the same content words.
+fn same(a: &str, b: &str) -> bool {
+    let words = content(&toks(a));
+    !words.is_empty() && words == content(&toks(b))
+}
+
+/// A context after "reads as": "in hinde" for the context "hinde", and "in synthesis" as it is.
+fn within(context: &str) -> String {
+    let low = context.to_lowercase();
+    if ["in ", "for ", "as ", "of "].iter().any(|p| low.starts_with(p)) {
+        let mut rest = context.chars();
+        let first: String = rest.next().into_iter().flat_map(char::to_lowercase).collect();
+        format!("{first}{}", rest.as_str())
+    } else {
+        format!("in {context}")
+    }
 }
 
 fn times(n: usize) -> String {
@@ -278,14 +312,17 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
     for &k in &order {
         let t = &g.terms[k];
         let list = &uses[&k];
-        let (first_u, _) = list[0];
+        let (first_u, first_h) = list[0];
         let first = doc.at(units[first_u].span.start);
+        let (mut at, mut sentence) = use_of(doc, &units[first_u], &units[first_u].hits[first_h]);
         if g.scope(k) == Scope::Accepted {
             report.used.push(TermUse {
                 term: t.term.clone(),
                 scope: Scope::Accepted,
                 uses: list.len(),
                 first,
+                at,
+                sentence,
                 state: "accepted",
                 introduced: None,
                 read_as: None,
@@ -296,7 +333,7 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
         let ground = settled(k);
         let open: Vec<(usize, usize)> = list.iter().copied().filter(|&(ui, _)| ground.as_ref().is_none_or(|s| ui < s.0)).collect();
         let hit = open.iter().copied().find_map(|(ui, hi)| judged(k, &units[ui], &units[ui].hits[hi]).map(|r| (ui, hi, r)));
-        let state = match (&ground, open.is_empty(), &hit) {
+        let mut state = match (&ground, open.is_empty(), &hit) {
             (Some(s), true, _) => s.1,
             (_, _, None) => "not judged",
 
@@ -315,6 +352,7 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
             let named: BTreeSet<usize> = g.find(&toks(stated)).into_iter().filter_map(|h| h.slot.own).filter(|&n| n != k).collect();
             rests_on = named.into_iter().filter(|&n| settled(n).is_none_or(|s| s.0 > ui)).map(|n| g.terms[n].term.clone()).collect();
             let u = &units[ui];
+            (at, sentence) = use_of(doc, u, &u.hits[hi]);
             let message = match &introduced {
                 Some(at) if state == "introduced later" && by_link => {
                     format!("\"{}\" is used here, but the text links to the file that defines it only at {at}; move the link before this first use", t.term)
@@ -324,7 +362,7 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
                 }
                 _ => {
                     let means = match sense {
-                        Some(s) => format!("Here it reads as in {}: \"{}\"", s.context, truncate(&s.meaning, MEANING)),
+                        Some(s) => format!("Here it reads as {}: \"{}\"", within(&s.context), truncate(&s.meaning, MEANING)),
                         None => format!("It means {}", meaning(g, k)),
                     };
                     // The evidence for reading the word as the term: the words the sentence shares with that meaning.
@@ -344,13 +382,26 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
                     m
                 }
             };
-            out.problems.push(at_hit(doc, "term_not_introduced", u, &u.hits[hi], message, t.term.clone()));
+            // The readers hold the same word with the same meaning: there is nothing to introduce.
+            if u.hits[hi].slot.accepted.is_some_and(|a| same(stated, &g.terms[a].definition)) {
+                state = "accepted";
+                rests_on.clear();
+            } else {
+                out.problems.push(at_hit(doc, "term_not_introduced", u, &u.hits[hi], message, t.term.clone()));
+            }
+        }
+        if read_as.is_none() {
+            // A term the text settled before using it: the sense its first use is read in.
+            let sense = g.reading(k, &units[first_u].words).and_then(|r| r.sense).and_then(|i| t.senses.get(i));
+            read_as = sense.map(|s| s.context.clone());
         }
         report.used.push(TermUse {
             term: t.term.clone(),
             scope: Scope::Own,
             uses: list.len(),
             first,
+            at,
+            sentence,
             state,
             introduced,
             read_as,
@@ -373,7 +424,8 @@ pub fn terminology(ctx: &Ctx, out: &mut Out) {
         let name = &g.terms[a].term;
         let beside: BTreeSet<usize> = u.hits.iter().filter(|o| o.start != h.start).flat_map(|o| o.slot.each()).collect();
         let theirs = reach_of(a);
-        let (code, message) = if let Some(own) = slot.own {
+        let other = slot.own.filter(|&own| !g.terms[own].senses.is_empty() || !same(&g.terms[own].definition, &g.terms[a].definition));
+        let (code, message) = if let Some(own) = other {
             (
                 "accepted_term_redefined",
                 format!(

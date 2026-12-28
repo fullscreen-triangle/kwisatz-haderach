@@ -200,6 +200,12 @@ fn terminology_example() {
     assert_eq!(state("slot"), Some("introduced later"));
     assert_eq!(state("profile"), Some("introduced"));
     assert_eq!(state("scheduler"), Some("accepted"));
+    // A host that counts uses over many texts is given the place of the term and its sentence.
+    let holder = t.used.iter().find(|u| u.term == "holder").unwrap();
+    assert!(holder.at.ends_with("note.md:5:28"), "{}", holder.at);
+    assert!(holder.sentence.starts_with("When a run ends early, its holder gives the slot back"));
+    let slot = t.used.iter().find(|u| u.term == "slot" && u.scope == own).unwrap();
+    assert!(slot.first.ends_with("note.md:3:1") && slot.at.ends_with("note.md:3:28"), "{} {}", slot.first, slot.at);
     assert_eq!(r.verdict, Verdict::Violated);
 }
 
@@ -253,5 +259,42 @@ fn a_link_to_the_glossary_introduces_its_terms_and_a_waiver_names_one_term() {
     assert_eq!(listed(&r), ["term_not_introduced t.md:1"]);
     assert!(r.problems[0].message.starts_with("\"holder\""));
     assert_eq!(r.waived.len(), 1);
+    std::fs::remove_dir_all(&dir).ok();
+}
+
+#[test]
+fn a_term_the_readers_hold_with_the_same_meaning_needs_no_introduction() {
+    let dir = std::env::temp_dir().join(format!("martial-held-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    std::fs::write(
+        dir.join("glossary.md"),
+        "| Term | Meaning |\n|---|---|\n| **yield** | The amount of product a run gives, as a share of the amount the substrate allows. |\n| **holder** | The run that owns a slot. |\n",
+    )
+    .unwrap();
+    let run = |text: &str, held: &str| {
+        std::fs::write(dir.join("t.md"), text).unwrap();
+        std::fs::write(dir.join("held.txt"), held).unwrap();
+        let req = Request {
+            path: Some(dir.join("t.md")),
+            profile: Some(Profile::General),
+            terms: vec![dir.join("held.txt")],
+            own_terms: vec![dir.join("glossary.md")],
+            ..Default::default()
+        };
+        check(&req).unwrap()
+    };
+    let own = martial::terms::Scope::Own;
+    let same = "yield: the amount of product a run gives, as a share of the amount the substrate allows\n";
+    let text = "The yield of product in the second run was low.\n";
+    // The project's glossary and the readers' graph give the word one meaning: the readers hold it.
+    let r = run(text, same);
+    assert!(r.problems.is_empty(), "{:?}", listed(&r));
+    assert_eq!(r.terminology.unwrap().used.iter().find(|u| u.scope == own).map(|u| u.state), Some("accepted"));
+    // With another meaning on the readers' side the project's term is still to be introduced.
+    let r = run(text, "yield: the stress at which a product starts to deform\n");
+    assert_eq!(listed(&r), ["term_not_introduced t.md:1"]);
+    // A text that says what such a term means explains what the readers hold; it redefines nothing.
+    let r = run("A *yield* is the amount of product a run gives, as a share of what the substrate allows.\n", same);
+    assert_eq!(listed(&r), ["accepted_term_explained t.md:1"]);
     std::fs::remove_dir_all(&dir).ok();
 }
