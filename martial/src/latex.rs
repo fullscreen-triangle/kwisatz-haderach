@@ -825,8 +825,7 @@ impl Parser<'_, '_> {
                 let mut lines: Vec<(String, Pos)> = vec![];
                 let mut cur = String::new();
                 let mut cur_pos = None;
-                for k in self.i..e {
-                    let (c, q) = self.cs[k];
+                for &(c, q) in &self.cs[self.i..e.max(self.i)] {
                     if c == '\n' {
                         if let Some(cp) = cur_pos.take() {
                             lines.push((std::mem::take(&mut cur), cp));
