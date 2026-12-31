@@ -915,6 +915,16 @@ pub fn read_tex(source: &str, name: &str, base: Option<&Path>) -> Result<Vec<Raw
             }
         }
     }
+    // and inside the document: what stands before it defines and sets up, and says nothing of a table
+    let whole = prose.len() as isize;
+    let (begins, ends) = (pfind(&full, "\\begin{document}", 0, whole), pfind(&full, "\\end{document}", 0, whole));
+    let before = if begins >= 0 { begins as usize + "\\begin{document}".chars().count() } else { 0 };
+    let after = if ends >= 0 { ends as usize } else { prose.len() };
+    for k in (0..before.min(prose.len())).chain(after..prose.len()) {
+        if prose[k] != '\n' {
+            prose[k] = ' ';
+        }
+    }
     let mut paragraphs: Vec<(usize, &[char])> = vec![];
     let (mut begun, mut i) = (0, 0);
     loop {

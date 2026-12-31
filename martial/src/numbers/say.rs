@@ -1143,14 +1143,26 @@ fn query(t: &Table, question: &str, graph: &[Value]) -> (&'static str, HashSet<S
     let mut names: HashSet<String> = t.columns.iter().map(|c| norm(&c.name)).collect();
     names.extend(t.labels.iter().map(|label| norm(label)));
     names.extend(t.columns.iter().filter(|c| c.kind == "category").flat_map(|c| c.cells.iter().map(|cell| norm(cell))));
-    for term in graph.iter().filter_map(Value::as_object) {
-        let called = [term.get("term").map_or(String::new(), shown), term.get("short").map_or(String::new(), shown)];
-        let meant = words(&term.get("definition").map_or(String::new(), shown));
-        if called.iter().any(|name| !name.is_empty() && names.contains(&norm(name))) && !wanted.is_disjoint(&meant) {
-            for name in &called {
-                wanted.extend(words(name));
+    if source == "question" {
+        // A word of a question reaches a row or a column through what the name of it means. It does so
+        // only when it is not a name of the table itself, and when one meaning alone holds it: a word
+        // that every entry uses, such as "run", singles out nothing.
+        let own: HashSet<String> = names.iter().flat_map(|name| words(name)).collect();
+        let mut held: Vec<([String; 2], HashSet<String>)> = vec![];
+        for term in graph.iter().filter_map(Value::as_object) {
+            let called = [term.get("term").map_or(String::new(), shown), term.get("short").map_or(String::new(), shown)];
+            if called.iter().any(|name| !name.is_empty() && names.contains(&norm(name))) {
+                held.push((called, words(&term.get("definition").map_or(String::new(), shown))));
             }
         }
+        let mut reached: HashSet<String> = HashSet::new();
+        for word in wanted.difference(&own) {
+            let holders: Vec<&[String; 2]> = held.iter().filter(|(_, meaning)| meaning.contains(word)).map(|(called, _)| called).collect();
+            if let [only] = holders[..] {
+                reached.extend(only.iter().flat_map(|name| words(name)));
+            }
+        }
+        wanted.extend(reached);
     }
     let cues = CUES.iter().filter(|(_, with_words)| said.iter().any(|w| listed(with_words, w))).map(|(cue, _)| *cue).collect();
     (source, wanted, cues)

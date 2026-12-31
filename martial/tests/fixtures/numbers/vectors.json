@@ -915,266 +915,11 @@
      ],
      "selection": "question",
      "says": [
-      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
-      "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
-      "conversion is higher for 6b than for 7b in both values of variant they share (97.4 ± 1.9 against 0.6 ± 0.1, 93.1 ± 1.0 against 2.5 ± 0.1)."
+      "conversion is higher for 4b than for 7b in both values of variant they share (98.1 ± 0.1 against 0.6 ± 0.1, 99.0 ± 0.0 against 2.5 ± 0.1).",
+      "conversion is higher for 10b than for 7b in both values of variant they share (98.1 ± 0.9 against 0.6 ± 0.1, 98.1 ± 0.1 against 2.5 ± 0.1).",
+      "conversion is higher for 2b than for 7b in both values of variant they share (95.6 ± 1.4 against 0.6 ± 0.1, 98.3 ± 0.6 against 2.5 ± 0.1)."
      ],
      "statements": [
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b",
-        "5b"
-       ],
-       "carried": 4,
-       "open": 0,
-       "score": 6,
-       "selected": true
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "5b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 1,
-       "score": 6,
-       "selected": true
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 6b than for 7b in both values of variant they share (97.4 ± 1.9 against 0.6 ± 0.1, 93.1 ± 1.0 against 2.5 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b",
-        "7b"
-       ],
-       "carried": 2,
-       "open": 0,
-       "score": 6,
-       "selected": true
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 5b than for 7b in both values of variant they share (5.0 ± 0.7 against 0.6 ± 0.1, 8.9 ± 0.5 against 2.5 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "5b",
-        "7b"
-       ],
-       "carried": 2,
-       "open": 0,
-       "score": 6,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "10b",
-        "5b"
-       ],
-       "carried": 4,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "4b",
-        "5b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b",
-        "8b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "10b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 1,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "3b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 4b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "4b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 8b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "8b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b",
-        "9b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "9b",
-        "5b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (98.1 ± 0.1 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5, 88.3 ± 2.0 against 47.8 ± 1.3).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "10b",
-        "6b"
-       ],
-       "carried": 3,
-       "open": 1,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 3b than for 5b in all 3 values of variant they share (14.7 ± 2.4 against 5.0 ± 0.7, 13.5 ± 0.6 against 8.9 ± 0.5, 88.8 ± 1.7 against 16.2 ± 0.1).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "3b",
-        "5b"
-       ],
-       "carried": 3,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
       {
        "kind": "dominates",
        "text": "conversion is higher for 4b than for 7b in both values of variant they share (98.1 ± 0.1 against 0.6 ± 0.1, 99.0 ± 0.0 against 2.5 ± 0.1).",
@@ -1190,7 +935,7 @@
        "carried": 2,
        "open": 0,
        "score": 5,
-       "selected": false
+       "selected": true
       },
       {
        "kind": "dominates",
@@ -1207,7 +952,7 @@
        "carried": 2,
        "open": 0,
        "score": 5,
-       "selected": false
+       "selected": true
       },
       {
        "kind": "dominates",
@@ -1224,28 +969,11 @@
        "carried": 2,
        "open": 0,
        "score": 5,
-       "selected": false
+       "selected": true
       },
       {
        "kind": "dominates",
-       "text": "conversion is higher for 2b than for 5b in both values of variant they share (95.6 ± 1.4 against 5.0 ± 0.7, 98.3 ± 0.6 against 8.9 ± 0.5).",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "2b",
-        "5b"
-       ],
-       "carried": 2,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "conversion is higher for 6b than for 3b in 2 of the 3 values of variant they share; the record does not order the other 1 (97.4 ± 1.9 against 14.7 ± 2.4, 93.1 ± 1.0 against 13.5 ± 0.6).",
+       "text": "conversion is higher for 6b than for 7b in both values of variant they share (97.4 ± 1.9 against 0.6 ± 0.1, 93.1 ± 1.0 against 2.5 ± 0.1).",
        "columns": [
         "conversion",
         "ketone",
@@ -1253,44 +981,10 @@
        ],
        "rows": [
         "6b",
-        "3b"
-       ],
-       "carried": 2,
-       "open": 1,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 2b than for 6b in both values of variant they share (> 99 against 98, > 99 against 98).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "2b",
-        "6b"
+        "7b"
        ],
        "carried": 2,
        "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "dominates",
-       "text": "ee is higher for 9b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98).",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "9b",
-        "6b"
-       ],
-       "carried": 2,
-       "open": 1,
        "score": 5,
        "selected": false
       },
@@ -1347,84 +1041,36 @@
       },
       {
        "kind": "dominates",
-       "text": "conversion is higher for 4b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (99.0 ± 0.0 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5).",
+       "text": "conversion is higher for 5b than for 7b in both values of variant they share (5.0 ± 0.7 against 0.6 ± 0.1, 8.9 ± 0.5 against 2.5 ± 0.1).",
        "columns": [
         "conversion",
         "ketone",
         "variant"
        ],
        "rows": [
-        "4b",
-        "6b"
+        "5b",
+        "7b"
        ],
        "carried": 2,
-       "open": 1,
+       "open": 0,
        "score": 5,
        "selected": false
       },
       {
        "kind": "dominates",
-       "text": "conversion is higher for 8b than for 5b in 2 of the 3 values of variant they share; the record does not order the other 1 (7.4 ± 0.1 against 5.0 ± 0.7, 20.4 ± 0.4 against 8.9 ± 0.5).",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
        "columns": [
         "conversion",
         "ketone",
         "variant"
        ],
        "rows": [
-        "8b",
-        "5b"
-       ],
-       "carried": 2,
-       "open": 1,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "spread",
-       "text": "ee for 6b runs from 97 (S19V/T285A) to 99 (N123M/T285A/A371P) over 4 values of variant.",
-       "columns": [
-        "ee",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b"
-       ],
-       "carried": 4,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "spread",
-       "text": "conversion for 6b runs from 47.8 ± 1.3 (N123M/T285A/A371P) to 97.4 ± 1.9 (3FCR-4M) over 4 values of variant.",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
-        "6b"
-       ],
-       "carried": 4,
-       "open": 0,
-       "score": 5,
-       "selected": false
-      },
-      {
-       "kind": "spread",
-       "text": "conversion for 5b runs from 3.3 ± 0.1 (N123M/T285A/A371P) to 16.2 ± 0.1 (S19V/T285A) over 4 values of variant.",
-       "columns": [
-        "conversion",
-        "ketone",
-        "variant"
-       ],
-       "rows": [
+        "10b",
         "5b"
        ],
        "carried": 4,
        "open": 0,
-       "score": 5,
+       "score": 3,
        "selected": false
       },
       {
@@ -1438,6 +1084,23 @@
        "rows": [
         "10b",
         "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
        ],
        "carried": 4,
        "open": 0,
@@ -1497,6 +1160,23 @@
       },
       {
        "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
        "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
        "columns": [
         "conversion",
@@ -1506,6 +1186,142 @@
        "rows": [
         "4b",
         "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 4b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 8b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
        ],
        "carried": 3,
        "open": 0,
@@ -1548,6 +1364,74 @@
       },
       {
        "kind": "dominates",
+       "text": "conversion is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (98.1 ± 0.1 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5, 88.3 ± 2.0 against 47.8 ± 1.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3b than for 5b in all 3 values of variant they share (14.7 ± 2.4 against 5.0 ± 0.7, 13.5 ± 0.6 against 8.9 ± 0.5, 88.8 ± 1.7 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 5b in both values of variant they share (95.6 ± 1.4 against 5.0 ± 0.7, 98.3 ± 0.6 against 8.9 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "5b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 3b in 2 of the 3 values of variant they share; the record does not order the other 1 (97.4 ± 1.9 against 14.7 ± 2.4, 93.1 ± 1.0 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
        "text": "conversion is higher for 2b than for 3b in both values of variant they share (95.6 ± 1.4 against 14.7 ± 2.4, 98.3 ± 0.6 against 13.5 ± 0.6).",
        "columns": [
         "conversion",
@@ -1577,6 +1461,40 @@
        ],
        "carried": 2,
        "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 2b than for 6b in both values of variant they share (> 99 against 98, > 99 against 98).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 9b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 1,
        "score": 3,
        "selected": false
       },
@@ -1684,6 +1602,40 @@
       },
       {
        "kind": "dominates",
+       "text": "conversion is higher for 4b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (99.0 ± 0.0 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 8b than for 5b in 2 of the 3 values of variant they share; the record does not order the other 1 (7.4 ± 0.1 against 5.0 ± 0.7, 20.4 ± 0.4 against 8.9 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "5b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
        "text": "conversion is higher for 4b than for 10b in 2 of the 4 values of variant they share; the record does not order the other 2 (99.0 ± 0.0 against 98.1 ± 0.1, 99.0 ± 0.0 against 94.0 ± 0.6).",
        "columns": [
         "conversion",
@@ -1746,6 +1698,22 @@
         "2b"
        ],
        "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "ee for 6b runs from 97 (S19V/T285A) to 99 (N123M/T285A/A371P) over 4 values of variant.",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b"
+       ],
+       "carried": 4,
        "open": 0,
        "score": 3,
        "selected": false
@@ -1880,6 +1848,22 @@
       },
       {
        "kind": "spread",
+       "text": "conversion for 6b runs from 47.8 ± 1.3 (N123M/T285A/A371P) to 97.4 ± 1.9 (3FCR-4M) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
        "text": "conversion for 9b runs from 23.2 ± 0.8 (3FCR-4M) to 65.0 ± 1.4 (3FCR-3M) over 4 values of variant.",
        "columns": [
         "conversion",
@@ -1888,6 +1872,22 @@
        ],
        "rows": [
         "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 5b runs from 3.3 ± 0.1 (N123M/T285A/A371P) to 16.2 ± 0.1 (S19V/T285A) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b"
        ],
        "carried": 4,
        "open": 0,
@@ -1989,20 +1989,6 @@
       },
       {
        "kind": "extreme",
-       "text": "ee is lowest for 6b, S19V/T285A (97).",
-       "columns": [
-        "ee"
-       ],
-       "rows": [
-        "6b, S19V/T285A"
-       ],
-       "carried": 39,
-       "open": 0,
-       "score": 2,
-       "selected": false
-      },
-      {
-       "kind": "extreme",
        "text": "conversion is lowest for 7b, 3FCR-4M (0.6 ± 0.1).",
        "columns": [
         "conversion"
@@ -2024,6 +2010,20 @@
        ],
        "rows": [],
        "carried": 8,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "ee is lowest for 6b, S19V/T285A (97).",
+       "columns": [
+        "ee"
+       ],
+       "rows": [
+        "6b, S19V/T285A"
+       ],
+       "carried": 39,
        "open": 0,
        "score": 0,
        "selected": false
