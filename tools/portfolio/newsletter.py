@@ -13,10 +13,14 @@ holds the text against that sheet: a number the sheet does not have is refused.
     python newsletter.py stories [--json]  # which stories are ready, which are open, and what they need
     python newsletter.py brief KEY         # the sheet of facts of one ready story, and where to write it
     python newsletter.py check ISSUE.md    # the issue against its sheet, by martial
+    python newsletter.py pages             # each product page: what it describes, and what is offered now
+    python newsletter.py brief page/ID     # the sheet for revising a page that is behind its build
+    python newsletter.py check page/ID     # the page against its source, the sheet and the page before
     python newsletter.py vectors           # the handle rule against hinde's vectors
 
-No model is called here. Nothing private is read: every record is a public address of the site or a
-file of this repository that the site already publishes. Without conspirator the readings are still
+No model is called here. For the stories nothing private is read: every record is a public address of
+the site or a file of this repository that the site already publishes. The checks of a page also read
+the checkout of the repository the page names as its source, on this machine and nowhere else. Without conspirator the readings are still
 written, and `stories` says that it is not connected.
 """
 from __future__ import annotations
@@ -159,10 +163,8 @@ def products(here: Path = HERE) -> list[dict]:
 
 def version_in(name: str, glob: str) -> str | None:
     """What stands for the `*` of a page's glob in a file name: the version."""
-    if glob.count("*") != 1 or not fnmatch.fnmatchcase(name, glob):
-        return None
-    head, tail = glob.split("*")
-    return name[len(head):len(name) - len(tail)] or None
+    import book
+    return book.version_in(name, glob)
 
 
 def gather_release(base: str, here: Path = HERE, get=fetch) -> list[Capture]:
@@ -505,6 +507,225 @@ def check(issue: Path) -> int:
     return 1 if problems else 0
 
 
+# ── pages: what each product page describes, held against what is offered ────────────────────
+
+# The files of a repository in which a number a page states can stand.
+TEXT_FILES = ["*.md", "*.txt", "*.toml", "*.rs", "*.py", "*.ts", "*.js", "*.mjs", "*.ps1", "*.iss", "*.cmd", "*.tex", "*.yml", "*.yaml"]
+
+
+def checkout(name: str) -> Path | None:
+    """A checkout of a repository on this machine, by name: the one tracker knows, else a folder of
+    that name up to three levels under ~/Documents that is a git repository."""
+    if not NAME_RE.match(name.lower()):
+        return None
+    try:
+        fed = json.loads((Path.home() / ".tracker" / "federation.json").read_text(encoding="utf-8"))
+        repos = fed.get("repos", fed) if isinstance(fed, dict) else fed
+        for r in (repos.values() if isinstance(repos, dict) else repos):
+            if isinstance(r, dict) and r.get("name") == name and (Path(str(r.get("path"))) / ".git").exists():
+                return Path(r["path"])
+    except Exception:
+        pass
+    docs = Path(os.environ.get("NEWSLETTER_CHECKOUTS") or Path.home() / "Documents")
+    for pattern in (name, f"*/{name}", f"*/*/{name}"):
+        for d in sorted(docs.glob(pattern)):
+            if (d / ".git").exists():
+                return d
+    return None
+
+
+def git_out(repo: Path, *args: str) -> str | None:
+    try:
+        p = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+    except Exception:
+        return None
+    return p.stdout if p.returncode == 0 else None
+
+
+def source_of(describes: dict) -> tuple[str, str]:
+    """`repo@commit` of a page's `describes.source`, as its two parts."""
+    repo, _, commit = str(describes.get("source", "")).partition("@")
+    return repo.strip(), commit.strip()
+
+
+def offered(files: list[dict], glob: str) -> dict | None:
+    """The file a page offers now: the newest the site serves under the page's glob."""
+    hits = [f for f in files if glob and fnmatch.fnmatchcase(f["name"], glob)]
+    if not hits:
+        return None
+    f = max(hits, key=lambda f: (f.get("modified", ""), f["name"]))
+    return {**f, "version": version_in(f["name"], glob) or ""}
+
+
+def page_states(files: list[dict], found: list[dict] | None = None, here: Path = HERE, look=checkout) -> list[dict]:
+    """Each product page: the build it says it describes, the build the site offers, whether the
+    record of that build is whole (its release story), and how far its source has moved since."""
+    import book
+    out = []
+    for ch in book.load_chapters(here / "stories" / "products"):
+        pid = ch.slug.split("-", 1)[1]
+        want = ch.fm.get("download") if isinstance(ch.fm.get("download"), dict) else {}
+        d = ch.fm.get("describes") if isinstance(ch.fm.get("describes"), dict) else {}
+        f = offered(files, want.get("glob", ""))
+        ed = book.edition(ch.fm, f)
+        s = {"id": pid, "slug": ch.slug, "name": ch.title, "state": ed["state"] if ed else "not followed",
+             "describes": str(d.get("version", "")), "build": str(d.get("build", "")), "source": str(d.get("source", "")),
+             "offered": f["version"] if f else "", "sha256": f["sha256"] if f else "", "story": "", "ready": None, "needs": [],
+             "ahead": None, "changes": []}
+        if f:
+            s["story"] = f"release/{pid}/{f['version']}"
+            story = next((x for x in found or [] if x["key"] == s["story"]), None)
+            if story:
+                s["ready"], s["needs"] = story["ready"], story["needs"]
+        repo, commit = source_of(d)
+        where = look(repo) if repo and commit else None
+        if where:
+            log_ = git_out(where, "log", "--format=%h %s", f"{commit}..HEAD")
+            if log_ is not None:
+                s["changes"] = [l for l in log_.splitlines() if l.strip()]
+                s["ahead"] = len(s["changes"])
+        out.append(s)
+    return out
+
+
+def say_page(s: dict) -> list[str]:
+    """A page's state in words, and what to do about it."""
+    lines = []
+    if s["state"] == "current":
+        lines.append(f'describes version {s["describes"]}, the one offered')
+    elif s["state"] == "behind":
+        what = f'version {s["offered"]}' if s["offered"] != s["describes"] else f'another build of version {s["offered"]} ({s["sha256"][:12]})'
+        lines.append(f'describes version {s["describes"]}; {what} is offered')
+        if s["ready"]:
+            lines.append(f'the record of that build is whole: `newsletter.py brief page/{s["id"]}`, then revise the page')
+        elif s["ready"] is False:
+            lines += ["the record of that build is not whole, so the page is not revised from it yet:"] + [f"  needs {n}" for n in s["needs"]]
+        else:
+            lines.append("the records are not gathered: `newsletter.py gather`")
+    elif s["state"] == "undeclared":
+        lines.append(f'does not say what it describes; version {s["offered"]} ({s["sha256"][:12]}) is offered')
+    elif s["state"] == "no build":
+        lines.append(f'describes version {s["describes"]}; no file is offered')
+    else:
+        lines.append("no file is offered, and the page names no version")
+    if s["ahead"]:
+        lines.append(f'its source {s["source"]} has {s["ahead"]} later commit{"s" if s["ahead"] != 1 else ""} on this machine')
+    return lines
+
+
+def numbers_in_source(repo: Path, commit: str) -> set[str] | None:
+    """Every number that stands in the text files of a repository at a commit."""
+    out = git_out(repo, "grep", "-h", "-I", "-o", "-E", r"[0-9]+([.,][0-9]+)*", commit, "--", *TEXT_FILES)
+    return set(out.split()) if out is not None else None
+
+
+def plain(n: str) -> str:
+    """A number as it is compared: 4,974 and 4974 are one number, and a full stop that ends a sentence is not part of it."""
+    n = n.rstrip(".,")
+    return n.replace(",", "") if re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", n) else n
+
+
+def page_text(body: str) -> str:
+    """A chapter's body as the text whose numbers are held: without the names of notes, the targets
+    of links and the fences of code blocks' languages."""
+    body = re.sub(r"\[\^[^\]\s]+\]:?", " ", body)
+    return re.sub(r"\]\([^)\s]*\)", "]", body)
+
+
+def revision_dir(state: Path, pid: str) -> Path:
+    return state / "revisions" / pid
+
+
+def brief_page(pid: str, states: list[dict], found: list[dict], profiles: list[Profile], state: Path, here: Path = HERE) -> int:
+    """For a page behind its build, when the record of the build is whole: the sheet of facts, a copy
+    of the page as it is, and what to do. Nothing is written into the repository."""
+    s = next((x for x in states if x["id"] == pid), None)
+    if s is None:
+        print(f"no product page {pid}; `newsletter.py pages` lists them", file=sys.stderr)
+        return 2
+    if s["state"] == "current" and not s["ahead"]:
+        print(f'{pid} describes version {s["describes"]}, the one offered: there is nothing to revise from the records')
+        return 0
+    story = next((x for x in found if x["key"] == s["story"]), None)
+    if s["state"] in ("behind", "undeclared") and not (story and story["ready"]):
+        why = story["needs"] if story else ["no record of the build was gathered"]
+        print(f'{pid}: the record of version {s["offered"]} is not whole, and a page is not revised from half a record:\n  '
+              + "\n  ".join(why), file=sys.stderr)
+        return 1
+    d = revision_dir(state, pid)
+    d.mkdir(parents=True, exist_ok=True)
+    chapter = here / "stories" / "products" / "chapters" / f'{s["slug"]}.md'
+    shutil.copyfile(chapter, d / "before.md")
+    sheet = facts(story, next(p for p in profiles if p.id == story["profile"]), products(here)) if story else f"# Facts: page/{pid}\n"
+    if s["changes"]:
+        sheet += ("\n## What the source records since the page was written\n\n"
+                  f'The commits of {s["source"].partition("@")[0]} after {s["source"].partition("@")[2]}, newest first, in their own words:\n\n'
+                  + "\n".join(f"- {c}" for c in s["changes"]) + "\n")
+    (d / "facts.md").write_text(sheet, encoding="utf-8", newline="\n")
+    repo, _ = source_of({"source": s["source"]})
+    where = checkout(repo) if repo else None
+    head = (git_out(where, "rev-parse", "--short", "HEAD") or "").strip() if where else ""
+    line = f'describes = {{ version = "{s["offered"] or s["describes"]}"' + (f', build = "{s["sha256"][:12]}"' if s["sha256"] else "") \
+           + (f', source = "{repo}@{head}"' if head else "") + " }"
+    print(f"""The sheet of facts is {d / 'facts.md'}.
+The page as it is now was copied to {d / 'before.md'}.
+Revise {chapter}
+from the sheet and from the source{f' ({where})' if where else ''}: say what the build does now, where the page says otherwise.
+A number the page gains must stand in the sheet or in the source, and its note names the file.
+When the page is true of the build, set in its front matter:
+
+    {line}
+
+Then: python newsletter.py check page/{pid}
+      python story.py check products
+""")
+    return 0
+
+
+def check_page(pid: str, state: Path, found: list[dict] | None, profiles: list[Profile], here: Path = HERE, look=checkout, review=None) -> int:
+    """Holds a product page against what it may rest on. Every number of the page must stand in the
+    page as it was before the revision, in the sheet of the build, in the page's own front matter or
+    in the text files of its source at the commit it names. Then martial reads the page, as an edit
+    of the page before when there is one. Exit 0 clean, 1 problems, 2 cannot check."""
+    import book
+    ch = next((c for c in book.load_chapters(here / "stories" / "products") if c.slug.split("-", 1)[1] == pid), None)
+    if ch is None:
+        print(f"no product page {pid}", file=sys.stderr)
+        return 2
+    d = ch.fm.get("describes") if isinstance(ch.fm.get("describes"), dict) else {}
+    repo, commit = source_of(d)
+    where = look(repo) if repo and commit else None
+    known = numbers_in_source(where, commit) if where else None
+    if known is None:
+        print(f"{ch.slug}: its source cannot be read here (describes.source = {d.get('source', '')!r}), so its numbers are not held", file=sys.stderr)
+        return 2
+    raw = (here / "stories" / "products" / "chapters" / f"{ch.slug}.md").read_text(encoding="utf-8")
+    known |= set(NUMBER.findall(raw.split("+++", 2)[1] if raw.startswith("+++") else ""))
+    before = revision_dir(state, pid) / "before.md"
+    sheet = revision_dir(state, pid) / "facts.md"
+    for f in (before, sheet):
+        if f.is_file():
+            known |= set(NUMBER.findall(f.read_text(encoding="utf-8")))
+    story = next((x for x in found or [] if x["key"].startswith(f"release/{pid}/") and x["key"].endswith("/" + str(d.get("version", "")))), None)
+    if story and story["ready"]:
+        known |= set(NUMBER.findall(facts(story, next(p for p in profiles if p.id == story["profile"]), products(here))))
+    problems = []
+    known = {plain(n) for n in known}
+    for k, line in enumerate(page_text(ch.body).split("\n"), 1 + raw[:raw.find(ch.body)].count("\n") if ch.body in raw else 1):
+        for n in NUMBER.findall(line):
+            if plain(n) not in known:
+                problems.append(f"line {k}: the number {n} stands neither in {repo} at {commit} nor in the sheet nor in the page before")
+    for x in problems:
+        print("PROBLEM", x)
+    print(f'{ch.slug}: numbers: {"clean" if not problems else f"{len(problems)} problems"} (held against {repo}@{commit}'
+          + (", the sheet" if sheet.is_file() or story else "") + (", the page before" if before.is_file() else "") + ")")
+    if review is None:
+        import story as story_module
+        review = story_module.martial_review
+    prose_result = review("products", [ch.slug], before if before.is_file() else None)
+    return max(1 if problems else 0, 1 if prose_result else 0)
+
+
 # ── command line ─────────────────────────────────────────────────────────────────────────────
 
 def main() -> int:
@@ -515,7 +736,8 @@ def main() -> int:
     sub.add_parser("gather")
     st = sub.add_parser("stories"); st.add_argument("--json", action="store_true")
     br = sub.add_parser("brief"); br.add_argument("key", nargs="+")
-    ck = sub.add_parser("check"); ck.add_argument("issue", type=Path, nargs="+")
+    ck = sub.add_parser("check"); ck.add_argument("issue", nargs="+", help="issue files, or page/<product id>")
+    pg = sub.add_parser("pages"); pg.add_argument("--json", action="store_true")
     sub.add_parser("vectors")
     a = ap.parse_args()
     for stream in (sys.stdout, sys.stderr):
@@ -526,16 +748,54 @@ def main() -> int:
         bad = [x["id"] for x in v["handles"] if normal(x["text"]) != x["normal"] or handle(x["text"]) != x["handle"]]
         print(f'{len(v["handles"])} handle vectors of hinde: ' + ("all agree" if not bad else f"differ: {bad}"))
         return 1 if bad else 0
-    if a.cmd == "check":
-        return max(check(i) for i in a.issue)
     profiles = load_profiles()
     stage = a.state / "stage"
+    gathered = (stage / "captures.json").is_file()
+
+    def found_or_none() -> list[dict] | None:
+        """The stories, when records were gathered and conspirator answers; else None."""
+        if not gathered:
+            return None
+        try:
+            return stories(stage, a.state, profiles)
+        except LookupError as ex:
+            log(f"not connected: {ex}")
+            return None
+
+    if a.cmd == "check":
+        of_pages = [i.split("/", 1)[1] for i in a.issue if i.startswith("page/")]
+        found = found_or_none() if of_pages else None
+        return max([check(Path(i)) for i in a.issue if not i.startswith("page/")]
+                   + [check_page(pid, a.state, found, profiles) for pid in of_pages])
+    if a.cmd == "pages" or (a.cmd == "brief" and any(k.startswith("page/") for k in a.key)):
+        index = fetch(f"{a.base_url.rstrip('/')}/download/index.json")
+        if index is None:
+            print("the site's index of files does not answer", file=sys.stderr)
+            return 2
+        found = found_or_none()
+        states = page_states(json.loads(index).get("files", []), found)
+        if a.cmd == "brief":
+            if any(not k.startswith("page/") for k in a.key):
+                print("brief takes stories or pages, not both at once", file=sys.stderr)
+                return 2
+            return max(brief_page(k.split("/", 1)[1], states, found or [], profiles, a.state) for k in a.key)
+        if a.json:
+            print(json.dumps(states, indent=1))
+            return 0
+        for st_ in states:
+            said = say_page(st_)
+            print(f'{st_["id"]:<28} {st_["state"]:<12} {said[0]}')
+            for more in said[1:]:
+                print(f'{"":<41} {more}')
+        if found is None:
+            print("\n(the stories were not asked for: gather first, and connect conspirator, to see whether a build's record is whole)")
+        return 0
     if a.cmd == "gather":
         caps = [c for p in profiles for c in GATHERERS[p.id](a.base_url)]
         stage = write_stage(caps, profiles, a.state)
         print(f"{len(caps)} captures, {sum(len(c.frames) for c in caps)} frames -> {stage}")
         return 0
-    if not (stage / "captures.json").is_file():
+    if not gathered:
         print("nothing gathered yet: run `newsletter.py gather`", file=sys.stderr)
         return 2
     try:

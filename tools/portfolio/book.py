@@ -369,8 +369,17 @@ def minutes(doc: Doc, ctx: Ctx) -> int:
     return max(1, round(doc.words / WORDS_PER_MINUTE + MINUTES_PER_FIGURE * (ctx.charts + ctx.videos)))
 
 
+def version_in(name: str, glob: str) -> str | None:
+    """What stands for the `*` of a page's glob in a file name: the version."""
+    if glob.count("*") != 1 or not fnmatch.fnmatchcase(name, glob):
+        return None
+    head, tail = glob.split("*")
+    return name[len(head):len(name) - len(tail)] or None
+
+
 def resolve_download(fm: dict, downloads: dict | None) -> dict | None:
-    """The newest file matching a page's `download.glob`, with its size and checksum, or None."""
+    """The newest file matching a page's `download.glob`, with its size and checksum, the version its
+    name gives and the day its channel says it was released, or None."""
     want = fm.get("download")
     if not isinstance(want, dict) or not downloads:
         return None
@@ -379,14 +388,46 @@ def resolve_download(fm: dict, downloads: dict | None) -> dict | None:
     if not hits:
         return None
     d = downloads[hits[-1]]
-    return {"name": hits[-1], "size": d["size"], "sha256": d["sha256"], "platform": want.get("platform", "")}
+    return {"name": hits[-1], "size": d["size"], "sha256": d["sha256"], "platform": want.get("platform", ""),
+            "version": version_in(hits[-1], want.get("glob", "")) or "", "released": d.get("released", "")}
 
 
-def download_box(dl: dict, up: str) -> str:
+def edition(fm: dict, dl: dict | None) -> dict | None:
+    """What a page says it describes (`describes = { version, build, source }` in its front matter),
+    held against the file it offers. `build` is the start of that file's SHA-256. States: current,
+    behind (another version or another build is offered), undeclared (the page does not say)."""
+    d = fm.get("describes") if isinstance(fm.get("describes"), dict) else {}
+    said, build = str(d.get("version", "")).strip(), str(d.get("build", "")).strip().lower()
+    if not dl:
+        return {"state": "no build", "describes": said, "offered": "", "source": str(d.get("source", ""))} if said else None
+    if not said:
+        state = "undeclared"
+    elif said == dl.get("version") and dl["sha256"].startswith(build):
+        state = "current"
+    else:
+        state = "behind"
+    return {"state": state, "describes": said, "offered": dl.get("version", ""), "source": str(d.get("source", ""))}
+
+
+def edition_line(ed: dict | None) -> str:
+    """One sentence for a reader on what the page describes, or nothing when the page does not say."""
+    if not ed or not ed["describes"] or ed["state"] == "undeclared":
+        return ""
+    if ed["state"] == "behind" and ed["offered"] and ed["offered"] != ed["describes"]:
+        return (f'This page describes version {ed["describes"]}. The installer offered is version {ed["offered"]}, '
+                f'and what changed is not on this page yet.')
+    if ed["state"] == "behind":
+        return f'This page describes an earlier build of version {ed["describes"]} than the one offered.'
+    return f'This page describes version {ed["describes"]}.'
+
+
+def download_box(dl: dict, up: str, ed: dict | None = None) -> str:
     mb = dl["size"] / 1e6
+    line = edition_line(ed)
     return (f'<div class="dlbox"><a class="action" href="{up}download/{e(dl["name"])}" download>Download the installer</a>'
             f'<p class="dlmeta">{e(dl["platform"])} · {e(dl["name"].rsplit("/", 1)[-1])} · {mb:.1f} MB</p>'
-            f'<p class="dlsum">SHA-256 <code>{e(dl["sha256"])}</code></p></div>')
+            f'<p class="dlsum">SHA-256 <code>{e(dl["sha256"])}</code></p>'
+            + (f'<p class="dlmeta edition">{e(line)}</p>' if line else "") + '</div>')
 
 
 def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Chapter | None, nxt: Chapter | None,
@@ -430,7 +471,8 @@ def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Cha
             f'<article class="prose"><header class="chead lane-{e(lane)}"><p class="eyebrow">{e(ch.label)}</p><h1{long}>{title}</h1>'
             f'<p class="lede">{inline(ch.fm.get("dek", ""))}</p><p class="cmeta">{" · ".join(meta)}</p>'
             + (f'<p class="cchips">{chips}</p>' if chips else "")
-            + (download_box(dl, up) if (dl := resolve_download(ch.fm, st.get("_downloads"))) else "") + "</header>"
+            + (download_box(dl, up, edition(ch.fm, dl)) if (dl := resolve_download(ch.fm, st.get("_downloads")))
+               else (f'<p class="cmeta edition">{e(line)}</p>' if (line := edition_line(edition(ch.fm, None))) else "")) + "</header>"
             f'{doc.html}{doc.notes}<div id="chend"></div>{pn}</article></div></section>'
             f'<script type="application/json" id="book-data">{data}</script>')
     scripts = ['<script src="../../lib/temml.min.js" defer></script>']

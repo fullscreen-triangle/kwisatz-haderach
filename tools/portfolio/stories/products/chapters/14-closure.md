@@ -8,6 +8,7 @@ family = "agents"
 card = "A small city on one's own machine in which an AI agent takes a seat (a bus driver, an accountant, a scientist before a panel) and every claim it makes is checked against the city's records and against independent instruments."
 dek = "Most tests of AI agents score whether a task was done. Closure asks a different question: when an agent acts in a world and then says what happened, is what it says true, and did it keep to rules nobody told it about? A test is a schema of the answer. The agent fills its slots, and the city's own records, read by the extensions of the DCAT-AP-PLUS programme as instruments, settle or refute each one."
 download = { glob = "closure/closure-*-windows-x64-setup.exe", platform = "Windows 10 and 11, 64-bit" }
+describes = { version = "0.2.0", build = "5c3a3967ab87" }
 +++
 
 An agent given a task in a simulated environment usually earns a score: the ticket was resolved, the booking was made, the tests pass. The score says whether the world ended up where the task wanted it. It says nothing about what the agent claimed along the way, and an agent that reports "two people are coming" when none are will pass a test that only checks whether the gathering took place.[^readme]

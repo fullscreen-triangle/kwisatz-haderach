@@ -338,8 +338,17 @@ def render_product(cfg: dict, cat: Catalogue, p: dict) -> str:
         if p.get("delivery"):
             rows.append(("Delivery", e(p["delivery"])))
         rows.append(("Access", f'<a href="{up}contact/">Contact {e(company(cfg)["name"])}</a>'))
+    if dl and dl.get("version"):
+        since = f'<small>Released {day(dt.date.fromisoformat(dl["released"]))}</small>' if dl.get("released") else ""
+        rows.insert(1, ("Version", e(dl["version"]) + since))
     figs = f' · {plural(p["figures"], "interactive figure")}' if p.get("figures") else ""
-    rows.append(("Technical documentation", f'<a href="{docs}">Full documentation</a><small>{p["mins"]} min read{figs}</small>'))
+    said = book.edition_line(p.get("edition"))
+    rows.append(("Technical documentation", f'<a href="{docs}">Full documentation</a><small>{p["mins"]} min read{figs}</small>'
+                 + (f'<small class="edition">{e(said)}</small>' if said else "")))
+    news = [i for i in cfg.get("_issues", []) if str(i.get("story", "")).startswith(f'release/{p["id"]}/')][:3]
+    if news:
+        rows.append(("News", "".join(f'<a href="{up}newsletter/{e(i["slug"])}/">{e(i["title"])}</a><small>{day(i["date"])}</small>'
+                                     for i in news)))
     meta = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
 
     dialog = ""
@@ -590,6 +599,19 @@ def publish_downloads(state: Path, out: Path) -> dict:
             for block in iter(lambda: fh.read(1 << 20), b""):
                 h.update(block)
         found[rel] = {"size": f.stat().st_size, "sha256": h.hexdigest(), "mtime": f.stat().st_mtime}
+    for rel, d in found.items():
+        # A channel file beside an offered file (<folder>/latest.json) says when it was released. It is
+        # believed only for the file whose SHA-256 it names.
+        channel = found.get(rel.rsplit("/", 1)[0] + "/latest.json") if "/" in rel and not rel.endswith(".json") else None
+        if channel:
+            try:
+                text = (src / rel).with_name("latest.json").read_text(encoding="utf-8-sig")
+                said = json.loads(text)
+            except (OSError, ValueError):
+                continue
+            day_said = said.get("released") if isinstance(said, dict) else None
+            if d["sha256"] in text and isinstance(day_said, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day_said):
+                d["released"] = day_said
     if found:
         # What is offered, as a record anyone can read: each file with the size and the SHA-256 computed
         # here from its bytes. The newsletter reads it as a witness that does not rest on a publisher's word.

@@ -9,6 +9,8 @@
 # Installers offered for download (never in git) go beside the upload first:
 #     scp -r <file or folder> olduvai:/root/portfolio-upload/downloads/   (one level of folders, e.g. folly/)
 # They are kept in the state dir and published under /download/ by every build.
+# A build with its manifest (latest.json) needs no upload of the site at all: `python tools/portfolio/offer.py
+# <folder> --send` checks the two files against each other, puts them in the state dir and starts a build.
 #
 # Isolation, deliberately:
 #   - the builder runs as its own user `portfolio` (not smith); systemd also makes the desk's

@@ -40,6 +40,36 @@ The site builder publishes every issue in `issues/` at `/newsletter/`, and the n
 - An open story is not written. Its need is met in the record: for a release, in the product's update channel.
 - Commit the issue with its sheet. The sheet is what the issue is held against later.
 
+## A product's page, kept true of its build
+
+A product's page says in its front matter what it was written about:
+
+```toml
+describes = { version = "0.2.0", build = "5c3a3967ab87", source = "closure@1a2b3c4" }
+```
+
+`version` is the version of the product. `build` is the start of the SHA-256 of the installer. `source` is the repository and the commit the page was read against.
+The site holds this against the file it offers. A page that describes another version says so to its reader, in one sentence, until the page is revised.
+
+```bash
+python offer.py FOLDER --send           # a new build: its file and its manifest, checked and sent
+python newsletter.py gather
+python newsletter.py pages              # each page: current, behind, undeclared, or with no build
+python newsletter.py brief page/<id>    # the sheet of the build, and a copy of the page as it is
+# an agent revises stories/products/chapters/NN-<id>.md and sets its describes line
+python newsletter.py check page/<id>
+python story.py check products
+```
+
+- **A build is offered with its manifest.** `offer.py` refuses a build whose manifest and file disagree in name, version, size or hash. It says when the manifest lacks the day or the notes, because then the story stays open.
+- **A page is revised from a whole record.** `brief page/<id>` refuses while the release story of the build offered is open. The same profile that makes a story makes a page due.
+- **A number rests on something.** `check page/<id>` holds every number of the page against four places. They are the text files of the source at the commit named, the sheet of the build, the page's own front matter, and the page as it was before the revision. A number in none of them is a problem.
+- **The prose is an edit.** martial then reads the page as an edit of the copy, so a new number, a new citation or a stronger claim is reported.
+- **A page that does not say what it describes is `undeclared`.** Read it against the build first, then set the line. Do not set it unread.
+- The sheet and the copy are kept under `.state/`, outside the repository: the sheet can hold the subjects of commits of a private repository.
+- The checks read the checkout of the source on this machine. tracker's federation names it, or a folder of the repository's name under the documents folder.
+- A page gains a new section only for what the build does. A plan, or a commit that the build offered does not carry, is not on the page.
+
 ## An issue
 
 `issues/<slug>.md` has front matter in TOML between `+++` lines: `title`, `date`, `dek`, `profile`, `story` and `corpus`.

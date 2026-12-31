@@ -8,6 +8,7 @@ family = "chemistry"
 card = "Assembles a molecular process from a description of its states, marks every atom, bond and position as stated or supplied, and checks each step for conservation."
 dek = "No single file states a catalytic cycle. graphicalProcessViewer builds one from a probe that names the states and the evidence, individuates every atom by a cut invariant against a medium, reads each step's reaction centre twice, and draws the result in its crystal site. Its example is the first half-reaction of aspartate aminotransferase."
 download = { glob = "graphical-process-viewer/graphical-process-viewer-*-windows-x64-setup.exe", platform = "Windows 10 and 11, 64-bit" }
+describes = { version = "0.1.0", build = "68898d8a8e26" }
 +++
 
 A catalytic cycle is a sequence of states, and every kind of record that chemistry keeps describes at most one of them. A crystal structure states the positions of one state. A spectrum, a list of chemical shifts or a density map observes one state. A kinetic trace observes a transition. A simplified molecular-input line-entry system (SMILES) or InChI string states the constitution of one state and nothing about where its atoms are. The textbook figure of a mechanism, seven structures joined by curly arrows, is therefore a composite. Some of it is read from records, more of it is supplied by the person who drew it, and none of it is marked as one or the other.

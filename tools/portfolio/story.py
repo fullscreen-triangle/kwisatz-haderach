@@ -630,7 +630,8 @@ def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dic
                           "tagline": ch.fm.get("tagline", ""), "division": ch.fm.get("division", ""),
                           "delivery": ch.fm.get("delivery", ""),
                           "sections": [(hid, text) for lv, hid, text in doc.headings if lv == 2],
-                          "download": book.resolve_download(ch.fm, st.get("_downloads")), "site": ch.fm.get("site", "")})
+                          "download": (dl := book.resolve_download(ch.fm, st.get("_downloads"))), "site": ch.fm.get("site", ""),
+                          "edition": book.edition(ch.fm, dl)})
         if ch.fm.get("download") and st.get("_downloads") is not None and not summaries[-1]["download"]:
             problems.append(f"{ch.slug}: download: no file matches {ch.fm['download'].get('glob')!r} in the state's downloads/")
     for k, (ch, doc, ctx) in enumerate(rendered):

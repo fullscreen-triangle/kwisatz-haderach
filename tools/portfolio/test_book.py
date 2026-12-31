@@ -101,3 +101,22 @@ def test_a_page_download_resolves_to_the_newest_matching_file():
     assert book.resolve_download(fm, {}) is None and book.resolve_download({}, files) is None
     box = book.download_box(dl, "../../")
     assert 'href="../../download/App-0.2.0-setup.exe" download' in box and "3.0 MB" in box and "b" * 64 in box
+
+
+def test_a_page_says_what_it_describes_and_is_held_against_the_file_offered():
+    fm = {"download": {"glob": "x/x-*-setup.exe", "platform": "Windows"}, "describes": {"version": "0.1.0", "build": "AAAA"}}
+    files = {"x/x-0.1.0-setup.exe": {"size": 1, "sha256": "aaaa" + "0" * 60, "mtime": 1.0, "released": "2026-12-30"}}
+    dl = book.resolve_download(fm, files)
+    assert dl["version"] == "0.1.0" and dl["released"] == "2026-12-30"
+    assert book.edition(fm, dl)["state"] == "current"
+    assert book.edition_line(book.edition(fm, dl)) == "This page describes version 0.1.0."
+    rebuilt = {**dl, "sha256": "bbbb" + "0" * 60}
+    assert book.edition(fm, rebuilt)["state"] == "behind" and "earlier build of version 0.1.0" in book.edition_line(book.edition(fm, rebuilt))
+    newer = book.resolve_download(fm, {**files, "x/x-0.2.0-setup.exe": {"size": 1, "sha256": "c" * 64, "mtime": 2.0}})
+    line = book.edition_line(book.edition(fm, newer))
+    assert newer["version"] == "0.2.0" and "describes version 0.1.0" in line and "offered is version 0.2.0" in line
+    assert line in book.download_box(newer, "../../", book.edition(fm, newer))
+    silent = {"download": fm["download"]}
+    assert book.edition(silent, dl)["state"] == "undeclared" and book.edition_line(book.edition(silent, dl)) == ""
+    assert "edition" not in book.download_box(dl, "../../", book.edition(silent, dl))
+    assert book.edition({}, None) is None and book.edition({"describes": {"version": "3"}}, None)["state"] == "no build"

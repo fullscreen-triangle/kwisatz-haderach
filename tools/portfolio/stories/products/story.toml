@@ -3,7 +3,8 @@
 # served at /story/products/NN-slug.html. The catalogue (/products/) and the product pages
 # (/product/<slug without its number>/) are made from each page's front matter: title, label
 # (the kind of thing it is), tagline (one short line), card (one sentence), dek, division, and
-# optionally site, download and delivery.
+# optionally site, download, delivery and describes (the version, the build and the source the page
+# was written about; `python newsletter.py pages` holds it against what is offered).
 # Check while writing: python story.py check products
 
 id = "products"
@@ -38,7 +39,7 @@ description = "Readers of recordings, sensors and agents that say whether one ac
 [[division]]
 id = "creative"
 name = "Creative software"
-description = "Tools for making music."
+description = "Tools for making music, and a game."
 
 # ── Families: the older grouping, kept in each page's front matter. ───────────────────────
 [[family]]

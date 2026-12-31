@@ -91,9 +91,24 @@ def test_product_page_offers_installer_application_and_documentation():
     assert 'href="../../story/products/01-x-y.html#one"><span>One <em>two</em></span>' in x
     assert 'id="accessDialog"' in x and "X-1-setup.exe</dd>" in x and "3.0 MB" in x and "b" * 64 in x
     assert "30 min read · 4 interactive figures" in x and "style=" not in x and "claude.ai" not in x
+    assert "<dt>Version</dt>" not in x and "<dt>News</dt>" not in x and 'class="edition"' not in x
     z = build.render_product(CFG, cat, cat.products[1])
     assert 'id="accessDialog"' not in z and 'href="../../contact/">Contact Groupbench</a>' in z
     assert '<a class="action" href="../../story/products/02-z.html">Product documentation</a>' in z
+
+
+def test_product_page_says_the_version_offered_what_the_page_describes_and_its_news():
+    import datetime as dt
+    page = {**BOOK["pages"][0], "download": {**BOOK["pages"][0]["download"], "version": "0.2.0", "released": "2026-12-14"},
+            "edition": {"state": "behind", "describes": "0.1.0", "offered": "0.2.0", "source": ""}}
+    cat = build.catalogue_of({**BOOK, "pages": [page]})
+    issues = [{"slug": "x-y-0.2.0", "title": "X <0.2.0>", "date": dt.date(2026, 12, 14), "story": "release/x-y/0.2.0"},
+              {"slug": "other", "title": "Other", "date": dt.date(2026, 12, 1), "story": "release/x-y-z/1"}]
+    x = build.render_product({**CFG, "_issues": issues}, cat, cat.products[0])
+    assert "<dt>Version</dt><dd>0.2.0<small>Released 14 December 2026</small></dd>" in x
+    assert '<small class="edition">This page describes version 0.1.0. The installer offered is version 0.2.0' in x
+    assert '<dt>News</dt><dd><a href="../../newsletter/x-y-0.2.0/">X &lt;0.2.0&gt;</a><small>14 December 2026</small></dd>' in x
+    assert "Other" not in x and "style=" not in x
 
 
 def test_research_lists_books_technical_publications_and_resources():
@@ -146,3 +161,16 @@ def test_downloads_publish_one_level_of_folders(tmp_path):
     found = build.publish_downloads(tmp_path / "state", out)
     assert set(found) == {"App-1-setup.exe", "folly/latest.json"}
     assert (out / "download" / "folly" / "latest.json").exists() and not (out / "download" / "folly" / "bad name.exe").exists()
+
+
+def test_a_channel_dates_only_the_file_whose_hash_it_names(tmp_path):
+    import hashlib
+    src = tmp_path / "state" / "downloads" / "x"
+    src.mkdir(parents=True)
+    (src / "x-0.2.0-setup.exe").write_bytes(b"new")
+    (src / "x-0.1.0-setup.exe").write_bytes(b"old")
+    (src / "latest.json").write_text('{"version": "0.2.0", "released": "2026-12-14", "sha256": "%s"}' % hashlib.sha256(b"new").hexdigest())
+    found = build.publish_downloads(tmp_path / "state", tmp_path / "out")
+    assert found["x/x-0.2.0-setup.exe"]["released"] == "2026-12-14" and "released" not in found["x/x-0.1.0-setup.exe"]
+    (src / "latest.json").write_text("not json")
+    assert "released" not in build.publish_downloads(tmp_path / "state", tmp_path / "out2")["x/x-0.2.0-setup.exe"]

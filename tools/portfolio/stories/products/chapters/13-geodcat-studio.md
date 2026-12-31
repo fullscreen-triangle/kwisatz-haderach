@@ -8,6 +8,7 @@ family = "recordings"
 card = "A desktop program that turns any file into a record of slots, each value linked to the bytes, time span or other values it came from, and each empty slot to its reason."
 dek = "A program for one person's machine. Point it at a folder of notes, watch recordings, audio or video, and every file becomes a record. Each slot holds a value with its basis, its depth and its sources down to the bytes, or stays empty with the reason. Which slots matter is for the person to decide."
 download = { glob = "geodcat-studio/geodcat-studio-*-windows-x64-setup.exe", platform = "Windows 10 and 11, 64-bit" }
+describes = { version = "0.1.0", build = "9a57a8110f32" }
 +++
 
 A file on a disk says more than its name, and less than people tend to assume. A video from a phone may state when it was created, where, with which codecs and at which frame size. A watch recording states its first and last position fixes and the sensors that were paired. A note can contain a date and a coordinate typed by a person. Every one of these statements sits at a particular place in the file, written there by a particular program. A different program may have rewritten it since. Software that reads such files usually reports the statements and discards the places. The result is a table of values with no way back to where each one came from.

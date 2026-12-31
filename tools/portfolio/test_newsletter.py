@@ -134,3 +134,85 @@ def test_issues_are_pages_of_the_site_and_listed_on_research():
     assert 'id="newsletter"' in research and 'href="../newsletter/x-1.0/"' in research
     assert 'id="newsletter"' not in build.render_research({**cfg, "_issues": []}, build.catalogue_of(None))
     assert '"h":"newsletter/x-1.0/"' in build.search_index(cfg, build.catalogue_of(None))
+
+
+# ── pages: what each describes, held against what is offered ──
+
+PAGE = """+++
+title = "X"
+tagline = "t"
+card = "c"
+download = {{ glob = "x/x-*-setup.exe", platform = "Windows 10 and 11" }}
+{describes}
++++
+
+X keeps 7 pages[^a] of 4,974 and answers in 3.2 seconds, as [the other page](08-hinde.html) says. It invents 4711.
+
+[^a]: `README.md`.
+"""
+FILES = [{"name": "x/x-0.1.0-setup.exe", "size": 5, "sha256": "aa" * 32, "modified": "2026-12-01"},
+         {"name": "x/x-0.2.0-setup.exe", "size": 6, "sha256": "bb" * 32, "modified": "2026-12-20"},
+         {"name": "x/latest.json", "size": 9, "sha256": "cc" * 32, "modified": "2026-12-20"}]
+
+
+def site(tmp_path, describes):
+    d = tmp_path / "stories" / "products" / "chapters"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "01-x.md").write_text(PAGE.format(describes=describes), encoding="utf-8")
+    return tmp_path
+
+
+def test_a_page_is_behind_when_another_build_is_offered_and_is_revised_only_from_a_whole_record(tmp_path, capsys):
+    here = site(tmp_path, 'describes = { version = "0.1.0", build = "aaaa" }')
+    assert n.offered(FILES, "x/x-*-setup.exe")["version"] == "0.2.0" and n.offered(FILES, "") is None
+    open_story = {"key": "release/x/0.2.0", "profile": "release", "ready": False, "needs": ["notes: no record gives it"], "slots": {}}
+    s = n.page_states(FILES, [open_story], here=here, look=lambda name: None)[0]
+    assert (s["state"], s["describes"], s["offered"], s["story"], s["ready"]) == ("behind", "0.1.0", "0.2.0", "release/x/0.2.0", False)
+    assert any("needs notes" in line for line in n.say_page(s))
+    assert n.brief_page("x", [s], [open_story], n.load_profiles(), tmp_path / "state", here=here) == 1
+    assert "not whole" in capsys.readouterr().err and not (tmp_path / "state" / "revisions").exists()
+    assert n.page_states(FILES[:1], None, here=here, look=lambda name: None)[0]["state"] == "current"
+    silent = n.page_states(FILES, None, here=site(tmp_path, ""), look=lambda name: None)[0]
+    assert silent["state"] == "undeclared" and "does not say what it describes" in n.say_page(silent)[0]
+
+
+def test_a_number_of_a_page_must_stand_in_its_source_its_sheet_or_the_page_before(tmp_path, monkeypatch, capsys):
+    here = site(tmp_path, 'describes = { version = "0.2.0", source = "x@abc1234" }')
+    monkeypatch.setattr(n, "numbers_in_source", lambda repo, commit: {"7", "3.2", "4974"})
+    seen = []
+    review = lambda book_id, slugs, against: seen.append((book_id, slugs, against)) or 0
+    assert n.check_page("x", tmp_path / "state", None, n.load_profiles(), here=here, look=lambda name: tmp_path, review=review) == 1
+    out = capsys.readouterr().out
+    assert out.count("PROBLEM") == 1 and "the number 4711" in out and "line 9" in out   # not the 10 and 11 of the front matter, nor the 08 of a link
+    assert seen == [("products", ["01-x"], None)]
+    before = n.revision_dir(tmp_path / "state", "x") / "before.md"
+    before.parent.mkdir(parents=True)
+    before.write_text("It said 4711 before.", encoding="utf-8")
+    assert n.check_page("x", tmp_path / "state", None, n.load_profiles(), here=here, look=lambda name: tmp_path, review=review) == 0
+    assert seen[-1][2] == before
+    assert n.check_page("x", tmp_path / "state", None, n.load_profiles(), here=here, look=lambda name: None, review=review) == 2
+
+
+def test_a_build_is_refused_when_its_manifest_and_its_file_disagree(tmp_path):
+    import hashlib
+    import offer
+    prods = [{"id": "x", "name": "X", "glob": "x/x-*-setup.exe"}]
+    (tmp_path / "x-0.2.0-setup.exe").write_bytes(b"new")
+    said = {"version": "0.2.0", "released": "2026-12-20", "notes": "What it adds.", "size": 3,
+            "url": f"{BASE}/download/x/x-0.2.0-setup.exe", "sha256": hashlib.sha256(b"new").hexdigest()}
+    write = lambda d: (tmp_path / "latest.json").write_text(json.dumps(d), encoding="utf-8")
+    day = dt.date(2026, 12, 31)
+    write(said)
+    whole = offer.examine(tmp_path, prods, today=day)
+    assert not whole["problems"] and not whole["open"] and whole["folder"] == "x" and whole["version"] == "0.2.0"
+    write({**said, "notes": "", "released": None})
+    assert len(offer.examine(tmp_path, prods, today=day)["open"]) == 2 and not offer.examine(tmp_path, prods, today=day)["problems"]
+    write({**said, "sha256": "0" * 64, "size": 4, "version": "0.3.0"})
+    assert len(offer.examine(tmp_path, prods, today=day)["problems"]) == 3
+    write({**said, "url": f"{BASE}/download/x/../x-0.2.0-setup.exe"})
+    assert "url" in offer.examine(tmp_path, prods, today=day)["problems"][0]
+    write({**said, "url": f"{BASE}/download/y/x-0.2.0-setup.exe"})
+    assert "no product page offers" in offer.examine(tmp_path, prods, today=day)["problems"][0]
+    write({**said, "released": "2027-01-02"})
+    assert "has not come" in offer.examine(tmp_path, prods, today=day)["problems"][0]
+

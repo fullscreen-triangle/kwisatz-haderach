@@ -131,6 +131,8 @@ footer div { display: flex; gap: 25px; flex-wrap: wrap; }
 .meta-list dt { font-size: 13px; color: var(--muted); }
 .meta-list dd { margin: 0; font-size: 16px; }
 .meta-list dd small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.meta-list dd small + a { display: inline-block; margin-top: 10px; }
+.meta-list dd small.edition { margin-top: 6px; }
 .meta-list a, .linklike { text-decoration: underline; text-underline-offset: 4px; }
 .linklike { border: 0; background: none; padding: 0; }
 .hash { font-family: var(--mono); font-size: 13px; overflow-wrap: anywhere; user-select: all; }
@@ -238,6 +240,7 @@ dialog::backdrop { background: #1b201d70; backdrop-filter: blur(3px); }
 .dlbox { margin: 28px 0 0; font-family: var(--sans); }
 .dlbox .dlmeta { margin: 14px 0 2px; font-size: 14px; color: var(--muted); }
 .dlbox .dlsum { margin: 0; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.dlbox .edition, .cmeta.edition { margin-top: 12px; }
 .dlbox .dlsum code { font: 12px var(--mono); background: none; padding: 0; user-select: all; }
 .prose blockquote { margin: 1.5em 0; padding: 0 0 0 22px; border-left: 2px solid var(--rule); color: var(--muted); }
 .prose code { font: .8em var(--mono); background: var(--soft); padding: .12em .35em; }
