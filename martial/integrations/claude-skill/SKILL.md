@@ -14,3 +14,5 @@ It has no model inside: you write, and martial judges.
 3. Fix the problems marked `[agent]` from the top down. Never invent a citation, number, quote or expansion to clear one.
 4. Run it again with `--against` the saved copy, and repeat until the verdict is `clean` or only `[author]` problems remain.
 5. Report the verdict, what you fixed, and every `[author]` problem to the user. An `incomplete` verdict is not clean.
+6. When you write about a table, a data file or a chart, run `martial numbers FILE` (MCP: `martial_numbers`) and use the sentences it prints.
+   Do not state a relation between the numbers of a table that it did not print.

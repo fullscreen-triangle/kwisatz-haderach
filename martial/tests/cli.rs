@@ -130,3 +130,55 @@ fn terms_prints_a_graph_that_check_reads() {
     assert_eq!(code(&["terms", "examples/terminology/glossary.md", "--scope", "theirs"]), 2);
     assert_eq!(code(&["check", "examples/clean/note.md", "--terms", "no/such/terms.txt"]), 2);
 }
+
+#[test]
+fn numbers_says_what_a_table_shows() {
+    let out =
+        martial().args(["numbers", "examples/numbers/isomers.csv", "--question", "what separates the isomers", "--json"]).output().unwrap();
+    assert_eq!(out.status.code(), Some(0));
+    let v: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
+    assert_eq!(v["format"], "numbers/0");
+    assert_eq!(v["tables"][0]["selection"], "question");
+    assert_eq!(
+        v["tables"][0]["says"][0],
+        "5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6) and isomer."
+    );
+    // As lines for a person, and a glossary read as terms.
+    let out = martial().args(["numbers", "examples/numbers/results.md", "--terms", "examples/terminology/glossary.md"]).output().unwrap();
+    assert_eq!(out.status.code(), Some(0));
+    let text = String::from_utf8(out.stdout).unwrap();
+    assert!(text.contains("says: purity falls as temperature rises across the 4 rows that have both."), "{text}");
+    assert!(text.contains("open: “As Table 1 shows, yield is highest for d.”"), "{text}");
+    assert!(text.contains("carried: “In Table 1, purity falls as temperature rises.”"), "{text}");
+    assert_eq!(code(&["numbers", "no/such/file.md"]), 2);
+    assert_eq!(code(&["numbers", "examples/numbers/results.md", "--format", "nope"]), 2);
+    assert_eq!(code(&["numbers"]), 2);
+}
+
+#[test]
+fn a_sentence_a_table_contradicts_is_a_problem_for_the_author() {
+    let text = "| run | yield |\n|---|---|\n| a | 12 |\n| b | 71 |\n| c | 40 |\n\nTable 1. Yield of each run.\n\nAs Table 1 shows, yield is highest for a.\n";
+    let mut child =
+        martial().args(["numbers", "-", "--format", "md", "--json"]).stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+    child.stdin.take().unwrap().write_all(text.as_bytes()).unwrap();
+    let out = child.wait_with_output().unwrap();
+    assert_eq!(out.status.code(), Some(1));
+    let v: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
+    assert_eq!(v["flipped"], 1);
+    assert_eq!(v["tables"][0]["claims"][0]["why"], "b has 71 against 12.");
+
+    let mut child = martial()
+        .args(["check", "-", "--format", "md", "--profile", "general", "--json"])
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .spawn()
+        .unwrap();
+    child.stdin.take().unwrap().write_all(text.as_bytes()).unwrap();
+    let out = child.wait_with_output().unwrap();
+    assert_eq!(out.status.code(), Some(1));
+    let v: serde_json::Value = serde_json::from_slice(&out.stdout).unwrap();
+    let p = v["problems"].as_array().unwrap().iter().find(|p| p["code"] == "table_claim_flipped").expect("the flipped claim is reported");
+    assert_eq!((p["by"].as_str(), p["line"].as_u64()), (Some("author"), Some(9)));
+    assert!(p["message"].as_str().unwrap().contains("read as \"yield is highest for a\": b has 71 against 12."), "{}", p["message"]);
+    assert!(v["checked"].as_array().unwrap().iter().any(|c| c == "numbers"));
+}

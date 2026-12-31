@@ -28,6 +28,8 @@ fn every_profile_command_and_verdict_is_described() {
         "martial check",
         "martial claims",
         "martial terms",
+        "martial numbers",
+        "--question",
         "--terms",
         "--own-terms",
         "--uses-from",
@@ -41,7 +43,7 @@ fn every_profile_command_and_verdict_is_described() {
     ] {
         assert!(GUIDE.contains(cmd), "{cmd}");
     }
-    for tool in ["martial_check", "martial_claims", "martial_terms", "martial_guide", "martial_describe"] {
+    for tool in ["martial_check", "martial_claims", "martial_terms", "martial_numbers", "martial_guide", "martial_describe"] {
         assert!(GUIDE.contains(tool), "{tool}");
     }
     for (verdict, code) in [("clean", 0), ("violated", 1), ("undecided", 3), ("incomplete", 3)] {

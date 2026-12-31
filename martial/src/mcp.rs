@@ -73,6 +73,20 @@ fn tools() -> Value {
             "annotations": {"readOnlyHint": true, "openWorldHint": false},
         },
         {
+            "name": "martial_numbers",
+            "title": "Say what a table shows",
+            "description": "Turn the tables of a text into sentences. A number in a table says nothing alone; it says something against the numbers beside it. For each table this returns the statements its rows carry (rows that differ in one column only, columns that are the same, a column that rises with another, one row above another wherever both were measured, what was not recorded), each tested against every row, with the ones the caption or your question asks for first in `says`. Sentences of the text about a table are read as claims and tested too: `flipped` means a row goes against the sentence. Reads Markdown, LaTeX (with the files and macros it brings in), CSV, TSV, HTML, JSON rows and chart specs. No model: the same table and question give the same sentences. Never state a relation between the numbers of a table that this does not return.",
+            "inputSchema": {"type": "object", "properties": {
+                "path": {"type": "string", "description": "The file to read. A LaTeX file and a chart spec are read with the files beside them."},
+                "text": {"type": "string", "description": "The text, when there is no file. Give format too."},
+                "format": {"type": "string", "enum": crate::numbers::FORMATS, "description": "The format, when the file's name does not say it."},
+                "question": {"type": "string", "description": "What is asked of the tables. Without one, each table is asked its caption."},
+                "terms": {"type": "array", "items": {"type": "string"}, "description": "Term graphs or glossaries: a word of the question that a term's meaning holds reaches the row or column the term names."},
+                "all": {"type": "boolean", "description": "Every statement of each table, not the first twelve."},
+            }},
+            "annotations": {"readOnlyHint": true, "openWorldHint": false},
+        },
+        {
             "name": "martial_guide",
             "title": "Guide for AI agents",
             "description": "Read this first. When to use martial, the review loop, what to do with every problem code, the rules an agent must not break, and how to report the result to the user.",
@@ -146,6 +160,27 @@ fn call(name: &str, args: &Value) -> Result<Value, String> {
             v["summary"] = json!(built.summary);
             Ok(v)
         }
+        "martial_numbers" => {
+            let s = |k: &str| args.get(k).and_then(Value::as_str).map(String::from);
+            if s("path").is_none() && s("text").is_none() {
+                return Err("give path or text".into());
+            }
+            if let Some(f) = s("format") {
+                if !crate::numbers::FORMATS.contains(&f.as_str()) {
+                    return Err(format!("unknown format {f:?}; one of {}", crate::numbers::FORMATS.join(", ")));
+                }
+            }
+            crate::numbers::answer(&crate::numbers::Request {
+                path: s("path").map(PathBuf::from),
+                text: s("text"),
+                name: None,
+                base: None,
+                format: s("format"),
+                question: s("question").unwrap_or_default(),
+                terms: crate::numbers_terms(&paths(args, "terms"))?,
+                all: args.get("all").and_then(Value::as_bool).unwrap_or(false),
+            })
+        }
         "martial_describe" => Ok(crate::describe::json()),
         "martial_guide" => Ok(Value::String(crate::describe::GUIDE.to_string())),
         _ => Err(format!("unknown tool {name}")),
@@ -218,7 +253,10 @@ mod tests {
         assert!(handle(&json!({"jsonrpc":"2.0","method":"notifications/initialized"})).is_none());
         let list = handle(&json!({"jsonrpc":"2.0","id":2,"method":"tools/list"})).unwrap();
         let names: Vec<&str> = list["result"]["tools"].as_array().unwrap().iter().map(|t| t["name"].as_str().unwrap()).collect();
-        assert_eq!(names, ["martial_check", "martial_claims", "martial_terms", "martial_guide", "martial_describe"]);
+        assert_eq!(names, ["martial_check", "martial_claims", "martial_terms", "martial_numbers", "martial_guide", "martial_describe"]);
+        let table = "| run | yield |\n|---|---|\n| a | 12 |\n| b | 71 |\n| c | 40 |\n";
+        let said = handle(&json!({"jsonrpc":"2.0","id":9,"method":"tools/call","params":{"name":"martial_numbers","arguments":{"text":table,"format":"md","question":"highest yield"}}})).unwrap();
+        assert_eq!(said["result"]["structuredContent"]["tables"][0]["says"][0], "yield is highest for b (71).");
         let guide =
             handle(&json!({"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"martial_guide","arguments":{}}})).unwrap();
         assert_eq!(guide["result"]["content"][0]["text"], crate::describe::GUIDE);

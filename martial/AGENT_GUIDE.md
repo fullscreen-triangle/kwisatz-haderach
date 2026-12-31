@@ -21,7 +21,7 @@ It checks what can be checked, says plainly what it could not check, and leaves 
 
 ## How to call it
 
-If your client lists the tools `martial_check`, `martial_claims`, `martial_terms`, `martial_guide` and `martial_describe`, martial is registered as a Model Context Protocol (MCP) server.
+If your client lists the tools `martial_check`, `martial_claims`, `martial_terms`, `martial_numbers`, `martial_guide` and `martial_describe`, martial is registered as a Model Context Protocol (MCP) server.
 Call those tools; their arguments match the command-line options below.
 Otherwise run the binary from a shell:
 
@@ -32,6 +32,7 @@ martial check paper.tex --against paper.orig.tex --json
 martial check README.md --terms field.txt --own-terms docs/glossary.md
 martial terms docs/glossary.md --scope own --uses-from docs
 martial claims paper.tex --skeleton
+martial numbers results.md --question "which run gave the highest yield"
 martial guide
 martial describe --json
 ```
@@ -125,6 +126,7 @@ Exit code 2 means martial could not read its input. With `--json`, the report ca
 | `term_not_introduced` | violated | agent | yes | Introduce the term at its first use: set it off and say what it means in terms the audience holds. Or say the thing in those terms and drop the word, or link to the glossary before the first use. Take the meaning from the graph; never make one up. Waive it only if the word is used in its everyday sense. |
 | `accepted_term_explained` | violated | agent | yes | Remove the definition or expansion: the audience holds the term. Waive it with the reason if the text must also serve readers outside that audience. |
 | `accepted_term_redefined` | undecided | author | no | The text gives its own meaning to a word the audience holds in another. Only the author can rename the term or say how it relates to the accepted one; report both meanings. |
+| `table_claim_flipped` | violated | author | yes | A row of the table goes against the sentence. Either the sentence or the table is wrong, and only the author knows which: report the sentence, what it was read as and the row. Never change a number in a table to fit a sentence. Waive it if martial misread the sentence. |
 | `number_introduced` | violated | agent | no | Revert the number, or support it with an evidence quote that contains it. An edit must not invent a quantity. |
 | `number_removed` | undecided | author | no | A quantity was removed. Restore it unless the author asked for its removal. |
 | `citation_introduced` | violated | agent | no | A new citation needs a verified evidence quote from that source; add one or remove the citation. |
@@ -218,6 +220,51 @@ It also gives the place of the use that state is about and its sentence, for a p
 A waiver for one of these codes must give the term itself as its `text`.
 With an accepted graph, martial does not report `undefined_acronym` for a short form the readers hold.
 A word that the project's graph and the readers' graph give the same meaning is the readers': it needs no introduction, and its state is `accepted`.
+
+## Tables: what the numbers say
+
+When a text has tables, or you are asked what a table, a chart or a data file shows, run `martial numbers` on it.
+A number in a table says nothing alone. It says something against the numbers beside it, for rows that are alike in the other columns.
+So martial turns each table into statements about its rows, and tests each statement against every row before it prints it.
+
+```bash
+martial numbers paper.tex
+martial numbers results.csv --question "what separates the three isomers"
+martial numbers results.md --terms docs/glossary.md --all --json
+```
+
+It reads Markdown tables, CSV and TSV files, the tables of an HTML page and a JSON list of records.
+It reads LaTeX tables with the files and the macros the text brings in, and a chart spec with the data file beside it.
+It prints statements of these kinds:
+
+- rows that are equal in every other column and differ in one, and rows that agree in some columns and differ in others;
+- rows that no column tells apart, and columns that are the same for all rows;
+- a column that rises or falls with another, and a column that another one fixes;
+- one row above another wherever both were measured, and the range a row runs over;
+- the highest and the lowest row of a column, how often each category occurs, and what was not recorded.
+
+A cell is read as an interval: `97.4 ± 1.9`, `> 99` and `12–15` are what they say, and a column named as a deviation widens the column before it.
+Two cells are ordered only when their intervals do not overlap. Otherwise the statement says that the record does not order them.
+
+`says` holds what the table is taken to show: the statements that the caption asks for, or that `--question` asks for.
+When nothing asks for one statement, `says` holds the first three and `selection` is `none`. Tell the user that these were not chosen by anything.
+With `--terms`, a word of the question reaches a row or a column through the meaning the graph gives its name.
+
+Use these statements when you write about a table. Do not state a relation between the numbers of a table that martial did not print.
+The statements are true of the rows as recorded. They do not say what the author meant the table to show, and a new row can overturn one.
+
+martial also reads the sentences of the text that are about a table: its caption, and the sentences that refer to it.
+It reads a sentence as a claim when it has one of four plain shapes, and tests the claim against the rows:
+
+- a column rises or falls with another;
+- one row, or one category, is higher or lower than another;
+- one row is the highest or the lowest;
+- a column is the same for some rows, or for all.
+
+A claim the rows carry is `carried`, one the record cannot decide is `open`, and one a row goes against is `flipped`.
+`martial numbers` exits with 1 when a claim is flipped. `martial check` reports the same sentence as `table_claim_flipped`.
+That problem is the author's: the sentence or the table is wrong, and you cannot know which. Never change a number in a table to fit a sentence.
+A sentence that negates, or that names a column by another word than the table does, is not read. `unread` counts the sentences that were not read as claims.
 
 ## Words that are mentioned, not used
 

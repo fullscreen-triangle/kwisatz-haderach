@@ -1,0 +1,9 @@
+{
+  "version": "martial-terms/v0",
+  "terms": [
+    {"term": "6b", "scope": "own", "definition": "3-acetylbiphenyl, the meta biaryl ketone."},
+    {"term": "5b", "scope": "own", "definition": "4-acetylbiphenyl, the para biaryl ketone."},
+    {"term": "7b", "scope": "own", "definition": "2-acetylbiphenyl, the ortho biaryl ketone."},
+    {"term": "conversion", "scope": "accepted", "definition": "Per cent of the substrate turned over."}
+  ]
+}

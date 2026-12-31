@@ -1,0 +1,5 @@
+compound,isomer,"molar mass, g/mol",heavy atoms,rings,conversion (%),occupancy
+5a,para,197.28,15,2,5.0,"occupies partially"
+6a,meta,197.28,15,2,97.4,occupies
+7a,ortho,197.28,15,2,0.6,"excluded, ""likely"""
+1a,,121.18,9,1,,

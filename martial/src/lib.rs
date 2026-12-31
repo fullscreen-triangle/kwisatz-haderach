@@ -15,6 +15,7 @@ pub mod latex;
 pub mod lexicon;
 pub mod markdown;
 pub mod mcp;
+pub mod numbers;
 pub mod profile;
 pub mod repo;
 pub mod report;
@@ -133,6 +134,9 @@ fn run_checks(ctx: &Ctx, ix: &evidence::Index, out: &mut Out) {
     if ctx.terms.is_some() {
         checks::terminology::terminology(ctx, out);
     }
+    if ctx.profile.runs("numbers") {
+        checks::numbers::numbers(ctx, out);
+    }
     for check in ["code.identifiers", "code.commands"] {
         if !ctx.profile.runs(check) {
             continue;
@@ -224,6 +228,7 @@ pub fn check(req: &Request) -> Result<Report, String> {
         repo: repo.as_ref(),
         terms: graph.as_ref(),
         doc_dir: &doc_dir,
+        text: &body,
     };
 
     let mut out = Out::default();
@@ -239,7 +244,7 @@ pub fn check(req: &Request) -> Result<Report, String> {
 
     let mut drift = None;
     if let Some(old_path) = &req.against {
-        let (old, _) = read_document(Some(old_path), None, None, Some(doc.format))?;
+        let (old, old_body) = read_document(Some(old_path), None, None, Some(doc.format))?;
         let old_sidecar = Sidecar { evidence: vec![], waivers: vec![], problems: vec![], ..sidecar.clone() };
         let old_dir = old.base_dir.clone();
         let octx = Ctx {
@@ -250,6 +255,7 @@ pub fn check(req: &Request) -> Result<Report, String> {
             repo: repo.as_ref(),
             terms: graph.as_ref(),
             doc_dir: &old_dir,
+            text: &old_body,
         };
 
         let mut oout = Out::default();
@@ -369,6 +375,25 @@ pub fn check(req: &Request) -> Result<Report, String> {
     };
     report.decide();
     Ok(report)
+}
+
+/// The terms of some graphs or glossaries, as `numbers` takes them: each with its name and what it means.
+///
+/// A file ending in `.json` is read as a graph that `martial terms` wrote. Anything else is read as
+/// `martial terms` reads a source: a glossary, a term list, an N-Triples file, a document or a directory.
+pub fn numbers_terms(paths: &[PathBuf]) -> Result<Vec<serde_json::Value>, String> {
+    let mut out = vec![];
+    for p in paths {
+        if p.extension().is_some_and(|e| e.eq_ignore_ascii_case("json")) {
+            out.extend(numbers::load_terms(p)?);
+            continue;
+        }
+        let built =
+            terms::build(&terms::BuildRequest { sources: vec![p.clone()], uses_from: vec![], scope: terms::Scope::Own, name: None })?;
+        let graph = serde_json::to_value(&built).map_err(|e| e.to_string())?;
+        out.extend(graph["terms"].as_array().cloned().unwrap_or_default());
+    }
+    Ok(out)
 }
 
 #[derive(Clone, Debug, Serialize)]

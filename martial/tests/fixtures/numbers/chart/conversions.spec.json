@@ -1,0 +1,10 @@
+{
+  "version": "spectacular/v0",
+  "data": {"url": "table-1.csv"},
+  "fields": {"conversion": {"type": "quantitative"}, "ketone": {"type": "nominal"}, "variant": {"type": "nominal"}},
+  "views": [
+    {"id": "by-ketone", "type": "strip", "x": "conversion", "y": "ketone", "title": "Conversion of each ketone"},
+    {"id": "spread", "type": "scatter", "x": "conversion", "y": "deviation"},
+    {"id": "variants", "type": "bars", "field": "variant"}
+  ]
+}

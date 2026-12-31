@@ -53,7 +53,10 @@ fn software_doc_example() {
     assert_eq!(r.waived.len(), 1);
     assert_eq!(r.waived[0].code, "path_missing");
     assert_eq!(r.verdict, Verdict::Violated);
-    assert_eq!(r.checked, ["sidecar", "structure", "citations", "clarity", "evidence.support", "code.identifiers", "code.commands"]);
+    assert_eq!(
+        r.checked,
+        ["sidecar", "structure", "citations", "clarity", "evidence.support", "numbers", "code.identifiers", "code.commands"]
+    );
     assert!(r.not_checked.is_empty());
 }
 

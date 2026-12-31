@@ -12,6 +12,8 @@ const USAGE: &str = "usage:
                 [--terms GRAPH]... [--own-terms GRAPH]... [--json | --annotate github]
   martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]
   martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]
+  martial numbers FILE|- [--format md|tex|csv|tsv|html|json|spec] [--question Q]
+                  [--terms GRAPH]... [--all] [--json]
   martial guide
   martial describe [--json]
   martial mcp
@@ -171,6 +173,76 @@ fn main() -> ExitCode {
                         eprintln!("martial terms: {line}");
                     }
                     ExitCode::SUCCESS
+                }
+                Err(e) => fail(&e),
+            }
+        }
+        "numbers" => {
+            let mut req = martial::numbers::Request::default();
+            let (mut json, mut file, mut graphs) = (false, None, vec![]);
+            let mut i = 0;
+            while i < rest.len() {
+                let arg = rest[i].as_str();
+                let mut value = || -> Result<String, String> {
+                    i += 1;
+                    rest.get(i).cloned().ok_or(format!("{arg} needs a value"))
+                };
+                let step = match arg {
+                    "--format" => value().and_then(|v| {
+                        if martial::numbers::FORMATS.contains(&v.as_str()) {
+                            req.format = Some(v);
+                            Ok(())
+                        } else {
+                            Err(format!("unknown format {v:?}; one of {}", martial::numbers::FORMATS.join(", ")))
+                        }
+                    }),
+                    "--question" => value().map(|v| req.question = v),
+                    "--terms" => value().map(|v| graphs.push(PathBuf::from(v))),
+                    "--all" => {
+                        req.all = true;
+                        Ok(())
+                    }
+                    "--json" => {
+                        json = true;
+                        Ok(())
+                    }
+                    _ if arg.starts_with("--") => Err(format!("unknown option {arg} for numbers")),
+                    _ if file.is_none() => {
+                        file = Some(arg.to_string());
+                        Ok(())
+                    }
+                    _ => Err(format!("unexpected argument {arg:?}")),
+                };
+                if let Err(e) = step {
+                    return fail(&e);
+                }
+                i += 1;
+            }
+            match file.as_deref() {
+                None => return fail("numbers needs a FILE (or - for stdin)"),
+                Some("-") => {
+                    let mut t = String::new();
+                    if let Err(e) = std::io::stdin().read_to_string(&mut t) {
+                        return fail(&format!("cannot read stdin: {e}"));
+                    }
+                    req.text = Some(t);
+                    req.name = Some("<stdin>".into());
+                }
+                Some(f) => req.path = Some(PathBuf::from(f)),
+            }
+            req.terms = match martial::numbers_terms(&graphs) {
+                Ok(t) => t,
+                Err(e) => return fail(&e),
+            };
+            match martial::numbers::answer(&req) {
+                Ok(found) => {
+                    if json {
+                        println!("{}", serde_json::to_string_pretty(&found).unwrap());
+                    } else {
+                        print!("{}", martial::numbers::render(&found));
+                    }
+                    // A sentence about a table that a row of it goes against is a violation.
+                    ExitCode::from(u8::from(found["flipped"].as_u64().unwrap_or(0) > 0))
                 }
                 Err(e) => fail(&e),
             }

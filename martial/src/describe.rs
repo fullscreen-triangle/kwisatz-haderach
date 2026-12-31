@@ -34,6 +34,7 @@ fn checks() -> Value {
         "code.identifiers" => "every path, identifier and flag in inline code exists in the repository (needs a repository)",
         "code.commands" => "every npm script, Cargo package/binary/example, make target and script file in a shell command exists",
         "terminology" => "with --terms or --own-terms: every own term is introduced before it is used; no sentence explains, expands or redefines a term the audience holds",
+        "numbers" => "every sentence that says of a table of the text that a column rises or falls with another, that one row is the highest or the lowest, that one row is above another, or that a column is the same for some rows, is tested against the rows of that table",
         "drift" => "with --against: no new number or citation without a verified quote, no claim made stronger, no number or claim silently removed",
         "sidecar" => "every sidecar entry is valid and matches the document",
         _ => "",
@@ -51,10 +52,11 @@ pub fn json() -> Value {
         "commands": {
             "check": "martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--terms GRAPH]... [--own-terms GRAPH]... [--json | --annotate github]",
             "terms": "martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]   (prints a term graph as JSON; a SOURCE is a glossary, a term list, an N-Triples file, a document or a directory)",
+            "numbers": "martial numbers FILE|- [--format md|tex|csv|tsv|html|json|spec] [--question Q] [--terms GRAPH]... [--all] [--json]   (says what each table of a text shows; exit 1 when a sentence about a table is contradicted by a row of it)",
             "guide": "martial guide",
             "claims": "martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]",
             "describe": "martial describe [--json]",
-            "mcp": "martial mcp   (Model Context Protocol server on stdin/stdout: tools martial_check, martial_claims, martial_terms, martial_guide, martial_describe)",
+            "mcp": "martial mcp   (Model Context Protocol server on stdin/stdout: tools martial_check, martial_claims, martial_terms, martial_numbers, martial_guide, martial_describe)",
         },
         "exit_codes": {"0": "clean", "1": "violated", "2": "usage or input error", "3": "undecided or incomplete — not a pass"},
         "statuses": {"violated": "a decidable check failed", "undecided": "the check fired but cannot decide; the message says what would decide it"},
@@ -125,9 +127,10 @@ pub fn text() -> String {
     o.push_str("\nCommands\n");
     o.push_str("  martial check FILE|- [--profile P] [--format md|tex] [--sidecar F] [--no-sidecar] [--sources DIR] [--repo DIR] [--against OLD] [--terms GRAPH]... [--own-terms GRAPH]... [--json]\n");
     o.push_str("  martial terms SOURCE... [--scope accepted|own] [--uses-from PATH]... [--name NAME]   (prints a term graph)\n");
+    o.push_str("  martial numbers FILE|- [--format md|tex|csv|tsv|html|json|spec] [--question Q] [--terms GRAPH]... [--all] [--json]   (what each table shows)\n");
     o.push_str("  martial claims FILE|- [--profile P] [--format md|tex] [--skeleton] [--json]\n");
     o.push_str("  martial describe [--json]      (--json adds the sidecar schema and every word list)\n");
-    o.push_str("  martial mcp                    (MCP server on stdio: martial_check, martial_claims, martial_terms, martial_guide, martial_describe)\n");
+    o.push_str("  martial mcp                    (MCP server on stdio: martial_check, martial_claims, martial_terms, martial_numbers, martial_guide, martial_describe)\n");
     o.push_str("\nExit codes: 0 clean · 1 violated · 2 usage/input error · 3 undecided or incomplete (not a pass)\n");
     o.push_str("\nProfiles\n");
     for p in Profile::ALL {

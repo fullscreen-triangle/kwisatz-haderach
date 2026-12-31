@@ -113,6 +113,38 @@ A program that reads many texts can count from this in how many a term is used w
 With an accepted graph, `undefined_acronym` is not reported for a short form the readers hold.
 A word that the project's graph and the readers' graph give the same meaning is the readers': it needs no introduction.
 
+## Tables
+
+A number in a table says nothing alone. It says something against the numbers beside it, for rows that are alike in the other columns.
+`martial numbers` turns each table of a text into statements about its rows, and tests each statement against every row before it prints it.
+
+```bash
+martial numbers examples/numbers/results.md
+martial numbers examples/numbers/isomers.csv --question "what separates the isomers"
+```
+
+The second command prints one sentence as what the table says:
+
+```text
+5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6) and isomer.
+```
+
+- It reads Markdown tables, CSV and TSV files, the tables of an HTML page and a JSON list of records.
+It reads LaTeX tables with the files and the macros the text brings in, and a chart spec with its data file.
+- A cell is an interval. `97.4 ± 1.9` and `> 99` are read as what they say, and two cells are ordered only when their intervals do not overlap.
+- The statements a caption asks for come first, or those that `--question` asks for. With `--terms`, a word of the question reaches a row through the meaning a glossary gives its name.
+- When nothing asks for one statement, the first three are given and the answer says that nothing chose them.
+
+The sentences of the text that are about a table are read as claims and tested the same way.
+In `examples/numbers/results.md` the text says that yield is highest for run d, and the table gives run c 71 ± 2 against 68 ± 4.
+The record does not order those two, so the claim is left open and nothing is reported.
+The text also says that purity falls as temperature rises, and every row carries that.
+A claim that a row goes against makes `martial numbers` exit with 1, and `martial check` reports the sentence as `table_claim_flipped`.
+That problem is the author's, because the sentence or the table is wrong and the text does not say which.
+
+There is no model here either. The statements are true of the rows as recorded.
+They do not say what the author meant the table to show, and a new row can overturn one.
+
 ## Calling it from an agent
 
 [AGENT_GUIDE.md](AGENT_GUIDE.md) is written for an agent that has never seen martial.
@@ -182,6 +214,7 @@ Working:
 - Markdown and LaTeX readers, including `\input`, theorem-like environments, floats, footnotes and code.
 - The `manuscript`, `software-doc` and `general` profiles, with the sidecar, drift checks, the command line and the MCP server.
 - Term graphs and the terminology check, for Markdown and LaTeX texts.
+- `martial numbers`: what a table shows, for Markdown, LaTeX, CSV, TSV, HTML, JSON records and chart specs, and the `numbers` check on sentences about a table.
 
 Not yet:
 - reStructuredText and plain-text readers.
@@ -189,3 +222,6 @@ Not yet:
 - Calibrated thresholds for the word lists.
 - Terminology in LaTeX tables, and term graphs from Turtle or other serialisations than N-Triples.
 - A reading of sense beyond shared words: a term used in an unlisted sense is not detected.
+- Equations. A table is read, and a chart through the table behind it; an equation is not.
+- Statements about a distribution, or about a trend that some rows go against. A statement is printed only when no row goes against it.
+- A sentence about a table that names a column by another word than the table does. It is not read as a claim.

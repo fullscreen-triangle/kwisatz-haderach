@@ -6,6 +6,7 @@ pub mod clarity;
 pub mod code;
 pub mod drift;
 pub mod evidence;
+pub mod numbers;
 pub mod structure;
 pub mod terminology;
 
@@ -29,6 +30,8 @@ pub struct Ctx<'a> {
     pub repo: Option<&'a Repo>,
     pub terms: Option<&'a crate::terms::Graph>,
     pub doc_dir: &'a Path,
+    /// The document as it was given, before anything was read out of it.
+    pub text: &'a str,
 }
 
 #[derive(Clone, Debug, Serialize)]

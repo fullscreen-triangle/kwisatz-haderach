@@ -13,6 +13,7 @@ pub const ALL_CHECKS: &[&str] = &[
     "code.identifiers",
     "code.commands",
     "terminology",
+    "numbers",
     "drift",
     "sidecar",
 ];
@@ -71,9 +72,9 @@ impl Profile {
 
     pub fn optional(self) -> &'static [&'static str] {
         match self {
-            Profile::Manuscript => &["code.identifiers", "code.commands", "terminology"],
-            Profile::SoftwareDoc => &["citations", "evidence.quotes", "terminology"],
-            Profile::General => &["citations", "terminology"],
+            Profile::Manuscript => &["code.identifiers", "code.commands", "terminology", "numbers"],
+            Profile::SoftwareDoc => &["citations", "evidence.quotes", "terminology", "numbers"],
+            Profile::General => &["citations", "terminology", "numbers"],
         }
     }
 

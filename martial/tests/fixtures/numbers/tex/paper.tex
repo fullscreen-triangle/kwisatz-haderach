@@ -1,0 +1,51 @@
+% A paper cut down to its tables, to hold two readers of LaTeX to one answer.
+% The three tables are copied from the charged-particle manuscript (lavoisier, commit 9825a42).
+\documentclass{article}
+\newcommand{\mz}{$m/z$}
+\newcommand{\RingBPara}{3/31}
+\newcommand*{\TwistAngle}{44.4}
+\def\Unused{nothing}
+\input{generated/numbers}
+\begin{document}
+
+Among the three biaryl amines of \cref{tab:species}, $W$ is highest for 2p. The Wiener index is lowest for 2p. % a comment, with a \cref{tab:species} in it
+We read \cref{tab:species} as saying that the formula is the same for 2p, 2m and 2o.
+By \cref{tab:twist,tab:shares} the charge on ring B falls as the twist grows.
+
+\begin{table}[!htbp]
+  \centering
+  \caption{The four amines. The \mz{} values are monoisotopic. $W$ is the Wiener index of the heavy-atom
+  graph of the neutral amine (\cref{eq:com}).}
+  \label{tab:species}
+  \small
+  \input{generated/tab-species}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \caption[Twist]{Effect of a twist $\theta$ between the rings on the charge distribution. The row at
+  \TwistAngle$^\circ$ is the gas-phase twist of biphenyl; ring B then holds less than \RingBPara.}
+  \label{tab:twist}
+  \input{generated/tab-twist}
+\end{table}
+
+In \cref{tab:twist}, $q_{\mathrm{B}}$, \textit{para} rises with $\theta$.
+
+\begin{table}
+  \caption{Charge distribution of the four cations in H\"uckel theory with equal resonance integrals.}
+  \label{tab:shares}
+  \input{generated/tab-shares}
+\end{table}
+
+\begin{tabular}{lrr}
+\hline
+\multicolumn{3}{c}{A table with no float around it} \\
+\hline
+Run & Yield / \% & Purity \\
+\hline
+a & 12.5 & \Missing \\
+b & 40 & 0.98 \\[2pt]
+c & 71.25 & 0.99 \\
+\hline
+\end{tabular}
+\end{document}

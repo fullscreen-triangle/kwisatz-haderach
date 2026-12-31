@@ -1,0 +1,6556 @@
+[
+ {
+  "name": "long form, asked by its caption",
+  "answer": {
+   "format": "numbers/0",
+   "file": "weigmann-table-1.md",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "weigmann-table-1.md:5",
+     "caption": "Table 1. Conversion of each ketone with each variant, as the mean of five replicates and its standard deviation.",
+     "heading": "Asymmetric synthesis",
+     "label": "Table 1",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "ee",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 2
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+      "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 9b in all 4 values of variant they share (98.1 ± 0.9 against 23.2 ± 0.8, 98.1 ± 0.1 against 65.0 ± 1.4, 88.3 ± 2.0 against 28.5 ± 0.5, 97.4 ± 1.1 against 57.3 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3FCR-3M than for N123M/T285A/A371P in all 4 values of ketone they share (8.9 ± 0.5 against 3.3 ± 0.1, 93.1 ± 1.0 against 47.8 ± 1.3, 65.0 ± 1.4 against 28.5 ± 0.5, 98.1 ± 0.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 4b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      }
+     ],
+     "kept": 68,
+     "claims": [
+      {
+       "sentence": "As Table 1 shows, conversion is higher for 6b than for 5b.",
+       "at": "weigmann-table-1.md:49",
+       "source": "text",
+       "reads_as": "conversion is higher for 6b than for 5b",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Conversion in Table 1 is higher for 5b than for 6b.",
+       "at": "weigmann-table-1.md:50",
+       "source": "text",
+       "reads_as": "conversion is higher for 5b than for 6b",
+       "verdict": "flipped",
+       "by": [
+        "3FCR-4M",
+        "3FCR-3M",
+        "S19V/T285A"
+       ],
+       "why": "under 3FCR-4M, 5b has 5.0 ± 0.7 against 97.4 ± 1.9."
+      }
+     ],
+     "unread": 4,
+     "notes": []
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "long form, asked a question",
+  "answer": {
+   "format": "numbers/0",
+   "file": "weigmann-table-1.md",
+   "question": "which variant helps 3b",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "weigmann-table-1.md:5",
+     "caption": "Table 1. Conversion of each ketone with each variant, as the mean of five replicates and its standard deviation.",
+     "heading": "Asymmetric synthesis",
+     "label": "Table 1",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "ee",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 2
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+      "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+      "conversion is higher for 4b than for 3b in all 3 values of variant they share (98.1 ± 0.1 against 14.7 ± 2.4, 99.0 ± 0.0 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 3b in all 3 values of variant they share (98.1 ± 0.1 against 14.7 ± 2.4, 99.0 ± 0.0 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "3b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3b than for 5b in all 3 values of variant they share (14.7 ± 2.4 against 5.0 ± 0.7, 13.5 ± 0.6 against 8.9 ± 0.5, 88.8 ± 1.7 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 3b in 2 of the 3 values of variant they share; the record does not order the other 1 (97.4 ± 1.9 against 14.7 ± 2.4, 93.1 ± 1.0 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 3b in both values of variant they share (95.6 ± 1.4 against 14.7 ± 2.4, 98.3 ± 0.6 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3b than for 7b in both values of variant they share (14.7 ± 2.4 against 0.6 ± 0.1, 13.5 ± 0.6 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 3b in both values of variant they share (23.2 ± 0.8 against 14.7 ± 2.4, 65.0 ± 1.4 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 3b runs from 13.5 ± 0.6 (3FCR-3M) to 88.8 ± 1.7 (S19V/T285A) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      }
+     ],
+     "kept": 68,
+     "claims": [
+      {
+       "sentence": "As Table 1 shows, conversion is higher for 6b than for 5b.",
+       "at": "weigmann-table-1.md:49",
+       "source": "text",
+       "reads_as": "conversion is higher for 6b than for 5b",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Conversion in Table 1 is higher for 5b than for 6b.",
+       "at": "weigmann-table-1.md:50",
+       "source": "text",
+       "reads_as": "conversion is higher for 5b than for 6b",
+       "verdict": "flipped",
+       "by": [
+        "3FCR-4M",
+        "3FCR-3M",
+        "S19V/T285A"
+       ],
+       "why": "under 3FCR-4M, 5b has 5.0 ± 0.7 against 97.4 ± 1.9."
+      }
+     ],
+     "unread": 4,
+     "notes": []
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "long form, a question reaching rows through the terms",
+  "answer": {
+   "format": "numbers/0",
+   "file": "weigmann-table-1.md",
+   "question": "meta against para",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "weigmann-table-1.md:5",
+     "caption": "Table 1. Conversion of each ketone with each variant, as the mean of five replicates and its standard deviation.",
+     "heading": "Asymmetric synthesis",
+     "label": "Table 1",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "ee",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 2
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+      "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 4b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 8b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (98.1 ± 0.1 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5, 88.3 ± 2.0 against 47.8 ± 1.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 4,
+       "selected": false
+      }
+     ],
+     "kept": 68,
+     "claims": [
+      {
+       "sentence": "As Table 1 shows, conversion is higher for 6b than for 5b.",
+       "at": "weigmann-table-1.md:49",
+       "source": "text",
+       "reads_as": "conversion is higher for 6b than for 5b",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Conversion in Table 1 is higher for 5b than for 6b.",
+       "at": "weigmann-table-1.md:50",
+       "source": "text",
+       "reads_as": "conversion is higher for 5b than for 6b",
+       "verdict": "flipped",
+       "by": [
+        "3FCR-4M",
+        "3FCR-3M",
+        "S19V/T285A"
+       ],
+       "why": "under 3FCR-4M, 5b has 5.0 ± 0.7 against 97.4 ± 1.9."
+      }
+     ],
+     "unread": 4,
+     "notes": []
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "long form, every statement",
+  "answer": {
+   "format": "numbers/0",
+   "file": "weigmann-table-1.md",
+   "question": "the ortho ketone",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "weigmann-table-1.md:5",
+     "caption": "Table 1. Conversion of each ketone with each variant, as the mean of five replicates and its standard deviation.",
+     "heading": "Asymmetric synthesis",
+     "label": "Table 1",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "ee",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 2
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+      "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+      "conversion is higher for 6b than for 7b in both values of variant they share (97.4 ± 1.9 against 0.6 ± 0.1, 93.1 ± 1.0 against 2.5 ± 0.1)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 5b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 7b in both values of variant they share (97.4 ± 1.9 against 0.6 ± 0.1, 93.1 ± 1.0 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 5b than for 7b in both values of variant they share (5.0 ± 0.7 against 0.6 ± 0.1, 8.9 ± 0.5 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 6,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 3b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 4b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 8b than for 6b in all 3 values of variant they share (> 99 against 98, > 99 against 98, > 99 against 97).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 6b in 3 of the 4 values of variant they share; the record does not order the other 1 (98.1 ± 0.1 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5, 88.3 ± 2.0 against 47.8 ± 1.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "6b"
+       ],
+       "carried": 3,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3b than for 5b in all 3 values of variant they share (14.7 ± 2.4 against 5.0 ± 0.7, 13.5 ± 0.6 against 8.9 ± 0.5, 88.8 ± 1.7 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 7b in both values of variant they share (98.1 ± 0.1 against 0.6 ± 0.1, 99.0 ± 0.0 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 7b in both values of variant they share (98.1 ± 0.9 against 0.6 ± 0.1, 98.1 ± 0.1 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 7b in both values of variant they share (95.6 ± 1.4 against 0.6 ± 0.1, 98.3 ± 0.6 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 5b in both values of variant they share (95.6 ± 1.4 against 5.0 ± 0.7, 98.3 ± 0.6 against 8.9 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "5b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 3b in 2 of the 3 values of variant they share; the record does not order the other 1 (97.4 ± 1.9 against 14.7 ± 2.4, 93.1 ± 1.0 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 2b than for 6b in both values of variant they share (> 99 against 98, > 99 against 98).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "ee is higher for 9b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (> 99 against 98, > 99 against 98).",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 7b in both values of variant they share (23.2 ± 0.8 against 0.6 ± 0.1, 65.0 ± 1.4 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3b than for 7b in both values of variant they share (14.7 ± 2.4 against 0.6 ± 0.1, 13.5 ± 0.6 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 8b than for 7b in both values of variant they share (7.4 ± 0.1 against 0.6 ± 0.1, 20.4 ± 0.4 against 2.5 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "7b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 6b in 2 of the 3 values of variant they share; the record does not order the other 1 (99.0 ± 0.0 against 93.1 ± 1.0, 99.0 ± 0.0 against 88.4 ± 3.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "6b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 8b than for 5b in 2 of the 3 values of variant they share; the record does not order the other 1 (7.4 ± 0.1 against 5.0 ± 0.7, 20.4 ± 0.4 against 8.9 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b",
+        "5b"
+       ],
+       "carried": 2,
+       "open": 1,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "ee for 6b runs from 97 (S19V/T285A) to 99 (N123M/T285A/A371P) over 4 values of variant.",
+       "columns": [
+        "ee",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 6b runs from 47.8 ± 1.3 (N123M/T285A/A371P) to 97.4 ± 1.9 (3FCR-4M) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 5b runs from 3.3 ± 0.1 (N123M/T285A/A371P) to 16.2 ± 0.1 (S19V/T285A) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 9b in all 4 values of variant they share (98.1 ± 0.9 against 23.2 ± 0.8, 98.1 ± 0.1 against 65.0 ± 1.4, 88.3 ± 2.0 against 28.5 ± 0.5, 97.4 ± 1.1 against 57.3 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3FCR-3M than for N123M/T285A/A371P in all 4 values of ketone they share (8.9 ± 0.5 against 3.3 ± 0.1, 93.1 ± 1.0 against 47.8 ± 1.3, 65.0 ± 1.4 against 28.5 ± 0.5, 98.1 ± 0.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for S19V/T285A than for N123M/T285A/A371P in all 3 values of ketone they share (16.2 ± 0.1 against 3.3 ± 0.1, 88.4 ± 3.5 against 47.8 ± 1.3, 99.0 ± 0.0 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 3b in all 3 values of variant they share (98.1 ± 0.1 against 14.7 ± 2.4, 99.0 ± 0.0 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "3b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 3b in both values of variant they share (95.6 ± 1.4 against 14.7 ± 2.4, 98.3 ± 0.6 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 8b in both values of variant they share (95.6 ± 1.4 against 7.4 ± 0.1, 98.3 ± 0.6 against 20.4 ± 0.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "8b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 9b in both values of variant they share (98.1 ± 0.1 against 23.2 ± 0.8, 99.0 ± 0.0 against 65.0 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "9b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 2b than for 9b in both values of variant they share (95.6 ± 1.4 against 23.2 ± 0.8, 98.3 ± 0.6 against 65.0 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b",
+        "9b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 8b in both values of variant they share (23.2 ± 0.8 against 7.4 ± 0.1, 65.0 ± 1.4 against 20.4 ± 0.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "8b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for S19V/T285A than for F152Y/L297T in both values of ketone they share (88.8 ± 1.7 against 19.2 ± 1.4, 99.0 ± 0.0 against 91.9 ± 0.7).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A",
+        "F152Y/L297T"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for N123M/T285A than for N123M/T285A/A371P in both values of ketone they share (57.3 ± 1.1 against 28.5 ± 0.5, 97.4 ± 1.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "N123M/T285A",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 3b in both values of variant they share (23.2 ± 0.8 against 14.7 ± 2.4, 65.0 ± 1.4 against 13.5 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "3b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 10b in 2 of the 4 values of variant they share; the record does not order the other 2 (99.0 ± 0.0 against 98.1 ± 0.1, 99.0 ± 0.0 against 94.0 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "10b"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for G151A/P423F than for G151A/A371P/P423F in both values of ketone they share (99.0 ± 0.0 against 98.3 ± 0.3, 93.8 ± 0.6 against 90.6 ± 0.8).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "G151A/P423F",
+        "G151A/A371P/P423F"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for S19V/T285A than for G151S/T285A in both values of ketone they share (16.9 ± 1.1 against 12.8 ± 0.3, 99.0 ± 0.0 against 97.7 ± 1.1).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A",
+        "G151S/T285A"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 2b in both values of variant they share (98.1 ± 0.1 against 95.6 ± 1.4, 99.0 ± 0.0 against 98.3 ± 0.6).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "2b"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "ee for S19V/T285A runs from 97 (6b) to > 99 (4b) over 6 values of ketone.",
+       "columns": [
+        "ee",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A"
+       ],
+       "carried": 6,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 3FCR-4M runs from 0.6 ± 0.1 (7b) to 98.1 ± 0.1 (4b) over 9 values of ketone.",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-4M"
+       ],
+       "carried": 9,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 3FCR-3M runs from 2.5 ± 0.1 (7b) to 99.0 ± 0.0 (4b) over 9 values of ketone.",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M"
+       ],
+       "carried": 9,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for N123M/T285A/A371P runs from 3.3 ± 0.1 (5b) to 88.3 ± 2.0 (10b) over 4 values of ketone.",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for S19V/T285A runs from 16.2 ± 0.1 (5b) to 99.0 ± 0.0 (4b) over 6 values of ketone.",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A"
+       ],
+       "carried": 6,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 3b runs from 13.5 ± 0.6 (3FCR-3M) to 88.8 ± 1.7 (S19V/T285A) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "ee for 3FCR-3M runs from 98 (6b) to > 99 (2b) over 8 values of ketone.",
+       "columns": [
+        "ee",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M"
+       ],
+       "carried": 8,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "ee for 3FCR-4M runs from 98 (6b) to > 99 (2b) over 8 values of ketone.",
+       "columns": [
+        "ee",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-4M"
+       ],
+       "carried": 8,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 9b runs from 23.2 ± 0.8 (3FCR-4M) to 65.0 ± 1.4 (3FCR-3M) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 8b runs from 7.4 ± 0.1 (3FCR-4M) to 20.4 ± 0.4 (3FCR-3M) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 10b runs from 88.3 ± 2.0 (N123M/T285A/A371P) to 99.0 ± 0.0 (S19V/T285A) over 11 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b"
+       ],
+       "carried": 11,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 2b runs from 95.6 ± 1.4 (3FCR-4M) to 99.0 ± 0.0 (G151A/P423F) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "2b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "conversion for 4b runs from 98.1 ± 0.1 (3FCR-4M) to 99.0 ± 0.0 (3FCR-3M) over 4 values of variant.",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "counts",
+       "text": "ketone takes 9 values over 41 rows; 10b is the most frequent (11 rows).",
+       "columns": [
+        "ketone"
+       ],
+       "rows": [
+        "10b"
+       ],
+       "carried": 41,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "ee has no value for 7b, 3FCR-4M and 7b, 3FCR-3M.",
+       "columns": [
+        "ee"
+       ],
+       "rows": [
+        "7b, 3FCR-4M",
+        "7b, 3FCR-3M"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "ee is lowest for 6b, S19V/T285A (97).",
+       "columns": [
+        "ee"
+       ],
+       "rows": [
+        "6b, S19V/T285A"
+       ],
+       "carried": 39,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "conversion is lowest for 7b, 3FCR-4M (0.6 ± 0.1).",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "7b, 3FCR-4M"
+       ],
+       "carried": 41,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "ee is fixed by conversion: rows with the same conversion have the same ee (2 values of conversion occur more than once).",
+       "columns": [
+        "conversion",
+        "ee"
+       ],
+       "rows": [],
+       "carried": 8,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "counts",
+       "text": "variant takes 11 values over 41 rows; 3FCR-4M and 3FCR-3M are the most frequent (9 rows each).",
+       "columns": [
+        "variant"
+       ],
+       "rows": [
+        "3FCR-4M",
+        "3FCR-3M"
+       ],
+       "carried": 41,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 68,
+     "claims": [
+      {
+       "sentence": "As Table 1 shows, conversion is higher for 6b than for 5b.",
+       "at": "weigmann-table-1.md:49",
+       "source": "text",
+       "reads_as": "conversion is higher for 6b than for 5b",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Conversion in Table 1 is higher for 5b than for 6b.",
+       "at": "weigmann-table-1.md:50",
+       "source": "text",
+       "reads_as": "conversion is higher for 5b than for 6b",
+       "verdict": "flipped",
+       "by": [
+        "3FCR-4M",
+        "3FCR-3M",
+        "S19V/T285A"
+       ],
+       "why": "under 3FCR-4M, 5b has 5.0 ± 0.7 against 97.4 ± 1.9."
+      }
+     ],
+     "unread": 4,
+     "notes": []
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "wide form with intervals, bounds and blanks",
+  "answer": {
+   "format": "numbers/0",
+   "file": "wide.md",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "wide.md:5",
+     "caption": "Table 2: Yield of each sample at three temperatures. The yield of A is the highest at 60 °C.",
+     "heading": "Yields",
+     "label": "Table 2",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Sample",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "20 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "40 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 1
+      },
+      {
+       "name": "60 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "purity",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "mass",
+       "kind": "number",
+       "unit": "mg",
+       "blanks": 0
+      },
+      {
+       "name": "note",
+       "kind": "text",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "A is higher than C in both columns in % (10.5 ± 0.5 against 3.0 ± 0.2, 62 ± 3 against 20 ± 1).",
+      "B is higher than C in both columns in % (12 ± 2 against 3.0 ± 0.2, 45–50 against 20 ± 1)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "A is higher than C in both columns in % (10.5 ± 0.5 against 3.0 ± 0.2, 62 ± 3 against 20 ± 1).",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A",
+        "C"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "B is higher than C in both columns in % (12 ± 2 against 3.0 ± 0.2, 45–50 against 20 ± 1).",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B",
+        "C"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "60 °C is highest for A (62 ± 3).",
+       "columns": [
+        "60 °C"
+       ],
+       "rows": [
+        "A"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "20 °C is highest for one of A and B; the record does not order them (10.5 ± 0.5, 12 ± 2).",
+       "columns": [
+        "20 °C"
+       ],
+       "rows": [
+        "A",
+        "B"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "20 °C is lowest for one of C and D; the record does not order them (3.0 ± 0.2, 3.0 ± 0.2).",
+       "columns": [
+        "20 °C"
+       ],
+       "rows": [
+        "C",
+        "D"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "40 °C is highest for one of A and B; the record does not order them (31 ± 2, 30 ± 4).",
+       "columns": [
+        "40 °C"
+       ],
+       "rows": [
+        "A",
+        "B"
+       ],
+       "carried": 1,
+       "open": 2,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "40 °C has no value for C.",
+       "columns": [
+        "40 °C"
+       ],
+       "rows": [
+        "C"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "A is higher than D in all 3 columns in % (10.5 ± 0.5 against 3.0 ± 0.2, 31 ± 2 against 8 ± 1, 62 ± 3 against 9 ± 1).",
+       "columns": [
+        "20 °C",
+        "40 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A",
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "B is higher than D in all 3 columns in % (12 ± 2 against 3.0 ± 0.2, 30 ± 4 against 8 ± 1, 45–50 against 9 ± 1).",
+       "columns": [
+        "20 °C",
+        "40 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B",
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "A runs from 10.5 ± 0.5 (20 °C) to 62 ± 3 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "B runs from 12 ± 2 (20 °C) to 45–50 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "D runs from 3.0 ± 0.2 (20 °C) to 9 ± 1 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      }
+     ],
+     "kept": 21,
+     "claims": [
+      {
+       "sentence": "The yield of A is the highest at 60 °C.",
+       "at": "wide.md:12",
+       "source": "caption",
+       "reads_as": "60 °C is highest for A",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      }
+     ],
+     "unread": 1,
+     "notes": []
+    },
+    {
+     "id": "t2",
+     "at": "wide.md:20",
+     "caption": "",
+     "heading": "Yields",
+     "label": "",
+     "rows": 5,
+     "columns": [
+      {
+       "name": "x",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "y",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "y rises with x across the 5 rows that have both.",
+      "y is highest for x 5 (32).",
+      "y is lowest for x 1 (2)."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "y rises with x across the 5 rows that have both.",
+       "columns": [
+        "x",
+        "y"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "y is highest for x 5 (32).",
+       "columns": [
+        "y"
+       ],
+       "rows": [
+        "x 5"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "y is lowest for x 1 (2).",
+       "columns": [
+        "y"
+       ],
+       "rows": [
+        "x 1"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "y gives each of the 5 rows a different value.",
+       "columns": [
+        "y"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 4,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "wide form, asked",
+  "answer": {
+   "format": "numbers/0",
+   "file": "wide.md",
+   "question": "purity",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "wide.md:5",
+     "caption": "Table 2: Yield of each sample at three temperatures. The yield of A is the highest at 60 °C.",
+     "heading": "Yields",
+     "label": "Table 2",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Sample",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "20 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "40 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 1
+      },
+      {
+       "name": "60 °C",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "purity",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "mass",
+       "kind": "number",
+       "unit": "mg",
+       "blanks": 0
+      },
+      {
+       "name": "note",
+       "kind": "text",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "purity is lowest for C (<90).",
+      "purity is highest for A (> 99).",
+      "purity has no value for D."
+     ],
+     "statements": [
+      {
+       "kind": "extreme",
+       "text": "purity is lowest for C (<90).",
+       "columns": [
+        "purity"
+       ],
+       "rows": [
+        "C"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "purity is highest for A (> 99).",
+       "columns": [
+        "purity"
+       ],
+       "rows": [
+        "A"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "blank",
+       "text": "purity has no value for D.",
+       "columns": [
+        "purity"
+       ],
+       "rows": [
+        "D"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "A is higher than D in all 3 columns in % (10.5 ± 0.5 against 3.0 ± 0.2, 31 ± 2 against 8 ± 1, 62 ± 3 against 9 ± 1).",
+       "columns": [
+        "20 °C",
+        "40 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A",
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "B is higher than D in all 3 columns in % (12 ± 2 against 3.0 ± 0.2, 30 ± 4 against 8 ± 1, 45–50 against 9 ± 1).",
+       "columns": [
+        "20 °C",
+        "40 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B",
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "A is higher than C in both columns in % (10.5 ± 0.5 against 3.0 ± 0.2, 62 ± 3 against 20 ± 1).",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A",
+        "C"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "B is higher than C in both columns in % (12 ± 2 against 3.0 ± 0.2, 45–50 against 20 ± 1).",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B",
+        "C"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "A runs from 10.5 ± 0.5 (20 °C) to 62 ± 3 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "A"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "B runs from 12 ± 2 (20 °C) to 45–50 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "B"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "spread",
+       "text": "D runs from 3.0 ± 0.2 (20 °C) to 9 ± 1 (60 °C) over 3 columns in %.",
+       "columns": [
+        "20 °C",
+        "60 °C"
+       ],
+       "rows": [
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "40 °C is lowest for D (8 ± 1).",
+       "columns": [
+        "40 °C"
+       ],
+       "rows": [
+        "D"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "mass is highest for C (2.5e3).",
+       "columns": [
+        "mass"
+       ],
+       "rows": [
+        "C"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 21,
+     "claims": [
+      {
+       "sentence": "The yield of A is the highest at 60 °C.",
+       "at": "wide.md:12",
+       "source": "caption",
+       "reads_as": "60 °C is highest for A",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      }
+     ],
+     "unread": 1,
+     "notes": []
+    },
+    {
+     "id": "t2",
+     "at": "wide.md:20",
+     "caption": "",
+     "heading": "Yields",
+     "label": "",
+     "rows": 5,
+     "columns": [
+      {
+       "name": "x",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "y",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "y rises with x across the 5 rows that have both.",
+      "y is highest for x 5 (32).",
+      "y is lowest for x 1 (2)."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "y rises with x across the 5 rows that have both.",
+       "columns": [
+        "x",
+        "y"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "y is highest for x 5 (32).",
+       "columns": [
+        "y"
+       ],
+       "rows": [
+        "x 5"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "y is lowest for x 1 (2).",
+       "columns": [
+        "y"
+       ],
+       "rows": [
+        "x 1"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "y gives each of the 5 rows a different value.",
+       "columns": [
+        "y"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 4,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "LaTeX with macros and files brought in",
+  "answer": {
+   "format": "numbers/0",
+   "file": "paper.tex",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "generated/tab-species.tex:2",
+     "caption": "The four amines. The m/z values are monoisotopic. W is the Wiener index of the heavy-atom graph of the neutral amine.",
+     "heading": "",
+     "label": "tab:species",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Amine",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Formula",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "m/z, [M+H]^+",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "m/z, cation",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Electrons",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "s",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "f_N_2",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "f_Ar",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "W",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "2p (para), 2m (meta) and 2o (ortho) are equal in the 7 other columns and differ only in W: 2p (para) 388; 2m (meta) 370; 2o (ortho) 352.",
+      "m/z, [M+H]^+ is lowest for 1 (122.09643).",
+      "m/z, cation is lowest for 1 (105.06988)."
+     ],
+     "statements": [
+      {
+       "kind": "only_by",
+       "text": "2p (para), 2m (meta) and 2o (ortho) are equal in the 7 other columns and differ only in W: 2p (para) 388; 2m (meta) 370; 2o (ortho) 352.",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, [M+H]^+ is lowest for 1 (122.09643).",
+       "columns": [
+        "m/z, [M+H]^+"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, cation is lowest for 1 (105.06988).",
+       "columns": [
+        "m/z, cation"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "W is highest for 2p (para) (388).",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2p (para)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "W is lowest for 2o (ortho) (352).",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2o (ortho)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, [M+H]^+ is highest for 2p (para), 2m (meta) and 2o (ortho) alike (198.12773).",
+       "columns": [
+        "m/z, [M+H]^+"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, cation is highest for 2p (para), 2m (meta) and 2o (ortho) alike (181.10118).",
+       "columns": [
+        "m/z, cation"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "W has no value for 1.",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_Ar is highest for 1 (0.2466).",
+       "columns": [
+        "f_Ar"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_N_2 is highest for 1 (0.1866).",
+       "columns": [
+        "f_N_2"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "s is lowest for 1 (57).",
+       "columns": [
+        "s"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_Ar is lowest for 2p (para), 2m (meta) and 2o (ortho) alike (0.1678).",
+       "columns": [
+        "f_Ar"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 16,
+     "claims": [
+      {
+       "sentence": "Among the three biaryl amines of, W is highest for 2p.",
+       "at": "paper.tex:11",
+       "source": "text",
+       "reads_as": "W is highest for 2p (para)",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "We read as saying that the formula is the same for 2p, 2m and 2o.",
+       "at": "paper.tex:12",
+       "source": "text",
+       "reads_as": "Formula is the same for 2p (para), 2m (meta) and 2o (ortho)",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      }
+     ],
+     "unread": 3,
+     "notes": []
+    },
+    {
+     "id": "t2",
+     "at": "generated/tab-twist.tex:2",
+     "caption": "Effect of a twist θ between the rings on the charge distribution. The row at 44.4° is the gas-phase twist of biphenyl; ring B then holds less than 3/31.",
+     "heading": "",
+     "label": "tab:twist",
+     "rows": 5,
+     "columns": [
+      {
+       "name": "θ",
+       "kind": "number",
+       "unit": "°",
+       "blanks": 0
+      },
+      {
+       "name": "t^2 = cos^2θ",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α, para",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B, para",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α, meta",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B, meta",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "q_B, para is lowest for θ 90.0 (0.0000).",
+      "q_B, para is highest for θ 0.0 (0.0968)."
+     ],
+     "statements": [
+      {
+       "kind": "extreme",
+       "text": "q_B, para is lowest for θ 90.0 (0.0000).",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [
+        "θ 90.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B, para is highest for θ 0.0 (0.0968).",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [
+        "θ 0.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "order",
+       "text": "q_B, para falls as θ rises across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "constant",
+       "text": "All 5 rows have the same value in 2 columns: q_α, meta (0.5714) and q_B, meta (0).",
+       "columns": [
+        "q_α, meta",
+        "q_B, meta"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_B, para falls as q_α, para rises across the 5 rows that have both.",
+       "columns": [
+        "q_α, para",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_B, para rises with t^2 = cos^2θ across the 5 rows that have both.",
+       "columns": [
+        "t^2 = cos^2θ",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_α, para rises with θ across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "q_α, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "t^2 = cos^2θ falls as θ rises across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "t^2 = cos^2θ"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "q_B, para gives each of the 5 rows a different value.",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_α, para is highest for θ 90.0 (0.5714).",
+       "columns": [
+        "q_α, para"
+       ],
+       "rows": [
+        "θ 90.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "t^2 = cos^2θ is highest for θ 0.0 (1.000).",
+       "columns": [
+        "t^2 = cos^2θ"
+       ],
+       "rows": [
+        "θ 0.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "t^2 = cos^2θ is lowest for θ 90.0 (0.000).",
+       "columns": [
+        "t^2 = cos^2θ"
+       ],
+       "rows": [
+        "θ 90.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      }
+     ],
+     "kept": 16,
+     "claims": [
+      {
+       "sentence": "In, q_B, para rises with θ.",
+       "at": "paper.tex:32",
+       "source": "text",
+       "reads_as": "q_B, para rises with θ",
+       "verdict": "flipped",
+       "by": [
+        "θ 0.0",
+        "θ 30.0"
+       ],
+       "why": "θ 0.0 has θ 0.0 and q_B, para 0.0968; θ 30.0 has θ 30.0 and q_B, para 0.0744."
+      }
+     ],
+     "unread": 3,
+     "notes": []
+    },
+    {
+     "id": "t3",
+     "at": "generated/tab-shares.tex:2",
+     "caption": "Charge distribution of the four cations in Huckel theory with equal resonance integrals.",
+     "heading": "",
+     "label": "tab:shares",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Cation",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Conjugated carbons",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_A",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "q_α, decimal",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "1-Phenylethyl and meta agree in 3 columns (q_α, q_A and q_α, decimal) and differ in Conjugated carbons (7, 13).",
+      "No column tells para and ortho, if coplanar apart: they agree in all 5 columns."
+     ],
+     "statements": [
+      {
+       "kind": "agree_in",
+       "text": "1-Phenylethyl and meta agree in 3 columns (q_α, q_A and q_α, decimal) and differ in Conjugated carbons (7, 13).",
+       "columns": [
+        "q_α",
+        "q_A",
+        "q_α, decimal",
+        "Conjugated carbons"
+       ],
+       "rows": [
+        "1-Phenylethyl",
+        "meta"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 2,
+       "selected": true
+      },
+      {
+       "kind": "not_separated",
+       "text": "No column tells para and ortho, if coplanar apart: they agree in all 5 columns.",
+       "columns": [
+        "Conjugated carbons",
+        "q_α",
+        "q_A",
+        "q_B",
+        "q_α, decimal"
+       ],
+       "rows": [
+        "para",
+        "ortho, if coplanar"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 2,
+       "selected": true
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_A is fixed by q_α, decimal: rows with the same q_α, decimal have the same q_A (2 values of q_α, decimal occur more than once).",
+       "columns": [
+        "q_α, decimal",
+        "q_A"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_A is fixed by q_α: rows with the same q_α have the same q_A (2 values of q_α occur more than once).",
+       "columns": [
+        "q_α",
+        "q_A"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α is fixed by q_A: rows with the same q_A have the same q_α (2 values of q_A occur more than once).",
+       "columns": [
+        "q_A",
+        "q_α"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α is fixed by q_α, decimal: rows with the same q_α, decimal have the same q_α (2 values of q_α, decimal occur more than once).",
+       "columns": [
+        "q_α, decimal",
+        "q_α"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α, decimal is fixed by q_A: rows with the same q_A have the same q_α, decimal (2 values of q_A occur more than once).",
+       "columns": [
+        "q_A",
+        "q_α, decimal"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α, decimal is fixed by q_α: rows with the same q_α have the same q_α, decimal (2 values of q_α occur more than once).",
+       "columns": [
+        "q_α",
+        "q_α, decimal"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Conjugated carbons is lowest for 1-Phenylethyl (7).",
+       "columns": [
+        "Conjugated carbons"
+       ],
+       "rows": [
+        "1-Phenylethyl"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B is lowest for meta (0).",
+       "columns": [
+        "q_B"
+       ],
+       "rows": [
+        "meta"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Conjugated carbons is highest for meta, para and ortho, if coplanar alike (13).",
+       "columns": [
+        "Conjugated carbons"
+       ],
+       "rows": [
+        "meta",
+        "para",
+        "ortho, if coplanar"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_A is highest for 1-Phenylethyl and meta alike (3/7).",
+       "columns": [
+        "q_A"
+       ],
+       "rows": [
+        "1-Phenylethyl",
+        "meta"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 19,
+     "claims": [],
+     "unread": 2,
+     "notes": []
+    },
+    {
+     "id": "t4",
+     "at": "paper.tex:40",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 3,
+     "columns": [
+      {
+       "name": "Run",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Yield",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "Purity",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "Yield is highest for c (71.25).",
+      "Yield is lowest for a (12.5).",
+      "Yield gives each of the 3 rows a different value."
+     ],
+     "statements": [
+      {
+       "kind": "extreme",
+       "text": "Yield is highest for c (71.25).",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [
+        "c"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Yield is lowest for a (12.5).",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "Yield gives each of the 3 rows a different value.",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "Purity has no value for a.",
+       "columns": [
+        "Purity"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 4,
+     "claims": [],
+     "unread": 0,
+     "notes": [
+      "1 row that spans the table as one cell was left out.",
+      "1 cell holds a macro that the text does not define; it is read as blank."
+     ]
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "LaTeX, asked",
+  "answer": {
+   "format": "numbers/0",
+   "file": "paper.tex",
+   "question": "does the charge on ring B fall with the twist θ",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "generated/tab-species.tex:2",
+     "caption": "The four amines. The m/z values are monoisotopic. W is the Wiener index of the heavy-atom graph of the neutral amine.",
+     "heading": "",
+     "label": "tab:species",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Amine",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Formula",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "m/z, [M+H]^+",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "m/z, cation",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Electrons",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "s",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "f_N_2",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "f_Ar",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "W",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "2p (para), 2m (meta) and 2o (ortho) are equal in the 7 other columns and differ only in W: 2p (para) 388; 2m (meta) 370; 2o (ortho) 352.",
+      "f_Ar is highest for 1 (0.2466).",
+      "f_N_2 is highest for 1 (0.1866)."
+     ],
+     "statements": [
+      {
+       "kind": "only_by",
+       "text": "2p (para), 2m (meta) and 2o (ortho) are equal in the 7 other columns and differ only in W: 2p (para) 388; 2m (meta) 370; 2o (ortho) 352.",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_Ar is highest for 1 (0.2466).",
+       "columns": [
+        "f_Ar"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_N_2 is highest for 1 (0.1866).",
+       "columns": [
+        "f_N_2"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, [M+H]^+ is lowest for 1 (122.09643).",
+       "columns": [
+        "m/z, [M+H]^+"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, cation is lowest for 1 (105.06988).",
+       "columns": [
+        "m/z, cation"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "s is lowest for 1 (57).",
+       "columns": [
+        "s"
+       ],
+       "rows": [
+        "1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "W is highest for 2p (para) (388).",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2p (para)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "W is lowest for 2o (ortho) (352).",
+       "columns": [
+        "W"
+       ],
+       "rows": [
+        "2o (ortho)"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_Ar is lowest for 2p (para), 2m (meta) and 2o (ortho) alike (0.1678).",
+       "columns": [
+        "f_Ar"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "f_N_2 is lowest for 2p (para), 2m (meta) and 2o (ortho) alike (0.1238).",
+       "columns": [
+        "f_N_2"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, [M+H]^+ is highest for 2p (para), 2m (meta) and 2o (ortho) alike (198.12773).",
+       "columns": [
+        "m/z, [M+H]^+"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "m/z, cation is highest for 2p (para), 2m (meta) and 2o (ortho) alike (181.10118).",
+       "columns": [
+        "m/z, cation"
+       ],
+       "rows": [
+        "2p (para)",
+        "2m (meta)",
+        "2o (ortho)"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 16,
+     "claims": [
+      {
+       "sentence": "Among the three biaryl amines of, W is highest for 2p.",
+       "at": "paper.tex:11",
+       "source": "text",
+       "reads_as": "W is highest for 2p (para)",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "We read as saying that the formula is the same for 2p, 2m and 2o.",
+       "at": "paper.tex:12",
+       "source": "text",
+       "reads_as": "Formula is the same for 2p (para), 2m (meta) and 2o (ortho)",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      }
+     ],
+     "unread": 3,
+     "notes": []
+    },
+    {
+     "id": "t2",
+     "at": "generated/tab-twist.tex:2",
+     "caption": "Effect of a twist θ between the rings on the charge distribution. The row at 44.4° is the gas-phase twist of biphenyl; ring B then holds less than 3/31.",
+     "heading": "",
+     "label": "tab:twist",
+     "rows": 5,
+     "columns": [
+      {
+       "name": "θ",
+       "kind": "number",
+       "unit": "°",
+       "blanks": 0
+      },
+      {
+       "name": "t^2 = cos^2θ",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α, para",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B, para",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α, meta",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B, meta",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "q_B, para falls as θ rises across the 5 rows that have both."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "q_B, para falls as θ rises across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 6,
+       "selected": true
+      },
+      {
+       "kind": "order",
+       "text": "q_B, para falls as q_α, para rises across the 5 rows that have both.",
+       "columns": [
+        "q_α, para",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_B, para rises with t^2 = cos^2θ across the 5 rows that have both.",
+       "columns": [
+        "t^2 = cos^2θ",
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_α, para rises with θ across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "q_α, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "t^2 = cos^2θ falls as θ rises across the 5 rows that have both.",
+       "columns": [
+        "θ",
+        "t^2 = cos^2θ"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B, para is lowest for θ 90.0 (0.0000).",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [
+        "θ 90.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B, para is highest for θ 0.0 (0.0968).",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [
+        "θ 0.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 5,
+       "selected": false
+      },
+      {
+       "kind": "constant",
+       "text": "All 5 rows have the same value in 2 columns: q_α, meta (0.5714) and q_B, meta (0).",
+       "columns": [
+        "q_α, meta",
+        "q_B, meta"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "q_B, para gives each of the 5 rows a different value.",
+       "columns": [
+        "q_B, para"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "q_α, para falls as t^2 = cos^2θ rises across the 5 rows that have both.",
+       "columns": [
+        "t^2 = cos^2θ",
+        "q_α, para"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "q_α, para is highest for θ 90.0 (0.5714).",
+       "columns": [
+        "q_α, para"
+       ],
+       "rows": [
+        "θ 90.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "t^2 = cos^2θ is highest for θ 0.0 (1.000).",
+       "columns": [
+        "t^2 = cos^2θ"
+       ],
+       "rows": [
+        "θ 0.0"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 2,
+       "selected": false
+      }
+     ],
+     "kept": 16,
+     "claims": [
+      {
+       "sentence": "In, q_B, para rises with θ.",
+       "at": "paper.tex:32",
+       "source": "text",
+       "reads_as": "q_B, para rises with θ",
+       "verdict": "flipped",
+       "by": [
+        "θ 0.0",
+        "θ 30.0"
+       ],
+       "why": "θ 0.0 has θ 0.0 and q_B, para 0.0968; θ 30.0 has θ 30.0 and q_B, para 0.0744."
+      }
+     ],
+     "unread": 3,
+     "notes": []
+    },
+    {
+     "id": "t3",
+     "at": "generated/tab-shares.tex:2",
+     "caption": "Charge distribution of the four cations in Huckel theory with equal resonance integrals.",
+     "heading": "",
+     "label": "tab:shares",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Cation",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Conjugated carbons",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_α",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_A",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "q_B",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "q_α, decimal",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "No column tells para and ortho, if coplanar apart: they agree in all 5 columns.",
+      "q_B is lowest for meta (0).",
+      "q_B is highest for para and ortho, if coplanar alike (3/31)."
+     ],
+     "statements": [
+      {
+       "kind": "not_separated",
+       "text": "No column tells para and ortho, if coplanar apart: they agree in all 5 columns.",
+       "columns": [
+        "Conjugated carbons",
+        "q_α",
+        "q_A",
+        "q_B",
+        "q_α, decimal"
+       ],
+       "rows": [
+        "para",
+        "ortho, if coplanar"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B is lowest for meta (0).",
+       "columns": [
+        "q_B"
+       ],
+       "rows": [
+        "meta"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "q_B is highest for para and ortho, if coplanar alike (3/31).",
+       "columns": [
+        "q_B"
+       ],
+       "rows": [
+        "para",
+        "ortho, if coplanar"
+       ],
+       "carried": 1,
+       "open": 2,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "blank",
+       "text": "q_B has no value for 1-Phenylethyl.",
+       "columns": [
+        "q_B"
+       ],
+       "rows": [
+        "1-Phenylethyl"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "agree_in",
+       "text": "1-Phenylethyl and meta agree in 3 columns (q_α, q_A and q_α, decimal) and differ in Conjugated carbons (7, 13).",
+       "columns": [
+        "q_α",
+        "q_A",
+        "q_α, decimal",
+        "Conjugated carbons"
+       ],
+       "rows": [
+        "1-Phenylethyl",
+        "meta"
+       ],
+       "carried": 2,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_A is fixed by q_α, decimal: rows with the same q_α, decimal have the same q_A (2 values of q_α, decimal occur more than once).",
+       "columns": [
+        "q_α, decimal",
+        "q_A"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_A is fixed by q_α: rows with the same q_α have the same q_A (2 values of q_α occur more than once).",
+       "columns": [
+        "q_α",
+        "q_A"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α is fixed by q_A: rows with the same q_A have the same q_α (2 values of q_A occur more than once).",
+       "columns": [
+        "q_A",
+        "q_α"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α is fixed by q_α, decimal: rows with the same q_α, decimal have the same q_α (2 values of q_α, decimal occur more than once).",
+       "columns": [
+        "q_α, decimal",
+        "q_α"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α, decimal is fixed by q_A: rows with the same q_A have the same q_α, decimal (2 values of q_A occur more than once).",
+       "columns": [
+        "q_A",
+        "q_α, decimal"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "fixed_by",
+       "text": "q_α, decimal is fixed by q_α: rows with the same q_α have the same q_α, decimal (2 values of q_α occur more than once).",
+       "columns": [
+        "q_α",
+        "q_α, decimal"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Conjugated carbons is lowest for 1-Phenylethyl (7).",
+       "columns": [
+        "Conjugated carbons"
+       ],
+       "rows": [
+        "1-Phenylethyl"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 19,
+     "claims": [],
+     "unread": 2,
+     "notes": []
+    },
+    {
+     "id": "t4",
+     "at": "paper.tex:40",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 3,
+     "columns": [
+      {
+       "name": "Run",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Yield",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "Purity",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "Yield is highest for c (71.25).",
+      "Yield is lowest for a (12.5).",
+      "Yield gives each of the 3 rows a different value."
+     ],
+     "statements": [
+      {
+       "kind": "extreme",
+       "text": "Yield is highest for c (71.25).",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [
+        "c"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Yield is lowest for a (12.5).",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "Yield gives each of the 3 rows a different value.",
+       "columns": [
+        "Yield"
+       ],
+       "rows": [],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "Purity has no value for a.",
+       "columns": [
+        "Purity"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 4,
+     "claims": [],
+     "unread": 0,
+     "notes": [
+      "1 row that spans the table as one cell was left out.",
+      "1 cell holds a macro that the text does not define; it is read as blank."
+     ]
+    }
+   ],
+   "flipped": 1
+  }
+ },
+ {
+  "name": "CSV with quoted cells",
+  "answer": {
+   "format": "numbers/0",
+   "file": "isomers.csv",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "isomers.csv:1",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "compound",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "isomer",
+       "kind": "category",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "molar mass, g/mol",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "heavy atoms",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "rings",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 1
+      },
+      {
+       "name": "occupancy",
+       "kind": "category",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6), isomer and occupancy.",
+      "heavy atoms is lowest for 1a (9).",
+      "molar mass, g/mol is lowest for 1a (121.18)."
+     ],
+     "statements": [
+      {
+       "kind": "agree_in",
+       "text": "5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6), isomer and occupancy.",
+       "columns": [
+        "molar mass, g/mol",
+        "heavy atoms",
+        "rings",
+        "conversion",
+        "isomer",
+        "occupancy"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "heavy atoms is lowest for 1a (9).",
+       "columns": [
+        "heavy atoms"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "molar mass, g/mol is lowest for 1a (121.18).",
+       "columns": [
+        "molar mass, g/mol"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "rings is lowest for 1a (1).",
+       "columns": [
+        "rings"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "conversion is highest for 6a (97.4).",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "6a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "conversion is lowest for 7a (0.6).",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "7a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "heavy atoms is highest for 5a, 6a and 7a alike (15).",
+       "columns": [
+        "heavy atoms"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "molar mass, g/mol is highest for 5a, 6a and 7a alike (197.28).",
+       "columns": [
+        "molar mass, g/mol"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "rings is highest for 5a, 6a and 7a alike (2).",
+       "columns": [
+        "rings"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "conversion has no value for 1a.",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "isomer has no value for 1a.",
+       "columns": [
+        "isomer"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "occupancy has no value for 1a.",
+       "columns": [
+        "occupancy"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 12,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "CSV, asked what tells the isomers apart",
+  "answer": {
+   "format": "numbers/0",
+   "file": "isomers.csv",
+   "question": "what separates the isomers",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "isomers.csv:1",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "compound",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "isomer",
+       "kind": "category",
+       "unit": "",
+       "blanks": 1
+      },
+      {
+       "name": "molar mass, g/mol",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "heavy atoms",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "rings",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 1
+      },
+      {
+       "name": "occupancy",
+       "kind": "category",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6), isomer and occupancy."
+     ],
+     "statements": [
+      {
+       "kind": "agree_in",
+       "text": "5a, 6a and 7a agree in 3 columns (molar mass, g/mol, heavy atoms and rings) and differ in conversion (5.0, 97.4, 0.6), isomer and occupancy.",
+       "columns": [
+        "molar mass, g/mol",
+        "heavy atoms",
+        "rings",
+        "conversion",
+        "isomer",
+        "occupancy"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "blank",
+       "text": "isomer has no value for 1a.",
+       "columns": [
+        "isomer"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "heavy atoms is lowest for 1a (9).",
+       "columns": [
+        "heavy atoms"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "molar mass, g/mol is lowest for 1a (121.18).",
+       "columns": [
+        "molar mass, g/mol"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "rings is lowest for 1a (1).",
+       "columns": [
+        "rings"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "conversion is highest for 6a (97.4).",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "6a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "conversion is lowest for 7a (0.6).",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "7a"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "heavy atoms is highest for 5a, 6a and 7a alike (15).",
+       "columns": [
+        "heavy atoms"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "molar mass, g/mol is highest for 5a, 6a and 7a alike (197.28).",
+       "columns": [
+        "molar mass, g/mol"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "rings is highest for 5a, 6a and 7a alike (2).",
+       "columns": [
+        "rings"
+       ],
+       "rows": [
+        "5a",
+        "6a",
+        "7a"
+       ],
+       "carried": 1,
+       "open": 3,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "conversion has no value for 1a.",
+       "columns": [
+        "conversion"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "occupancy has no value for 1a.",
+       "columns": [
+        "occupancy"
+       ],
+       "rows": [
+        "1a"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 12,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "TSV",
+  "answer": {
+   "format": "numbers/0",
+   "file": "steps.tsv",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "steps.tsv:1",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 5,
+     "columns": [
+      {
+       "name": "step",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "time",
+       "kind": "number",
+       "unit": "s",
+       "blanks": 0
+      },
+      {
+       "name": "signal",
+       "kind": "number",
+       "unit": "",
+       "blanks": 1
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "time rises with step across the 5 rows that have both.",
+      "signal rises with step across the 4 rows that have both.",
+      "signal rises with time across the 4 rows that have both."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "time rises with step across the 5 rows that have both.",
+       "columns": [
+        "step",
+        "time"
+       ],
+       "rows": [],
+       "carried": 10,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "signal rises with step across the 4 rows that have both.",
+       "columns": [
+        "step",
+        "signal"
+       ],
+       "rows": [],
+       "carried": 6,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "order",
+       "text": "signal rises with time across the 4 rows that have both.",
+       "columns": [
+        "time",
+        "signal"
+       ],
+       "rows": [],
+       "carried": 6,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "signal is highest for step 5 (50).",
+       "columns": [
+        "signal"
+       ],
+       "rows": [
+        "step 5"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "signal is lowest for step 1 (10).",
+       "columns": [
+        "signal"
+       ],
+       "rows": [
+        "step 1"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "time is highest for step 5 (2.5).",
+       "columns": [
+        "time"
+       ],
+       "rows": [
+        "step 5"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "time is lowest for step 1 (0.5).",
+       "columns": [
+        "time"
+       ],
+       "rows": [
+        "step 1"
+       ],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "time gives each of the 5 rows a different value.",
+       "columns": [
+        "time"
+       ],
+       "rows": [],
+       "carried": 5,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "blank",
+       "text": "signal has no value for step 3.",
+       "columns": [
+        "signal"
+       ],
+       "rows": [
+        "step 3"
+       ],
+       "carried": 1,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 9,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "HTML",
+  "answer": {
+   "format": "numbers/0",
+   "file": "page.html",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "page.html:6",
+     "caption": "Table 3. Resolution of each instrument — higher is better.",
+     "heading": "Resolution & price",
+     "label": "Table 3",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "Instrument",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Resolution",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "Price",
+       "kind": "number",
+       "unit": "k€",
+       "blanks": 0
+      },
+      {
+       "name": "Year",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "Price rises with Resolution across the 4 rows that have both.",
+      "Resolution is highest for Orbi (240,000).",
+      "Resolution is lowest for Quad (1,000)."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "Price rises with Resolution across the 4 rows that have both.",
+       "columns": [
+        "Resolution",
+        "Price"
+       ],
+       "rows": [],
+       "carried": 6,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "Resolution is highest for Orbi (240,000).",
+       "columns": [
+        "Resolution"
+       ],
+       "rows": [
+        "Orbi"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "Resolution is lowest for Quad (1,000).",
+       "columns": [
+        "Resolution"
+       ],
+       "rows": [
+        "Quad"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "distinct",
+       "text": "Resolution gives each of the 4 rows a different value.",
+       "columns": [
+        "Resolution"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Price is highest for Orbi (> 500).",
+       "columns": [
+        "Price"
+       ],
+       "rows": [
+        "Orbi"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Year is highest for Orbi (2019).",
+       "columns": [
+        "Year"
+       ],
+       "rows": [
+        "Orbi"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Price is lowest for Quad (80).",
+       "columns": [
+        "Price"
+       ],
+       "rows": [
+        "Quad"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "Year is lowest for Trap and Quad alike (2011).",
+       "columns": [
+        "Year"
+       ],
+       "rows": [
+        "Trap",
+        "Quad"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "Price gives each of the 4 rows a different value.",
+       "columns": [
+        "Price"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 9,
+     "claims": [],
+     "unread": 2,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "rows as JSON",
+  "answer": {
+   "format": "numbers/0",
+   "file": "rows.json",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "rows.json:1",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "name",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "ok",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "size",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "tags",
+       "kind": "blank",
+       "unit": "",
+       "blanks": 4
+      },
+      {
+       "name": "weight",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "weight rises with size across the 4 rows that have both.",
+      "weight is lowest for a (1.5).",
+      "size is highest for d (9)."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "weight rises with size across the 4 rows that have both.",
+       "columns": [
+        "size",
+        "weight"
+       ],
+       "rows": [],
+       "carried": 6,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "weight is lowest for a (1.5).",
+       "columns": [
+        "weight"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "size is highest for d (9).",
+       "columns": [
+        "size"
+       ],
+       "rows": [
+        "d"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "size is lowest for a (3).",
+       "columns": [
+        "size"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "weight is highest for d (4).",
+       "columns": [
+        "weight"
+       ],
+       "rows": [
+        "d"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "size gives each of the 4 rows a different value.",
+       "columns": [
+        "size"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "weight gives each of the 4 rows a different value.",
+       "columns": [
+        "weight"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      },
+      {
+       "kind": "counts",
+       "text": "ok takes 2 values over 4 rows, 2 rows each.",
+       "columns": [
+        "ok"
+       ],
+       "rows": [
+        "true",
+        "false"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 8,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "a chart, one answer for each view",
+  "answer": {
+   "format": "numbers/0",
+   "file": "conversions.spec.json",
+   "question": "",
+   "tables": [
+    {
+     "id": "by-ketone",
+     "at": "table-1.csv:1",
+     "caption": "Conversion of each ketone",
+     "heading": "",
+     "label": "",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+      "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 9b in all 4 values of variant they share (98.1 ± 0.9 against 23.2 ± 0.8, 98.1 ± 0.1 against 65.0 ± 1.4, 88.3 ± 2.0 against 28.5 ± 0.5, 97.4 ± 1.1 against 57.3 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3FCR-3M than for N123M/T285A/A371P in all 4 values of ketone they share (8.9 ± 0.5 against 3.3 ± 0.1, 93.1 ± 1.0 against 47.8 ± 1.3, 65.0 ± 1.4 against 28.5 ± 0.5, 98.1 ± 0.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for S19V/T285A than for N123M/T285A/A371P in all 3 values of ketone they share (16.2 ± 0.1 against 3.3 ± 0.1, 88.4 ± 3.5 against 47.8 ± 1.3, 99.0 ± 0.0 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 4,
+       "selected": false
+      }
+     ],
+     "kept": 54,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    },
+    {
+     "id": "spread",
+     "at": "table-1.csv:1",
+     "caption": "scatter of conversion and deviation",
+     "heading": "",
+     "label": "",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+      "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+      "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1)."
+     ],
+     "statements": [
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 9b in all 4 values of variant they share (98.1 ± 0.9 against 23.2 ± 0.8, 98.1 ± 0.1 against 65.0 ± 1.4, 88.3 ± 2.0 against 28.5 ± 0.5, 97.4 ± 1.1 against 57.3 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3FCR-3M than for N123M/T285A/A371P in all 4 values of ketone they share (8.9 ± 0.5 against 3.3 ± 0.1, 93.1 ± 1.0 against 47.8 ± 1.3, 65.0 ± 1.4 against 28.5 ± 0.5, 98.1 ± 0.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for S19V/T285A than for N123M/T285A/A371P in all 3 values of ketone they share (16.2 ± 0.1 against 3.3 ± 0.1, 88.4 ± 3.5 against 47.8 ± 1.3, 99.0 ± 0.0 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "S19V/T285A",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      }
+     ],
+     "kept": 54,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    },
+    {
+     "id": "variants",
+     "at": "table-1.csv:1",
+     "caption": "bars of variant",
+     "heading": "",
+     "label": "",
+     "rows": 41,
+     "columns": [
+      {
+       "name": "ketone",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "variant",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "conversion",
+       "kind": "number",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "deviation",
+       "kind": "deviation",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "question",
+     "says": [
+      "variant takes 11 values over 41 rows; 3FCR-4M and 3FCR-3M are the most frequent (9 rows each)."
+     ],
+     "statements": [
+      {
+       "kind": "counts",
+       "text": "variant takes 11 values over 41 rows; 3FCR-4M and 3FCR-3M are the most frequent (9 rows each).",
+       "columns": [
+        "variant"
+       ],
+       "rows": [
+        "3FCR-4M",
+        "3FCR-3M"
+       ],
+       "carried": 41,
+       "open": 0,
+       "score": 5,
+       "selected": true
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 5b in all 4 values of variant they share (98.1 ± 0.9 against 5.0 ± 0.7, 98.1 ± 0.1 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1, 88.3 ± 2.0 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 8b in all 4 values of variant they share (98.1 ± 0.9 against 7.4 ± 0.1, 98.1 ± 0.1 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1, 97.7 ± 1.1 against 12.8 ± 0.3).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "8b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 5b in all 4 values of variant they share (97.4 ± 1.9 against 5.0 ± 0.7, 93.1 ± 1.0 against 8.9 ± 0.5, 88.4 ± 3.5 against 16.2 ± 0.1, 47.8 ± 1.3 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "5b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 9b in all 4 values of variant they share (98.1 ± 0.9 against 23.2 ± 0.8, 98.1 ± 0.1 against 65.0 ± 1.4, 88.3 ± 2.0 against 28.5 ± 0.5, 97.4 ± 1.1 against 57.3 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "9b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 10b than for 3b in all 4 values of variant they share (98.1 ± 0.9 against 14.7 ± 2.4, 98.1 ± 0.1 against 13.5 ± 0.6, 99.0 ± 0.0 against 88.8 ± 1.7, 91.9 ± 0.7 against 19.2 ± 1.4).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "10b",
+        "3b"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 3FCR-3M than for N123M/T285A/A371P in all 4 values of ketone they share (8.9 ± 0.5 against 3.3 ± 0.1, 93.1 ± 1.0 against 47.8 ± 1.3, 65.0 ± 1.4 against 28.5 ± 0.5, 98.1 ± 0.1 against 88.3 ± 2.0).",
+       "columns": [
+        "conversion",
+        "variant",
+        "ketone"
+       ],
+       "rows": [
+        "3FCR-3M",
+        "N123M/T285A/A371P"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 5b in all 3 values of variant they share (98.1 ± 0.1 against 5.0 ± 0.7, 99.0 ± 0.0 against 8.9 ± 0.5, 99.0 ± 0.0 against 16.2 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 4b than for 8b in all 3 values of variant they share (98.1 ± 0.1 against 7.4 ± 0.1, 99.0 ± 0.0 against 20.4 ± 0.4, 99.0 ± 0.0 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "4b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 8b in all 3 values of variant they share (97.4 ± 1.9 against 7.4 ± 0.1, 93.1 ± 1.0 against 20.4 ± 0.4, 88.4 ± 3.5 against 16.9 ± 1.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "8b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 6b than for 9b in all 3 values of variant they share (97.4 ± 1.9 against 23.2 ± 0.8, 93.1 ± 1.0 against 65.0 ± 1.4, 47.8 ± 1.3 against 28.5 ± 0.5).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "6b",
+        "9b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "dominates",
+       "text": "conversion is higher for 9b than for 5b in all 3 values of variant they share (23.2 ± 0.8 against 5.0 ± 0.7, 65.0 ± 1.4 against 8.9 ± 0.5, 28.5 ± 0.5 against 3.3 ± 0.1).",
+       "columns": [
+        "conversion",
+        "ketone",
+        "variant"
+       ],
+       "rows": [
+        "9b",
+        "5b"
+       ],
+       "carried": 3,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      }
+     ],
+     "kept": 54,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "Markdown given as CSV is one odd table",
+  "answer": {
+   "format": "numbers/0",
+   "file": "wide.md",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "wide.md:1",
+     "caption": "",
+     "heading": "",
+     "label": "",
+     "rows": 20,
+     "columns": [
+      {
+       "name": "# Yields",
+       "kind": "category",
+       "unit": "",
+       "blanks": 0
+      }
+     ],
+     "selection": "none",
+     "says": [
+      "# Yields takes 18 values over 20 rows; ``` and |---|---| are the most frequent (2 rows each)."
+     ],
+     "statements": [
+      {
+       "kind": "counts",
+       "text": "# Yields takes 18 values over 20 rows; ``` and |---|---| are the most frequent (2 rows each).",
+       "columns": [
+        "# Yields"
+       ],
+       "rows": [
+        "```",
+        "|---|---|"
+       ],
+       "carried": 20,
+       "open": 0,
+       "score": 0,
+       "selected": false
+      }
+     ],
+     "kept": 1,
+     "claims": [],
+     "unread": 0,
+     "notes": []
+    }
+   ],
+   "flipped": 0
+  }
+ },
+ {
+  "name": "sentences about a table, read as claims",
+  "answer": {
+   "format": "numbers/0",
+   "file": "claims.md",
+   "question": "",
+   "tables": [
+    {
+     "id": "t1",
+     "at": "claims.md:5",
+     "caption": "Table 1. Yield and purity of each run, with the temperature it was held at.",
+     "heading": "Runs of the coupling",
+     "label": "Table 1",
+     "rows": 4,
+     "columns": [
+      {
+       "name": "run",
+       "kind": "key",
+       "unit": "",
+       "blanks": 0
+      },
+      {
+       "name": "temperature",
+       "kind": "number",
+       "unit": "°C",
+       "blanks": 0
+      },
+      {
+       "name": "yield",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      },
+      {
+       "name": "purity",
+       "kind": "number",
+       "unit": "%",
+       "blanks": 0
+      }
+     ],
+     "selection": "caption",
+     "says": [
+      "purity falls as temperature rises across the 4 rows that have both."
+     ],
+     "statements": [
+      {
+       "kind": "order",
+       "text": "purity falls as temperature rises across the 4 rows that have both.",
+       "columns": [
+        "temperature",
+        "purity"
+       ],
+       "rows": [],
+       "carried": 6,
+       "open": 0,
+       "score": 4,
+       "selected": true
+      },
+      {
+       "kind": "extreme",
+       "text": "purity is lowest for d (95.0).",
+       "columns": [
+        "purity"
+       ],
+       "rows": [
+        "d"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "yield is lowest for a (12 ± 2).",
+       "columns": [
+        "yield"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "temperature is highest for d (80).",
+       "columns": [
+        "temperature"
+       ],
+       "rows": [
+        "d"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "temperature is lowest for a (20).",
+       "columns": [
+        "temperature"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "purity is highest for a (99.1).",
+       "columns": [
+        "purity"
+       ],
+       "rows": [
+        "a"
+       ],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "extreme",
+       "text": "yield is highest for one of c and d; the record does not order them (71 ± 2, 68 ± 4).",
+       "columns": [
+        "yield"
+       ],
+       "rows": [
+        "c",
+        "d"
+       ],
+       "carried": 2,
+       "open": 2,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "purity gives each of the 4 rows a different value.",
+       "columns": [
+        "purity"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      },
+      {
+       "kind": "distinct",
+       "text": "temperature gives each of the 4 rows a different value.",
+       "columns": [
+        "temperature"
+       ],
+       "rows": [],
+       "carried": 4,
+       "open": 0,
+       "score": 3,
+       "selected": false
+      }
+     ],
+     "kept": 9,
+     "claims": [
+      {
+       "sentence": "As Table 1 shows, yield is highest for d.",
+       "at": "claims.md:12",
+       "source": "text",
+       "reads_as": "yield is highest for d",
+       "verdict": "open",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "In Table 1, purity falls as temperature rises.",
+       "at": "claims.md:12",
+       "source": "text",
+       "reads_as": "purity falls as temperature rises",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Table 1 says that purity rises with temperature.",
+       "at": "claims.md:13",
+       "source": "text",
+       "reads_as": "purity rises with temperature",
+       "verdict": "flipped",
+       "by": [
+        "a",
+        "b"
+       ],
+       "why": "a has temperature 20 and purity 99.1; b has temperature 40 and purity 98.7."
+      },
+      {
+       "sentence": "In Table 1 purity falls as yield falls.",
+       "at": "claims.md:13",
+       "source": "text",
+       "reads_as": "purity rises with yield",
+       "verdict": "flipped",
+       "by": [
+        "a",
+        "b"
+       ],
+       "why": "a has yield 12 ± 2 and purity 99.1; b has yield 41 ± 3 and purity 98.7."
+      },
+      {
+       "sentence": "By Table 1, purity falls with temperature; and yield is lower for a than for c.",
+       "at": "claims.md:14",
+       "source": "text",
+       "reads_as": "purity falls as temperature rises",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      },
+      {
+       "sentence": "Table 1: purity is lowest for a.",
+       "at": "claims.md:15",
+       "source": "text",
+       "reads_as": "purity is lowest for a",
+       "verdict": "flipped",
+       "by": [
+        "b"
+       ],
+       "why": "b has 98.7 against 99.1."
+      },
+      {
+       "sentence": "Table 1 also gives a yield that is higher for d than for b.",
+       "at": "claims.md:15",
+       "source": "text",
+       "reads_as": "yield is higher for d than for b",
+       "verdict": "carried",
+       "by": [],
+       "why": ""
+      }
+     ],
+     "unread": 5,
+     "notes": []
+    }
+   ],
+   "flipped": 3
+  }
+ }
+]

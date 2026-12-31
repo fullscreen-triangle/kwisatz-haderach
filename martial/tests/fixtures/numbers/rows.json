@@ -1,0 +1,6 @@
+[
+  {"name": "a", "size": 3, "weight": 1.5, "ok": true, "tags": ["x"]},
+  {"name": "b", "size": 5, "weight": 2.5, "ok": true, "tags": null},
+  {"name": "c", "size": 7, "weight": 3.25, "ok": false},
+  {"name": "d", "size": 9, "weight": 4.0, "ok": false}
+]

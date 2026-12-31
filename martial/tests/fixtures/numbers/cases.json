@@ -1,0 +1,76 @@
+[
+  {
+    "name": "long form, asked by its caption",
+    "file": "weigmann-table-1.md"
+  },
+  {
+    "name": "long form, asked a question",
+    "file": "weigmann-table-1.md",
+    "question": "which variant helps 3b"
+  },
+  {
+    "name": "long form, a question reaching rows through the terms",
+    "file": "weigmann-table-1.md",
+    "question": "meta against para",
+    "terms": "terms.json"
+  },
+  {
+    "name": "long form, every statement",
+    "file": "weigmann-table-1.md",
+    "question": "the ortho ketone",
+    "terms": "terms.json",
+    "all": true
+  },
+  {
+    "name": "wide form with intervals, bounds and blanks",
+    "file": "wide.md"
+  },
+  {
+    "name": "wide form, asked",
+    "file": "wide.md",
+    "question": "purity"
+  },
+  {
+    "name": "LaTeX with macros and files brought in",
+    "file": "tex/paper.tex"
+  },
+  {
+    "name": "LaTeX, asked",
+    "file": "tex/paper.tex",
+    "question": "does the charge on ring B fall with the twist θ"
+  },
+  {
+    "name": "CSV with quoted cells",
+    "file": "isomers.csv"
+  },
+  {
+    "name": "CSV, asked what tells the isomers apart",
+    "file": "isomers.csv",
+    "question": "what separates the isomers"
+  },
+  {
+    "name": "TSV",
+    "file": "steps.tsv"
+  },
+  {
+    "name": "HTML",
+    "file": "page.html"
+  },
+  {
+    "name": "rows as JSON",
+    "file": "rows.json"
+  },
+  {
+    "name": "a chart, one answer for each view",
+    "file": "chart/conversions.spec.json"
+  },
+  {
+    "name": "Markdown given as CSV is one odd table",
+    "file": "wide.md",
+    "format": "csv"
+  },
+  {
+    "name": "sentences about a table, read as claims",
+    "file": "claims.md"
+  }
+]
