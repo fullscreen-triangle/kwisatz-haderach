@@ -527,8 +527,9 @@ def collect(cfg: dict, public: dict[str, dict], now: dt.datetime) -> tuple[list[
 
 
 def publish_downloads(state: Path, out: Path) -> dict:
-    """Files in <state>/downloads/ (installers, uploaded by hand, never in git) are served from /download/.
-    Returns name -> size, sha256 and mtime, for the pages that offer them."""
+    """Files in <state>/downloads/ (installers, uploaded by hand, never in git) are served from /download/,
+    with an index of them at /download/index.json. Returns name -> size, sha256 and mtime, for the pages
+    that offer them."""
     src = state / "downloads"
     found = {}
     files = (sorted(src.glob("*")) + sorted(src.glob("*/*"))) if src.is_dir() else []
@@ -543,6 +544,13 @@ def publish_downloads(state: Path, out: Path) -> dict:
             for block in iter(lambda: fh.read(1 << 20), b""):
                 h.update(block)
         found[rel] = {"size": f.stat().st_size, "sha256": h.hexdigest(), "mtime": f.stat().st_mtime}
+    if found:
+        # What is offered, as a record anyone can read: each file with the size and the SHA-256 computed
+        # here from its bytes. The newsletter reads it as a witness that does not rest on a publisher's word.
+        index = [{"name": n, "size": d["size"], "sha256": d["sha256"],
+                  "modified": dt.datetime.fromtimestamp(d["mtime"], UTC).date().isoformat()} for n, d in sorted(found.items())]
+        (out / "download" / "index.json").write_text(json.dumps({"format": "groupbench-downloads/0", "files": index}, indent=1) + "\n",
+                                                     encoding="utf-8", newline="\n")
     return found
 
 
