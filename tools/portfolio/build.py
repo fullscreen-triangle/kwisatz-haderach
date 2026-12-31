@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Build the public portfolio: one static page from site.toml and GitHub's public API.
+"""Build groupbench.com: a static site from site.toml, the books in stories/ and GitHub's public API.
 
-The page shows where the work came from (trajectory), where it is going (goals), what a
-stranger can open and try, the papers, and every public project with the span of time it
-was worked on. Nothing private is read: repositories come from GitHub's public API only,
-so a private repository cannot reach the site even if site.toml names it.
+The site has a home page, a product catalogue by division with a page per product, a research
+page (books, publications, demonstrations, every public repository with the span of time it was
+worked on) and a company page (about, founder, path, direction). Nothing private is read:
+repositories come from GitHub's public API only, so a private repository cannot reach the site
+even if site.toml names it.
 
     python build.py --out DIR [--state DIR] [--config site.toml]
 
@@ -27,6 +28,7 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
+import book
 import story
 
 HERE = Path(__file__).resolve().parent
@@ -144,10 +146,27 @@ def axis_for(projects: list[Project], now: dt.datetime) -> Axis:
 # ── rendering ─────────────────────────────────────────────────────────────────
 
 e = html.escape
+crumbs = book.breadcrumb
+SEARCH_ICON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
+               '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>')
+NAV = [("products", "Products"), ("research", "Research"), ("company", "Company")]
 
 
 def prose(s: str) -> str:
     return e(" ".join((s or "").split()))
+
+
+def plural(n: int, one: str, many: str | None = None) -> str:
+    return f"{n} {one if n == 1 else (many or one + 's')}"
+
+
+def company(cfg: dict) -> dict:
+    """The organisation the site speaks for; site.toml's [company], with plain defaults."""
+    c = {"name": "Groupbench", "title": "Research and technology", "intro": ["Independent research", "and technology."],
+         "lede": "", "about": "", "scope": "", "research": "", "contact": ""}
+    c.update(cfg.get("company", {}))
+    c.setdefault("email", cfg.get("person", {}).get("email", ""))
+    return c
 
 
 def span_svg(p: Project, ax: Axis) -> str:
@@ -160,162 +179,195 @@ def span_svg(p: Project, ax: Axis) -> str:
     label = (f"{p.created:%b %Y} to {p.last:%b %Y}" if p.created and p.last else "")
     return (f'<svg class="span" viewBox="0 0 100 8" preserveAspectRatio="none" role="img" aria-label="{e(label)}">'
             f'<title>{e(label)}</title><rect class="track" x="0" y="3.5" width="100" height="1"/>{ticks}'
-            f'<rect class="bar" x="{x0:.2f}" y="2" width="{w:.2f}" height="4" rx="1"/></svg>')
+            f'<rect class="bar" x="{x0:.2f}" y="2" width="{w:.2f}" height="4"/></svg>')
 
 
 def axis_svg(ax: Axis) -> str:
-    # Proportional viewBox (150 x 14, about the 9rem column) so the year labels are not stretched.
+    # Proportional viewBox (130 x 18, the width of the span column) so the year labels are not stretched.
     labels = []
     for y in ax.years():
-        x = 1.5 * ax.x(dt.datetime(y, 1, 1, tzinfo=UTC))
-        if x < 138:
+        x = 1.3 * ax.x(dt.datetime(y, 1, 1, tzinfo=UTC))
+        if x < 112:
             labels.append(f'<line x1="{x:.1f}" y1="6" x2="{x:.1f}" y2="18"/><text x="{x + 3:.1f}" y="13">{y}</text>')
-    return f'<svg class="axis" viewBox="0 0 150 18" aria-hidden="true">{"".join(labels)}</svg>'
+    return f'<svg class="axis" viewBox="0 0 130 18" aria-hidden="true">{"".join(labels)}</svg>'
 
 
-def page(title: str, body: str, cfg: dict, depth: int = 0, path: str = "", head: str = "") -> str:
-    """One page of the site. depth is how many folders below the root the page sits."""
-    person = cfg["person"]
-    now = dt.datetime.now(UTC)
+def page(title: str | None, body: str, cfg: dict, depth: int = 0, path: str = "", head: str = "", nav: str = "",
+         desc: str = "") -> str:
+    """One page of the site: header, main, footer and the search palette. depth is how many folders
+    below the root the page sits; nav names the header link to mark; title None is the home page."""
+    co = company(cfg)
     up = "../" * depth
-    home = f"{up}index.html" if depth else ""
-    desc = f'{person["name"]}: {person.get("headline", "")}. {" ".join(person.get("intro", "").split())}'
-    links = [("path", "Path"), ("story", "Story"), ("next", "Next"), ("try", "Try"), ("products", "Products"), ("papers", "Writing"), ("projects", "Projects")]
-    if not cfg.get("_stories"):
-        links = [l for l in links if l[0] != "story"]
-    if not cfg.get("_products"):
-        links = [l for l in links if l[0] != "products"]
-    nav = "".join(f'<a href="{home}#{a}">{label}</a>' for a, label in links)
+    full = f'{title} — {co["name"]}' if title else f'{co["name"]} — {co["title"]}'
+    desc = " ".join((desc or co["lede"] or f'{co["name"]}: {co["title"]}').split())
+    links = "".join(f'<a href="{up}{k}/"' + (' class="active" aria-current="page"' if k == nav else "") + f'>{label}</a>'
+                    for k, label in NAV)
     base = cfg["base_url"].rstrip("/")
     canon = f'<link rel="canonical" href="{e(base)}/{e(path)}">\n' if depth == 0 or path else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title>
+<title>{e(full)}</title>
 <meta name="description" content="{e(desc[:300])}">
-{canon}<link rel="stylesheet" href="{up}style.css">{head}
+{canon}<link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{up}style.css">{head}
 </head><body>
-<nav class="top"><div class="wrap">
-<a class="me" href="{home}#top">{e(person['name'])}</a>
-<span>{nav}</span>
-</div></nav>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="header">
+<a class="brand" href="{up or './'}" aria-label="{e(co['name'])}, home">{e(co['name'])}<span>.</span></a>
+<nav aria-label="Primary">{links}</nav>
+<button class="search-trigger" id="searchButton" type="button" aria-haspopup="dialog">{SEARCH_ICON}<span>Search</span><kbd id="searchKey">Ctrl K</kbd></button>
+</header>
+<main id="main" tabindex="-1">
 {body}
-<footer><div class="wrap">Built {now.day} {now:%B %Y} from public repositories and published papers.</div></footer>
+</main>
+<footer><span>© {dt.datetime.now(UTC).year} {e(co['name'])}</span><div><a href="{up}company/">About</a><a href="{up}contact/">Contact</a></div></footer>
+</div>
+<dialog id="palette" aria-label="Search">
+<div class="palette-search">{SEARCH_ICON}<input id="query" type="text" placeholder="Search products and pages" autocomplete="off" spellcheck="false" aria-label="Search products and pages" aria-controls="results"><button class="subtle" id="closePalette" type="button">Esc</button></div>
+<div class="results" id="results" role="listbox"></div>
+<div class="palette-footer">Use ↑ ↓ to navigate · Enter to open</div>
+</dialog>
+<script src="{up}search-index.js" defer></script><script src="{up}site.js" data-root="{up}" defer></script>
 </body></html>
 """
 
 
-def render_stories(summaries: list[dict]) -> str:
-    if not summaries:
-        return ""
-    cards = []
-    for s in summaries:
-        newest = ""
-        if s.get("newest"):
-            name, t = s["newest"]
-            newest = f'<p class="newest">Latest change to the material {t.day} {t:%b %Y}, in {e(name)}</p>'
-        hours = s.get("hours", 0)
-        nums = ((f'<b>{s.get("chapters", 0)}</b> chapters · ' if s.get("chapters") else "")
-                + (f'about <b>{hours:.0f} hours</b> of reading · <b>{s.get("figures", 0)}</b> interactive figures · ' if hours >= 1 else "")
-                + f'<b>{s["repos"]}</b> repositories · <b>{s["entries"]:,}</b> lab notebook entries')
-        cards.append(f'<a class="storycard" href="story/{e(s["id"])}/">'
-                     f'<h3>{e(s["title"])}</h3><p class="sub">{e(s["subtitle"])}</p>{prose(s["lede"])}'
-                     f'<p class="nums">{nums}</p>{newest}<span class="go">Open the book →</span></a>')
-    return ('<section id="story"><div class="wrap"><h2>Story</h2>'
-            '<p class="lead">The same years, told at length through one question. Each book is rebuilt from the '
-            'repositories every hour, so it grows as the work does.</p>'
-            f'<div class="stories">{"".join(cards)}</div></div></section>')
+# ── products ──
+
+def product_id(slug: str) -> str:
+    return slug.split("-", 1)[1] if re.match(r"^\d{2}-", slug) else slug
 
 
-def render_hero(cfg: dict) -> str:
-    person = cfg["person"]
-    links = [f'<a href="{e(l["url"])}">{e(l["name"])}</a>' for l in person.get("links", [])]
-    if person.get("email"):
-        links.append(f'<a href="mailto:{e(person["email"])}">{e(person["email"])}</a>')
-    aside = []
-    now = next((s for s in cfg.get("stage", []) if s.get("now")), None)
-    if now:
-        aside.append(f'<div><p class="k">Now</p><p class="v">{e(now["title"])}</p><p class="s">{e(now.get("place", ""))}</p></div>')
-    paper = (cfg.get("paper") or [None])[0]
-    if paper:
-        t = e(paper["title"])
-        if paper.get("doi"):
-            t = f'<a href="https://doi.org/{e(paper["doi"])}">{t}</a>'
-        aside.append(f'<div><p class="k">Latest paper</p><p class="v">{t}</p><p class="s">{e(paper.get("venue", ""))}</p></div>')
-    side = f'<aside class="glance">{"".join(aside)}</aside>' if aside else ""
-    return (f'<header class="hero" id="top"><div class="wrap"><div class="who">'
-            f'<h1>{e(person["name"])}</h1>'
-            f'<p class="headline">{e(person.get("headline", ""))}</p>'
-            f'<p class="role">{e(person.get("role", ""))}</p>'
-            f'<p class="intro">{prose(person.get("intro", ""))}</p>'
-            f'<p class="links">{"".join(links)}</p></div>{side}</div></header>')
+@dataclass
+class Catalogue:
+    """The products book as the site shows it: divisions in their order, each with its products."""
+    book: str
+    divisions: list[dict]
+    products: list[dict]
+
+    def of(self, division: str) -> list[dict]:
+        return [p for p in self.products if p["division"] == division]
+
+    def division(self, did: str) -> dict | None:
+        return next((d for d in self.divisions if d["id"] == did), None)
 
 
-def render_path(stages: list[dict]) -> str:
-    items = []
-    for s in stages:
-        cls = ' class="now"' if s.get("now") else ""
-        items.append(f'<li{cls}><div class="years">{e(s["years"])}</div><div class="stage">'
-                     f'<h3>{e(s["title"])}</h3><p class="place">{e(s.get("place", ""))}</p>'
-                     f'<p>{prose(s.get("text", ""))}</p></div></li>')
-    return ('<section id="path"><div class="wrap"><h2>Path</h2>'
-            '<p class="lead">From the bench to the data infrastructure, oldest first.</p>'
-            f'<ol class="timeline">{"".join(items)}</ol></div></section>')
+def catalogue_of(book_summary: dict | None) -> Catalogue:
+    if not book_summary:
+        return Catalogue("products", [], [])
+    divisions = [d for d in book_summary.get("divisions", []) if NAME_RE.match(d.get("id", ""))]
+    known = {d["id"] for d in divisions}
+    products = []
+    for c in book_summary.get("pages", []):
+        division = c.get("division") if c.get("division") in known else "other"
+        products.append({**c, "id": product_id(c["slug"]), "name": c["title"], "kind": c.get("field") or c.get("label", ""),
+                         "tagline": c.get("tagline") or c.get("card") or c.get("dek", ""), "division": division})
+    if any(p["division"] == "other" for p in products):
+        divisions = divisions + [{"id": "other", "name": "Other systems", "description": ""}]
+    return Catalogue(book_summary["id"], divisions, products)
 
 
-def render_goals(goals: list[dict]) -> str:
-    cards = []
-    for g in goals:
-        title = e(g["title"])
-        if g.get("url"):
-            title = f'<a href="{e(g["url"])}">{title}</a>'
-        ask = f'<p class="ask"><span>I want to hear from</span> {prose(g["ask"])}</p>' if g.get("ask") else ""
-        cards.append(f'<article class="goal"><h3>{title}</h3><p>{prose(g.get("text", ""))}</p>{ask}</article>')
-    return ('<section id="next" class="tinted"><div class="wrap"><h2>Where it is going</h2>'
-            f'<div class="goals">{"".join(cards)}</div></div></section>')
+def product_row(p: dict, up: str) -> str:
+    return (f'<a class="product-row" href="{up}product/{e(p["id"])}/"><strong>{e(p["name"])}</strong>'
+            f'<span class="tagline">{prose(p["tagline"])}</span><span class="kind">{e(p["kind"])}</span></a>')
 
 
-def render_try(items: list[dict]) -> str:
-    cards = []
-    for t in items:
-        code = f'<a class="code" href="{e(t["code"])}">Code</a>' if t.get("code") else ""
-        cards.append(f'<article class="try"><p class="field">{e(t.get("field", ""))}</p>'
-                     f'<h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3><p>{prose(t.get("text", ""))}</p>'
-                     f'<p class="go"><a class="open" href="{e(t["url"])}">Open</a>{code}</p></article>')
-    return ('<section id="try"><div class="wrap"><h2>Things to try</h2>'
-            '<p class="lead">Each of these runs in a browser. Open one and try to break it.</p>'
-            f'<div class="tries">{"".join(cards)}</div></div></section>')
+def render_home(cfg: dict, cat: Catalogue) -> str:
+    co = company(cfg)
+    intro = "<br>".join(e(line) for line in co["intro"])
+    tiles = "".join(f'<a class="division-tile" href="products/{e(d["id"])}/"><strong>{e(d["name"])}</strong>'
+                    f'<small>{plural(len(cat.of(d["id"])), "product")}</small></a>' for d in cat.divisions)
+    grid = f'<div class="division-grid" aria-label="Product divisions">{tiles}</div>' if tiles else ""
+    body = (f'<section class="home"><h1 class="home-title">{e(co["name"])}.</h1>'
+            f'<div class="home-intro"><p>{intro}</p><a class="action" href="products/">Explore products</a></div>{grid}</section>')
+    return page(None, body, cfg)
 
 
-def render_products(book: dict | None) -> str:
-    """Cards for the systems in the products book; each opens its page."""
-    if not book or not book.get("pages"):
-        return ""
-    base = f'story/{e(book["id"])}/'
-    cards = []
-    for c in book["pages"]:
-        href = f'{base}{e(c["slug"])}.html'
-        figs = f' · {c["figures"]} interactive figures' if c["figures"] else ""
-        dl = c.get("download")
-        dlink = (f'<a class="code" href="download/{e(dl["name"])}" download>Download ({dl["size"] / 1e6:.0f} MB)</a>' if dl else "")
-        site = c.get("site") or ""  # where the system runs, for those with an account
-        slink = (f'<a class="code" href="{e(site)}">{e(site.split("://", 1)[-1].rstrip("/"))}</a>'
-                 if site.startswith("https://") else "")
-        cards.append(f'<article class="try"><p class="field">{e(c["field"])}</p>'
-                     f'<h3><a href="{href}">{e(c["title"])}</a></h3><p>{prose(c["card"] or c["dek"])}</p>'
-                     f'<p class="go"><a class="open" href="{href}">How it works</a>{slink}{dlink}<span class="pmeta">{c["mins"]} min{figs}</span></p></article>')
-    return ('<section id="products" class="tinted"><div class="wrap"><h2>Products</h2>'
-            '<p class="lead">Systems given, for now, to selected people. Each page explains how one works: '
-            f'the theory, the machinery and its current state. <a href="{base}">All {len(book["pages"])} systems →</a></p>'
-            f'<div class="tries">{"".join(cards)}</div></div></section>')
+def render_catalogue(cfg: dict, cat: Catalogue, chosen: dict | None = None) -> str:
+    depth = 2 if chosen else 1
+    up = "../" * depth
+    lede = (chosen or {}).get("description") or company(cfg).get("products") or ""
+    here = lambda on: ' class="active" aria-current="page"' if on else ""
+    filters = (f'<a href="{up}products/"{here(not chosen)}>All products <small>{len(cat.products)}</small></a>'
+               + "".join(f'<a href="{up}products/{e(d["id"])}/"{here(chosen is d)}>{e(d["name"])} '
+                         f'<small>{len(cat.of(d["id"]))}</small></a>' for d in cat.divisions))
+    groups = "".join(f'<section class="list-group"><h2>{e(d["name"])}</h2>'
+                     + "".join(product_row(p, up) for p in cat.of(d["id"])) + "</section>"
+                     for d in ([chosen] if chosen else cat.divisions))
+    body = (f'<section class="page"><div class="page-heading"><h1>Products.</h1><p class="lede">{prose(lede)}</p></div>'
+            f'<div class="catalogue"><nav class="filters" aria-label="Product categories">{filters}</nav><div>{groups}</div></div></section>')
+    path = f'products/{chosen["id"]}/' if chosen else "products/"
+    return page("Products", body, cfg, depth, path=path, nav="products", desc=lede)
 
+
+def render_product(cfg: dict, cat: Catalogue, p: dict) -> str:
+    up = "../../"
+    d = cat.division(p["division"]) or {"id": p["division"], "name": "Products"}
+    docs = f'{up}story/{e(cat.book)}/{e(p["slug"])}.html'
+    dl, site = p.get("download"), p.get("site") or ""
+    site = site if site.startswith("https://") else ""
+    host = site.split("://", 1)[-1].rstrip("/")
+    acts = []
+    if dl:
+        acts.append(f'<a class="action" href="{up}download/{e(dl["name"])}" data-access download>Download</a>')
+        if site:
+            acts.append(f'<a class="action secondary" href="{e(site)}">Open application</a>')
+    elif site:
+        acts.append(f'<a class="action" href="{e(site)}">Open application</a>')
+    acts.append(f'<a class="action{" secondary" if acts else ""}" href="{docs}">Product documentation</a>')
+
+    more = prose(p.get("dek", "")) if p.get("dek") and p.get("dek") != p["tagline"] else ""
+    summary = prose(p.get("card") or p.get("dek", ""))
+    if summary == prose(p["tagline"]):
+        summary, more = more or summary, ""
+    sections = "".join(f'<li><a href="{docs}#{e(hid)}"><span>{book.inline(text)}</span></a></li>' for hid, text in p.get("sections", []))
+    left = (f'<h2>Overview</h2><p class="summary">{summary}</p>' + (f'<p class="more">{more}</p>' if more else "")
+            + (f'<h2 class="next">In the documentation</h2><ul class="highlights">{sections}</ul>' if sections else ""))
+
+    rows = [("Division", f'<a href="{up}products/{e(d["id"])}/">{e(d["name"])}</a>')]
+    if dl:
+        rows.append(("Delivery", e(dl["platform"] or "Installer")))
+        rows.append(("Access", '<button class="linklike" type="button" data-access>Installer details</button>'
+                     + (f'<small><a href="{e(site)}">{e(host)}</a></small>' if site else "")))
+    elif site:
+        rows.append(("Delivery", "Online application"))
+        rows.append(("Access", f'<a href="{e(site)}">{e(host)}</a>'))
+    else:
+        if p.get("delivery"):
+            rows.append(("Delivery", e(p["delivery"])))
+        rows.append(("Access", f'<a href="{up}contact/">Contact {e(company(cfg)["name"])}</a>'))
+    figs = f' · {plural(p["figures"], "interactive figure")}' if p.get("figures") else ""
+    rows.append(("Technical documentation", f'<a href="{docs}">Full documentation</a><small>{p["mins"]} min read{figs}</small>'))
+    meta = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+
+    dialog = ""
+    if dl:
+        name = dl["name"].rsplit("/", 1)[-1]
+        dialog = (f'<dialog id="accessDialog" aria-labelledby="accessTitle"><div class="dialog-top"><h2 id="accessTitle">{e(p["name"])} — access</h2>'
+                  f'<button class="subtle" id="closeAccess" type="button">Close</button></div><div id="accessContent">'
+                  f'<p>Installer for {e(dl["platform"] or "this system")}.</p><dl class="meta-list">'
+                  f'<div><dt>File</dt><dd class="anywhere">{e(name)}</dd></div><div><dt>Size</dt><dd>{dl["size"] / 1e6:.1f} MB</dd></div>'
+                  f'<div><dt>SHA-256</dt><dd class="hash">{e(dl["sha256"])}</dd></div></dl>'
+                  f'<a class="action" href="{up}download/{e(dl["name"])}" download>Download installer</a></div></dialog>')
+    long = " class=\"long\"" if len(p["name"]) > 14 else ""
+    trail = crumbs([(company(cfg)["name"], up), ("Products", f"{up}products/"), (d["name"], f'{up}products/{d["id"]}/')])
+    body = (f'<section class="page">{trail}<div class="product-hero"><p class="eyebrow">{e(p["kind"])}</p>'
+            f'<h1{long}>{e(p["name"])}.</h1><p class="lede">{prose(p["tagline"])}</p><div class="actions">{"".join(acts)}</div></div>'
+            f'<div class="product-content"><div>{left}</div><div><h2>Product information</h2><dl class="meta-list">{meta}</dl></div></div>'
+            f'</section>{dialog}')
+    return page(p["name"], body, cfg, 2, path=f'product/{p["id"]}/', nav="products", desc=p.get("card") or p["tagline"])
+
+
+# ── research ──
 
 def paper_item(pp: dict) -> str:
     title = e(pp["title"])
     if pp.get("doi"):
         title = f'<a href="https://doi.org/{e(pp["doi"])}">{title}</a>'
-    return (f'<li><span class="year">{e(str(pp.get("year", "")))}</span><div>{title}'
-            f'<div class="venue">{e(pp.get("venue", ""))}</div></div></li>')
+    return (f'<li class="entry"><span class="when">{e(str(pp.get("year", "")))}</span><div><strong>{title}</strong>'
+            f'<p class="sub">{e(pp.get("venue", ""))}</p></div></li>')
 
 
 def book_item(bk: dict) -> str:
@@ -323,50 +375,154 @@ def book_item(bk: dict) -> str:
     venue = e(" · ".join(x for x in (bk.get("publisher", ""), "book") if x))
     if bk.get("buy"):
         venue += f' · <a href="{e(bk["buy"])}">{e(bk.get("buy_label", "Buy"))}</a>'
-    return (f'<li><span class="year">{e(str(bk.get("year", "")))}</span><div>{title}'
-            f'<div class="venue">{venue}</div></div></li>')
+    return (f'<li class="entry"><span class="when">{e(str(bk.get("year", "")))}</span><div><strong>{title}</strong>'
+            f'<p class="sub">{venue}</p></div></li>')
 
 
-def render_papers(cfg: dict) -> str:
+def render_publications(cfg: dict) -> str:
     papers, books = cfg.get("paper", []), cfg.get("book", [])
     if not papers and not books:
         return ""
     roles = cfg.get("roles", {})
-    rev = (f'<p class="note">Reviewer for {e(", ".join(roles["reviewer"]))}.</p>' if roles.get("reviewer") else "")
-    head = "Book and papers" if books else "Papers"
-    book = f'<h3 class="sub">Book</h3><ol class="papers">{"".join(book_item(b) for b in books)}</ol><h3 class="sub">Papers</h3>' if books else ""
-    return (f'<section id="papers"><div class="wrap"><h2>{head}</h2>{book}'
-            f'<ol class="papers">{"".join(paper_item(pp) for pp in papers)}</ol>{rev}</div></section>')
+    rev = f'<p class="note">Reviewer for {e(", ".join(roles["reviewer"]))}.</p>' if roles.get("reviewer") else ""
+    parts = []
+    if books:
+        parts.append(f'<h3>Book</h3><ol class="entries">{"".join(book_item(b) for b in books)}</ol><h3>Papers</h3>')
+    parts.append(f'<ol class="entries">{"".join(paper_item(pp) for pp in papers)}</ol>{rev}')
+    return f'<section class="section" id="publications"><h2>Publications</h2><div>{"".join(parts)}</div></section>'
+
+
+def story_card(s: dict, up: str) -> str:
+    hours = s.get("hours", 0)
+    nums = [plural(s["chapters"], "chapter")] if s.get("chapters") else []
+    if hours >= 1:
+        nums += [f"about {hours:.0f} hours of reading", plural(s.get("figures", 0), "interactive figure")]
+    nums.append(plural(s["repos"], "repository", "repositories"))
+    return (f'<a class="reading-link wide" href="{up}story/{e(s["id"])}/"><span class="eyebrow">Book</span>'
+            f'<h2>{e(s["title"])}</h2><p>{e(s["subtitle"])}</p><p class="nums">{e(" · ".join(nums))}</p>'
+            f'<span class="action secondary">Open the book</span></a>')
+
+
+def render_research(cfg: dict, cat: Catalogue) -> str:
+    co, up = company(cfg), "../"
+    cards = [story_card(s, up) for s in cfg.get("_stories", [])]
+    featured = cfg.get("research", {}).get("featured", [])
+    for p in (p for pid in featured for p in cat.products if p["id"] == pid):
+        cards.append(f'<a class="reading-link" href="{up}story/{e(cat.book)}/{e(p["slug"])}.html"><span class="eyebrow">Technical publication</span>'
+                     f'<h2>{e(p["name"])}</h2><p>{prose(p["tagline"])}</p><span class="action secondary">Read overview</span></a>')
+    tries = "".join(f'<a class="product-row" href="{e(t["url"])}"><strong>{e(t["title"])}</strong>'
+                    f'<span class="tagline">{prose(t.get("text", ""))}</span></a>' for t in cfg.get("try", []))
+    demos = (f'<section class="section" id="demonstrations"><h2>Demonstrations<small>Each runs in a browser.</small></h2>'
+             f'<div>{tries}</div></section>') if tries else ""
+    rows = [(f"repositories/", "Source repositories", "Every public repository, by field, with the time it was worked on")]
+    rows += [(l["url"], l["name"], l.get("text") or l["url"].split("://", 1)[-1]) for l in cfg.get("person", {}).get("links", [])]
+    resources = "".join(f'<a class="product-row" href="{e(u)}"><strong>{e(n)}</strong><span class="tagline">{e(t)}</span></a>'
+                        for u, n, t in rows)
+    body = (f'<section class="page"><div class="page-heading"><h1>Research.</h1><p class="lede">{prose(co["research"])}</p></div>'
+            + (f'<div class="reading-links">{"".join(cards)}</div>' if cards else "")
+            + render_publications(cfg) + demos
+            + f'<section class="section" id="resources"><h2>Research resources</h2><div>{resources}</div></section></section>')
+    return page("Research", body, cfg, 1, path="research/", nav="research", desc=co["research"])
 
 
 def project_row(p: Project, ax: Axis) -> str:
     sites = "".join(f'<a class="site" href="{e(url)}">{e(label)}</a>' for label, url in p.sites)
-    return (f'<li><a class="name" href="{e(p.url)}">{e(p.name)}</a>{span_svg(p, ax)}'
-            f'<div class="what">{e(p.summary)}{(" " + sites) if sites else ""}</div></li>')
+    return (f'<li class="repo-row"><a class="name" href="{e(p.url)}">{e(p.name)}</a>{span_svg(p, ax)}'
+            f'<div class="what">{e(p.summary)}{sites}</div></li>')
 
 
-def render_projects(groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
-    parts = ['<section id="projects" class="tinted"><div class="wrap"><h2>Projects</h2>'
-             '<p class="lead">Every public repository, by field. The bar runs from the first to the latest '
-             'change; the name opens the code.</p>'
-             f'<div class="axisrow"><span></span>{axis_svg(ax)}<span></span></div>']
+def render_repositories(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
+    up = "../../"
+    lede = "Every public repository, by field. The bar runs from the first to the latest change; the name opens the code."
+    filters = "".join(f'<a href="#{e(d["id"])}">{e(d["title"])} <small>{len(ps)}</small></a>' for d, ps in groups)
+    parts = [f'<div class="axisrow"><span></span>{axis_svg(ax)}<span></span></div>']
     for d, ps in groups:
-        parts.append(f'<div class="domain" id="{e(d["id"])}"><h3>{e(d["title"])}</h3>'
-                     f'<p class="blurb">{e(d.get("blurb", ""))}</p><ul class="rows">'
-                     + "".join(project_row(p, ax) for p in ps) + "</ul></div>")
+        parts.append(f'<section class="list-group" id="{e(d["id"])}"><h2>{e(d["title"])}</h2>'
+                     + (f'<p class="blurb">{e(d["blurb"])}</p>' if d.get("blurb") else "")
+                     + '<ul>' + "".join(project_row(p, ax) for p in ps) + "</ul></section>")
     if earlier:
-        parts.append(f'<details class="earlier"><summary>{len(earlier)} earlier experiments</summary><ul class="rows">'
+        parts.append(f'<details class="earlier"><summary>{plural(len(earlier), "earlier experiment")}</summary><ul>'
                      + "".join(project_row(p, ax) for p in earlier) + "</ul></details>")
-    parts.append("</div></section>")
-    return "".join(parts)
+    trail = crumbs([(company(cfg)["name"], up), ("Research", f"{up}research/")])
+    body = (f'<section class="page">{trail}<div class="page-heading"><h1>Repositories.</h1><p class="lede">{lede}</p></div>'
+            f'<div class="catalogue"><nav class="filters" aria-label="Fields">{filters}</nav><div>{"".join(parts)}</div></div></section>')
+    return page("Repositories", body, cfg, 2, path="research/repositories/", nav="research", desc=lede)
 
 
-def render_index(cfg: dict, groups: list[tuple[dict, list[Project]]], earlier: list[Project], ax: Axis) -> str:
-    person = cfg["person"]
-    body = [render_hero(cfg), render_path(cfg.get("stage", [])), render_stories(cfg.get("_stories", [])),
-            render_goals(cfg.get("goal", [])),
-            render_try(cfg.get("try", [])), render_products(cfg.get("_products")), render_papers(cfg), render_projects(groups, earlier, ax)]
-    return page(f'{person["name"]} · {person.get("headline", "")}', "\n".join(b for b in body if b), cfg)
+# ── company and contact ──
+
+def render_path(stages: list[dict]) -> str:
+    items = "".join(f'<li class="entry{" now" if s.get("now") else ""}"><span class="when">{e(s["years"])}</span><div>'
+                    f'<strong>{e(s["title"])}</strong><p class="sub">{e(s.get("place", ""))}</p>'
+                    f'<p class="more">{prose(s.get("text", ""))}</p></div></li>' for s in stages)
+    return (f'<section class="section" id="path"><h2>Path<small>From the bench to the data infrastructure, oldest first.</small></h2>'
+            f'<ol class="entries">{items}</ol></section>') if items else ""
+
+
+def render_goals(goals: list[dict]) -> str:
+    items = []
+    for i, g in enumerate(goals, 1):
+        title = e(g["title"])
+        if g.get("url"):
+            title = f'<a href="{e(g["url"])}">{title}</a>'
+        ask = f'<p class="seek">{prose(g["ask"])}</p>' if g.get("ask") else ""
+        items.append(f'<li class="entry"><span class="when">{i:02d}</span><div><strong>{title}</strong>'
+                     f'<p class="more">{prose(g.get("text", ""))}</p>{ask}</div></li>')
+    return (f'<section class="section" id="direction"><h2>Direction<small>Where the work is going, and whose judgement is wanted.</small></h2>'
+            f'<ol class="entries">{"".join(items)}</ol></section>') if items else ""
+
+
+def render_founder(person: dict) -> str:
+    if not person.get("name"):
+        return ""
+    links = "".join(f'<a href="{e(l["url"])}">{e(l["name"])}</a>' for l in person.get("links", []))
+    return (f'<section class="section" id="founder"><h2>Founder</h2><div><p class="summary">{e(person["name"])}</p>'
+            f'<p>{e(person.get("headline", ""))}. {e(person.get("role", ""))}.</p><p>{prose(person.get("intro", ""))}</p>'
+            + (f'<p class="inline-links">{links}</p>' if links else "") + "</div></section>")
+
+
+def render_company(cfg: dict) -> str:
+    co, up = company(cfg), "../"
+    source = next((l for l in cfg.get("person", {}).get("links", []) if "github.com" in l["url"]), None)
+    rows = [("General and product enquiries", f'<a href="{up}contact/">Contact {e(co["name"])}</a>')]
+    if source:
+        rows.append(("Source repositories", f'<a href="{e(source["url"])}">{e(source["url"].split("://", 1)[-1])}</a>'))
+    meta = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+    body = (f'<section class="page"><div class="page-heading"><h1>Company.</h1><p class="lede">{prose(co["lede"])}</p></div>'
+            f'<div class="product-content ruled"><div><h2>About</h2><p class="summary">{prose(co["about"])}</p>'
+            f'<p class="more">{prose(co["scope"])}</p><div class="actions"><a class="action secondary" href="{up}products/">Products</a>'
+            f'<a class="action secondary" href="{up}research/">Research</a></div></div>'
+            f'<div><h2>Contact</h2><dl class="meta-list">{meta}</dl></div></div>'
+            + render_founder(cfg.get("person", {})) + render_path(cfg.get("stage", [])) + render_goals(cfg.get("goal", []))
+            + "</section>")
+    return page("Company", body, cfg, 1, path="company/", nav="company", desc=co["lede"])
+
+
+def render_contact(cfg: dict) -> str:
+    co = company(cfg)
+    mail = co["email"]
+    links = "".join(f'<div><dt>{e(l["name"])}</dt><dd><a href="{e(l["url"])}">{e(l["url"].split("://", 1)[-1])}</a></dd></div>'
+                    for l in cfg.get("person", {}).get("links", []))
+    body = (f'<section class="page"><div class="page-heading"><h1>Contact.</h1><p class="lede">{prose(co["contact"])}</p></div>'
+            f'<div class="product-content ruled"><div><h2>{e(co["name"])}</h2>'
+            + (f'<p class="summary">Write to <a href="mailto:{e(mail)}">{e(mail)}</a>.</p>'
+               f'<div class="actions"><a class="action" href="mailto:{e(mail)}">Write an email</a></div>' if mail else "")
+            + "</div>" + (f'<div><h2>Elsewhere</h2><dl class="meta-list">{links}</dl></div>' if links else "<div></div>")
+            + "</div></section>")
+    return page("Contact", body, cfg, 1, path="contact/", nav="company", desc=co["contact"])
+
+
+def search_index(cfg: dict, cat: Catalogue) -> str:
+    """What the search palette lists, as a script the pages load: name, label, address from the root."""
+    co = company(cfg)
+    items = [("Products", "Product directory", "products/"), ("Research", "Publications and research", "research/"),
+             ("Company", f'About {co["name"]}', "company/"), ("Contact", "Enquiries", "contact/")]
+    items += [(d["name"], "Product division", f'products/{d["id"]}/') for d in cat.divisions]
+    items += [(p["name"], p["tagline"], f'product/{p["id"]}/') for p in cat.products]
+    items += [(s["title"], "Book", f'story/{s["id"]}/') for s in cfg.get("_stories", [])]
+    items.append(("Repositories", "Source repositories", "research/repositories/"))
+    rows = [{"n": n, "l": " ".join(l.split()), "h": h} for n, l, h in items]
+    return "window.GROUPBENCH_INDEX=" + json.dumps(rows, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c") + ";\n"
 
 
 # ── assembly ──────────────────────────────────────────────────────────────────
@@ -443,24 +599,40 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     tmp.mkdir(parents=True)
     downloads = publish_downloads(state, tmp)
     stories = story.load_stories(HERE)
+    cfg = {**cfg, "_stories": [], "_products": None}
     if stories:
-        cfg = {**cfg, "_stories": stories, "_products": next((s for s in stories if s.get("kind") == "products"), None)}
-        shell = lambda title, body, depth=2, head="": page(title, body, cfg, depth, head=head)
+        shell = lambda title, body, depth=2, head="", nav="research", desc="": page(title, body, cfg, depth, head=head, nav=nav, desc=desc)
         try:
-            built = story.build_stories(stories, cfg["owner"], public, state, tmp, shell, cfg["person"], offline=offline,
+            built = story.build_stories(stories, cfg["owner"], public, state, tmp, shell, company(cfg), offline=offline,
                                        downloads=downloads)
             cfg["_products"] = next((s for s in built if s.get("kind") == "products"), None)
             cfg["_stories"] = [s for s in built if s.get("kind") != "products"]
-        except Exception as ex:  # a story must never take the home page down with it
+        except Exception as ex:  # a story must never take the rest of the site down with it
             log(f"stories failed ({ex}); building without them")
             shutil.rmtree(tmp / "story", ignore_errors=True)
-            cfg["_stories"] = []
-            cfg["_products"] = None
         for js in ("story.js", "book.js"):
             shutil.copyfile(HERE / js, tmp / js)
         shutil.copytree(HERE / "vendor", tmp / "lib", ignore=shutil.ignore_patterns("README.md"))
-    (tmp / "index.html").write_text(render_index(cfg, groups, earlier, ax), encoding="utf-8", newline="\n")
-    shutil.copyfile(HERE / "style.css", tmp / "style.css")
+    cat = catalogue_of(cfg["_products"])
+
+    def write(rel: str, text: str) -> None:
+        f = tmp / rel
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(text, encoding="utf-8", newline="\n")
+
+    write("index.html", render_home(cfg, cat))
+    write("products/index.html", render_catalogue(cfg, cat))
+    for d in cat.divisions:
+        write(f'products/{d["id"]}/index.html', render_catalogue(cfg, cat, d))
+    for p in cat.products:
+        write(f'product/{p["id"]}/index.html', render_product(cfg, cat, p))
+    write("research/index.html", render_research(cfg, cat))
+    write("research/repositories/index.html", render_repositories(cfg, groups, earlier, ax))
+    write("company/index.html", render_company(cfg))
+    write("contact/index.html", render_contact(cfg))
+    write("search-index.js", search_index(cfg, cat))
+    for f in ("style.css", "site.js", "favicon.svg"):
+        shutil.copyfile(HERE / f, tmp / f)
 
     old = out.with_name(out.name + ".old")
     shutil.rmtree(old, ignore_errors=True)

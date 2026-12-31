@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 PERSON = {"name": "A <B>", "email": "a@example.org"}
 CFG = {"owner": "o", "base_url": "https://example.org", "person": {**PERSON, "headline": "h", "intro": "i"},
        "_stories": [{"id": "s"}]}
-shell = lambda title, body, depth=2: build.page(title, body, CFG, depth)
+shell = lambda title, body, depth=2, **kw: build.page(title, body, CFG, depth, **kw)
 
 
 def t(s):
@@ -75,6 +75,8 @@ def test_contents_page_carries_timeline_and_chapters_and_no_inline_styles():
     bk = json.loads(re.search(r'id="book-data">(.*?)</script>', html).group(1))
     assert bk["chapters"][0]["slug"] == "01-first"
     assert "mailto:a@example.org" in html and "1 manuscript" in html and "1 manuscripts" not in html
+    assert "From &lt;a&gt; to b — Groupbench</title>" in html and 'href="../../research/" class="active"' in html
+    assert 'class="breadcrumb"' in html and 'class="action begin" href="01-first.html"' in html
 
 
 def test_repo_pages_show_aim_manuscripts_code_notebook_and_chapters():
@@ -83,7 +85,7 @@ def test_repo_pages_show_aim_manuscripts_code_notebook_and_chapters():
     assert "On &lt;x&gt;" in pub and "/blob/HEAD/docs/a%20b.tex" in pub
     assert "/commit/" + "b" * 40 in pub and "priv.html" in pub and 'href="01-first.html"' in pub
     priv = story.render_repo(ST, RECS["priv"], [], RECS["pub"], None, shell, PERSON)
-    assert "private repository" in priv and "github.com" not in priv.split("<footer")[0].split("</nav>", 1)[1]
+    assert "private repository" in priv and "github.com" not in priv
     assert "one note" in priv and "style=" not in priv
 
 
@@ -107,6 +109,9 @@ def test_shipped_stories_parse_and_name_known_lanes():
             fams = {f["id"] for f in st.get("family", [])}
             chs = __import__("book").load_chapters(st["_dir"])
             assert all(c.fm.get("family") in fams and c.fm.get("card") and c.fm.get("field") for c in chs), st["id"]
+            divs = {d["id"] for d in st.get("division", [])}
+            assert all(c.fm.get("division") in divs and c.fm.get("tagline") for c in chs), st["id"]
+            assert all(len(c.fm["tagline"]) <= 80 for c in chs), "a tagline is one short line"
             continue
         for x in st["experiment"]:
             assert x["lane"] in lanes, x["id"]

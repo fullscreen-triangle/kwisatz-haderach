@@ -1,4 +1,5 @@
-"""Stories: long-form lab reports on the portfolio, one per stories/<id>.toml.
+"""Stories: the books on groupbench.com, one per stories/<id>/ (a long-form lab report, or the
+products book whose chapters are the product documentation).
 
 The words of a story live in its toml and change only when someone edits them. Everything else
 is read from the repositories it names at every build, so the story grows as they do: each
@@ -338,6 +339,7 @@ ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", 
 def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, person: dict) -> str:
     """The book's cover and contents: the timeline, the chapters by part, and the appendix."""
     exps = st["experiment"]
+    up = "../../"
     parts = {x["id"]: (i, x) for i, x in enumerate(exps, 1)}
     allc = [c for r in recs.values() for c in r["commits"]]
     newest = max((r for r in recs.values() if r["last"]), key=lambda r: r["last"], default=None)
@@ -349,11 +351,14 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
              f'<div><b>{len(recs)}</b><span>repositories</span></div><div><b>{len(allc):,}</b><span>lab notebook entries</span></div>')
     newline = (f'<p class="newest">Latest change to the material: {day(newest["last"])}, in <a href="{e(newest["name"])}.html">{e(newest["name"])}</a>'
                + (f': {e(newest["commits"][0]["s"])}' if newest["commits"] else "") + "</p>") if newest else ""
-    start = f'<a class="begin" href="{e(chapters[0]["slug"])}.html">Begin reading →</a>' if chapters else ""
-    body = [f'<header class="shero"><div class="wrap"><p class="crumb"><a href="../../index.html">{e(person["name"])}</a></p>'
-            f'<h1>{e(st["title"])}</h1><p class="sub">{e(st.get("subtitle", ""))}</p>{paras(st.get("lede", ""))}'
-            f'<div class="sfigs">{figs}</div>{newline}<p class="starts">{start}<span id="resume"></span></p></div></header>',
-            '<section class="tlband"><div class="wrap"><h2>The programme at a glance</h2><div id="tl" class="tl" role="img" '
+    start = f'<a class="action begin" href="{e(chapters[0]["slug"])}.html">Begin reading</a>' if chapters else ""
+    trail = book.breadcrumb([(person["name"], up), ("Research", f"{up}research/")])
+    long = ' class="long"' if len(st["title"]) > 24 else ""
+    body = [f'<section class="page">{trail}<div class="page-heading"><p class="eyebrow">Book</p><h1{long}>{e(st["title"])}</h1>'
+            f'<p class="lede">{e(st.get("subtitle", ""))}</p></div>'
+            f'<div class="cover-text">{paras(st.get("lede", ""))}{newline}<p class="starts">{start}<span id="resume"></span></p></div>'
+            f'<div class="sfigs">{figs}</div>',
+            '<div class="tlband"><h2>The programme at a glance</h2><div id="tl" class="tl" role="img" '
             'aria-label="Timeline of every repository in the story; each tick is a lab notebook entry"></div>'
             '<div id="tip" class="tip" hidden></div>'
             + ('<ol class="mlegend">' + "".join(f'<li><b>{i}</b> <time>{day(m["date"])}</time> {e(m["label"])}</li>'
@@ -361,10 +366,10 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
             '<p class="tlnote">Each bar is a repository, from its first commit to its latest; each tick is one entry in its '
             'lab notebook. Every repository began by importing older work, so a bar’s left end is the latest its work can '
             'have started. Hover for detail; click a bar to open the repository’s dossier. While the contents scroll past, '
-            'the bars of the part in view stay lit.</p></div></section>']
+            'the bars of the part in view stay lit.</p></div>']
     toc = [f'<a href="#part-{e(x["id"])}">{ROMAN[i]}. {e(x["title"])}</a>' for i, x in enumerate(exps, 1)]
     toc += ['<a href="#appendix">Appendix</a>']
-    body.append(f'<nav class="toc"><div class="wrap">{"".join(toc)}</div></nav>')
+    body.append(f'<nav class="toc" aria-label="Parts">{"".join(toc)}</nav>')
     groups: list[tuple[str, list[dict]]] = []
     for c in chapters:
         if not groups or groups[-1][0] != c["part"]:
@@ -383,11 +388,11 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
             firsts = [r["first"] for r in rs if r["first"]]
             lasts = [r["last"] for r in rs if r["last"]]
             when = f"{min(firsts):%b %Y} – {max(lasts):%b %Y}" if firsts and lasts else ""
-            cont.append(f'<section class="part lane-{e(x["lane"])}" id="part-{e(pid)}" data-exp="{e(pid)}"><div class="wrap">'
+            cont.append(f'<section class="part lane-{e(x["lane"])}" id="part-{e(pid)}" data-exp="{e(pid)}">'
                         f'<div class="eside"><span class="enum">Part {ROMAN[i]}</span><span class="ewhen">{when}</span></div>'
-                        f'<div class="emain"><h2>{e(x["title"])}</h2>{paras(x.get("text", ""))}<ol class="chs">{items}</ol></div></div></section>')
+                        f'<div class="emain"><h2>{e(x["title"])}</h2>{paras(x.get("text", ""))}<ol class="chs">{items}</ol></div></section>')
         else:
-            cont.append(f'<section class="part"><div class="wrap"><div class="eside"></div><div class="emain"><ol class="chs">{items}</ol></div></div></section>')
+            cont.append(f'<section class="part"><div class="eside"></div><div class="emain"><ol class="chs">{items}</ol></div></section>')
     body.append('<div id="contents">' + "".join(cont) + "</div>")
     cls = {"passed": "ok", "waiting": "wait", "cannot": "no", "open": "open"}
     rows = "".join(f'<tr><td><b>{e(c["name"])}</b></td><td>{e(c["reads"])}</td>'
@@ -396,14 +401,14 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
     cards = "".join(repo_card(recs[r["name"]], x["lane"]) for x in exps for r in x.get("repo", []) if r["name"] in recs)
     asks = "".join(f'<div class="ask"><h3>{e(a["title"])}</h3><p>{e(a["text"])}</p></div>' for a in st.get("ask", []))
     mail = person.get("email", "")
-    body.append(f'<section id="appendix" class="part tinted"><div class="wrap"><div class="eside"><span class="enum">Appendix</span></div>'
+    body.append(f'<section id="appendix" class="part"><div class="eside"><span class="enum">Appendix</span></div>'
                 f'<div class="emain"><h2>Where placing the race stands</h2><div class="scroll"><table class="checks">'
                 f'<thead><tr><th>Check</th><th>What it reads</th><th>Result so far</th></tr></thead><tbody>{rows}</tbody></table></div>'
                 f'<h2 id="help">Open questions</h2><p>The account stops where the evidence does. Any of these would move it on; '
                 f'so would a correction to anything in the book.</p><div class="asks">{asks}</div>'
                 + (f'<p class="contact">Write to <a href="mailto:{e(mail)}">{e(mail)}</a>.</p>' if mail else "")
                 + f'<h2 id="dossiers">Repository dossiers</h2><p>Each repository as its history records it: the aim as first written, '
-                f'every manuscript, the code, and every lab notebook entry.</p><div class="rcards">{cards}</div></div></div></section>')
+                f'every manuscript, the code, and every lab notebook entry.</p><div class="rcards">{cards}</div></div></section></section>')
     data = {"lanes": st.get("lane", []),
             "exps": [{"id": x["id"], "title": x["title"], "lane": x["lane"], "n": ROMAN[i]} for i, x in enumerate(exps, 1)],
             "repos": [{"name": r["name"], "exp": x["id"], "lane": x["lane"], "private": recs[r["name"]]["private"],
@@ -413,97 +418,83 @@ def render_story(st: dict, recs: dict[str, dict], chapters: list[dict], shell, p
                        "ticks": sorted({c["t"].date().isoformat() for c in recs[r["name"]]["commits"]})}
                       for x in exps for r in x.get("repo", []) if r["name"] in recs],
             "markers": [{"date": m["date"].isoformat(), "label": m["label"]} for m in st.get("marker", [])]}
-    book = {"book": st["id"], "chapters": [{"slug": c["slug"], "n": c["n"], "label": c["label"], "title": c["title"], "mins": c["mins"]} for c in chapters]}
+    bk = {"book": st["id"], "chapters": [{"slug": c["slug"], "n": c["n"], "label": c["label"], "title": c["title"], "mins": c["mins"]} for c in chapters]}
     dump = lambda o: json.dumps(o, separators=(",", ":")).replace("<", "\\u003c")
     body.append(f'<script type="application/json" id="story-data">{dump(data)}</script>'
-                f'<script type="application/json" id="book-data">{dump(book)}</script>'
+                f'<script type="application/json" id="book-data">{dump(bk)}</script>'
                 '<script src="../../story.js" defer></script><script src="../../book.js" defer></script>')
-    return shell(f'{st["title"]} · {person["name"]}', "\n".join(body), depth=2)
+    return shell(st["title"], "\n".join(body), depth=2, nav="research", desc=st.get("subtitle", ""))
 
 
 def render_products_index(st: dict, chs: list[dict], shell, person: dict) -> str:
-    """The products book's contents: each system as a card, grouped by family."""
-    fams = [(f["id"], f) for f in st.get("family", [])]
-    known = {fid for fid, _ in fams}
-    groups = [(f, [c for c in chs if c["family"] == fid]) for fid, f in fams]
-    rest = [c for c in chs if c["family"] not in known]
-    if rest:
-        groups.append(({"title": "Other systems", "text": ""}, rest))
-    secs = []
-    for f, items in groups:
-        if not items:
-            continue
-        cards = "".join(
-            f'<a class="pcard" href="{e(c["slug"])}.html"><p class="field">{e(c["field"])}</p><h3>{e(c["title"])}</h3>'
-            f'<p>{e(c["card"] or c["dek"])}</p><p class="cm">{c["mins"]} min'
-            + (f' · {c["figures"]} interactive figure{"s" if c["figures"] != 1 else ""}' if c["figures"] else "")
-            + '<i class="tick"></i></p></a>'
-            for c in items)
-        secs.append(f'<section class="pfam"><div class="wrap"><h2>{e(f["title"])}</h2>'
-                    + (f'<p class="lead">{e(f["text"])}</p>' if f.get("text") else "")
-                    + f'<div class="pcards">{cards}</div></div></section>')
-    mins = sum(c["mins"] for c in chs)
-    figs = sum(c["figures"] for c in chs)
-    book_data = json.dumps({"book": st["id"], "chapters": [{"slug": c["slug"], "n": c["n"], "label": c["label"], "title": c["title"],
-                                                            "mins": c["mins"]} for c in chs]}).replace("<", "\\u003c")
-    body = (f'<header class="shero"><div class="wrap"><p class="crumb"><a href="../../index.html">{e(person["name"])}</a></p>'
-            f'<h1>{e(st["title"])}</h1><p class="sub">{e(st.get("subtitle", ""))}</p>{paras(st.get("lede", ""))}'
-            f'<p class="sfigs"><span><b>{len(chs)}</b> systems</span><span><b>{figs}</b> interactive figures</span>'
-            f'<span><b>{mins / 60:.0f} h</b> of reading</span></p><p class="starts" id="resume"></p></div></header>'
-            + "".join(secs)
-            + f'<script type="application/json" id="book-data">{book_data}</script><script src="../../book.js" defer></script>')
-    return shell(f'{st["title"]} · {person["name"]}', body, depth=2)
+    """The products book has no contents page of its own: the site's catalogue lists the systems.
+    This page stands at the book's old address and sends the reader there."""
+    up = "../../"
+    trail = book.breadcrumb([(person["name"], up)])
+    rows = "".join(f'<a class="product-row" href="{up}product/{e(c["slug"].split("-", 1)[1])}/"><strong>{e(c["title"])}</strong>'
+                   f'<span class="tagline">{e(c.get("tagline") or c["card"] or c["dek"])}</span><span class="kind">{e(c["field"] or c["label"])}</span></a>'
+                   for c in chs)
+    body = (f'<section class="page">{trail}<div class="page-heading"><h1>{e(st["title"])}.</h1>'
+            f'<p class="lede">The systems are listed, by division, in the <a href="{up}products/">product catalogue</a>.</p></div>'
+            f'<div class="body-content">{rows}</div></section>')
+    return shell(st["title"], body, depth=2, head=f'<meta http-equiv="refresh" content="0; url={up}products/">', nav="products")
 
 
 def render_repo(st: dict, r: dict, chs: list[dict], prev: dict | None, nxt: dict | None, shell, person: dict) -> str:
+    up = "../../"
     where = " · ".join(f'<a href="{e(c["slug"])}.html">{e(c["label"])}: {e(c["title"])}</a>' for c in chs)
-    head = (f'<header class="rhero"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a> › '
-            f'<a href="index.html#dossiers">Repository dossiers</a></p><h1>{e(r["name"])}</h1>'
-            f'<p class="sub">{span(r)}' + (f' · {plural(len(r["commits"]), "lab notebook entry", "lab notebook entries")} · {plural(r["files"], "file")}' if not r["private"] else " · private repository")
-            + "</p>" + (f'<p class="links"><a href="{e(r["url"])}">The code on GitHub</a></p>' if r["url"] else "")
-            + (f'<p class="inch">Told in {where}</p>' if where else "") + "</div></header>")
+    trail = book.breadcrumb([(person["name"], up), ("Research", f"{up}research/"), (st["title"], "index.html"),
+                             ("Repository dossiers", "index.html#dossiers")])
+    sub = " · ".join(x for x in ([span(r), plural(len(r["commits"]), "lab notebook entry", "lab notebook entries"), plural(r["files"], "file")]
+                                 if not r["private"] else [span(r), "private repository"]) if x)
+    long = ' class="long"' if len(r["name"]) > 14 else ""
+    head = (f'{trail}<div class="page-heading"><p class="eyebrow">Repository</p><h1{long}>{e(r["name"])}</h1><p class="lede">{sub}</p>'
+            + ('<div class="actions">' + f'<a class="action secondary" href="{e(r["url"])}">The code on GitHub</a></div>' if r["url"] else "")
+            + (f'<p class="newest">Told in {where}</p>' if where else "") + "</div>")
+    sec = lambda title, inner: f'<section class="section"><h2>{title}</h2><div>{inner}</div></section>'
 
     secs = []
     if r["private"]:
         notes = "".join(f"<li>{e(n)}</li>" for n in r["notes"])
-        secs.append(f'<section><h2>What it is</h2><p>{e(r["about"])}</p><p class="mute">This repository is private for now; '
-                    f'the code will be linked here when it is public.</p></section>')
+        secs.append(sec("What it is", f'<p>{e(r["about"])}</p><p class="mute">This repository is private for now; '
+                                      f'the code will be linked here when it is public.</p>'))
         if notes:
-            secs.append(f'<section><h2>From the lab notebook</h2><ul class="notes">{notes}</ul></section>')
+            secs.append(sec("From the lab notebook", f'<ul class="notes">{notes}</ul>'))
     else:
         if r["then"]:
-            secs.append(f'<section><h2>The aim, as first written</h2><p class="mute">From the README as it read on '
-                        f'{day(r.get("then_t") or r["first"])}.</p>' + "".join(f"<blockquote>{e(p)}</blockquote>" for p in r["then"]) + "</section>")
+            secs.append(sec("The aim, as first written", f'<p class="mute">From the README as it read on '
+                            f'{day(r.get("then_t") or r["first"])}.</p>' + "".join(f"<blockquote>{e(p)}</blockquote>" for p in r["then"])))
         if r["now"] and r["now"] != r["then"]:
-            secs.append(f'<section><h2>What it is now</h2>' + "".join(f"<p>{e(p)}</p>" for p in r["now"]) + "</section>")
+            secs.append(sec("What it is now", "".join(f"<p>{e(p)}</p>" for p in r["now"])))
         if r["manuscripts"]:
             items = "".join(
                 f'<li><a href="{e(r["url"])}/blob/HEAD/{e(urllib.parse.quote(m["path"]))}">{e(m["title"])}</a>'
                 f'<div class="mmeta">{e(m["path"])}' + (f' · added {day(m["added"])}' if m["added"] else "") + "</div>"
                 + (f'<p>{e(m["abstract"])}</p>' if m["abstract"] else "") + "</li>" for m in r["manuscripts"])
-            secs.append(f'<section><h2>Manuscripts <span class="count">{len(r["manuscripts"])}</span></h2><ol class="mss">{items}</ol></section>')
+            secs.append(sec(f'Manuscripts <span class="count">{len(r["manuscripts"])}</span>', f'<ol class="mss">{items}</ol>'))
         if r["pdfs"]:
             items = "".join(f'<li><a href="{e(r["url"])}/blob/HEAD/{e(urllib.parse.quote(p["path"]))}">{e(p["path"])}</a></li>' for p in r["pdfs"][:40])
             more = f'<p class="mute">and {len(r["pdfs"]) - 40} more.</p>' if len(r["pdfs"]) > 40 else ""
-            secs.append(f'<section><h2>Compiled documents <span class="count">{len(r["pdfs"])}</span></h2><ul class="pdfs">{items}</ul>{more}</section>')
+            secs.append(sec(f'Compiled documents <span class="count">{len(r["pdfs"])}</span>', f'<ul class="pdfs">{items}</ul>{more}'))
         if r["langs"]:
             top = r["langs"][0][1] or 1
             rows = "".join(f'<li><span>{e(l)}</span>{bar_svg(n / top)}<span class="n">{n:,}</span></li>' for l, n in r["langs"][:10])
             dirs = " · ".join(f'{e(dname)} <span class="mute">{n}</span>' for dname, n in r["dirs"])
-            secs.append(f'<section><h2>The code</h2><p class="mute">Files by kind, in the current tree.</p><ul class="langs">{rows}</ul>'
-                        + (f'<p class="dirs">{dirs}</p>' if dirs else "") + "</section>")
+            secs.append(sec("The code", f'<p class="mute">Files by kind, in the current tree.</p><ul class="langs">{rows}</ul>'
+                            + (f'<p class="dirs">{dirs}</p>' if dirs else "")))
         if r["commits"]:
             months = defaultdict(list)
             for c in r["commits"]:
                 months[f'{c["t"]:%B %Y}'].append(c)
-            book = "".join(f'<h3>{e(m)}</h3><ol class="book">' + "".join(
+            notebook = "".join(f'<h3>{e(m)}</h3><ol class="book">' + "".join(
                 f'<li><time>{c["t"].day} {c["t"]:%b}</time><a href="{e(r["url"])}/commit/{e(c["sha"])}">{e(c["s"] or "(no message)")}</a></li>'
                 for c in cs) + "</ol>" for m, cs in months.items())
-            secs.append(f'<section><h2>Lab notebook <span class="count">{len(r["commits"])}</span></h2>'
-                        f'<p class="mute">Every commit, newest first. The first one imported the work that came before the repository.</p>{book}</section>')
+            secs.append(sec(f'Lab notebook <span class="count">{len(r["commits"])}</span>',
+                            f'<p class="mute">Every commit, newest first. The first one imported the work that came before the repository.</p>{notebook}'))
     nav = '<nav class="pn">' + (f'<a href="{e(prev["name"])}.html">\u2190 {e(prev["name"])}</a>' if prev else "<span></span>") + \
           (f'<a href="{e(nxt["name"])}.html">{e(nxt["name"])} \u2192</a>' if nxt else "<span></span>") + "</nav>"
-    return shell(f'{r["name"]} · {st["title"]}', head + f'<main class="rbody"><div class="wrap">{"".join(secs)}{nav}</div></main>', depth=2)
+    return shell(f'{r["name"]} · {st["title"]}', f'<section class="page">{head}<div class="rbody">{"".join(secs)}</div>{nav}</section>',
+                 depth=2, nav="research")
 
 
 # ── assembly ────────────────────────────────────────────────────────────────────
@@ -636,6 +627,9 @@ def render_chapters(st: dict, chapters: list, recs: dict, data: dict, media: dic
                           "part": ch.fm.get("part", ""), "mins": book.minutes(doc, ctx),
                           "figures": ctx.charts + ctx.videos, "repos": ch.fm.get("repos", []), "words": doc.words,
                           "field": ch.fm.get("field", ""), "card": ch.fm.get("card", ""), "family": ch.fm.get("family", ""),
+                          "tagline": ch.fm.get("tagline", ""), "division": ch.fm.get("division", ""),
+                          "delivery": ch.fm.get("delivery", ""),
+                          "sections": [(hid, text) for lv, hid, text in doc.headings if lv == 2],
                           "download": book.resolve_download(ch.fm, st.get("_downloads")), "site": ch.fm.get("site", "")})
         if ch.fm.get("download") and st.get("_downloads") is not None and not summaries[-1]["download"]:
             problems.append(f"{ch.slug}: download: no file matches {ch.fm['download'].get('glob')!r} in the state's downloads/")
@@ -655,6 +649,7 @@ def build_stories(stories: list[dict], owner: str, public: dict, state: Path, ou
     summaries = []
     for st in stories:
         st["_downloads"] = downloads
+        st["_site"] = person["name"]
         chapters = book.load_chapters(st["_dir"]) if st.get("_dir") else []
         recs = read_story_repos(st, chapters, owner, public, state, clones, blobs, offline)
         data, media = gather_files(st, chapters, owner, public, state, clones, offline)
@@ -675,6 +670,7 @@ def build_stories(stories: list[dict], owner: str, public: dict, state: Path, ou
         if st.get("kind") == "products":
             (d / "index.html").write_text(render_products_index(st, chs, shell, person), encoding="utf-8", newline="\n")
             summaries.append({"id": st["id"], "kind": "products", "title": st["title"], "pages": chs,
+                              "divisions": st.get("division", []),
                               "figures": sum(c["figures"] for c in chs), "hours": sum(c["mins"] for c in chs) / 60})
             log(f'{st["id"]}: {len(chs)} pages, {len(problems)} problems')
             continue
@@ -743,7 +739,11 @@ def check(story_id: str, state: Path | None = None) -> int:
             data.setdefault(item["name"], b"")
         for item in c.fm.get("assets", []):
             media.setdefault(item["name"], b"")
-    chs, problems, used, _ = render_chapters(st, chapters, recs, data, media, lambda t, b, depth=2, head="": "")
+    chs, problems, used, _ = render_chapters(st, chapters, recs, data, media, lambda t, b, **kw: "")
+    known = {d.get("id") for d in st.get("division", [])}
+    if st.get("kind") == "products":
+        problems += [f'{c["slug"]}: division {c["division"]!r} is not one of the book\'s divisions' for c in chs if c["division"] not in known]
+        problems += [f'{c["slug"]}: no tagline' for c in chs if not c["tagline"]]
     total_w = total_m = total_f = 0
     for c in chs:
         print(f'{c["slug"]:<48} {c["words"]:>6} words {c["mins"]:>4} min {c["figures"]:>3} figures')

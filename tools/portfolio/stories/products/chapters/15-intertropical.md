@@ -1,5 +1,7 @@
 +++
 title = "Intertropical Convergence"
+tagline = "A laboratory over a shared record."
+division = "research"
 label = "A laboratory over a shared record"
 field = "Laboratory record"
 family = "knowledge"

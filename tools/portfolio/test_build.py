@@ -37,11 +37,74 @@ def test_span_bar_runs_from_first_to_latest_change():
 
 def test_text_is_escaped_and_no_feed_or_commit_messages():
     groups, earlier, every = build.collect(CFG, {"placed": meta()}, NOW)
-    out = build.render_index({**CFG, "stage": [{"years": "1", "title": "<t>", "text": "x"}]},
-                             groups, earlier, build.axis_for(every, NOW))
-    assert "A &lt;B&gt;" in out and "s &lt;b&gt;" in out and "&lt;t&gt;" in out
-    assert "<b>" not in out.split("<body>")[1]
+    cfg = {**CFG, "stage": [{"years": "1", "title": "<t>", "text": "x"}], "goal": [{"title": "<g>", "text": "y", "ask": "<who>"}]}
+    out = build.render_company(cfg) + build.render_repositories(cfg, groups, earlier, build.axis_for(every, NOW))
+    assert "A &lt;B&gt;" in out and "s &lt;b&gt;" in out and "&lt;t&gt;" in out and "&lt;who&gt;" in out
+    assert "<b>" not in out and "<t>" not in out
     assert "feed.xml" not in out and "commit" not in out.lower()
+    assert "style=" not in out  # the CSP forbids inline styles
+
+
+BOOK = {"id": "products", "divisions": [{"id": "r", "name": "Research <systems>", "description": "About r."}, {"id": "c", "name": "Creative"}],
+        "pages": [{"slug": "01-x-y", "title": "X <y>", "label": "l", "field": "f", "card": "c", "dek": "d", "tagline": "t <u>",
+                   "division": "r", "mins": 30, "figures": 4, "sections": [("one", "One *two*")], "site": "https://x.example/",
+                   "download": {"name": "x/X-1-setup.exe", "size": 3_000_000, "sha256": "b" * 64, "platform": "Windows"}},
+                  {"slug": "02-z", "title": "Z", "label": "", "field": "g", "card": "", "dek": "dz", "division": "nowhere",
+                   "mins": 1, "figures": 0, "sections": []}]}
+
+
+def test_catalogue_groups_products_by_division_and_counts_them():
+    cat = build.catalogue_of(BOOK)
+    assert [p["id"] for p in cat.products] == ["x-y", "z"] and [d["id"] for d in cat.divisions] == ["r", "c", "other"]
+    home = build.render_home(CFG, cat)
+    assert "<title>Groupbench — Research and technology</title>" in home and 'class="home-title">Groupbench.</h1>' in home
+    assert 'href="products/r/"><strong>Research &lt;systems&gt;</strong><small>1 product</small>' in home
+    assert "<small>0 products</small>" in home and "style=" not in home
+    all_ = build.render_catalogue(CFG, cat)
+    assert 'href="../products/" class="active" aria-current="page">All products <small>2</small>' in all_
+    assert 'href="../product/x-y/"><strong>X &lt;y&gt;</strong><span class="tagline">t &lt;u&gt;</span><span class="kind">f</span>' in all_
+    one = build.render_catalogue(CFG, cat, cat.divisions[0])
+    assert "About r." in one and 'href="../../product/x-y/"' in one and 'product/z/' not in one
+    assert 'href="../../products/r/" class="active"' in one and "<title>Products — Groupbench</title>" in one
+    assert build.render_home(CFG, build.catalogue_of(None)).count("division-tile") == 0
+
+
+def test_product_page_offers_installer_application_and_documentation():
+    cat = build.catalogue_of(BOOK)
+    x = build.render_product(CFG, cat, cat.products[0])
+    assert "<title>X &lt;y&gt; — Groupbench</title>" in x and "<h1>X &lt;y&gt;.</h1>" in x and '<p class="eyebrow">f</p>' in x
+    assert '<a class="action" href="../../download/x/X-1-setup.exe" data-access download>Download</a>' in x
+    assert '<a class="action secondary" href="https://x.example/">Open application</a>' in x
+    assert 'href="../../story/products/01-x-y.html">Product documentation</a>' in x
+    assert 'href="../../story/products/01-x-y.html#one"><span>One <em>two</em></span>' in x
+    assert 'id="accessDialog"' in x and "X-1-setup.exe</dd>" in x and "3.0 MB" in x and "b" * 64 in x
+    assert "30 min read · 4 interactive figures" in x and "style=" not in x and "claude.ai" not in x
+    z = build.render_product(CFG, cat, cat.products[1])
+    assert 'id="accessDialog"' not in z and 'href="../../contact/">Contact Groupbench</a>' in z
+    assert '<a class="action" href="../../story/products/02-z.html">Product documentation</a>' in z
+
+
+def test_research_lists_books_publications_and_resources():
+    cfg = {**CFG, "_stories": [{"id": "s", "title": "S <t>", "subtitle": "sub", "chapters": 2, "hours": 3.2, "figures": 5, "repos": 1}],
+           "research": {"featured": ["x-y"]}, "paper": [{"title": "P", "venue": "V", "year": 2026, "doi": "10.1/x"}],
+           "book": [{"title": "B", "url": "https://r", "year": 2025}], "roles": {"reviewer": ["J"]},
+           "try": [{"title": "T", "url": "https://t.example", "text": "tt"}]}
+    out = build.render_research(cfg, build.catalogue_of(BOOK))
+    assert 'href="../story/s/"' in out and "S &lt;t&gt;" in out and "2 chapters · about 3 hours of reading · 5 interactive figures · 1 repository" in out
+    assert 'href="../story/products/01-x-y.html"><span class="eyebrow">Technical publication</span>' in out
+    assert 'href="https://doi.org/10.1/x">P</a>' in out and "Reviewer for J." in out and 'href="https://t.example"' in out
+    assert 'href="repositories/"' in out and "style=" not in out
+    index = build.search_index(cfg, build.catalogue_of(BOOK))
+    assert index.startswith("window.GROUPBENCH_INDEX=[") and '"h":"product/x-y/"' in index and "<" not in index
+    item = build.book_item({"title": "B", "url": "https://r", "buy": "https://www.amazon.com/dp/1", "buy_label": "Amazon"})
+    assert 'href="https://r"' in item and '<a href="https://www.amazon.com/dp/1">Amazon</a>' in item
+
+
+def test_contact_uses_the_company_address_when_one_is_set():
+    person = {**CFG["person"], "email": "p@example.org"}
+    assert "mailto:p@example.org" in build.render_contact({**CFG, "person": person})
+    out = build.render_contact({**CFG, "person": person, "company": {"email": "c@example.org"}})
+    assert "mailto:c@example.org" in out and "p@example.org" not in out
 
 
 def test_declared_sites_prefer_toml_and_need_https():
@@ -57,19 +120,9 @@ def test_site_config_parses_and_every_try_has_https():
     cfg = tomllib.loads((build.HERE / "site.toml").read_text(encoding="utf-8"))
     assert sum(1 for s in cfg["stage"] if s.get("now")) == 1
     assert all(t["url"].startswith("https://") for t in cfg["try"])
+    assert cfg["company"]["name"] == "Groupbench" and len(cfg["company"]["intro"]) == 2
     assert {"International Journal of Topology 3(4), 28", "International Journal of Topology 3(3), 21"} <= {
         p["venue"] for p in cfg["paper"]}
-
-
-def test_products_link_to_their_pages_and_book_has_a_buy_link():
-    book = {"id": "products", "pages": [{"slug": "01-x", "title": "X <y>", "field": "f", "card": "c", "dek": "d",
-                                         "mins": 30, "figures": 4}]}
-    html = build.render_products(book)
-    assert 'id="products"' in html and "X &lt;y&gt;" in html and 'href="story/products/01-x.html"' in html
-    assert "How it works" in html and "claude.ai" not in html
-    assert build.render_products(None) == "" and build.render_products({"id": "p", "pages": []}) == ""
-    item = build.book_item({"title": "B", "url": "https://r", "buy": "https://www.amazon.com/dp/1", "buy_label": "Amazon"})
-    assert 'href="https://r"' in item and '<a href="https://www.amazon.com/dp/1">Amazon</a>' in item
 
 
 def test_downloads_publish_one_level_of_folders(tmp_path):

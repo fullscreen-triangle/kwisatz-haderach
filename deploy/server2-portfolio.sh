@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# The public portfolio on server-2: static files built hourly from public data, served by
+# groupbench.com on server-2: static files built hourly from public data, served by
 # Caddy with no reverse_proxy, so the public address has no route to the desk. Idempotent.
 #
 # From the laptop:
@@ -16,7 +16,8 @@
 #   - it reads only public data, anonymously: GitHub's public API, and for the stories, blobless
 #     mirrors of the public repositories a story names (git with no system or global config and
 #     no credential helper, HTTPS only), so it can only ever see what is already public.
-#   - pages outside /story/ run only story.js from this site. The book under /story/ also runs the
+#   - pages outside /story/ run only this site's own scripts (site.js: the search palette and a
+#     product's access dialog; search-index.js: the list it searches). The book under /story/ also runs the
 #     vendored runtimes in /lib/ (spectacular's WASM crossfilter in a blob worker, Temml), so its
 #     policy adds 'wasm-unsafe-eval', blob workers and inline styles; still no eval, no
 #     inline script and no third-party origin.

@@ -1,5 +1,7 @@
 +++
 title = "graphicalProcessViewer"
+tagline = "Assembles a molecular process and checks each step for conservation."
+division = "research"
 label = "Molecular processes"
 field = "Molecular processes"
 family = "chemistry"

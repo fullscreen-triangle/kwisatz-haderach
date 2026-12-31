@@ -1,5 +1,7 @@
 +++
 title = "Closure"
+tagline = "A city for testing agents."
+division = "industry"
 label = "A city for testing agents"
 field = "Agent evaluation"
 family = "agents"

@@ -1,5 +1,7 @@
 +++
 title = "kage"
+tagline = "Asks whether one acquisition explains every trace in a video."
+division = "industry"
 label = "Video forensics"
 field = "Video forensics"
 family = "recordings"

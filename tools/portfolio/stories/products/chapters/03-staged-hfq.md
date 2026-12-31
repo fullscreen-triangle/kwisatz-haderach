@@ -1,5 +1,7 @@
 +++
 title = "Staged HFQ"
+tagline = "A plan language for federated knowledge graphs."
+division = "research"
 label = "Plan language for federated knowledge graphs"
 field = "Federated knowledge graphs"
 family = "knowledge"

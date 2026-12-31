@@ -1,5 +1,7 @@
 +++
 title = "Folly"
+tagline = "Search in stages, across the web and 13 scientific sources."
+division = "information"
 label = "Multi-stage search"
 field = "Multi-stage search"
 family = "knowledge"

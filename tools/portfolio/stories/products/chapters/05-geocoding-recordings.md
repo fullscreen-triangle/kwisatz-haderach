@@ -1,5 +1,7 @@
 +++
 title = "GeoDCAT geocoding and rotation"
+tagline = "Tests where and when a recording was made."
+division = "industry"
 label = "Geodesy and media forensics"
 field = "Geodesy and media forensics"
 family = "recordings"

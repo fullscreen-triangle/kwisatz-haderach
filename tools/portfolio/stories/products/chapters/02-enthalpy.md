@@ -1,5 +1,7 @@
 +++
 title = "Enthalpy"
+tagline = "Distributed knowledge with no coordinator."
+division = "research"
 label = "Coordinator-free distributed knowledge"
 field = "Distributed knowledge"
 family = "knowledge"

@@ -1,5 +1,7 @@
 +++
 title = "hinde"
+tagline = "Catalogue records that fill their missing values from their own science."
+division = "research"
 label = "Research data infrastructure"
 field = "Research data infrastructure"
 family = "chemistry"

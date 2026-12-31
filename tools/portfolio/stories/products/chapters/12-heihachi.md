@@ -1,5 +1,7 @@
 +++
 title = "Heihachi Studio"
+tagline = "A music studio whose kernel checks every line before anything is rendered."
+division = "creative"
 label = "Music production"
 field = "Music production"
 family = "sound"

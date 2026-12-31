@@ -1,5 +1,7 @@
 +++
 title = "Road placement"
+tagline = "Decides whether a vehicle's pass was on the road segment it names."
+division = "industry"
 label = "Road-condition data"
 field = "Road-condition data"
 family = "recordings"

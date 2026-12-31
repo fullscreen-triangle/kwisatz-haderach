@@ -1,12 +1,30 @@
-# The public portfolio. build.py reads this file and GitHub's public API, nothing else:
-# a private repository named here is skipped, not shown. Edit freely; the next hourly build
-# picks it up. The page shows where the work came from (trajectory), where it is going
-# (goals), what a stranger can try, the papers, and every public project with the span of
-# time it was worked on. It shows no commit messages and no activity feed.
+# groupbench.com. build.py reads this file, the books in stories/ and GitHub's public API,
+# nothing else: a private repository named here is skipped, not shown. Edit freely; the next
+# hourly build picks it up. The site has a home page, the product catalogue (the products are
+# the pages of stories/products/), a research page (books, publications, demonstrations and
+# every public repository with the span of time it was worked on) and a company page (about,
+# founder, path, direction). It shows no commit messages and no activity feed.
 
 base_url = "https://groupbench.com"
 owner = "fullscreen-triangle"        # GitHub account whose public repos are listed
 
+# ── The organisation the site speaks for. ─────────────────────────────────────────────────
+[company]
+name = "Groupbench"
+title = "Research and technology"                 # the home page's title, after the name
+intro = ["Independent research", "and technology."]    # the lines under the name on the home page
+lede = "Groupbench is an independent research and technology organisation."
+about = "Groupbench brings together research, software engineering and practical digital products under one name."
+scope = "Its work spans distributed scientific computing, information systems, industry platforms and creative software."
+products = "Software across research, information, industry and creative systems."
+research = "The scientific and technical foundations of Groupbench’s systems."
+contact = "Product enquiries, licensing and research collaboration."
+# email = "…"      # where enquiries go; the founder's address below is used while this is unset
+
+[research]
+featured = ["buhera", "enthalpy"]     # products shown as technical publications on the research page
+
+# ── The founder, shown on the company page. ───────────────────────────────────────────────
 [person]
 name = "Kundai Farai Sachikonye"
 headline = "Computational scientist and research software engineer"
@@ -22,6 +40,7 @@ Greifswald."""
 [[person.links]]
 name = "GitHub"
 url = "https://github.com/fullscreen-triangle"
+text = "Open-source research and software"
 
 [[person.links]]
 name = "ORCID"
@@ -68,7 +87,7 @@ place = "Bitspark GmbH"
 text = """Backend services, data systems and AI tooling, and a long run of my own research: compilers and
 domain-specific languages with a language server, Rust services, GPU pipelines, and models of
 molecules, proteins, physiology and networks built from first principles. Every public project
-below comes from this period."""
+comes from this period."""
 
 [[stage]]
 years = "2026–"
@@ -110,7 +129,7 @@ settles, and anyone can read every entry and its status. Contributors apply for 
 ask = "Shona speakers and linguists who will review the grammar tables."
 url = "https://duramazwi.groupbench.com"
 
-# ── Things a stranger can open and try. ───────────────────────────────────────────────────
+# ── Demonstrations on the research page: things a stranger can open and try. ───────────────────────────────────────────────────
 [[try]]
 title = "Duramazwi"
 field = "Lexicography"

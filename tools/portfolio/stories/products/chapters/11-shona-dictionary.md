@@ -1,5 +1,7 @@
 +++
 title = "Duramazwi"
+tagline = "A Shona dictionary written in Shona."
+division = "information"
 label = "Monolingual lexicography"
 field = "Monolingual lexicography"
 family = "language"

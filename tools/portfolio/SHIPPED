@@ -3,8 +3,10 @@ story.py
 book.py
 story.js
 book.js
+site.js
 site.toml
 style.css
+favicon.svg
 vendor
 stories
 SHIPPED

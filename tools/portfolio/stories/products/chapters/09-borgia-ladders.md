@@ -1,5 +1,7 @@
 +++
 title = "Borgia's ladders and links"
+tagline = "One composition law for sequences of steps."
+division = "research"
 label = "Chemical computation"
 field = "Chemical computation"
 family = "chemistry"

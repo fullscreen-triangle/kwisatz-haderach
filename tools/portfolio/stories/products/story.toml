@@ -1,6 +1,9 @@
-# The products book on groupbench.com: /story/products/. One page per system, chapters/NN-slug.md,
-# in the same dialect as the sprint book (see stories/README.md). The home page's Products cards are
-# made from each page's front matter: title, field, card (one sentence) and family.
+# The products book on groupbench.com. One page per system, chapters/NN-slug.md, in the same
+# dialect as the sprint book (see stories/README.md). Each page is a product's documentation,
+# served at /story/products/NN-slug.html. The catalogue (/products/) and the product pages
+# (/product/<slug without its number>/) are made from each page's front matter: title, label
+# (the kind of thing it is), tagline (one short line), card (one sentence), dek, division, and
+# optionally site, download and delivery.
 # Check while writing: python story.py check products
 
 id = "products"
@@ -16,6 +19,28 @@ end_href = "index.html"
 end_label = "All systems"
 toc_label = "On this page"
 
+# ── Divisions of the catalogue, in the order the site shows them. ──────────────────────────
+[[division]]
+id = "research"
+name = "Research systems"
+description = "Scientific computing in which a value is published only when its evidence carries it."
+
+[[division]]
+id = "information"
+name = "Information systems"
+description = "Search, records and reference works that show the evidence behind every entry."
+
+[[division]]
+id = "industry"
+name = "Industry platforms"
+description = "Readers of recordings, sensors and agents that say whether one account explains every trace."
+
+[[division]]
+id = "creative"
+name = "Creative software"
+description = "Tools for making music."
+
+# ── Families: the older grouping, kept in each page's front matter. ───────────────────────
 [[family]]
 id = "knowledge"
 title = "Knowledge without a centre"

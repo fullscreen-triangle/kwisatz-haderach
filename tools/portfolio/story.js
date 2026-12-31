@@ -109,7 +109,7 @@
 
   const light = () => {
     host.querySelectorAll(".rbar").forEach((g) => g.classList.toggle("dim", !!active && g.dataset.exp !== active));
-    document.querySelectorAll(".toc a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#exp-${active}`));
+    document.querySelectorAll(".toc a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#part-${active}`));
   };
   const seen = new Map();
   const io = new IntersectionObserver((entries) => {

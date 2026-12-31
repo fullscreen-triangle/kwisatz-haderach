@@ -1,5 +1,7 @@
 +++
 title = "Buhera"
+tagline = "A research operating system with one evidence memory."
+division = "research"
 label = "Research operating system"
 field = "Research operating system"
 family = "knowledge"

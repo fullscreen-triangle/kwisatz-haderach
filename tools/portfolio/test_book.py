@@ -75,7 +75,7 @@ def test_shipped_chapters_render_without_problems():
             for item in c.fm.get("assets", []):
                 media.setdefault(item["name"], b"")
         chs, problems, _, pages = story.render_chapters(st, chapters, recs, data, media,
-                                                       lambda t, b, depth=2, head="": b)
+                                                       lambda t, b, **kw: b)
         assert problems == []
         for slug, html in pages.items():
             assert "<script>" not in html, slug

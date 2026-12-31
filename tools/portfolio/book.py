@@ -77,6 +77,12 @@ def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60] or "s"
 
 
+def breadcrumb(items: list[tuple[str, str]]) -> str:
+    """The trail above a page: (label, address) pairs, outermost first."""
+    return ('<nav class="breadcrumb" aria-label="Breadcrumb">'
+            + "<span>/</span>".join(f'<a href="{e(href)}">{e(label)}</a>' for label, href in items) + "</nav>")
+
+
 # ── inline ──────────────────────────────────────────────────────────────────────
 
 def inline(s: str) -> str:
@@ -294,6 +300,7 @@ def chart(block: dict, ctx: Ctx) -> str:
         # page's content security policy forbids, and its JSON reader does not.
         served = name[:-4] + ".json" if name.endswith(".csv") else name
         spec["data"] = {k: v for k, v in spec["data"].items() if k != "format"} | {"url": f"data/{served}"}
+    spec.setdefault("theme", "light")  # the site has one theme; "auto" would follow the reader's system
     ctx.figure += 1
     ctx.charts += 1
     n = ctx.figure
@@ -377,16 +384,32 @@ def resolve_download(fm: dict, downloads: dict | None) -> dict | None:
 
 def download_box(dl: dict, up: str) -> str:
     mb = dl["size"] / 1e6
-    return (f'<div class="dlbox"><a class="dlbtn" href="{up}download/{e(dl["name"])}" download>Download the installer</a>'
+    return (f'<div class="dlbox"><a class="action" href="{up}download/{e(dl["name"])}" download>Download the installer</a>'
             f'<p class="dlmeta">{e(dl["platform"])} · {e(dl["name"].rsplit("/", 1)[-1])} · {mb:.1f} MB</p>'
             f'<p class="dlsum">SHA-256 <code>{e(dl["sha256"])}</code></p></div>')
 
 
 def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Chapter | None, nxt: Chapter | None,
                  parts: dict[str, tuple[int, dict]], shell) -> str:
+    """A chapter as a reading page: the trail, the page's own contents beside it, then the text."""
+    site = st.get("_site", "Groupbench")
+    up = "../../"
     part = parts.get(ch.fm.get("part", ""))
     lane = part[1]["lane"] if part else ""
-    crumb = f' › Part {part[0]}: {e(part[1]["title"])}' if part else ""
+    title = inline(ch.title)
+    if st.get("kind") == "products":
+        nav = "products"
+        trail = [(site, up), ("Products", f"{up}products/")]
+        div = next((d for d in st.get("division", []) if d.get("id") == ch.fm.get("division")), None)
+        if div:
+            trail.append((div["name"], f'{up}products/{div["id"]}/'))
+        trail.append((ch.title, f'{up}product/{ch.slug.split("-", 1)[1]}/'))
+        title += "."
+    else:
+        nav = "research"
+        trail = [(site, up), ("Research", f"{up}research/"), (st["title"], "index.html")]
+        if part:
+            trail.append((f'Part {part[0]}: {part[1]["title"]}', f'index.html#part-{part[1]["id"]}'))
     chips = "".join(f'<a href="{e(r)}.html">{e(r)}</a>' for r in ch.fm.get("repos", []) if r in ctx.repos)
     meta = [f"{mins} min read"]
     if ctx.charts:
@@ -396,23 +419,26 @@ def chapter_page(st: dict, ch: Chapter, doc: Doc, ctx: Ctx, mins: int, prev: Cha
     toc = "".join(f'<a class="l{lv}" href="#{hid}">{inline(t)}</a>' for lv, hid, t in doc.headings if lv <= 3)
     if doc.notes:
         toc += '<a class="l2" href="#notes">Notes</a>'
-    pn = '<nav class="pn wrap">' + (f'<a href="{e(prev.slug)}.html">← {e(prev.title)}</a>' if prev else '<a href="index.html">← Contents</a>') + \
+    label = st.get("toc_label", "In this chapter")
+    pn = '<nav class="pn">' + (f'<a href="{e(prev.slug)}.html">← {e(prev.title)}</a>' if prev else '<a href="index.html">← Contents</a>') + \
          (f'<a href="{e(nxt.slug)}.html">{e(nxt.title)} →</a>' if nxt else f'<a href="{e(st.get("end_href", "index.html#appendix"))}">{e(st.get("end_label", "Appendix"))} →</a>') + "</nav>"
     data = json.dumps({"book": st["id"], "slug": ch.slug, "n": ch.n}).replace("<", "\\u003c")
+    long = ' class="long"' if len(ch.title) > 24 else ""
     body = (f'<div class="rprog" aria-hidden="true"><span id="rbar"></span></div>'
-            f'<header class="chead lane-{e(lane)}"><div class="wrap"><p class="crumb"><a href="index.html">{e(st["title"])}</a>{crumb}</p>'
-            f'<p class="ckick">{e(ch.label)}</p><h1>{inline(ch.title)}</h1><p class="dek">{inline(ch.fm.get("dek", ""))}</p>'
-            f'<p class="cmeta">{" · ".join(meta)}</p>' + (f'<p class="cchips">{chips}</p>' if chips else "")
-            + (download_box(dl, "../../") if (dl := resolve_download(ch.fm, st.get("_downloads"))) else "") + "</div></header>"
-            f'<main class="chapter"><div class="cwrap"><nav class="ctoc" aria-label="{e(st.get("toc_label", "In this chapter"))}"><p>{e(st.get("toc_label", "In this chapter"))}</p>{toc}</nav>'
-            f'<article class="prose">{doc.html}{doc.notes}<div id="chend"></div></article></div></main>{pn}'
+            f'<section class="page">{breadcrumb(trail)}<div class="reader book">'
+            f'<aside class="ctoc" aria-label="{e(label)}"><strong>{e(label)}</strong>{toc}</aside>'
+            f'<article class="prose"><header class="chead lane-{e(lane)}"><p class="eyebrow">{e(ch.label)}</p><h1{long}>{title}</h1>'
+            f'<p class="lede">{inline(ch.fm.get("dek", ""))}</p><p class="cmeta">{" · ".join(meta)}</p>'
+            + (f'<p class="cchips">{chips}</p>' if chips else "")
+            + (download_box(dl, up) if (dl := resolve_download(ch.fm, st.get("_downloads"))) else "") + "</header>"
+            f'{doc.html}{doc.notes}<div id="chend"></div>{pn}</article></div></section>'
             f'<script type="application/json" id="book-data">{data}</script>')
     scripts = ['<script src="../../lib/temml.min.js" defer></script>']
     if ctx.charts:
         scripts.insert(0, '<script type="module" src="../../lib/spectacular.js"></script>')
     scripts.append('<script src="../../book.js" defer></script>')
-    return shell(f'{ch.title} · {st["title"]}', body + "".join(scripts), depth=2,
-                 head='<link rel="stylesheet" href="../../lib/temml.css">')
+    return shell(ch.title, body + "".join(scripts), depth=2, head='<link rel="stylesheet" href="../../lib/temml.css">',
+                 nav=nav, desc=ch.fm.get("dek", ""))
 
 
 NUMBER_RE = re.compile(r"^-?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?$")

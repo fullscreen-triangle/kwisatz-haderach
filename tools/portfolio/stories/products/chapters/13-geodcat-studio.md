@@ -1,5 +1,7 @@
 +++
 title = "GeoDCAT Studio"
+tagline = "Turns any file into a record linked down to its bytes."
+division = "information"
 label = "Records of files, down to the bytes"
 field = "File records and provenance"
 family = "recordings"

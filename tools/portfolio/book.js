@@ -46,11 +46,11 @@
       resume.replaceChildren(p);
       if (next) {
         const a = document.createElement("a");
-        a.className = "begin cont";
+        a.className = "action begin cont";
         a.href = `${next.slug}.html`;
-        a.textContent = `Continue: ${next.label}, ${next.title} →`;
+        a.textContent = `Continue: ${next.label}, ${next.title}`;
         resume.prepend(a);
-        document.querySelector(".starts .begin:not(.cont)")?.classList.add("quiet");
+        document.querySelector(".starts .begin:not(.cont)")?.classList.add("secondary");
       }
     }
     return;
@@ -111,7 +111,11 @@
         for (const v of spec.views || []) delete v.span;
       }
       el.dataset.state = "loading";
-      lib.show(el, { spec }).then((r) => { el.dataset.state = r && r.handle ? "ready" : "error"; });
+      lib.show(el, { spec }).then((r) => {
+        el.dataset.state = r && r.handle ? "ready" : "error";
+        // the site has one light theme; the runtime would otherwise follow the reader's system
+        el.querySelectorAll("[data-theme]").forEach((n) => { n.dataset.theme = "light"; });
+      });
       return true;
     };
     const pending = new Set();
