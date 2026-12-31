@@ -152,16 +152,11 @@ footer div { display: flex; gap: 25px; flex-wrap: wrap; }
 .section h3:first-child { margin-top: 4px; }
 .entry { display: grid; grid-template-columns: minmax(84px, 15%) minmax(0, 1fr); gap: 18px; border-top: 1px solid var(--rule); padding: 20px 4px; }
 .entry:first-child { border-top: 0; padding-top: 2px; }
-.section h3 + .entries .entry:first-child { border-top: 1px solid var(--rule); padding-top: 20px; }
-.entry .when { font-size: 14px; line-height: 1.75; color: var(--muted); font-variant-numeric: tabular-nums; }
+.entries.flat .entry { grid-template-columns: minmax(0, 1fr); padding-left: 0; padding-right: 0; }
+.reading-link cite { font-style: normal; }
 .entry strong { display: block; font-size: 19px; font-weight: 500; letter-spacing: -.03em; line-height: 1.3; max-width: 760px; }
-.entry cite { font-style: normal; }
 .entry .sub { font-size: 14px; color: var(--muted); margin: 5px 0 0; max-width: 720px; }
 .entry .more { font-size: 16px; line-height: 1.55; margin: 9px 0 0; max-width: 720px; }
-.entry .seek { font-size: 14px; color: var(--muted); margin: 9px 0 0; max-width: 720px; }
-.entry.now .when { color: var(--accent); font-weight: 700; }
-.inline-links { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; margin: 20px 0 0; }
-.inline-links a { text-decoration: underline; text-underline-offset: 4px; }
 
 /* ── repositories: one row each, with the span of time it was worked on ── */
 .repo-row, .axisrow { display: grid; grid-template-columns: minmax(130px, 22%) 130px minmax(0, 1fr); gap: 18px; align-items: start; }

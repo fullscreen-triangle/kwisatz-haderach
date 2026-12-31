@@ -12,7 +12,8 @@ def meta(created="2025-03-01T00:00:00Z", pushed="2026-11-01T00:00:00Z", desc="d"
 
 
 CFG = {"owner": "o", "base_url": "https://example.org",
-       "person": {"name": "A <B>", "headline": "h", "role": "r", "intro": "i"},
+       "company": {"partners": ["P <one>", "Q"], "source": "https://github.com/o"},
+       "people": [{"name": "A <B>", "role": "Developer", "text": "Studied <t> at U."}, {"name": "J"}],
        "domain": [{"id": "x", "title": "X", "repos": ["placed"]}],
        "repo": {"placed": {"summary": "s <b>"}, "gone": {"hide": True}}}
 
@@ -37,12 +38,23 @@ def test_span_bar_runs_from_first_to_latest_change():
 
 def test_text_is_escaped_and_no_feed_or_commit_messages():
     groups, earlier, every = build.collect(CFG, {"placed": meta()}, NOW)
-    cfg = {**CFG, "stage": [{"years": "1", "title": "<t>", "text": "x"}], "goal": [{"title": "<g>", "text": "y", "ask": "<who>"}]}
-    out = build.render_company(cfg) + build.render_repositories(cfg, groups, earlier, build.axis_for(every, NOW))
-    assert "A &lt;B&gt;" in out and "s &lt;b&gt;" in out and "&lt;t&gt;" in out and "&lt;who&gt;" in out
+    out = build.render_company(CFG) + build.render_repositories(CFG, groups, earlier, build.axis_for(every, NOW))
+    assert "A &lt;B&gt;" in out and "s &lt;b&gt;" in out and "&lt;t&gt;" in out
     assert "<b>" not in out and "<t>" not in out
     assert "feed.xml" not in out and "commit" not in out.lower()
     assert "style=" not in out  # the CSP forbids inline styles
+
+
+def test_company_page_is_about_the_organisation_its_people_and_partners():
+    out = build.render_company(CFG)
+    assert '<strong>A &lt;B&gt;</strong><p class="sub">Developer</p><p class="more">Studied &lt;t&gt; at U.</p>' in out
+    assert "<strong>J</strong></div>" in out  # a person may be a name alone
+    assert "Groupbench works in strong partnership with P &lt;one&gt; and Q." in out
+    assert 'href="https://github.com/o">github.com/o</a>' in out
+    for gone in ("Founder", "Path", "Direction", "ORCID", 'id="publications"'):
+        assert gone not in out
+    bare = build.render_company({**CFG, "company": {}, "people": []})
+    assert 'id="people"' not in bare and 'id="partners"' not in bare
 
 
 BOOK = {"id": "products", "divisions": [{"id": "r", "name": "Research <systems>", "description": "About r."}, {"id": "c", "name": "Creative"}],
@@ -84,27 +96,25 @@ def test_product_page_offers_installer_application_and_documentation():
     assert '<a class="action" href="../../story/products/02-z.html">Product documentation</a>' in z
 
 
-def test_research_lists_books_publications_and_resources():
+def test_research_lists_books_technical_publications_and_resources():
     cfg = {**CFG, "_stories": [{"id": "s", "title": "S <t>", "subtitle": "sub", "chapters": 2, "hours": 3.2, "figures": 5, "repos": 1}],
-           "research": {"featured": ["x-y"]}, "paper": [{"title": "P", "venue": "V", "year": 2026, "doi": "10.1/x"}],
-           "book": [{"title": "B", "url": "https://r", "year": 2025}], "roles": {"reviewer": ["J"]},
+           "research": {"featured": ["x-y"]}, "book": [{"title": "B <k>", "subtitle": "Sub", "url": "https://r", "link_label": "On Amazon"}],
            "try": [{"title": "T", "url": "https://t.example", "text": "tt"}]}
     out = build.render_research(cfg, build.catalogue_of(BOOK))
     assert 'href="../story/s/"' in out and "S &lt;t&gt;" in out and "2 chapters · about 3 hours of reading · 5 interactive figures · 1 repository" in out
     assert 'href="../story/products/01-x-y.html"><span class="eyebrow">Technical publication</span>' in out
-    assert 'href="https://doi.org/10.1/x">P</a>' in out and "Reviewer for J." in out and 'href="https://t.example"' in out
-    assert 'href="repositories/"' in out and "style=" not in out
+    assert '<a class="reading-link wide" href="https://r"><span class="eyebrow">Book</span><h2><cite>B &lt;k&gt;</cite></h2><p>Sub</p>' in out
+    assert "On Amazon</span>" in out and 'href="https://t.example"' in out
+    assert 'href="repositories/"' in out and 'href="https://github.com/o"' in out and "style=" not in out
+    assert 'id="publications"' not in out and "Reviewer for" not in out and "doi.org" not in out
     index = build.search_index(cfg, build.catalogue_of(BOOK))
     assert index.startswith("window.GROUPBENCH_INDEX=[") and '"h":"product/x-y/"' in index and "<" not in index
-    item = build.book_item({"title": "B", "url": "https://r", "buy": "https://www.amazon.com/dp/1", "buy_label": "Amazon"})
-    assert 'href="https://r"' in item and '<a href="https://www.amazon.com/dp/1">Amazon</a>' in item
 
 
-def test_contact_uses_the_company_address_when_one_is_set():
-    person = {**CFG["person"], "email": "p@example.org"}
-    assert "mailto:p@example.org" in build.render_contact({**CFG, "person": person})
-    out = build.render_contact({**CFG, "person": person, "company": {"email": "c@example.org"}})
-    assert "mailto:c@example.org" in out and "p@example.org" not in out
+def test_contact_uses_the_company_address():
+    out = build.render_contact({**CFG, "company": {"email": "c@example.org"}})
+    assert "mailto:c@example.org" in out
+    assert "mailto:" not in build.render_contact(CFG)
 
 
 def test_declared_sites_prefer_toml_and_need_https():
@@ -118,11 +128,12 @@ def test_declared_sites_prefer_toml_and_need_https():
 def test_site_config_parses_and_every_try_has_https():
     import tomllib
     cfg = tomllib.loads((build.HERE / "site.toml").read_text(encoding="utf-8"))
-    assert sum(1 for s in cfg["stage"] if s.get("now")) == 1
     assert all(t["url"].startswith("https://") for t in cfg["try"])
     assert cfg["company"]["name"] == "Groupbench" and len(cfg["company"]["intro"]) == 2
-    assert {"International Journal of Topology 3(4), 28", "International Journal of Topology 3(3), 21"} <= {
-        p["venue"] for p in cfg["paper"]}
+    # the site is the organisation's: no curriculum vitae, goals or list of publications
+    assert not {"person", "stage", "goal", "paper", "roles"} & set(cfg)
+    assert [b["title"] for b in cfg["book"]] == ["De Onere Electrico in Systematibus Biologicis"]
+    assert all(x.get("name") for x in cfg["people"]) and len(cfg["company"]["partners"]) == 2
 
 
 def test_downloads_publish_one_level_of_folders(tmp_path):

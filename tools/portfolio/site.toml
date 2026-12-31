@@ -3,7 +3,7 @@
 # hourly build picks it up. The site has a home page, the product catalogue (the products are
 # the pages of stories/products/), a research page (books, publications, demonstrations and
 # every public repository with the span of time it was worked on) and a company page (about,
-# founder, path, direction). It shows no commit messages and no activity feed.
+# people, partners). It shows no commit messages and no activity feed.
 
 base_url = "https://groupbench.com"
 owner = "fullscreen-triangle"        # GitHub account whose public repos are listed
@@ -19,115 +19,24 @@ scope = "Its work spans distributed scientific computing, information systems, i
 products = "Software across research, information, industry and creative systems."
 research = "The scientific and technical foundations of Groupbench’s systems."
 contact = "Product enquiries, licensing and research collaboration."
-# email = "…"      # where enquiries go; the founder's address below is used while this is unset
+email = "kundai.sachikonye@uni-greifswald.de"     # where enquiries go
+source = "https://github.com/fullscreen-triangle"   # the source repositories
+partners = ["Bitspark GmbH", "Aime Registry for Artificial Intelligence"]
 
 [research]
 featured = ["buhera", "enthalpy"]     # products shown as technical publications on the research page
 
-# ── The founder, shown on the company page. ───────────────────────────────────────────────
-[person]
+# ── The people of the organisation, shown on the company page: a name, a role and at most one
+# short paragraph. The site is about Groupbench; it carries nobody's curriculum vitae.
+[[people]]
 name = "Kundai Farai Sachikonye"
-headline = "Computational scientist and research software engineer"
-role = "Research associate, NFDI4Cat · Institute of Biochemistry, University of Greifswald"
-email = "kundai.sachikonye@uni-greifswald.de"
-intro = """
-I build software that carries a scientific method from its derivation to a tool someone else can
-run. I trained in biochemistry and biotechnology, worked on omics data and lipidomics, and spent
-five years as an independent researcher writing languages, runtimes and models from first
-principles. Since September 2026 I work on research data for catalysis at the University of
-Greifswald."""
+role = "Developer"
+text = """Studied biochemistry and cell biology at Jacobs University Bremen (BSc), pharmaceutical
+biotechnology at HAW Hamburg (MSc) and computational biology at the University of Tübingen, followed
+by research in computational lipidomics at the Technical University of Munich."""
 
-[[person.links]]
-name = "GitHub"
-url = "https://github.com/fullscreen-triangle"
-text = "Open-source research and software"
-
-[[person.links]]
-name = "ORCID"
-url = "https://orcid.org/0009-0009-5698-9595"
-
-[[person.links]]
-name = "GitLab"
-url = "https://gitlab.com/k.sachikonye"
-
-# ── Trajectory, oldest first. `now = true` marks the current stage. ────────────────────────
-[[stage]]
-years = "2011–2014"
-title = "Biochemistry"
-place = "Jacobs University Bremen; University Medical Center Groningen"
-text = """BSc in Biochemistry and Cell Biology in Bremen. A research internship in cancer biomarker
-discovery at UMCG Groningen in 2013."""
-
-[[stage]]
-years = "2014–2018"
-title = "Biotechnology and the first data pipelines"
-place = "HAW Hamburg; University Medical Center Hamburg-Eppendorf"
-text = """MSc in Pharmaceutical Biotechnology, taught and examined in German. At UKE, automated and
-reproducible high-throughput pipelines and storage for glycomics and proteomics data."""
-
-[[stage]]
-years = "2018–2019"
-title = "Computational biology"
-place = "University of Tübingen; Fraunhofer IGB, Stuttgart"
-text = """Computational biology in Tübingen, alongside work as a research assistant at the Fraunhofer
-Institute for Interfacial Engineering and Biotechnology."""
-
-[[stage]]
-years = "2019–2021"
-title = "Computational lipidomics"
-place = "Technical University of Munich"
-text = """Research in computational lipidomics: deep-learning pipelines and database-backed analysis of
-datasets over 100 GB on HPC clusters, relational lipidomics databases, and teaching at
-master's level."""
-
-[[stage]]
-years = "2021–2026"
-title = "Independent research and engineering"
-place = "Bitspark GmbH"
-text = """Backend services, data systems and AI tooling, and a long run of my own research: compilers and
-domain-specific languages with a language server, Rust services, GPU pipelines, and models of
-molecules, proteins, physiology and networks built from first principles. Every public project
-comes from this period."""
-
-[[stage]]
-years = "2026–"
-title = "Research data for catalysis"
-place = "University of Greifswald, Institute of Biochemistry (NFDI4Cat)"
-now = true
-text = """Semantic data for biocatalysis in Germany's national research-data infrastructure for catalysis:
-extensions of the DCAT-AP-PLUS and Chem-DCAT-AP metadata profiles that compute their own
-values, a converter from vendor HPLC and GC files to Parquet and DCAT, and a knowledge graph of
-transaminase reactions whose constants are computed with their provenance. In November 2026 I
-showed a consortium dataset read cell by cell with Buhera OS at the NFDI4Cat meeting."""
-
-# ── Where it is going. `ask` says whose judgement I want. ──────────────────────────────────
-[[goal]]
-title = "Knowledge graphs completed by computation"
-text = """Every value in a research knowledge graph should be computed by a named step from stated
-records, with its provenance, or the step should decline and say what is missing. I am building
-this for enzyme reactions, kinetics and chromatography."""
-ask = "People who hold reaction or kinetics data and want to see it run through."
-
-[[goal]]
-title = "Metadata standards that compute their own values"
-text = """Metadata profiles where a slot such as a retention factor, an exact mass or a reaction
-direction is derived from the data it describes, and a value is published only when the
-evidence for it is strong enough."""
-ask = "People working on DCAT-AP, Chem-DCAT-AP and the NFDI metadata profiles."
-
-[[goal]]
-title = "Foundations that others have checked"
-text = """The mathematics under this work is going out in pieces, each judged in its own field. The two
-papers in the International Journal of Topology are the first; the next step is to formalise
-the core in Lean so the proofs are machine-checked."""
-ask = "Mathematicians and Lean users willing to attack the proofs."
-
-[[goal]]
-title = "A precise Shona dictionary"
-text = """Duramazwi is a Shona dictionary built from an open ledger: a definition is admitted only when it
-settles, and anyone can read every entry and its status. Contributors apply for an account."""
-ask = "Shona speakers and linguists who will review the grammar tables."
-url = "https://duramazwi.groupbench.com"
+[[people]]
+name = "Julian Matschinske"
 
 # ── Demonstrations on the research page: things a stranger can open and try. ───────────────────────────────────────────────────
 [[try]]
@@ -390,58 +299,9 @@ sites = [{ name = "Moriarty Sese Seko", url = "https://moriarty-sese-seko.vercel
 [repo.pugachev-cobra]
 summary = "A video production tool."
 
-# ── Books. ──────────────────────────────────────────────────────────────────────────────
+# ── Books, shown as cards on the research page. ───────────────────────────────────────────
 [[book]]
-title = "So happens that in Berlin, a man gave birth to himself"
-publisher = "Buhera Printing Press"
-year = 2025
-url = "https://www.amazon.com/dp/999934268X"
-
-# ── Papers, newest first. doi is optional. ────────────────────────────────────────────────
-[[paper]]
-title = "The irreducible boundary of a bounded resolvable space: individuation, boundary thickness, and the resolution floor"
-venue = "International Journal of Topology 3(4), 28"
-year = 2026
-doi = "10.3390/ijt3040028"
-
-[[paper]]
-title = "Coordination regimes of synchronised agents: a self-contained variational calculus on the S-entropy manifold"
-venue = "International Journal of Topology 3(3), 21"
-year = 2026
-doi = "10.3390/ijt3030021"
-
-[[paper]]
-title = "Therapeutic effect as loop-closure restoration: a first-principles framework using GPU ray tracing for real-time prediction of drug outcomes from volumetric partition states"
-venue = "International Journal of Annals of Medical and Health Science"
-year = 2026
-doi = "10.35242/ijamhs.00046"
-
-[[paper]]
-title = "Rambling and trembling as distinct components of the closed postural control circuit"
-venue = "PriMera Scientific Engineering 9.1, 34–50"
-year = 2026
-
-[[paper]]
-title = "On the thermodynamic consequences of categorical completion mechanics in membrane dynamics: framework for human-machine singularity membrane interfaces"
-venue = "Journal of Architectural Engineering and Built Environments"
-year = 2025
-
-[[paper]]
-title = "The origins of economic processes: a mathematical framework for information-seeking behaviour as the foundation of all commerce"
-venue = "Journal of Economic Development and Global Markets"
-year = 2025
-
-[[paper]]
-title = "On the thermodynamic consequences of oscillatory mechanics on geolocation: high precision positioning through temporal-orbital triangulation and universal signal database integration"
-venue = "Journal of Artificial Intelligence, Virtual Reality, and Human-Centered Computing"
-
-[[paper]]
-title = "Dynamic flux theory: a reformulation of fluid dynamics through emergent pattern alignment and oscillatory entropy coordinates"
-venue = "Journal of Advanced Robotics, Autonomous Systems and Human-Machine Interaction"
-
-[[paper]]
-title = "Tri-dimensional information processing systems: a theoretical investigation of the S-entropy framework for universal problem navigation"
-venue = "Journal of Theoretical Mathematics and Information Sciences"
-
-[roles]
-reviewer = ["International Journal of Topology", "MedInformatics", "Biosensors"]
+title = "De Onere Electrico in Systematibus Biologicis"
+subtitle = "On the Electric Burden in Biological Systems"
+url = "https://www.amazon.com/Onere-Electrico-Systematibus-Biologicis-Biological/dp/999934268X"
+link_label = "On Amazon"

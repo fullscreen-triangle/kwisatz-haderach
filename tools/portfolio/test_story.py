@@ -9,8 +9,7 @@ import story
 UTC = dt.timezone.utc
 HERE = Path(__file__).resolve().parent
 PERSON = {"name": "A <B>", "email": "a@example.org"}
-CFG = {"owner": "o", "base_url": "https://example.org", "person": {**PERSON, "headline": "h", "intro": "i"},
-       "_stories": [{"id": "s"}]}
+CFG = {"owner": "o", "base_url": "https://example.org", "_stories": [{"id": "s"}]}
 shell = lambda title, body, depth=2, **kw: build.page(title, body, CFG, depth, **kw)
 
 
