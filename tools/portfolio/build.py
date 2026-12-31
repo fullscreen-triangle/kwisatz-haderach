@@ -29,6 +29,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import book
+import newsletter
 import story
 
 HERE = Path(__file__).resolve().parent
@@ -400,7 +401,7 @@ def render_research(cfg: dict, cat: Catalogue) -> str:
                         for u, n, t in rows)
     body = (f'<section class="page"><div class="page-heading"><h1>Research.</h1><p class="lede">{prose(co["research"])}</p></div>'
             + (f'<div class="reading-links">{"".join(cards)}</div>' if cards else "")
-            + demos
+            + render_news_section(cfg.get("_issues", []), up) + demos
             + f'<section class="section" id="resources"><h2>Research resources</h2><div>{resources}</div></section></section>')
     return page("Research", body, cfg, 1, path="research/", nav="research", desc=co["research"])
 
@@ -427,6 +428,48 @@ def render_repositories(cfg: dict, groups: list[tuple[dict, list[Project]]], ear
     body = (f'<section class="page">{trail}<div class="page-heading"><h1>Repositories.</h1><p class="lede">{lede}</p></div>'
             f'<div class="catalogue"><nav class="filters" aria-label="Fields">{filters}</nav><div>{"".join(parts)}</div></div></section>')
     return page("Repositories", body, cfg, 2, path="research/repositories/", nav="research", desc=lede)
+
+
+# ── newsletter: stories written when the records filled a profile (newsletter.py) ──
+
+def day(d: dt.date) -> str:
+    return f"{d.day} {d:%B %Y}"
+
+
+def issue_row(i: dict, up: str) -> str:
+    return (f'<a class="product-row" href="{up}newsletter/{e(i["slug"])}/"><strong>{e(i["title"])}</strong>'
+            f'<span class="tagline">{prose(i.get("dek", ""))}</span><span class="kind">{day(i["date"])}</span></a>')
+
+
+def render_news_section(issues: list[dict], up: str, most: int = 5) -> str:
+    if not issues:
+        return ""
+    rows = "".join(issue_row(i, up) for i in issues[:most])
+    more = (f'<p class="note"><a href="{up}newsletter/">All {len(issues)} issues</a></p>' if len(issues) > most else "")
+    return (f'<section class="section" id="newsletter"><h2><a href="{up}newsletter/">Newsletter</a>'
+            f'<small>Written when the public record carries the whole story.</small></h2><div>{rows}{more}</div></section>')
+
+
+def render_newsletter(cfg: dict, issues: list[dict]) -> str:
+    co, up = company(cfg), "../"
+    lede = co.get("newsletter", "")
+    trail = crumbs([(co["name"], up), ("Research", f"{up}research/")])
+    body = (f'<section class="page">{trail}<div class="page-heading"><h1>Newsletter.</h1><p class="lede">{prose(lede)}</p></div>'
+            f'<div class="body-content wide">{"".join(issue_row(i, up) for i in issues)}</div></section>')
+    return page("Newsletter", body, cfg, 1, path="newsletter/", nav="research", desc=lede)
+
+
+def render_issue(cfg: dict, i: dict) -> str:
+    co, up = company(cfg), "../../"
+    doc = book.render(i["body"], book.Ctx())
+    toc = "".join(f'<a href="#{hid}">{book.inline(t)}</a>' for lv, hid, t in doc.headings if lv == 2)
+    trail = crumbs([(co["name"], up), ("Research", f"{up}research/"), ("Newsletter", f"{up}newsletter/")])
+    long = ' class="long"' if len(i["title"]) > 24 else ""
+    body = (f'<section class="page">{trail}<div class="reader book"><aside><strong>On this page</strong>{toc}</aside>'
+            f'<article class="prose"><header class="chead"><p class="eyebrow">{day(i["date"])}</p><h1{long}>{e(i["title"])}</h1>'
+            f'<p class="lede">{prose(i.get("dek", ""))}</p></header>{doc.html}{doc.notes}'
+            f'<nav class="pn"><a href="{up}newsletter/">← All issues</a><span></span></nav></article></div></section>')
+    return page(i["title"], body, cfg, 2, path=f'newsletter/{i["slug"]}/', nav="research", desc=i.get("dek", ""))
 
 
 # ── company and contact ──
@@ -485,6 +528,9 @@ def search_index(cfg: dict, cat: Catalogue) -> str:
     items += [(d["name"], "Product division", f'products/{d["id"]}/') for d in cat.divisions]
     items += [(p["name"], p["tagline"], f'product/{p["id"]}/') for p in cat.products]
     items += [(s["title"], "Book", f'story/{s["id"]}/') for s in cfg.get("_stories", [])]
+    if cfg.get("_issues"):
+        items.append(("Newsletter", "News of the systems", "newsletter/"))
+        items += [(i["title"], f'News, {day(i["date"])}', f'newsletter/{i["slug"]}/') for i in cfg["_issues"]]
     items.append(("Repositories", "Source repositories", "research/repositories/"))
     rows = [{"n": n, "l": " ".join(l.split()), "h": h} for n, l, h in items]
     return "window.GROUPBENCH_INDEX=" + json.dumps(rows, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c") + ";\n"
@@ -587,6 +633,7 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
             shutil.copyfile(HERE / js, tmp / js)
         shutil.copytree(HERE / "vendor", tmp / "lib", ignore=shutil.ignore_patterns("README.md"))
     cat = catalogue_of(cfg["_products"])
+    cfg["_issues"] = newsletter.load_issues(HERE / "newsletter" / "issues")
 
     def write(rel: str, text: str) -> None:
         f = tmp / rel
@@ -603,6 +650,10 @@ def build(cfg: dict, state: Path, out: Path, offline: bool = False) -> int:
     write("research/repositories/index.html", render_repositories(cfg, groups, earlier, ax))
     write("company/index.html", render_company(cfg))
     write("contact/index.html", render_contact(cfg))
+    if cfg["_issues"]:
+        write("newsletter/index.html", render_newsletter(cfg, cfg["_issues"]))
+        for i in cfg["_issues"]:
+            write(f'newsletter/{i["slug"]}/index.html', render_issue(cfg, i))
     write("search-index.js", search_index(cfg, cat))
     for f in ("style.css", "site.js", "favicon.svg"):
         shutil.copyfile(HERE / f, tmp / f)

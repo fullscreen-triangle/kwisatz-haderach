@@ -1,0 +1,52 @@
+# A release: a version of a product is offered for download.
+#
+# A profile names the slots of one kind of story. A story of this kind exists for each product
+# and version the records name (the `key`). It is ready to be written when every required slot
+# is filled with one value by at least the number of independent witnesses the slot asks for.
+# Until then the story is open, and `newsletter.py stories` names what it still needs.
+
+format = "groupbench-profile/0"
+id = "release"
+title = "A release"
+iri = "https://groupbench.com/profile/release/"
+key = ["product", "version"]
+
+[[slot]]
+id = "product"
+required = true
+
+[[slot]]
+id = "version"
+required = true
+witnesses = 2          # the update channel says it, and the file offered carries it in its name
+
+[[slot]]
+id = "released"
+label = "date of release"
+kind = "date"
+required = true
+
+[[slot]]
+id = "file"
+required = true
+witnesses = 2
+
+[[slot]]
+id = "sha256"
+label = "SHA-256 of the file"
+required = true
+witnesses = 2          # the channel's word, and the hash the site computes from the bytes it serves
+
+[[slot]]
+id = "size"
+required = true
+witnesses = 2
+
+[[slot]]
+id = "notes"
+label = "notes of the release"
+required = true        # what the release holds: without it there is nothing to tell
+
+[[slot]]
+id = "platform"
+required = false

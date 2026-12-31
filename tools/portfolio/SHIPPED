@@ -1,6 +1,8 @@
 build.py
 story.py
 book.py
+newsletter.py
+newsletter
 story.js
 book.js
 site.js

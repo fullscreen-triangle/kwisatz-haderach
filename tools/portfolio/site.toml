@@ -19,6 +19,7 @@ scope = "Its work spans distributed scientific computing, information systems, i
 products = "Software across research, information, industry and creative systems."
 research = "The scientific and technical foundations of Groupbench’s systems."
 contact = "Product enquiries, licensing and research collaboration."
+newsletter = "News of Groupbench’s systems. Each story is written when the public record carries all of it."
 email = "kundai.sachikonye@uni-greifswald.de"     # where enquiries go
 source = "https://github.com/fullscreen-triangle"   # the source repositories
 partners = ["Bitspark GmbH", "Aime Registry for Artificial Intelligence"]

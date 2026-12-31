@@ -1,0 +1,208 @@
+{
+  "format": "hinde-handle-vectors/0",
+  "contract": "K15",
+  "rule": "NFC; every run of Unicode White_Space is one space, none at the ends; SHA-256 of UTF-8; urn:sha256:",
+  "handles": [
+    {
+      "id": "plain",
+      "shows": "an ordinary sentence",
+      "text": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:19f3f55550ce50c1e3d47276c3c699b64f838c59a85561418902877a64e52d8f"
+    },
+    {
+      "id": "spaces",
+      "shows": "runs of spaces, a tab and a line feed are one space, and none stands at the ends: the handle of 'plain'",
+      "text": "  Dana Krell was\tarrested\nyesterday in  connection with the warehouse fire. ",
+      "normal": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:19f3f55550ce50c1e3d47276c3c699b64f838c59a85561418902877a64e52d8f"
+    },
+    {
+      "id": "no-break-space",
+      "shows": "a no-break space (U+00A0) is white space: the handle of 'plain'",
+      "text": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:19f3f55550ce50c1e3d47276c3c699b64f838c59a85561418902877a64e52d8f"
+    },
+    {
+      "id": "next-line",
+      "shows": "NEXT LINE (U+0085) is white space, though JavaScript's \\s misses it: the handle of 'plain'",
+      "text": "DanaKrell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:19f3f55550ce50c1e3d47276c3c699b64f838c59a85561418902877a64e52d8f"
+    },
+    {
+      "id": "soft-hyphen",
+      "shows": "a soft hyphen (U+00AD) is kept: another handle than 'plain'",
+      "text": "Dana Krell was arrested yesterday in connection with the ware­house fire.",
+      "normal": "Dana Krell was arrested yesterday in connection with the ware­house fire.",
+      "handle": "urn:sha256:2dd7f46a3741a7902badda023cad6e2b704459e9058cd56e1e418ef1e5b5935c"
+    },
+    {
+      "id": "zero-width-space",
+      "shows": "a zero-width space (U+200B) is not white space, and is kept",
+      "text": "Dana​Krell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "Dana​Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:d3d8fd37eb8354e90cc9af8c0101e32877718de63b85a0192b4bb81679184d05"
+    },
+    {
+      "id": "byte-order-mark",
+      "shows": "U+FEFF is not white space, though JavaScript's \\s matches it, and is kept",
+      "text": "﻿Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "﻿Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:709158af8d6b838de2d74d3f34200bdcd54484afd6efa1b1550051f5ac48c0dc"
+    },
+    {
+      "id": "separator",
+      "shows": "U+001F is not white space, though Python's str.isspace says it is, and is kept",
+      "text": "Dana\u001fKrell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "Dana\u001fKrell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:8ebc579268a28cdd31ec43a16e1ea62da6e043463c3e35fb6c25661d4d910333"
+    },
+    {
+      "id": "composed",
+      "shows": "a precomposed letter (U+00E9)",
+      "text": "The café on Mill Street was closed.",
+      "normal": "The café on Mill Street was closed.",
+      "handle": "urn:sha256:c49064a01489b2e6a40d307f0edab6c67d3d14df14151d8f83938741ca4f2f7d"
+    },
+    {
+      "id": "combining",
+      "shows": "e and a combining acute accent (U+0301) become U+00E9 by NFC: the handle of 'composed'",
+      "text": "The café on Mill Street was closed.",
+      "normal": "The café on Mill Street was closed.",
+      "handle": "urn:sha256:c49064a01489b2e6a40d307f0edab6c67d3d14df14151d8f83938741ca4f2f7d"
+    },
+    {
+      "id": "case",
+      "shows": "case is kept: another handle than 'plain'",
+      "text": "dana krell was arrested yesterday in connection with the warehouse fire.",
+      "normal": "dana krell was arrested yesterday in connection with the warehouse fire.",
+      "handle": "urn:sha256:200d4096991b4590abbad574fe220950e3ef8c26a22f7ef10f2d8cf2380e0378"
+    },
+    {
+      "id": "narrow-space-in-a-quantity",
+      "shows": "a narrow no-break space (U+202F) between a number and its unit is one space",
+      "text": "The sample was reduced at 573 K for 2 h.",
+      "normal": "The sample was reduced at 573 K for 2 h.",
+      "handle": "urn:sha256:c2483321c6278c85faa2572310d6a684a7c588bfd68b35df0a966ab1a3ffe86a"
+    },
+    {
+      "id": "german",
+      "shows": "letters outside ASCII are kept as they stand",
+      "text": "Die Größe der Partikel betrug 5 µm; sie wurden bei 573 K reduziert.",
+      "normal": "Die Größe der Partikel betrug 5 µm; sie wurden bei 573 K reduziert.",
+      "handle": "urn:sha256:fb2ed840054db4ceb46a70b24ebf6b2ace6ff3b944eeda57ddcc55eab5e4bb74"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "dateline",
+      "shows": "a dateline ending in a full stop is a sentence of its own",
+      "text": "Port Varo, 19 December 2026. Dana Krell was arrested yesterday in connection with the warehouse fire.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 28,
+          "exact": "Port Varo, 19 December 2026.",
+          "handle": "urn:sha256:5477df3cafd7dd1ee304e5757fc950f5658383c661947ac1d06a06b2a49571c5"
+        },
+        {
+          "start": 29,
+          "end": 101,
+          "exact": "Dana Krell was arrested yesterday in connection with the warehouse fire.",
+          "handle": "urn:sha256:19f3f55550ce50c1e3d47276c3c699b64f838c59a85561418902877a64e52d8f"
+        }
+      ]
+    },
+    {
+      "id": "figure-reference",
+      "shows": "no cut after 'Fig.', an abbreviation of the reader's list",
+      "text": "The sample was heated as shown in Fig. 2 to 573 K. It was then cooled in argon.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 50,
+          "exact": "The sample was heated as shown in Fig. 2 to 573 K.",
+          "handle": "urn:sha256:635eb9611947d3b58470dc730515350713bdaebe8ffe952e86149d941fafdffe"
+        },
+        {
+          "start": 51,
+          "end": 79,
+          "exact": "It was then cooled in argon.",
+          "handle": "urn:sha256:841540f042c9da387a8e9954955985f5479caba6e01afa6d55bbf248ff665c92"
+        }
+      ]
+    },
+    {
+      "id": "e-g",
+      "shows": "no cut after 'e.g.'",
+      "text": "Several metals, e.g. Pt and Pd, were used. All were reduced in H2.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 42,
+          "exact": "Several metals, e.g. Pt and Pd, were used.",
+          "handle": "urn:sha256:1068b867870824f0894de838db1fc9b05c9e21aab1793ec5dab5b59ca4796aa0"
+        },
+        {
+          "start": 43,
+          "end": 66,
+          "exact": "All were reduced in H2.",
+          "handle": "urn:sha256:0aea026c69ad2234b1a17856d78592453b40930c1f3259ea61fdb0bd7959428f"
+        }
+      ]
+    },
+    {
+      "id": "quotation-mark",
+      "shows": "a cut after a closing quotation mark that follows the full stop",
+      "text": "The officer said \"No arrest was made.\" Then the briefing ended.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 38,
+          "exact": "The officer said \"No arrest was made.\"",
+          "handle": "urn:sha256:862a47199310f680f20e64a0b702afae98b5584ea63f734cb840368d45ca6ab9"
+        },
+        {
+          "start": 39,
+          "end": 63,
+          "exact": "Then the briefing ended.",
+          "handle": "urn:sha256:87f3f2c032208ce2b94e475be8b11fbbb114c430a142e2340499b5f0cd0cd518"
+        }
+      ]
+    },
+    {
+      "id": "small-letter",
+      "shows": "no cut when the next word starts with a small letter",
+      "text": "The pH was 7.4 at 25 °C. the buffer was then changed.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 53,
+          "exact": "The pH was 7.4 at 25 °C. the buffer was then changed.",
+          "handle": "urn:sha256:14892b70169a3821ec9a291ea9d097acc2dd23e9488f4cecf6e4ca6b60396829"
+        }
+      ]
+    },
+    {
+      "id": "abbreviations-inside",
+      "shows": "no cut after 'cf.' or 'Tab.', both abbreviations of the reader's list",
+      "text": "The runs are listed in the table, cf. Tab. 3 for the rest. Each took 2 h.",
+      "sentences": [
+        {
+          "start": 0,
+          "end": 58,
+          "exact": "The runs are listed in the table, cf. Tab. 3 for the rest.",
+          "handle": "urn:sha256:1d7ed9a8a6b0deca19c89b1d61e952292e2b755d544b0c18b10e39442c0bbe3a"
+        },
+        {
+          "start": 59,
+          "end": 73,
+          "exact": "Each took 2 h.",
+          "handle": "urn:sha256:c73f873263cb87326339ae7f8f1f25e228cf5a29d048d1e7179d2377ee11a7f3"
+        }
+      ]
+    }
+  ]
+}
